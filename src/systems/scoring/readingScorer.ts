@@ -39,14 +39,17 @@ export interface ReadingSessionResult {
  * Get the max score for a given question type.
  */
 function maxScoreForType(questionType: string): number {
-  return questionType === 'inference' ? INFERENCE_SCORE : BASE_SCORE;
+  if (questionType === 'inference' || questionType === 'main-idea') {
+    return INFERENCE_SCORE;
+  }
+  return BASE_SCORE;
 }
 
 /**
  * Score a single reading comprehension answer.
  *
  * - Standard questions: 10 points when correct
- * - Inference questions: 15 points when correct (harder)
+ * - Inference & main-idea questions: 15 points when correct (harder)
  * - Incorrect: 0 points
  *
  * @param selectedIndex - The index the player selected
