@@ -1,0 +1,2138 @@
+[
+  {
+    "id": "vocab-qualify",
+    "word": "qualify",
+    "phonetic": "/ˈkwɒlɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to be entitled to a particular benefit or privilege; to make competent",
+    "definitionZh": "有资格；使具备资格；限定",
+    "examples": [
+      "You need a master's degree to qualify for this position.",
+      "I should qualify my earlier statement with some additional context."
+    ],
+    "collocations": [
+      "qualify for",
+      "fully qualified",
+      "qualify as"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-radical",
+    "word": "radical",
+    "phonetic": "/ˈrædɪkl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or affecting the fundamental nature of something; far-reaching",
+    "definitionZh": "根本的；激进的",
+    "examples": [
+      "The government introduced radical changes to the tax system.",
+      "She holds radical views on education reform."
+    ],
+    "collocations": [
+      "radical change",
+      "radical reform",
+      "radical approach"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rational",
+    "word": "rational",
+    "phonetic": "/ˈræʃənl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "based on or in accordance with reason or logic",
+    "definitionZh": "理性的；合理的",
+    "examples": [
+      "We need to take a rational approach to solving this problem.",
+      "It is difficult to remain rational when emotions run high."
+    ],
+    "collocations": [
+      "rational decision",
+      "rational thinking",
+      "rational argument"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reconcile",
+    "word": "reconcile",
+    "phonetic": "/ˈrekənsaɪl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to restore friendly relations; to make compatible",
+    "definitionZh": "调和；使和解",
+    "examples": [
+      "It took years to reconcile the two opposing factions.",
+      "She struggled to reconcile her career ambitions with family life."
+    ],
+    "collocations": [
+      "reconcile differences",
+      "reconcile with",
+      "hard to reconcile"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reform",
+    "word": "reform",
+    "phonetic": "/rɪˈfɔːrm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action or process of making changes to improve something",
+    "definitionZh": "改革；改良",
+    "examples": [
+      "Education reform is essential for the country's future.",
+      "The government promised sweeping economic reforms."
+    ],
+    "collocations": [
+      "social reform",
+      "reform measures",
+      "political reform"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-refute",
+    "word": "refute",
+    "phonetic": "/rɪˈfjuːt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to prove a statement or theory to be wrong or false",
+    "definitionZh": "反驳；驳斥",
+    "examples": [
+      "The scientist refuted the claims with solid evidence.",
+      "His argument was difficult to refute."
+    ],
+    "collocations": [
+      "refute a claim",
+      "refute an argument",
+      "impossible to refute"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reinforce",
+    "word": "reinforce",
+    "phonetic": "/ˌriːɪnˈfɔːrs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to strengthen or support, especially with additional material or assistance",
+    "definitionZh": "加强；增援",
+    "examples": [
+      "The study reinforces the importance of early childhood education.",
+      "Additional troops were sent to reinforce the border."
+    ],
+    "collocations": [
+      "reinforce a message",
+      "reinforce learning",
+      "positively reinforce"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-relevant",
+    "word": "relevant",
+    "phonetic": "/ˈreləvənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "closely connected or appropriate to what is being done or considered",
+    "definitionZh": "相关的；切题的",
+    "examples": [
+      "Please include all relevant information in your application.",
+      "The course content is directly relevant to the job market."
+    ],
+    "collocations": [
+      "relevant experience",
+      "relevant information",
+      "highly relevant"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reluctant",
+    "word": "reluctant",
+    "phonetic": "/rɪˈlʌktənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "unwilling and hesitant; disinclined",
+    "definitionZh": "不情愿的；勉强的",
+    "examples": [
+      "She was reluctant to accept the offer without reading the fine print.",
+      "He gave a reluctant nod of agreement."
+    ],
+    "collocations": [
+      "reluctant to admit",
+      "reluctant agreement",
+      "somewhat reluctant"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-remedy",
+    "word": "remedy",
+    "phonetic": "/ˈremədi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a means of counteracting or eliminating something undesirable",
+    "definitionZh": "补救；治疗；药物",
+    "examples": [
+      "There is no simple remedy for the housing crisis.",
+      "Herbal remedies have been used for centuries."
+    ],
+    "collocations": [
+      "legal remedy",
+      "home remedy",
+      "remedy for"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-render",
+    "word": "render",
+    "phonetic": "/ˈrendər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause to be or become; to provide or give a service",
+    "definitionZh": "使成为；提供；翻译",
+    "examples": [
+      "The accident rendered him unable to walk.",
+      "The artist rendered the landscape in watercolors."
+    ],
+    "collocations": [
+      "render useless",
+      "render a service",
+      "render assistance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reproach",
+    "word": "reproach",
+    "phonetic": "/rɪˈproʊtʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to address someone in such a way as to express disapproval or disappointment",
+    "definitionZh": "责备；批评",
+    "examples": [
+      "She reproached him for forgetting their anniversary.",
+      "His conduct was beyond reproach."
+    ],
+    "collocations": [
+      "beyond reproach",
+      "self-reproach",
+      "reproach someone for"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resemble",
+    "word": "resemble",
+    "phonetic": "/rɪˈzembl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to look like or be similar to",
+    "definitionZh": "像；类似于",
+    "examples": [
+      "The building closely resembles a medieval castle.",
+      "She resembles her mother in many ways."
+    ],
+    "collocations": [
+      "closely resemble",
+      "bear a resemblance",
+      "resemble each other"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reside",
+    "word": "reside",
+    "phonetic": "/rɪˈzaɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to live in a particular place; to exist or be situated in",
+    "definitionZh": "居住；存在于",
+    "examples": [
+      "Many international students reside in university dormitories.",
+      "The real power resides in the hands of a few individuals."
+    ],
+    "collocations": [
+      "reside in",
+      "permanent resident",
+      "reside abroad"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resolve",
+    "word": "resolve",
+    "phonetic": "/rɪˈzɒlv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to settle or find a solution to; to decide firmly on a course of action",
+    "definitionZh": "解决；决心",
+    "examples": [
+      "The committee resolved to investigate the matter further.",
+      "They managed to resolve the dispute through mediation."
+    ],
+    "collocations": [
+      "resolve a conflict",
+      "resolve an issue",
+      "firmly resolve"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-restrain",
+    "word": "restrain",
+    "phonetic": "/rɪˈstreɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to prevent someone from doing something; to keep under control",
+    "definitionZh": "克制；抑制；限制",
+    "examples": [
+      "She had to restrain herself from making a sharp reply.",
+      "Security guards restrained the man until police arrived."
+    ],
+    "collocations": [
+      "restrain oneself",
+      "restrain from",
+      "show restraint"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-retain",
+    "word": "retain",
+    "phonetic": "/rɪˈteɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to continue to have; to keep possession of",
+    "definitionZh": "保持；保留",
+    "examples": [
+      "The company has managed to retain its market share despite the competition.",
+      "Students who review regularly retain information more effectively."
+    ],
+    "collocations": [
+      "retain control",
+      "retain information",
+      "retain employees"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-retrieve",
+    "word": "retrieve",
+    "phonetic": "/rɪˈtriːv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to get or bring something back; to find and extract data",
+    "definitionZh": "取回；检索",
+    "examples": [
+      "The diver retrieved the lost treasure from the ocean floor.",
+      "Users can retrieve deleted files from the backup system."
+    ],
+    "collocations": [
+      "retrieve data",
+      "retrieve information",
+      "retrieve from"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reveal",
+    "word": "reveal",
+    "phonetic": "/rɪˈviːl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make previously unknown or secret information known",
+    "definitionZh": "揭示；透露",
+    "examples": [
+      "The investigation revealed serious flaws in the system.",
+      "She refused to reveal the source of her information."
+    ],
+    "collocations": [
+      "reveal the truth",
+      "reveal information",
+      "reveal a secret"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rigid",
+    "word": "rigid",
+    "phonetic": "/ˈrɪdʒɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "unable to bend or be forced out of shape; strict and unwavering",
+    "definitionZh": "僵硬的；严格的；刻板的",
+    "examples": [
+      "The company has a rigid hierarchy that discourages innovation.",
+      "The rules are too rigid to accommodate individual circumstances."
+    ],
+    "collocations": [
+      "rigid structure",
+      "rigid rules",
+      "rigid discipline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rival",
+    "word": "rival",
+    "phonetic": "/ˈraɪvl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or thing competing with another for the same objective",
+    "definitionZh": "竞争对手；敌手",
+    "examples": [
+      "The two companies have been fierce rivals for decades.",
+      "No other city can rival Paris in terms of cultural heritage."
+    ],
+    "collocations": [
+      "bitter rival",
+      "rival company",
+      "rival claim"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-robust",
+    "word": "robust",
+    "phonetic": "/roʊˈbʌst/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "strong and healthy; vigorous; able to withstand adverse conditions",
+    "definitionZh": "强健的；稳健的",
+    "examples": [
+      "The country has a robust economy that is resilient to external shocks.",
+      "We need a more robust system for handling customer complaints."
+    ],
+    "collocations": [
+      "robust economy",
+      "robust growth",
+      "robust system"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-saturate",
+    "word": "saturate",
+    "phonetic": "/ˈsætʃəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause to become thoroughly soaked; to supply beyond what is necessary",
+    "definitionZh": "浸透；使饱和",
+    "examples": [
+      "The market is already saturated with similar products.",
+      "Heavy rain saturated the soil, causing flooding."
+    ],
+    "collocations": [
+      "saturated market",
+      "saturated fat",
+      "fully saturated"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scarce",
+    "word": "scarce",
+    "phonetic": "/skeərs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "insufficient for the demand; occurring in small numbers or amounts",
+    "definitionZh": "稀缺的；不足的",
+    "examples": [
+      "Clean drinking water is increasingly scarce in many regions.",
+      "Jobs were scarce during the economic downturn."
+    ],
+    "collocations": [
+      "scarce resources",
+      "increasingly scarce",
+      "scarce supply"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scope",
+    "word": "scope",
+    "phonetic": "/skoʊp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the extent of the area or subject matter that something deals with",
+    "definitionZh": "范围；余地",
+    "examples": [
+      "The scope of the investigation was expanded to include financial records.",
+      "There is limited scope for further cost reductions."
+    ],
+    "collocations": [
+      "scope of work",
+      "beyond the scope",
+      "wide scope"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scrutiny",
+    "word": "scrutiny",
+    "phonetic": "/ˈskruːtɪni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "critical observation or examination",
+    "definitionZh": "仔细审查；监视",
+    "examples": [
+      "The company's financial practices came under intense scrutiny.",
+      "His work does not withstand close scrutiny."
+    ],
+    "collocations": [
+      "under scrutiny",
+      "close scrutiny",
+      "public scrutiny"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-secular",
+    "word": "secular",
+    "phonetic": "/ˈsekjələr/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "denoting attitudes or activities that have no religious or spiritual basis",
+    "definitionZh": "世俗的；非宗教的",
+    "examples": [
+      "France is a secular state that separates religion from government.",
+      "Secular education focuses on academic subjects rather than religious instruction."
+    ],
+    "collocations": [
+      "secular society",
+      "secular education",
+      "secular state"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-simultaneous",
+    "word": "simultaneous",
+    "phonetic": "/ˌsaɪmlˈteɪniəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "occurring, operating, or done at the same time",
+    "definitionZh": "同时的；同步的",
+    "examples": [
+      "The conference offered simultaneous translation in five languages.",
+      "Simultaneous equations require solving multiple variables at once."
+    ],
+    "collocations": [
+      "simultaneous translation",
+      "simultaneous events",
+      "simultaneous release"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-skeptical",
+    "word": "skeptical",
+    "phonetic": "/ˈskeptɪkl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not easily convinced; having doubts or reservations",
+    "definitionZh": "怀疑的；多疑的",
+    "examples": [
+      "Many scientists were initially skeptical of the new theory.",
+      "She remained skeptical about the company's promises."
+    ],
+    "collocations": [
+      "remain skeptical",
+      "highly skeptical",
+      "skeptical about"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sophisticated",
+    "word": "sophisticated",
+    "phonetic": "/səˈfɪstɪkeɪtɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a great deal of worldly experience and knowledge; highly developed and complex",
+    "definitionZh": "复杂的；精密的；老练的",
+    "examples": [
+      "The software uses sophisticated algorithms to detect fraud.",
+      "She has a sophisticated understanding of international politics."
+    ],
+    "collocations": [
+      "sophisticated technology",
+      "sophisticated approach",
+      "sophisticated audience"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-speculate",
+    "word": "speculate",
+    "phonetic": "/ˈspekjuleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to form a theory without firm evidence; to invest in risky ventures",
+    "definitionZh": "推测；投机",
+    "examples": [
+      "Scientists speculate that life may exist on other planets.",
+      "Investors speculated heavily in the stock market."
+    ],
+    "collocations": [
+      "speculate about",
+      "speculate on",
+      "widely speculated"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stability",
+    "word": "stability",
+    "phonetic": "/stəˈbɪləti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being stable; resistance to change or disturbance",
+    "definitionZh": "稳定性；稳固",
+    "examples": [
+      "Political stability is essential for economic growth.",
+      "The bridge was designed for maximum structural stability."
+    ],
+    "collocations": [
+      "financial stability",
+      "political stability",
+      "emotional stability"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stereotype",
+    "word": "stereotype",
+    "phonetic": "/ˈsteriətaɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a widely held but fixed and oversimplified image or idea of a particular type of person",
+    "definitionZh": "刻板印象；成见",
+    "examples": [
+      "The film challenges common stereotypes about elderly people.",
+      "Gender stereotypes can limit career choices for both men and women."
+    ],
+    "collocations": [
+      "racial stereotype",
+      "gender stereotype",
+      "negative stereotype"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stimulate",
+    "word": "stimulate",
+    "phonetic": "/ˈstɪmjuleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to raise levels of activity in; to encourage interest or development",
+    "definitionZh": "刺激；激励",
+    "examples": [
+      "The government introduced tax cuts to stimulate the economy.",
+      "Reading stimulates the imagination and broadens the mind."
+    ],
+    "collocations": [
+      "stimulate growth",
+      "stimulate interest",
+      "stimulate the economy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-strategic",
+    "word": "strategic",
+    "phonetic": "/strəˈtiːdʒɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the identification of long-term aims and the means of achieving them",
+    "definitionZh": "战略的；策略的",
+    "examples": [
+      "The company made a strategic decision to enter the Asian market.",
+      "Strategic planning is essential for long-term business success."
+    ],
+    "collocations": [
+      "strategic plan",
+      "strategic decision",
+      "strategic position"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subordinate",
+    "word": "subordinate",
+    "phonetic": "/səˈbɔːrdɪnət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "lower in rank or position; of less importance",
+    "definitionZh": "从属的；次要的；下级的",
+    "examples": [
+      "Personal interests should be subordinate to the team's goals.",
+      "A subordinate clause cannot stand alone as a sentence."
+    ],
+    "collocations": [
+      "subordinate clause",
+      "subordinate role",
+      "subordinate to"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subsequent",
+    "word": "subsequent",
+    "phonetic": "/ˈsʌbsɪkwənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "coming after something in time; following",
+    "definitionZh": "随后的；后续的",
+    "examples": [
+      "Subsequent events proved that her concerns were justified.",
+      "In subsequent chapters, the author explores the theme in more detail."
+    ],
+    "collocations": [
+      "subsequent events",
+      "subsequent analysis",
+      "subsequent to"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-substantial",
+    "word": "substantial",
+    "phonetic": "/səbˈstænʃl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of considerable importance, size, or worth",
+    "definitionZh": "大量的；实质的",
+    "examples": [
+      "The project requires a substantial investment of time and money.",
+      "There is substantial evidence to support the theory."
+    ],
+    "collocations": [
+      "substantial amount",
+      "substantial evidence",
+      "substantial improvement"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subtle",
+    "word": "subtle",
+    "phonetic": "/ˈsʌtl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "so delicate or precise as to be difficult to analyze or describe; not obvious",
+    "definitionZh": "微妙的；精细的；巧妙的",
+    "examples": [
+      "There is a subtle difference between the two words.",
+      "Her humor is very subtle and easy to miss."
+    ],
+    "collocations": [
+      "subtle difference",
+      "subtle change",
+      "subtle hint"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-succession",
+    "word": "succession",
+    "phonetic": "/səkˈseʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a number of things following each other; the process of inheriting a title",
+    "definitionZh": "连续；继承",
+    "examples": [
+      "The team won three championships in succession.",
+      "The question of royal succession dominated the political debate."
+    ],
+    "collocations": [
+      "in succession",
+      "succession plan",
+      "line of succession"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-supplement",
+    "word": "supplement",
+    "phonetic": "/ˈsʌplɪment/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to add something extra to enhance or complete",
+    "definitionZh": "补充；增补",
+    "examples": [
+      "She supplements her income by tutoring on weekends.",
+      "Vitamin supplements should not replace a balanced diet."
+    ],
+    "collocations": [
+      "supplement income",
+      "dietary supplement",
+      "supplement with"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-suppress",
+    "word": "suppress",
+    "phonetic": "/səˈpres/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to forcibly put an end to; to prevent from being expressed",
+    "definitionZh": "压制；抑制；隐瞒",
+    "examples": [
+      "The government suppressed the protest with military force.",
+      "She could barely suppress a smile."
+    ],
+    "collocations": [
+      "suppress information",
+      "suppress emotions",
+      "suppress a rebellion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-surge",
+    "word": "surge",
+    "phonetic": "/sɜːrdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden powerful forward or upward movement; a sudden increase",
+    "definitionZh": "激增；涌动",
+    "examples": [
+      "There was a surge in demand for online courses during the pandemic.",
+      "A surge of adrenaline gave her the energy to keep running."
+    ],
+    "collocations": [
+      "surge in demand",
+      "power surge",
+      "surge of emotion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-surrender",
+    "word": "surrender",
+    "phonetic": "/səˈrendər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cease resistance; to give up or hand over",
+    "definitionZh": "投降；放弃；交出",
+    "examples": [
+      "The soldiers were forced to surrender after running out of ammunition.",
+      "She refused to surrender her principles under pressure."
+    ],
+    "collocations": [
+      "surrender to",
+      "unconditional surrender",
+      "surrender control"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sustain",
+    "word": "sustain",
+    "phonetic": "/səˈsteɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to strengthen or support physically or mentally; to maintain continuously",
+    "definitionZh": "维持；支撑；承受",
+    "examples": [
+      "The economy cannot sustain such rapid growth indefinitely.",
+      "She sustained serious injuries in the accident."
+    ],
+    "collocations": [
+      "sustain growth",
+      "sustain damage",
+      "sustainable development"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-swift",
+    "word": "swift",
+    "phonetic": "/swɪft/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "happening quickly or promptly",
+    "definitionZh": "迅速的；敏捷的",
+    "examples": [
+      "The government took swift action to contain the outbreak.",
+      "She is known for her swift decision-making."
+    ],
+    "collocations": [
+      "swift action",
+      "swift response",
+      "swift change"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-symbolic",
+    "word": "symbolic",
+    "phonetic": "/sɪmˈbɒlɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "serving as a symbol; representing something else",
+    "definitionZh": "象征性的；符号的",
+    "examples": [
+      "The handshake was symbolic of the new partnership between the two countries.",
+      "The dove is symbolic of peace."
+    ],
+    "collocations": [
+      "symbolic gesture",
+      "symbolic meaning",
+      "highly symbolic"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-symptom",
+    "word": "symptom",
+    "phonetic": "/ˈsɪmptəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a physical or mental feature indicating a condition or disease; a sign",
+    "definitionZh": "症状；征兆",
+    "examples": [
+      "Fever and cough are common symptoms of influenza.",
+      "Rising crime rates are a symptom of deeper social problems."
+    ],
+    "collocations": [
+      "common symptom",
+      "symptom of",
+      "early symptoms"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-quota",
+    "word": "quota",
+    "phonetic": "/ˈkwoʊtə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a limited quantity of a particular product permitted",
+    "definitionZh": "配额；定额",
+    "examples": [
+      "The government imposed import quotas on foreign goods.",
+      "Each salesperson must meet their monthly quota."
+    ],
+    "collocations": [
+      "import quota",
+      "meet the quota",
+      "quota system"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reckon",
+    "word": "reckon",
+    "phonetic": "/ˈrekən/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to establish by counting; to consider or regard",
+    "definitionZh": "估计；认为；计算",
+    "examples": [
+      "I reckon the project will take about three months.",
+      "She is reckoned to be one of the best surgeons in the country."
+    ],
+    "collocations": [
+      "reckon with",
+      "reckon that",
+      "force to reckon with"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-refrain",
+    "word": "refrain",
+    "phonetic": "/rɪˈfreɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to stop oneself from doing something",
+    "definitionZh": "克制；避免",
+    "examples": [
+      "Please refrain from smoking in the building.",
+      "He refrained from making any comments about the incident."
+    ],
+    "collocations": [
+      "refrain from",
+      "refrain from comment",
+      "refrain from doing"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-regime",
+    "word": "regime",
+    "phonetic": "/reɪˈʒiːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a government, especially an authoritarian one; a system",
+    "definitionZh": "政权；制度；体制",
+    "examples": [
+      "The authoritarian regime suppressed all forms of dissent.",
+      "She follows a strict exercise regime to stay healthy."
+    ],
+    "collocations": [
+      "political regime",
+      "authoritarian regime",
+      "training regime"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-regulate",
+    "word": "regulate",
+    "phonetic": "/ˈreɡjəleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to control or maintain by means of rules",
+    "definitionZh": "调节；管理；规范",
+    "examples": [
+      "The government regulates the financial industry to protect consumers.",
+      "Hormones regulate many of the body's essential functions."
+    ],
+    "collocations": [
+      "regulate the market",
+      "strictly regulated",
+      "regulate temperature"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-renaissance",
+    "word": "renaissance",
+    "phonetic": "/ˌrenəˈsɑːns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a revival of interest; the period of European cultural rebirth",
+    "definitionZh": "文艺复兴；复兴",
+    "examples": [
+      "The city is experiencing a cultural renaissance.",
+      "The Renaissance transformed European art and science."
+    ],
+    "collocations": [
+      "cultural renaissance",
+      "Renaissance art",
+      "urban renaissance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-replica",
+    "word": "replica",
+    "phonetic": "/ˈreplɪkə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an exact copy or model of something",
+    "definitionZh": "复制品；仿制品",
+    "examples": [
+      "The museum displays a replica of the ancient Greek statue.",
+      "The watch is a replica of a famous luxury brand."
+    ],
+    "collocations": [
+      "exact replica",
+      "replica of",
+      "faithful replica"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resent",
+    "word": "resent",
+    "phonetic": "/rɪˈzent/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to feel bitterness or indignation at something",
+    "definitionZh": "怨恨；愤恨",
+    "examples": [
+      "She resented being treated like a child.",
+      "Many employees resent the new policy on overtime."
+    ],
+    "collocations": [
+      "deeply resent",
+      "resent being",
+      "resent the fact"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resort",
+    "word": "resort",
+    "phonetic": "/rɪˈzɔːrt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to turn to and adopt a strategy or course of action",
+    "definitionZh": "诉诸；求助于",
+    "examples": [
+      "The government may resort to force if negotiations fail.",
+      "As a last resort, they decided to sell the company."
+    ],
+    "collocations": [
+      "resort to",
+      "last resort",
+      "resort to violence"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-restore",
+    "word": "restore",
+    "phonetic": "/rɪˈstɔːr/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to bring back to a former condition; to return",
+    "definitionZh": "恢复；修复",
+    "examples": [
+      "The painting was carefully restored to its original glory.",
+      "The new government promised to restore democracy."
+    ],
+    "collocations": [
+      "restore order",
+      "restore confidence",
+      "restore to"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resume",
+    "word": "resume",
+    "phonetic": "/rɪˈzjuːm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to begin again or continue after a pause",
+    "definitionZh": "恢复；重新开始",
+    "examples": [
+      "Peace talks will resume next week after the ceasefire.",
+      "She resumed her studies after a two-year break."
+    ],
+    "collocations": [
+      "resume work",
+      "resume operations",
+      "resume talks"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sanction",
+    "word": "sanction",
+    "phonetic": "/ˈsæŋkʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a threatened penalty for disobeying a law; official permission",
+    "definitionZh": "制裁；处罚；批准",
+    "examples": [
+      "The UN imposed economic sanctions on the country.",
+      "The project was given official sanction by the government."
+    ],
+    "collocations": [
+      "economic sanctions",
+      "impose sanctions",
+      "lift sanctions"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-setback",
+    "word": "setback",
+    "phonetic": "/ˈsetbæk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a reversal or check in progress",
+    "definitionZh": "挫折；倒退",
+    "examples": [
+      "The project suffered a major setback when funding was cut.",
+      "Despite several setbacks, she never gave up."
+    ],
+    "collocations": [
+      "major setback",
+      "suffer a setback",
+      "temporary setback"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-soar",
+    "word": "soar",
+    "phonetic": "/sɔːr/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to fly or rise high in the air; to increase rapidly",
+    "definitionZh": "高飞；猛增；翱翔",
+    "examples": [
+      "Property prices have soared in the past decade.",
+      "The eagle soared high above the mountain peaks."
+    ],
+    "collocations": [
+      "soar to new heights",
+      "soar above",
+      "prices soar"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-span",
+    "word": "span",
+    "phonetic": "/spæn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the full extent of something; a period of time",
+    "definitionZh": "跨度；持续时间；范围",
+    "examples": [
+      "The bridge has a span of over two hundred meters.",
+      "Over the span of a decade, the city was completely transformed."
+    ],
+    "collocations": [
+      "attention span",
+      "time span",
+      "life span"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sphere",
+    "word": "sphere",
+    "phonetic": "/sfɪr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a round solid figure; an area of activity or interest",
+    "definitionZh": "球体；领域；范围",
+    "examples": [
+      "The country expanded its sphere of influence in the region.",
+      "Music plays an important role in the cultural sphere."
+    ],
+    "collocations": [
+      "sphere of influence",
+      "public sphere",
+      "within the sphere"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stake",
+    "word": "stake",
+    "phonetic": "/steɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong interest or concern; a share or involvement",
+    "definitionZh": "利害关系；股份",
+    "examples": [
+      "Everyone has a stake in the outcome of the election.",
+      "She sold her stake in the company for a large profit."
+    ],
+    "collocations": [
+      "at stake",
+      "stake in",
+      "high stakes"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stem",
+    "word": "stem",
+    "phonetic": "/stem/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to originate in or be caused by; to stop or restrict",
+    "definitionZh": "起源于；阻止",
+    "examples": [
+      "The problem stems from a lack of proper planning.",
+      "The government took measures to stem the flow of illegal goods."
+    ],
+    "collocations": [
+      "stem from",
+      "stem the tide",
+      "stem cell"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-strive",
+    "word": "strive",
+    "phonetic": "/straɪv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make great efforts to achieve something",
+    "definitionZh": "努力；奋斗",
+    "examples": [
+      "We must strive for excellence in everything we do.",
+      "The company strives to provide the best customer service."
+    ],
+    "collocations": [
+      "strive for",
+      "strive to",
+      "strive towards"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subsidy",
+    "word": "subsidy",
+    "phonetic": "/ˈsʌbsɪdi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sum of money granted by the government to assist an industry",
+    "definitionZh": "补贴；津贴",
+    "examples": [
+      "The government provides subsidies to farmers to keep food prices low.",
+      "Renewable energy subsidies have helped boost the solar industry."
+    ],
+    "collocations": [
+      "government subsidy",
+      "farm subsidy",
+      "subsidy program"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-suffice",
+    "word": "suffice",
+    "phonetic": "/səˈfaɪs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to be enough or adequate",
+    "definitionZh": "足够；满足",
+    "examples": [
+      "A brief explanation will suffice for now.",
+      "Suffice it to say that the results were disappointing."
+    ],
+    "collocations": [
+      "suffice to say",
+      "will suffice",
+      "suffice for"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-surplus",
+    "word": "surplus",
+    "phonetic": "/ˈsɜːrpləs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an amount left over when requirements have been met",
+    "definitionZh": "盈余；过剩",
+    "examples": [
+      "The country has a trade surplus with most of its partners.",
+      "The surplus food was donated to local charities."
+    ],
+    "collocations": [
+      "trade surplus",
+      "budget surplus",
+      "surplus production"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-suspend",
+    "word": "suspend",
+    "phonetic": "/səˈspend/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to temporarily prevent from continuing; to hang from above",
+    "definitionZh": "暂停；中止；悬挂",
+    "examples": [
+      "The airline suspended flights to the region due to safety concerns.",
+      "The student was suspended from school for three days."
+    ],
+    "collocations": [
+      "suspend operations",
+      "suspend a license",
+      "suspend judgment"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rationale",
+    "word": "rationale",
+    "phonetic": "/ˌræʃəˈnæl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of reasons or a logical basis for a course of action",
+    "definitionZh": "理由；根据；基本原理",
+    "examples": [
+      "The CEO explained the rationale behind the company's restructuring.",
+      "There is no clear rationale for the sudden policy change."
+    ],
+    "collocations": [
+      "rationale for",
+      "underlying rationale",
+      "provide a rationale"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-remnant",
+    "word": "remnant",
+    "phonetic": "/ˈremnənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small remaining quantity of something",
+    "definitionZh": "残余；遗迹；残留物",
+    "examples": [
+      "The ruins are remnants of an ancient civilization.",
+      "Only a few remnants of the original forest survive today."
+    ],
+    "collocations": [
+      "remnants of",
+      "last remnant",
+      "remnant of the past"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-repeal",
+    "word": "repeal",
+    "phonetic": "/rɪˈpiːl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to revoke or annul a law or act",
+    "definitionZh": "废除；撤销",
+    "examples": [
+      "There have been calls to repeal the controversial tax law.",
+      "The amendment was repealed after years of public opposition."
+    ],
+    "collocations": [
+      "repeal a law",
+      "repeal and replace",
+      "call for repeal"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-revenue",
+    "word": "revenue",
+    "phonetic": "/ˈrevənjuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "income, especially of a company or organization",
+    "definitionZh": "收入；税收；财政收入",
+    "examples": [
+      "The company's annual revenue exceeded ten billion dollars.",
+      "Tourism is a major source of revenue for the island nation."
+    ],
+    "collocations": [
+      "annual revenue",
+      "revenue stream",
+      "generate revenue"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-safeguard",
+    "word": "safeguard",
+    "phonetic": "/ˈseɪfɡɑːrd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to protect from harm or damage",
+    "definitionZh": "保护；保障；防护",
+    "examples": [
+      "New laws are needed to safeguard personal data online.",
+      "The treaty aims to safeguard the rights of indigenous peoples."
+    ],
+    "collocations": [
+      "safeguard against",
+      "safeguard rights",
+      "safeguard interests"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-segment",
+    "word": "segment",
+    "phonetic": "/ˈseɡmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "each of the parts into which something is divided",
+    "definitionZh": "部分；片段；段",
+    "examples": [
+      "The orange was divided into eight segments.",
+      "The company targets the luxury segment of the market."
+    ],
+    "collocations": [
+      "market segment",
+      "segment of",
+      "large segment"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-simulate",
+    "word": "simulate",
+    "phonetic": "/ˈsɪmjəleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to imitate the appearance or character of",
+    "definitionZh": "模拟；模仿；假装",
+    "examples": [
+      "The software simulates real-world weather conditions.",
+      "Pilots train using devices that simulate flight conditions."
+    ],
+    "collocations": [
+      "simulate conditions",
+      "computer simulation",
+      "simulate the effect"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-specimen",
+    "word": "specimen",
+    "phonetic": "/ˈspesɪmən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an individual animal, plant, or piece of material used as an example",
+    "definitionZh": "标本；样本；样品",
+    "examples": [
+      "The museum has an impressive collection of geological specimens.",
+      "Blood specimens were sent to the laboratory for analysis."
+    ],
+    "collocations": [
+      "specimen collection",
+      "specimen of",
+      "rare specimen"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-demographic",
+    "word": "demographic",
+    "phonetic": "/ˌdeməˈɡræfɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the structure of populations",
+    "definitionZh": "人口统计的；人口结构的",
+    "examples": [
+      "The demographic shift toward an aging population poses challenges.",
+      "Companies analyze demographic data to target their marketing."
+    ],
+    "collocations": [
+      "demographic change",
+      "demographic data",
+      "demographic trends"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-detain",
+    "word": "detain",
+    "phonetic": "/dɪˈteɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to keep someone in official custody",
+    "definitionZh": "拘留；扣押；耽搁",
+    "examples": [
+      "The police detained several suspects for questioning.",
+      "He was detained at the border for not having a valid visa."
+    ],
+    "collocations": [
+      "detain for questioning",
+      "illegally detained",
+      "detain suspects"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-designate",
+    "word": "designate",
+    "phonetic": "/ˈdezɪɡneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to officially assign a specified status or name",
+    "definitionZh": "指定；命名；任命",
+    "examples": [
+      "The area was designated as a national park in 1985.",
+      "She was designated as the team leader for the project."
+    ],
+    "collocations": [
+      "designate as",
+      "designated area",
+      "designated driver"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deviate",
+    "word": "deviate",
+    "phonetic": "/ˈdiːvieɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to depart from an established course or norm",
+    "definitionZh": "偏离；背离；脱离",
+    "examples": [
+      "The pilot had to deviate from the planned flight path due to storms.",
+      "Any attempt to deviate from the standard procedure must be approved."
+    ],
+    "collocations": [
+      "deviate from",
+      "deviate significantly",
+      "deviate from the norm"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diffuse",
+    "word": "diffuse",
+    "phonetic": "/dɪˈfjuːz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to spread or cause to spread over a wide area",
+    "definitionZh": "扩散；传播；散布",
+    "examples": [
+      "The smoke quickly diffused throughout the building.",
+      "The Internet has helped diffuse knowledge across the globe."
+    ],
+    "collocations": [
+      "diffuse light",
+      "diffuse tension",
+      "widely diffused"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-discrepancy",
+    "word": "discrepancy",
+    "phonetic": "/dɪˈskrepənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a lack of compatibility or similarity between two things",
+    "definitionZh": "差异；不一致；矛盾",
+    "examples": [
+      "There is a significant discrepancy between the two reports.",
+      "Auditors found discrepancies in the financial records."
+    ],
+    "collocations": [
+      "discrepancy between",
+      "significant discrepancy",
+      "explain the discrepancy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disperse",
+    "word": "disperse",
+    "phonetic": "/dɪˈspɜːrs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to distribute or spread over a wide area; to scatter",
+    "definitionZh": "分散；散布；驱散",
+    "examples": [
+      "Police used tear gas to disperse the crowd.",
+      "Seeds are dispersed by wind, water, and animals."
+    ],
+    "collocations": [
+      "disperse the crowd",
+      "widely dispersed",
+      "disperse into"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-doctrine",
+    "word": "doctrine",
+    "phonetic": "/ˈdɒktrɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a belief or set of beliefs held and taught by a group",
+    "definitionZh": "教义；学说；主义",
+    "examples": [
+      "The Monroe Doctrine shaped American foreign policy for decades.",
+      "Religious doctrine governs many aspects of daily life."
+    ],
+    "collocations": [
+      "political doctrine",
+      "military doctrine",
+      "doctrine of"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dormant",
+    "word": "dormant",
+    "phonetic": "/ˈdɔːrmənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "temporarily inactive; in a state of rest",
+    "definitionZh": "休眠的；潜伏的；静止的",
+    "examples": [
+      "The volcano has been dormant for over a hundred years.",
+      "Many plants lie dormant during the winter months."
+    ],
+    "collocations": [
+      "lie dormant",
+      "dormant volcano",
+      "dormant account"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-encompass",
+    "word": "encompass",
+    "phonetic": "/ɪnˈkʌmpəs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to surround and have or hold within; to include comprehensively",
+    "definitionZh": "包含；围绕；涵盖",
+    "examples": [
+      "The national park encompasses over 500 square miles of wilderness.",
+      "The course encompasses both theory and practical skills."
+    ],
+    "collocations": [
+      "encompass a wide range",
+      "encompass all aspects",
+      "encompass both"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

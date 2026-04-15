@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "vocab-tangible",
+    "word": "tangible",
+    "phonetic": "/ˈtændʒɪbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "clear and definite; real; able to be touched or felt",
+    "definitionZh": "有形的；切实的；可触摸的",
+    "examples": [
+      "We need tangible evidence before making any accusations.",
+      "The project has produced tangible results in reducing pollution."
+    ],
+    "collocations": [
+      "tangible evidence",
+      "tangible results",
+      "tangible benefits"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-terminate",
+    "word": "terminate",
+    "phonetic": "/ˈtɜːrmɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to bring to an end; to come to an end",
+    "definitionZh": "终止；结束",
+    "examples": [
+      "The company decided to terminate the contract due to repeated violations.",
+      "The railway line terminates at the coastal town."
+    ],
+    "collocations": [
+      "terminate a contract",
+      "terminate employment",
+      "terminate early"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-testify",
+    "word": "testify",
+    "phonetic": "/ˈtestɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give evidence as a witness in a law court; to serve as evidence of",
+    "definitionZh": "作证；证明",
+    "examples": [
+      "She was called to testify before the committee.",
+      "The ruins testify to the grandeur of the ancient civilization."
+    ],
+    "collocations": [
+      "testify against",
+      "testify in court",
+      "testify to"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thesis",
+    "word": "thesis",
+    "phonetic": "/ˈθiːsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a statement or theory put forward to be maintained or proved; a long essay for a university degree",
+    "definitionZh": "论文；论点",
+    "examples": [
+      "Her thesis explores the relationship between language and identity.",
+      "The central thesis of the book is that education can transform society."
+    ],
+    "collocations": [
+      "doctoral thesis",
+      "thesis statement",
+      "defend a thesis"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thrive",
+    "word": "thrive",
+    "phonetic": "/θraɪv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to prosper; to grow or develop well",
+    "definitionZh": "繁荣；茁壮成长",
+    "examples": [
+      "Small businesses thrive in a supportive economic environment.",
+      "Children thrive when they feel safe and valued."
+    ],
+    "collocations": [
+      "thrive in",
+      "thrive on",
+      "thrive under"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tolerate",
+    "word": "tolerate",
+    "phonetic": "/ˈtɒləreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to allow the existence or occurrence of something without interference; to endure",
+    "definitionZh": "容忍；忍受",
+    "examples": [
+      "The school does not tolerate any form of bullying.",
+      "Some plants can tolerate extreme temperatures."
+    ],
+    "collocations": [
+      "tolerate behavior",
+      "zero tolerance",
+      "tolerate differences"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trait",
+    "word": "trait",
+    "phonetic": "/treɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a distinguishing quality or characteristic",
+    "definitionZh": "特征；特质；性格特点",
+    "examples": [
+      "Honesty is a trait that is highly valued in all cultures.",
+      "Certain personality traits are believed to be inherited."
+    ],
+    "collocations": [
+      "character trait",
+      "personality trait",
+      "genetic trait"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transform",
+    "word": "transform",
+    "phonetic": "/trænsˈfɔːrm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a thorough or dramatic change in the form or appearance of",
+    "definitionZh": "转变；改造",
+    "examples": [
+      "Technology has transformed the way we communicate.",
+      "The caterpillar transforms into a butterfly."
+    ],
+    "collocations": [
+      "transform into",
+      "transform the way",
+      "digital transformation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transparent",
+    "word": "transparent",
+    "phonetic": "/trænsˈpærənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "allowing light to pass through; easy to perceive or detect; open and honest",
+    "definitionZh": "透明的；显而易见的；坦率的",
+    "examples": [
+      "The government promised to be more transparent in its decision-making.",
+      "The water was so transparent you could see the bottom of the lake."
+    ],
+    "collocations": [
+      "transparent process",
+      "transparent government",
+      "fully transparent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tremendous",
+    "word": "tremendous",
+    "phonetic": "/trɪˈmendəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "very great in amount, scale, or intensity",
+    "definitionZh": "巨大的；极大的",
+    "examples": [
+      "The project required a tremendous amount of effort and resources.",
+      "She has made tremendous progress in her English studies."
+    ],
+    "collocations": [
+      "tremendous effort",
+      "tremendous impact",
+      "tremendous growth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trivial",
+    "word": "trivial",
+    "phonetic": "/ˈtrɪviəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of little value or importance",
+    "definitionZh": "琐碎的；不重要的",
+    "examples": [
+      "The issue may seem trivial, but it affects thousands of people.",
+      "He dismissed the complaint as trivial."
+    ],
+    "collocations": [
+      "trivial matter",
+      "far from trivial",
+      "trivial details"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undergo",
+    "word": "undergo",
+    "phonetic": "/ˌʌndərˈɡoʊ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to experience or be subjected to something, typically something unpleasant",
+    "definitionZh": "经历；接受；遭受",
+    "examples": [
+      "The patient will undergo surgery next week.",
+      "The company is undergoing a major restructuring."
+    ],
+    "collocations": [
+      "undergo surgery",
+      "undergo changes",
+      "undergo training"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undermine",
+    "word": "undermine",
+    "phonetic": "/ˌʌndərˈmaɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to damage or weaken, especially gradually or insidiously",
+    "definitionZh": "暗中破坏；逐渐削弱",
+    "examples": [
+      "Constant criticism can undermine a child's confidence.",
+      "The scandal undermined public trust in the government."
+    ],
+    "collocations": [
+      "undermine confidence",
+      "undermine authority",
+      "undermine efforts"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undertake",
+    "word": "undertake",
+    "phonetic": "/ˌʌndərˈteɪk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to commit oneself to and begin an enterprise or responsibility",
+    "definitionZh": "承担；着手做",
+    "examples": [
+      "The university undertook a comprehensive review of its curriculum.",
+      "She undertook the task of reorganizing the entire department."
+    ],
+    "collocations": [
+      "undertake a task",
+      "undertake research",
+      "undertake responsibility"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-uniform",
+    "word": "uniform",
+    "phonetic": "/ˈjuːnɪfɔːrm/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "remaining the same in all cases and at all times; not changing or varying",
+    "definitionZh": "统一的；一致的；均匀的",
+    "examples": [
+      "The company adopted a uniform policy across all its branches.",
+      "The temperature remained fairly uniform throughout the experiment."
+    ],
+    "collocations": [
+      "uniform standard",
+      "uniform distribution",
+      "uniform policy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-unprecedented",
+    "word": "unprecedented",
+    "phonetic": "/ʌnˈpresɪdentɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "never done or known before",
+    "definitionZh": "史无前例的；空前的",
+    "examples": [
+      "The pandemic created unprecedented challenges for the global economy.",
+      "She achieved unprecedented success in her field."
+    ],
+    "collocations": [
+      "unprecedented scale",
+      "unprecedented level",
+      "unprecedented times"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-utilize",
+    "word": "utilize",
+    "phonetic": "/ˈjuːtɪlaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make practical and effective use of",
+    "definitionZh": "利用；使用",
+    "examples": [
+      "The company aims to utilize renewable energy sources more effectively.",
+      "Students should utilize the library's extensive online resources."
+    ],
+    "collocations": [
+      "fully utilize",
+      "utilize resources",
+      "utilize technology"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-utter",
+    "word": "utter",
+    "phonetic": "/ˈʌtər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "complete; absolute; total",
+    "definitionZh": "完全的；彻底的；十足的",
+    "examples": [
+      "The room was in utter chaos after the party.",
+      "He stared at her in utter disbelief."
+    ],
+    "collocations": [
+      "utter nonsense",
+      "utter failure",
+      "utter silence"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-valid",
+    "word": "valid",
+    "phonetic": "/ˈvælɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a sound basis in logic or fact; legally or officially acceptable",
+    "definitionZh": "有效的；合理的；正当的",
+    "examples": [
+      "You need a valid passport to travel abroad.",
+      "She raised a valid point about the proposed budget."
+    ],
+    "collocations": [
+      "valid argument",
+      "valid reason",
+      "valid passport"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vanish",
+    "word": "vanish",
+    "phonetic": "/ˈvænɪʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to disappear suddenly and completely",
+    "definitionZh": "消失；不见",
+    "examples": [
+      "The magician made the rabbit vanish into thin air.",
+      "Many species have vanished from the region due to habitat destruction."
+    ],
+    "collocations": [
+      "vanish without a trace",
+      "vanish into thin air",
+      "vanish overnight"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-venture",
+    "word": "venture",
+    "phonetic": "/ˈventʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a risky or daring journey or undertaking; a business enterprise involving risk",
+    "definitionZh": "冒险；风险企业",
+    "examples": [
+      "Starting a new business is always a risky venture.",
+      "The joint venture between the two companies proved highly profitable."
+    ],
+    "collocations": [
+      "joint venture",
+      "business venture",
+      "venture capital"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-verify",
+    "word": "verify",
+    "phonetic": "/ˈverɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make sure or demonstrate that something is true, accurate, or justified",
+    "definitionZh": "核实；证实",
+    "examples": [
+      "Please verify your email address by clicking the link we sent you.",
+      "The police were unable to verify his alibi."
+    ],
+    "collocations": [
+      "verify identity",
+      "verify information",
+      "verify a claim"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-versatile",
+    "word": "versatile",
+    "phonetic": "/ˈvɜːrsətl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "able to adapt or be adapted to many different functions or activities",
+    "definitionZh": "多才多艺的；通用的",
+    "examples": [
+      "She is a versatile actress who can play both comedy and drama.",
+      "Cotton is a versatile material used in many different products."
+    ],
+    "collocations": [
+      "versatile player",
+      "versatile tool",
+      "incredibly versatile"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vigorous",
+    "word": "vigorous",
+    "phonetic": "/ˈvɪɡərəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "strong, healthy, and full of energy; characterized by forceful action",
+    "definitionZh": "精力充沛的；强有力的",
+    "examples": [
+      "The government launched a vigorous campaign against corruption.",
+      "Regular vigorous exercise is essential for maintaining good health."
+    ],
+    "collocations": [
+      "vigorous exercise",
+      "vigorous debate",
+      "vigorous growth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-violate",
+    "word": "violate",
+    "phonetic": "/ˈvaɪəleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to break or fail to comply with a rule or formal agreement",
+    "definitionZh": "违反；侵犯",
+    "examples": [
+      "Any employee who violates the code of conduct will face disciplinary action.",
+      "The factory was found to be violating environmental regulations."
+    ],
+    "collocations": [
+      "violate the law",
+      "violate rights",
+      "violate a rule"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-virtual",
+    "word": "virtual",
+    "phonetic": "/ˈvɜːrtʃuəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "almost or nearly as described; not physically existing but made to appear so by software",
+    "definitionZh": "虚拟的；实质上的",
+    "examples": [
+      "Online learning has created virtual classrooms accessible to students worldwide.",
+      "The country came to a virtual standstill during the storm."
+    ],
+    "collocations": [
+      "virtual reality",
+      "virtual meeting",
+      "virtual world"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vital",
+    "word": "vital",
+    "phonetic": "/ˈvaɪtl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "absolutely necessary or important; essential",
+    "definitionZh": "至关重要的；必不可少的",
+    "examples": [
+      "Clean water is vital for human survival.",
+      "It is vital that we address this issue before it gets worse."
+    ],
+    "collocations": [
+      "vital role",
+      "vital importance",
+      "vital signs"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vivid",
+    "word": "vivid",
+    "phonetic": "/ˈvɪvɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "producing powerful feelings or strong, clear images in the mind; intensely deep or bright",
+    "definitionZh": "生动的；鲜明的",
+    "examples": [
+      "She gave a vivid description of her travels in South America.",
+      "The sunset painted the sky in vivid shades of orange and red."
+    ],
+    "collocations": [
+      "vivid imagination",
+      "vivid description",
+      "vivid colors"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-voluntary",
+    "word": "voluntary",
+    "phonetic": "/ˈvɒləntəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "done, given, or acting of one's own free will",
+    "definitionZh": "自愿的；志愿的",
+    "examples": [
+      "Participation in the survey is entirely voluntary.",
+      "She does voluntary work at the local hospital every weekend."
+    ],
+    "collocations": [
+      "voluntary work",
+      "voluntary basis",
+      "voluntary contribution"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vulnerable",
+    "word": "vulnerable",
+    "phonetic": "/ˈvʌlnərəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "susceptible to physical or emotional attack or harm",
+    "definitionZh": "脆弱的；易受伤害的",
+    "examples": [
+      "Children and the elderly are the most vulnerable members of society.",
+      "The system is vulnerable to cyber attacks."
+    ],
+    "collocations": [
+      "vulnerable to",
+      "vulnerable population",
+      "highly vulnerable"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-warrant",
+    "word": "warrant",
+    "phonetic": "/ˈwɒrənt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to justify or necessitate; to make appropriate",
+    "definitionZh": "证明…正当；保证；授权",
+    "examples": [
+      "The situation is serious enough to warrant immediate action.",
+      "The evidence does not warrant such a drastic conclusion."
+    ],
+    "collocations": [
+      "warrant attention",
+      "warrant investigation",
+      "search warrant"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-widespread",
+    "word": "widespread",
+    "phonetic": "/ˈwaɪdspred/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "found or distributed over a large area or number of people",
+    "definitionZh": "广泛的；普遍的",
+    "examples": [
+      "There is widespread concern about the effects of climate change.",
+      "The use of smartphones has become widespread in recent years."
+    ],
+    "collocations": [
+      "widespread use",
+      "widespread support",
+      "widespread criticism"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-withdraw",
+    "word": "withdraw",
+    "phonetic": "/wɪðˈdrɔː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to remove or take away; to leave or cause to leave a place or situation",
+    "definitionZh": "撤回；提取；退出",
+    "examples": [
+      "She decided to withdraw her application for the position.",
+      "You can withdraw cash from any ATM using this card."
+    ],
+    "collocations": [
+      "withdraw from",
+      "withdraw support",
+      "withdraw money"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-withstand",
+    "word": "withstand",
+    "phonetic": "/wɪðˈstænd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to remain undamaged or unaffected by; to resist",
+    "definitionZh": "承受；抵抗；经受住",
+    "examples": [
+      "The building was designed to withstand earthquakes of magnitude 8.",
+      "She managed to withstand the pressure and complete the project on time."
+    ],
+    "collocations": [
+      "withstand pressure",
+      "withstand the test of time",
+      "withstand criticism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-yield",
+    "word": "yield",
+    "phonetic": "/jiːld/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to produce or provide; to give way to arguments or pressure",
+    "definitionZh": "产出；屈服；让步",
+    "examples": [
+      "The experiment yielded some unexpected results.",
+      "He refused to yield to their demands."
+    ],
+    "collocations": [
+      "yield results",
+      "yield to pressure",
+      "high yield"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-zealous",
+    "word": "zealous",
+    "phonetic": "/ˈzeləs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having or showing zeal; ardently active or devoted",
+    "definitionZh": "热情的；狂热的；积极的",
+    "examples": [
+      "She was a zealous advocate for environmental protection.",
+      "His zealous approach to work sometimes made his colleagues uncomfortable."
+    ],
+    "collocations": [
+      "zealous supporter",
+      "zealous advocate",
+      "overly zealous"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tempt",
+    "word": "tempt",
+    "phonetic": "/tempt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to entice or attract someone to do something unwise",
+    "definitionZh": "引诱；诱惑",
+    "examples": [
+      "The offer of a higher salary tempted her to switch jobs.",
+      "I was tempted to skip the meeting but decided to attend."
+    ],
+    "collocations": [
+      "tempt fate",
+      "tempt someone",
+      "be tempted to"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tentative",
+    "word": "tentative",
+    "phonetic": "/ˈtentətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not certain or fixed; provisional",
+    "definitionZh": "暂定的；试探性的",
+    "examples": [
+      "We have made tentative plans for a meeting next week.",
+      "She took a few tentative steps forward."
+    ],
+    "collocations": [
+      "tentative agreement",
+      "tentative plan",
+      "tentative steps"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-texture",
+    "word": "texture",
+    "phonetic": "/ˈtekstʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the feel, appearance, or consistency of a surface",
+    "definitionZh": "质地；纹理；口感",
+    "examples": [
+      "The fabric has a smooth, silky texture.",
+      "The painting captures the texture of the old stone walls."
+    ],
+    "collocations": [
+      "smooth texture",
+      "rough texture",
+      "rich texture"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-threshold",
+    "word": "threshold",
+    "phonetic": "/ˈθreʃhoʊld/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the magnitude that must be exceeded for a certain reaction",
+    "definitionZh": "门槛；起点；入口",
+    "examples": [
+      "The country is on the threshold of a new era.",
+      "The noise level exceeded the acceptable threshold."
+    ],
+    "collocations": [
+      "pain threshold",
+      "threshold level",
+      "on the threshold of"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trigger",
+    "word": "trigger",
+    "phonetic": "/ˈtrɪɡər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause an event or situation to happen",
+    "definitionZh": "触发；引起",
+    "examples": [
+      "The assassination triggered a civil war.",
+      "Certain foods can trigger allergic reactions."
+    ],
+    "collocations": [
+      "trigger a response",
+      "trigger a crisis",
+      "trigger mechanism"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ultimate",
+    "word": "ultimate",
+    "phonetic": "/ˈʌltɪmət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "being or happening at the end of a process; the best achievable",
+    "definitionZh": "最终的；极限的",
+    "examples": [
+      "The ultimate goal of the project is to reduce poverty.",
+      "This car is the ultimate in luxury and comfort."
+    ],
+    "collocations": [
+      "ultimate goal",
+      "ultimate responsibility",
+      "ultimate authority"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-uncover",
+    "word": "uncover",
+    "phonetic": "/ʌnˈkʌvər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to discover something previously secret or unknown",
+    "definitionZh": "揭露；发现",
+    "examples": [
+      "The investigation uncovered evidence of widespread fraud.",
+      "Archaeologists uncovered the remains of an ancient city."
+    ],
+    "collocations": [
+      "uncover the truth",
+      "uncover evidence",
+      "uncover a secret"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-underestimate",
+    "word": "underestimate",
+    "phonetic": "/ˌʌndərˈestɪmeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to estimate something to be smaller or less important than it is",
+    "definitionZh": "低估；轻视",
+    "examples": [
+      "Never underestimate the power of a determined individual.",
+      "The cost of the project was seriously underestimated."
+    ],
+    "collocations": [
+      "underestimate the importance",
+      "greatly underestimate",
+      "underestimate the risk"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-uphold",
+    "word": "uphold",
+    "phonetic": "/ʌpˈhoʊld/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to confirm or support something which has been questioned",
+    "definitionZh": "维护；支持",
+    "examples": [
+      "The court upheld the original ruling.",
+      "It is our duty to uphold the principles of justice."
+    ],
+    "collocations": [
+      "uphold the law",
+      "uphold a decision",
+      "uphold values"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-viable",
+    "word": "viable",
+    "phonetic": "/ˈvaɪəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "capable of working successfully; feasible",
+    "definitionZh": "可行的；能存活的",
+    "examples": [
+      "Solar energy is now a viable alternative to fossil fuels.",
+      "The business plan is commercially viable."
+    ],
+    "collocations": [
+      "viable option",
+      "viable alternative",
+      "economically viable"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-virtue",
+    "word": "virtue",
+    "phonetic": "/ˈvɜːrtʃuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "behavior showing high moral standards; a good quality",
+    "definitionZh": "美德；优点",
+    "examples": [
+      "Patience is a virtue that few people possess.",
+      "By virtue of her experience, she was chosen to lead the project."
+    ],
+    "collocations": [
+      "by virtue of",
+      "virtue of patience",
+      "cardinal virtue"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-void",
+    "word": "void",
+    "phonetic": "/vɔɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not valid or legally binding; completely empty",
+    "definitionZh": "无效的；空的",
+    "examples": [
+      "The contract was declared null and void.",
+      "His departure left a void that was difficult to fill."
+    ],
+    "collocations": [
+      "null and void",
+      "fill the void",
+      "void of"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vow",
+    "word": "vow",
+    "phonetic": "/vaʊ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to solemnly promise to do a specified thing",
+    "definitionZh": "发誓；立誓",
+    "examples": [
+      "She vowed never to make the same mistake again.",
+      "The government vowed to bring the criminals to justice."
+    ],
+    "collocations": [
+      "vow to",
+      "marriage vows",
+      "solemn vow"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wage",
+    "word": "wage",
+    "phonetic": "/weɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fixed regular payment earned for work",
+    "definitionZh": "工资；报酬",
+    "examples": [
+      "Many workers struggle to survive on minimum wage.",
+      "The company raised wages by five percent this year."
+    ],
+    "collocations": [
+      "minimum wage",
+      "wage increase",
+      "wage gap"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-weave",
+    "word": "weave",
+    "phonetic": "/wiːv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to form fabric by interlacing threads; to make a complex pattern",
+    "definitionZh": "编织；编排",
+    "examples": [
+      "The author weaves an intricate plot full of twists.",
+      "Traditional craftsmen still weave carpets by hand."
+    ],
+    "collocations": [
+      "weave a story",
+      "weave through",
+      "weave together"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wreck",
+    "word": "wreck",
+    "phonetic": "/rek/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to destroy or severely damage",
+    "definitionZh": "破坏；残骸",
+    "examples": [
+      "The storm wrecked several boats in the harbor.",
+      "Years of neglect had turned the building into a wreck."
+    ],
+    "collocations": [
+      "train wreck",
+      "wreck havoc",
+      "nervous wreck"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tackle",
+    "word": "tackle",
+    "phonetic": "/ˈtækl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make determined efforts to deal with a problem",
+    "definitionZh": "处理；应对；解决",
+    "examples": [
+      "The government must tackle the issue of rising unemployment.",
+      "She decided to tackle the difficult project head-on."
+    ],
+    "collocations": [
+      "tackle a problem",
+      "tackle the issue",
+      "tackle head-on"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-terrain",
+    "word": "terrain",
+    "phonetic": "/təˈreɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stretch of land with regard to its physical features",
+    "definitionZh": "地形；地势；地带",
+    "examples": [
+      "The troops had to cross difficult mountain terrain.",
+      "The vehicle is designed for all types of terrain."
+    ],
+    "collocations": [
+      "rough terrain",
+      "mountainous terrain",
+      "difficult terrain"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-testimony",
+    "word": "testimony",
+    "phonetic": "/ˈtestɪmoʊni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal written or spoken statement given in a court",
+    "definitionZh": "证词；证据；证明",
+    "examples": [
+      "The witness gave testimony that contradicted the defendant's story.",
+      "Her success is a testimony to her hard work and determination."
+    ],
+    "collocations": [
+      "give testimony",
+      "expert testimony",
+      "testimony to"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-unanimous",
+    "word": "unanimous",
+    "phonetic": "/juːˈnænɪməs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "fully in agreement",
+    "definitionZh": "一致同意的；全体一致的",
+    "examples": [
+      "The jury reached a unanimous verdict of not guilty.",
+      "The decision was unanimous among all board members."
+    ],
+    "collocations": [
+      "unanimous decision",
+      "unanimous vote",
+      "unanimous agreement"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-eminent",
+    "word": "eminent",
+    "phonetic": "/ˈemɪnənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "famous and respected within a particular sphere",
+    "definitionZh": "杰出的；著名的；卓越的",
+    "examples": [
+      "She is an eminent scholar in the field of linguistics.",
+      "The panel included several eminent scientists and researchers."
+    ],
+    "collocations": [
+      "eminent scholar",
+      "eminent domain",
+      "eminent figure"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-emigrate",
+    "word": "emigrate",
+    "phonetic": "/ˈemɪɡreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to leave one's own country to settle permanently in another",
+    "definitionZh": "移居国外；移民出境",
+    "examples": [
+      "Thousands of people emigrated from Ireland during the famine.",
+      "She plans to emigrate to Canada for better career opportunities."
+    ],
+    "collocations": [
+      "emigrate from",
+      "emigrate to",
+      "forced to emigrate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-empathy",
+    "word": "empathy",
+    "phonetic": "/ˈempəθi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to understand and share the feelings of another",
+    "definitionZh": "同理心；共情；感同身受",
+    "examples": [
+      "Good leaders show empathy toward their team members.",
+      "The novel evokes deep empathy for the characters' struggles."
+    ],
+    "collocations": [
+      "show empathy",
+      "lack of empathy",
+      "empathy for"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endorse",
+    "word": "endorse",
+    "phonetic": "/ɪnˈdɔːrs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to declare one's public approval or support of",
+    "definitionZh": "支持；认可；代言",
+    "examples": [
+      "The celebrity endorsed the product in a television commercial.",
+      "The committee endorsed the proposal with minor amendments."
+    ],
+    "collocations": [
+      "endorse a product",
+      "publicly endorse",
+      "endorse a candidate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-engrave",
+    "word": "engrave",
+    "phonetic": "/ɪnˈɡreɪv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cut or carve a design on a hard surface; to fix deeply",
+    "definitionZh": "雕刻；铭记；刻印",
+    "examples": [
+      "His name was engraved on the trophy.",
+      "The experience was engraved in her memory forever."
+    ],
+    "collocations": [
+      "engraved in memory",
+      "engraved on",
+      "deeply engraved"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exert",
+    "word": "exert",
+    "phonetic": "/ɪɡˈzɜːrt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to apply or bring to bear a force, influence, or quality",
+    "definitionZh": "施加；运用；发挥",
+    "examples": [
+      "The government exerted pressure on the company to improve safety standards.",
+      "She had to exert considerable effort to finish the marathon."
+    ],
+    "collocations": [
+      "exert pressure",
+      "exert influence",
+      "exert control"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ethnic",
+    "word": "ethnic",
+    "phonetic": "/ˈeθnɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a population group sharing a cultural tradition",
+    "definitionZh": "民族的；种族的",
+    "examples": [
+      "The city is home to many different ethnic communities.",
+      "Ethnic diversity enriches a society's cultural landscape."
+    ],
+    "collocations": [
+      "ethnic group",
+      "ethnic minority",
+      "ethnic diversity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-evoke",
+    "word": "evoke",
+    "phonetic": "/ɪˈvoʊk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to bring or recall a feeling or memory to the mind",
+    "definitionZh": "唤起；引起；使人想起",
+    "examples": [
+      "The old photograph evoked memories of her childhood.",
+      "The music evoked a sense of calm and peace."
+    ],
+    "collocations": [
+      "evoke memories",
+      "evoke emotions",
+      "evoke a response"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exempt",
+    "word": "exempt",
+    "phonetic": "/ɪɡˈzempt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "free from an obligation or liability imposed on others",
+    "definitionZh": "免除的；被豁免的",
+    "examples": [
+      "Charitable organizations are exempt from paying taxes.",
+      "Students under 18 are exempt from the new requirement."
+    ],
+    "collocations": [
+      "exempt from",
+      "tax-exempt",
+      "exempt status"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-expedition",
+    "word": "expedition",
+    "phonetic": "/ˌekspəˈdɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a journey undertaken by a group for a particular purpose",
+    "definitionZh": "远征；探险；考察",
+    "examples": [
+      "The expedition to the South Pole lasted three months.",
+      "A scientific expedition was organized to study marine life."
+    ],
+    "collocations": [
+      "scientific expedition",
+      "expedition to",
+      "mount an expedition"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

@@ -1,0 +1,341 @@
+{
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "number": 1,
+      "title": "The First Word",
+      "titleZh": "入学试炼",
+      "requiredSkills": {},
+      "characters": ["shenhe", "luyan", "suwan"],
+      "nodes": [
+        {
+          "id": "c01-001",
+          "text": "The iron gates of the Academy of Linguistic Arts loom ahead, carved with words in a dozen languages. Each inscription pulses faintly, as if the letters themselves are breathing.",
+          "nextNodeId": "c01-002"
+        },
+        {
+          "id": "c01-002",
+          "text": "You step through the threshold. The air shifts -- heavier, charged with something you can't name. Syllables seem to hang in the atmosphere like dust motes caught in light.",
+          "nextNodeId": "c01-003"
+        },
+        {
+          "id": "c01-003",
+          "characterId": "shenhe",
+          "text": "You must be the late arrival. I was starting to think you'd gotten lost between the station and the front gate.",
+          "expression": "smile",
+          "nextNodeId": "c01-004"
+        },
+        {
+          "id": "c01-004",
+          "text": "A young woman in an instructor's coat approaches. She looks barely older than the students milling around the courtyard, but her badge reads 'Instructor Shen He.'",
+          "nextNodeId": "c01-005"
+        },
+        {
+          "id": "c01-005",
+          "characterId": "shenhe",
+          "text": "I'm Shen He, your assigned mentor for the entrance assessment. Let's see what we're working with. Hold out your hand.",
+          "expression": "default",
+          "nextNodeId": "c01-006"
+        },
+        {
+          "id": "c01-006",
+          "text": "She places a smooth stone etched with glowing glyphs into your palm. The moment it touches your skin, the inscriptions on the academy gates flare -- every letter shining white-gold for a split second.",
+          "nextNodeId": "c01-007"
+        },
+        {
+          "id": "c01-007",
+          "characterId": "shenhe",
+          "text": "...That's not possible.",
+          "expression": "surprised",
+          "nextNodeId": "c01-008"
+        },
+        {
+          "id": "c01-008",
+          "characterId": "shenhe",
+          "text": "A Resonance reaction. I've read about it, but I've never actually seen one. You have an innate sensitivity to linguistic energy. That's... extraordinarily rare.",
+          "expression": "serious",
+          "nextNodeId": "c01-009"
+        },
+        {
+          "id": "c01-009",
+          "characterId": "shenhe",
+          "text": "But don't get excited. Your fundamentals are, frankly, a mess. Resonance without structure is just noise. We'll need to fix that before the entrance exam tomorrow.",
+          "expression": "serious",
+          "nextNodeId": "c01-010"
+        },
+        {
+          "id": "c01-010",
+          "text": "Before you can respond, a voice cuts across the courtyard like a firecracker.",
+          "nextNodeId": "c01-011"
+        },
+        {
+          "id": "c01-011",
+          "characterId": "luyan",
+          "text": "HEY! Did something just happen to the gate? I saw the whole thing light up!",
+          "expression": "excited",
+          "nextNodeId": "c01-012"
+        },
+        {
+          "id": "c01-012",
+          "text": "A broad-shouldered boy with ink-stained fingers skids to a stop in front of you. His uniform is already wrinkled despite the term not having started yet.",
+          "nextNodeId": "c01-013"
+        },
+        {
+          "id": "c01-013",
+          "characterId": "luyan",
+          "text": "I'm Lu Yan. Same year as you, I think? That gate thing was wild. Are you some kind of prodigy or what?",
+          "expression": "grin",
+          "nextNodeId": "c01-014"
+        },
+        {
+          "id": "c01-014",
+          "characterId": "shenhe",
+          "text": "Lu Yan. I see your talent for interrupting is as sharp as ever. Shouldn't you be reviewing for the exam?",
+          "expression": "smile",
+          "nextNodeId": "c01-015"
+        },
+        {
+          "id": "c01-015",
+          "characterId": "luyan",
+          "text": "Reviewing? I've been reviewing! I just... grammar and I have a complicated relationship, Instructor Shen.",
+          "expression": "worried",
+          "nextNodeId": "c01-016"
+        },
+        {
+          "id": "c01-016",
+          "characterId": "shenhe",
+          "text": "Your last placement test had the sentence 'The cats was running quick at the park yesterday since three hour.' I would describe that relationship as hostile, not complicated.",
+          "expression": "serious",
+          "nextNodeId": "c01-017"
+        },
+        {
+          "id": "c01-017",
+          "characterId": "luyan",
+          "text": "...Okay, fair. But my vocabulary scores are top of the class!",
+          "expression": "angry",
+          "nextNodeId": "c01-branch-01"
+        },
+        {
+          "id": "c01-branch-01",
+          "text": "Lu Yan turns to you, eyes bright with sudden inspiration.",
+          "choices": [
+            {
+              "text": "\"Maybe we could study together. I need help with vocabulary, you need help with grammar.\"",
+              "nextNodeId": "c01-018a"
+            },
+            {
+              "text": "\"I should probably focus on my own preparation first.\"",
+              "nextNodeId": "c01-018b"
+            }
+          ]
+        },
+        {
+          "id": "c01-018a",
+          "characterId": "luyan",
+          "text": "YES! That's exactly what I was about to say! See, Instructor Shen? This is what you call strategic collaboration!",
+          "expression": "excited",
+          "nextNodeId": "c01-019"
+        },
+        {
+          "id": "c01-018b",
+          "characterId": "luyan",
+          "text": "Come on, don't be like that! Two heads are better than one, right? At least let me show you around campus first. I already scouted the whole place.",
+          "expression": "grin",
+          "nextNodeId": "c01-019"
+        },
+        {
+          "id": "c01-019",
+          "characterId": "shenhe",
+          "text": "Actually, working together isn't a bad idea. You both have complementary weaknesses. Just make sure you're actually studying and not just chatting.",
+          "expression": "smile",
+          "nextNodeId": "c01-020"
+        },
+        {
+          "id": "c01-020",
+          "text": "As Shen He walks away, a figure passes through the courtyard. The other students instinctively step aside. Cold, measured footsteps. Not a single wasted motion.",
+          "nextNodeId": "c01-021"
+        },
+        {
+          "id": "c01-021",
+          "characterId": "luyan",
+          "text": "That's Su Wan. Second-year. They say she scored perfect on the Grammatical Resonance Index last term. Perfect. Nobody does that.",
+          "expression": "worried",
+          "nextNodeId": "c01-022"
+        },
+        {
+          "id": "c01-022",
+          "text": "Su Wan pauses mid-step. Without turning around, she speaks -- her voice cool and precise.",
+          "nextNodeId": "c01-023"
+        },
+        {
+          "id": "c01-023",
+          "characterId": "suwan",
+          "text": "The entrance exam always has a clause analysis section in the second half. Most first-years fail it because they waste time on the vocabulary section they already know.",
+          "expression": "default",
+          "nextNodeId": "c01-024"
+        },
+        {
+          "id": "c01-024",
+          "characterId": "luyan",
+          "text": "Wait, was she... giving us advice? Why?",
+          "expression": "excited",
+          "nextNodeId": "c01-025"
+        },
+        {
+          "id": "c01-025",
+          "characterId": "suwan",
+          "text": "I wasn't giving advice. I was stating a fact. What you do with it is not my concern.",
+          "expression": "smirk",
+          "nextNodeId": "c01-branch-02"
+        },
+        {
+          "id": "c01-branch-02",
+          "text": "She glances over her shoulder, eyes landing directly on you.",
+          "choices": [
+            {
+              "text": "\"Thank you, Senior Su. We'll keep that in mind.\"",
+              "nextNodeId": "c01-026a"
+            },
+            {
+              "text": "\"Is clause analysis really that important?\"",
+              "nextNodeId": "c01-026b"
+            },
+            {
+              "text": "Say nothing. Just nod.",
+              "nextNodeId": "c01-026c"
+            }
+          ]
+        },
+        {
+          "id": "c01-026a",
+          "characterId": "suwan",
+          "text": "Manners. That's already more than most first-years manage. Don't waste the goodwill.",
+          "expression": "stern",
+          "nextNodeId": "c01-027"
+        },
+        {
+          "id": "c01-026b",
+          "characterId": "suwan",
+          "text": "If you have to ask, you need it more than I thought. Grammar is the skeleton. Without it, every other skill is just a pile of disconnected flesh.",
+          "expression": "stern",
+          "nextNodeId": "c01-027"
+        },
+        {
+          "id": "c01-026c",
+          "characterId": "suwan",
+          "text": "...At least you know when not to speak. That's rarer than Resonance.",
+          "expression": "smirk",
+          "nextNodeId": "c01-027"
+        },
+        {
+          "id": "c01-027",
+          "text": "Su Wan disappears into the main hall without another word. The courtyard feels slightly warmer in her absence.",
+          "nextNodeId": "c01-028"
+        },
+        {
+          "id": "c01-028",
+          "characterId": "luyan",
+          "text": "Okay, she's terrifying. But also maybe right? Let's hit the study hall. I know a spot where nobody will bother us.",
+          "expression": "grin",
+          "nextNodeId": "c01-029"
+        },
+        {
+          "id": "c01-029",
+          "text": "The next few hours blur together. Lu Yan's vocabulary knowledge is genuinely impressive -- he knows words you've never even seen. In return, you work through sentence structures together, drilling patterns until they stick.",
+          "nextNodeId": "c01-030"
+        },
+        {
+          "id": "c01-030",
+          "characterId": "luyan",
+          "text": "Alright, I think I'm finally getting the hang of subject-verb agreement. 'The dogs run.' Not 'The dogs runs.' Because it's plural. Right?",
+          "expression": "excited",
+          "nextNodeId": "c01-031"
+        },
+        {
+          "id": "c01-031",
+          "text": "A faint hum resonates from the study stone Shen He gave you earlier. The glyphs begin to glow -- it seems to be reacting to the structured practice.",
+          "nextNodeId": "c01-032"
+        },
+        {
+          "id": "c01-032",
+          "characterId": "luyan",
+          "text": "Whoa. Your stone is doing the thing again. Maybe this is what Instructor Shen meant about Resonance needing structure? Try channeling it into a grammar exercise!",
+          "expression": "excited",
+          "nextNodeId": "c01-033"
+        },
+        {
+          "id": "c01-033",
+          "text": "The study stone pulses steadily now, projecting faint sentences into the air -- each one waiting to be corrected, completed, or restructured. This is it. Time to put your fundamentals to the test.",
+          "triggerChallenge": {
+            "type": "grammar",
+            "challengeId": "gram-session-01"
+          },
+          "nextNodeId": "c01-034"
+        },
+        {
+          "id": "c01-034",
+          "text": "The stone dims, its energy spent. But something has changed. The words feel less like obstacles now -- more like tools waiting to be used.",
+          "nextNodeId": "c01-035"
+        },
+        {
+          "id": "c01-035",
+          "characterId": "luyan",
+          "text": "That was intense. But I think it actually helped? My head feels clearer. Like the grammar rules are... organized now, instead of just floating around.",
+          "expression": "grin",
+          "nextNodeId": "c01-036"
+        },
+        {
+          "id": "c01-036",
+          "text": "Outside, the sky has turned amber. The exam is tomorrow morning. Students file past the study hall windows, some confident, many nervous.",
+          "nextNodeId": "c01-037"
+        },
+        {
+          "id": "c01-037",
+          "characterId": "luyan",
+          "text": "Hey. Whatever happens tomorrow -- thanks for today. I mean it. First time anyone actually made grammar make sense to me.",
+          "expression": "default",
+          "nextNodeId": "c01-038"
+        },
+        {
+          "id": "c01-038",
+          "characterId": "luyan",
+          "text": "So here's the deal. We go in there tomorrow, we watch each other's backs, and we both pass. Alliance?",
+          "expression": "grin",
+          "nextNodeId": "c01-branch-03"
+        },
+        {
+          "id": "c01-branch-03",
+          "text": "Lu Yan extends his hand.",
+          "choices": [
+            {
+              "text": "Shake his hand firmly. \"Alliance.\"",
+              "nextNodeId": "c01-039a"
+            },
+            {
+              "text": "Shake his hand firmly. \"Just don't write 'the cats was running' on the exam.\"",
+              "nextNodeId": "c01-039b"
+            }
+          ]
+        },
+        {
+          "id": "c01-039a",
+          "characterId": "luyan",
+          "text": "Now THAT'S what I'm talking about! Academy of Linguistic Arts, you're not ready for us!",
+          "expression": "excited",
+          "nextNodeId": "c01-040"
+        },
+        {
+          "id": "c01-039b",
+          "characterId": "luyan",
+          "text": "Oh, come ON! I said I was getting better! ...Fine, I deserved that. But seriously, we've got this.",
+          "expression": "angry",
+          "nextNodeId": "c01-040"
+        },
+        {
+          "id": "c01-040",
+          "text": "As the last light fades from the courtyard, two figures walk side by side toward the dormitories. Tomorrow, the entrance exam begins. The first word of a much longer story."
+        }
+      ]
+    }
+  ]
+}

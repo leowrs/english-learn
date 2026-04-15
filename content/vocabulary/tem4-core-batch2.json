@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "vocab-genuine",
+    "word": "genuine",
+    "phonetic": "/ˈdʒenjuɪn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "truly what something is said to be; authentic",
+    "definitionZh": "真正的；真诚的",
+    "examples": [
+      "Her genuine concern for the students was evident.",
+      "Is this a genuine Picasso painting?"
+    ],
+    "collocations": [
+      "genuine interest",
+      "genuine concern",
+      "genuine article"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grant",
+    "word": "grant",
+    "phonetic": "/ɡrænt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to agree to give or allow something requested",
+    "definitionZh": "授予；同意；拨款",
+    "examples": [
+      "The university granted her a full scholarship.",
+      "The government granted permission for the demonstration."
+    ],
+    "collocations": [
+      "grant permission",
+      "grant access",
+      "take for granted"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grasp",
+    "word": "grasp",
+    "phonetic": "/ɡræsp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to seize and hold firmly; to understand",
+    "definitionZh": "抓住；理解",
+    "examples": [
+      "She quickly grasped the main concept of the lecture.",
+      "He grasped her hand tightly as they crossed the street."
+    ],
+    "collocations": [
+      "grasp a concept",
+      "grasp the meaning",
+      "within one's grasp"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-guarantee",
+    "word": "guarantee",
+    "phonetic": "/ˌɡærənˈtiː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to promise with certainty; to provide a formal assurance",
+    "definitionZh": "保证；担保",
+    "examples": [
+      "Hard work does not guarantee success, but it increases your chances.",
+      "The manufacturer guarantees the product for two years."
+    ],
+    "collocations": [
+      "guarantee quality",
+      "money-back guarantee",
+      "guarantee success"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-habitat",
+    "word": "habitat",
+    "phonetic": "/ˈhæbɪtæt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the natural home or environment of an animal, plant, or other organism",
+    "definitionZh": "栖息地；生存环境",
+    "examples": [
+      "Deforestation is destroying the natural habitat of many species.",
+      "The wetlands provide an important habitat for migratory birds."
+    ],
+    "collocations": [
+      "natural habitat",
+      "habitat loss",
+      "habitat destruction"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hamper",
+    "word": "hamper",
+    "phonetic": "/ˈhæmpər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to hinder or impede the movement or progress of",
+    "definitionZh": "妨碍；阻碍",
+    "examples": [
+      "Bad weather hampered rescue efforts after the earthquake.",
+      "Lack of funding hampered the progress of the research project."
+    ],
+    "collocations": [
+      "hamper progress",
+      "hamper efforts",
+      "severely hampered"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-harness",
+    "word": "harness",
+    "phonetic": "/ˈhɑːrnɪs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to control and make use of natural resources or energy",
+    "definitionZh": "利用；控制",
+    "examples": [
+      "Scientists are working to harness solar energy more efficiently.",
+      "The company harnessed technology to improve productivity."
+    ],
+    "collocations": [
+      "harness energy",
+      "harness power",
+      "harness potential"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-heritage",
+    "word": "heritage",
+    "phonetic": "/ˈherɪtɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "valued objects and qualities such as cultural traditions and historic buildings",
+    "definitionZh": "遗产；传统",
+    "examples": [
+      "The ancient temple is part of the country's cultural heritage.",
+      "We must preserve our literary heritage for future generations."
+    ],
+    "collocations": [
+      "cultural heritage",
+      "heritage site",
+      "national heritage"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hierarchy",
+    "word": "hierarchy",
+    "phonetic": "/ˈhaɪərɑːrki/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system in which members are ranked according to status or authority",
+    "definitionZh": "等级制度；层级",
+    "examples": [
+      "The company has a strict management hierarchy.",
+      "Social hierarchy influences access to resources in many societies."
+    ],
+    "collocations": [
+      "social hierarchy",
+      "corporate hierarchy",
+      "hierarchical structure"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hypothesis",
+    "word": "hypothesis",
+    "phonetic": "/haɪˈpɒθəsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a supposition or proposed explanation made on the basis of limited evidence",
+    "definitionZh": "假说；假设",
+    "examples": [
+      "The scientist tested her hypothesis through a series of experiments.",
+      "The hypothesis was supported by the experimental data."
+    ],
+    "collocations": [
+      "test a hypothesis",
+      "formulate a hypothesis",
+      "working hypothesis"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-identical",
+    "word": "identical",
+    "phonetic": "/aɪˈdentɪkl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "similar in every detail; exactly alike",
+    "definitionZh": "完全相同的；同一的",
+    "examples": [
+      "The twins were virtually identical in appearance.",
+      "The two reports contained identical conclusions."
+    ],
+    "collocations": [
+      "identical twins",
+      "virtually identical",
+      "identical to"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ideology",
+    "word": "ideology",
+    "phonetic": "/ˌaɪdiˈɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of ideas and ideals forming the basis of economic or political theory",
+    "definitionZh": "意识形态；思想体系",
+    "examples": [
+      "Political ideology shapes how people view social issues.",
+      "The movement was driven by a radical ideology."
+    ],
+    "collocations": [
+      "political ideology",
+      "dominant ideology",
+      "ideological differences"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-illuminate",
+    "word": "illuminate",
+    "phonetic": "/ɪˈluːmɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to light up; to help to clarify or explain",
+    "definitionZh": "照亮；阐明",
+    "examples": [
+      "The research illuminated the relationship between diet and disease.",
+      "Lanterns illuminated the garden path."
+    ],
+    "collocations": [
+      "illuminate a topic",
+      "illuminate the truth",
+      "brightly illuminated"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-immense",
+    "word": "immense",
+    "phonetic": "/ɪˈmens/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "extremely large or great in scale or degree",
+    "definitionZh": "巨大的；无限的",
+    "examples": [
+      "The project required an immense amount of resources.",
+      "She felt immense pride in her students' achievements."
+    ],
+    "collocations": [
+      "immense pressure",
+      "immense importance",
+      "immense potential"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impair",
+    "word": "impair",
+    "phonetic": "/ɪmˈpeər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to weaken or damage especially in terms of strength or quality",
+    "definitionZh": "损害；削弱",
+    "examples": [
+      "Alcohol can impair your ability to drive safely.",
+      "Chronic stress may impair cognitive function."
+    ],
+    "collocations": [
+      "impair judgment",
+      "impair vision",
+      "severely impaired"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-implement",
+    "word": "implement",
+    "phonetic": "/ˈɪmplɪment/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to put a decision, plan, or agreement into effect",
+    "definitionZh": "实施；执行",
+    "examples": [
+      "The government plans to implement new environmental regulations.",
+      "Schools need adequate funding to implement curriculum changes."
+    ],
+    "collocations": [
+      "implement a plan",
+      "implement a policy",
+      "implement changes"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-implicit",
+    "word": "implicit",
+    "phonetic": "/ɪmˈplɪsɪt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "implied though not plainly expressed; absolute and unreserved",
+    "definitionZh": "含蓄的；隐含的",
+    "examples": [
+      "There was an implicit understanding between the two colleagues.",
+      "Her words carried an implicit criticism of the government."
+    ],
+    "collocations": [
+      "implicit assumption",
+      "implicit trust",
+      "implicit meaning"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impose",
+    "word": "impose",
+    "phonetic": "/ɪmˈpoʊz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to force something to be accepted or put in place",
+    "definitionZh": "强加；实施；征收",
+    "examples": [
+      "The government imposed a ban on single-use plastics.",
+      "I don't want to impose my views on anyone."
+    ],
+    "collocations": [
+      "impose sanctions",
+      "impose restrictions",
+      "impose a ban"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-incentive",
+    "word": "incentive",
+    "phonetic": "/ɪnˈsentɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing that motivates or encourages one to do something",
+    "definitionZh": "激励；刺激；动机",
+    "examples": [
+      "Tax incentives encourage investment in renewable energy.",
+      "There is little incentive for companies to reduce pollution voluntarily."
+    ],
+    "collocations": [
+      "financial incentive",
+      "provide incentive",
+      "strong incentive"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-incline",
+    "word": "incline",
+    "phonetic": "/ɪnˈklaɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to feel willing or favorably disposed toward; to lean",
+    "definitionZh": "倾向；使倾斜",
+    "examples": [
+      "I'm inclined to agree with your assessment.",
+      "She inclined her head slightly in acknowledgment."
+    ],
+    "collocations": [
+      "be inclined to",
+      "incline toward",
+      "naturally inclined"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-incorporate",
+    "word": "incorporate",
+    "phonetic": "/ɪnˈkɔːrpəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to take in or include as part of a whole",
+    "definitionZh": "包含；合并；纳入",
+    "examples": [
+      "The new edition incorporates the latest research findings.",
+      "The company incorporated feedback from users into the design."
+    ],
+    "collocations": [
+      "incorporate into",
+      "incorporate changes",
+      "incorporate feedback"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-indispensable",
+    "word": "indispensable",
+    "phonetic": "/ˌɪndɪˈspensəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "absolutely necessary; essential",
+    "definitionZh": "不可缺少的；必不可少的",
+    "examples": [
+      "Clean water is indispensable for human survival.",
+      "She became an indispensable member of the research team."
+    ],
+    "collocations": [
+      "indispensable tool",
+      "indispensable role",
+      "absolutely indispensable"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inevitable",
+    "word": "inevitable",
+    "phonetic": "/ɪnˈevɪtəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "certain to happen; unavoidable",
+    "definitionZh": "不可避免的；必然的",
+    "examples": [
+      "Change is inevitable in any growing organization.",
+      "It was inevitable that the truth would eventually come out."
+    ],
+    "collocations": [
+      "inevitable consequence",
+      "seem inevitable",
+      "virtually inevitable"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infinite",
+    "word": "infinite",
+    "phonetic": "/ˈɪnfɪnɪt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "limitless or endless in space, extent, or size",
+    "definitionZh": "无限的；无穷的",
+    "examples": [
+      "The universe appears to be infinite in extent.",
+      "She has infinite patience when teaching young children."
+    ],
+    "collocations": [
+      "infinite possibilities",
+      "infinite patience",
+      "infinite number"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inherent",
+    "word": "inherent",
+    "phonetic": "/ɪnˈhɪərənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "existing in something as a permanent, essential, or characteristic attribute",
+    "definitionZh": "固有的；内在的",
+    "examples": [
+      "There are inherent risks in any investment strategy.",
+      "The inherent beauty of the landscape attracted tourists."
+    ],
+    "collocations": [
+      "inherent risk",
+      "inherent weakness",
+      "inherent in"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inhibit",
+    "word": "inhibit",
+    "phonetic": "/ɪnˈhɪbɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to hinder, restrain, or prevent an action or process",
+    "definitionZh": "抑制；阻止",
+    "examples": [
+      "Fear of failure can inhibit creativity and innovation.",
+      "The drug inhibits the growth of cancer cells."
+    ],
+    "collocations": [
+      "inhibit growth",
+      "inhibit development",
+      "inhibit the ability"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-initiate",
+    "word": "initiate",
+    "phonetic": "/ɪˈnɪʃieɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause a process or action to begin",
+    "definitionZh": "发起；开始",
+    "examples": [
+      "The organization initiated a campaign to raise awareness of climate change.",
+      "She initiated a conversation with the new student."
+    ],
+    "collocations": [
+      "initiate a project",
+      "initiate a discussion",
+      "initiate proceedings"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-innovative",
+    "word": "innovative",
+    "phonetic": "/ˈɪnəveɪtɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "featuring new methods; advanced and original",
+    "definitionZh": "创新的；新颖的",
+    "examples": [
+      "The company is known for its innovative approach to product design.",
+      "Innovative teaching methods can improve student engagement."
+    ],
+    "collocations": [
+      "innovative solution",
+      "innovative technology",
+      "innovative approach"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insight",
+    "word": "insight",
+    "phonetic": "/ˈɪnsaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the capacity to gain an accurate and deep understanding of something",
+    "definitionZh": "洞察力；见解",
+    "examples": [
+      "The book provides valuable insights into human behavior.",
+      "Her experience abroad gave her insight into different cultures."
+    ],
+    "collocations": [
+      "gain insight",
+      "provide insight",
+      "valuable insight"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-integral",
+    "word": "integral",
+    "phonetic": "/ˈɪntɪɡrəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "necessary to make a whole complete; essential or fundamental",
+    "definitionZh": "不可或缺的；完整的",
+    "examples": [
+      "Music is an integral part of many cultural traditions.",
+      "Teamwork is integral to the success of any project."
+    ],
+    "collocations": [
+      "integral part",
+      "integral role",
+      "integral to"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intellect",
+    "word": "intellect",
+    "phonetic": "/ˈɪntəlekt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the faculty of reasoning and understanding objectively",
+    "definitionZh": "智力；才智",
+    "examples": [
+      "She is a woman of remarkable intellect and creativity.",
+      "The problem requires considerable intellect to solve."
+    ],
+    "collocations": [
+      "intellectual capacity",
+      "sharp intellect",
+      "superior intellect"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intensify",
+    "word": "intensify",
+    "phonetic": "/ɪnˈtensɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to become or make more intense",
+    "definitionZh": "加强；增强",
+    "examples": [
+      "The storm is expected to intensify over the next 24 hours.",
+      "Competition among the candidates has intensified."
+    ],
+    "collocations": [
+      "intensify efforts",
+      "intensify pressure",
+      "intensify competition"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-interfere",
+    "word": "interfere",
+    "phonetic": "/ˌɪntərˈfɪər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to prevent a process or activity from continuing or being carried out properly",
+    "definitionZh": "干涉；干扰",
+    "examples": [
+      "I never interfere in my children's personal decisions.",
+      "Electronic devices can interfere with aircraft navigation systems."
+    ],
+    "collocations": [
+      "interfere with",
+      "interfere in",
+      "without interfering"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-interpret",
+    "word": "interpret",
+    "phonetic": "/ɪnˈtɜːrprɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to explain the meaning of; to understand in a particular way",
+    "definitionZh": "解释；诠释；口译",
+    "examples": [
+      "Different cultures interpret gestures in different ways.",
+      "The data can be interpreted in several ways."
+    ],
+    "collocations": [
+      "interpret data",
+      "interpret results",
+      "interpret as"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intervene",
+    "word": "intervene",
+    "phonetic": "/ˌɪntərˈviːn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to come between so as to prevent or alter a result or course of events",
+    "definitionZh": "介入；干预",
+    "examples": [
+      "The United Nations intervened to broker a ceasefire.",
+      "The teacher intervened to stop the argument between students."
+    ],
+    "collocations": [
+      "intervene in",
+      "military intervention",
+      "government intervention"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intimate",
+    "word": "intimate",
+    "phonetic": "/ˈɪntɪmət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "close in familiarity or friendship; very personal",
+    "definitionZh": "亲密的；私人的；深入的",
+    "examples": [
+      "She has an intimate knowledge of the local customs.",
+      "The restaurant has a warm, intimate atmosphere."
+    ],
+    "collocations": [
+      "intimate relationship",
+      "intimate knowledge",
+      "intimate details"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intricate",
+    "word": "intricate",
+    "phonetic": "/ˈɪntrɪkət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "very complicated or detailed",
+    "definitionZh": "错综复杂的；精细的",
+    "examples": [
+      "The watch features an intricate mechanical design.",
+      "The plot of the novel is intricate and full of twists."
+    ],
+    "collocations": [
+      "intricate design",
+      "intricate pattern",
+      "intricate details"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intrinsic",
+    "word": "intrinsic",
+    "phonetic": "/ɪnˈtrɪnzɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "belonging naturally; essential",
+    "definitionZh": "固有的；本质的",
+    "examples": [
+      "Creativity is an intrinsic part of human nature.",
+      "The intrinsic value of education goes beyond job preparation."
+    ],
+    "collocations": [
+      "intrinsic value",
+      "intrinsic motivation",
+      "intrinsic quality"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-invade",
+    "word": "invade",
+    "phonetic": "/ɪnˈveɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to enter a country or region by force; to intrude on",
+    "definitionZh": "入侵；侵犯",
+    "examples": [
+      "The army invaded the neighboring country at dawn.",
+      "Social media has invaded almost every aspect of modern life."
+    ],
+    "collocations": [
+      "invade privacy",
+      "invade a country",
+      "invasive species"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-investigate",
+    "word": "investigate",
+    "phonetic": "/ɪnˈvestɪɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to carry out a systematic examination or research",
+    "definitionZh": "调查；研究",
+    "examples": [
+      "Police are investigating the cause of the fire.",
+      "Scientists investigated the effects of the new drug."
+    ],
+    "collocations": [
+      "investigate a case",
+      "investigate the cause",
+      "thoroughly investigate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-irony",
+    "word": "irony",
+    "phonetic": "/ˈaɪrəni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the expression of one's meaning by using language that normally signifies the opposite",
+    "definitionZh": "讽刺；反语",
+    "examples": [
+      "The irony of the situation was not lost on anyone.",
+      "There is a certain irony in a fire station burning down."
+    ],
+    "collocations": [
+      "dramatic irony",
+      "bitter irony",
+      "sense of irony"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-isolate",
+    "word": "isolate",
+    "phonetic": "/ˈaɪsəleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to set apart from others; to identify and examine separately",
+    "definitionZh": "隔离；分离",
+    "examples": [
+      "Scientists isolated the virus responsible for the outbreak.",
+      "The village was isolated by heavy snow for several days."
+    ],
+    "collocations": [
+      "isolate a variable",
+      "social isolation",
+      "isolate the problem"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-justify",
+    "word": "justify",
+    "phonetic": "/ˈdʒʌstɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to show or prove to be right or reasonable",
+    "definitionZh": "证明...正当；辩护",
+    "examples": [
+      "How can you justify spending so much on a single project?",
+      "The results justified the initial investment."
+    ],
+    "collocations": [
+      "justify a decision",
+      "justify the cost",
+      "hard to justify"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-keen",
+    "word": "keen",
+    "phonetic": "/kiːn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "eager or enthusiastic; sharp or penetrating",
+    "definitionZh": "热切的；敏锐的",
+    "examples": [
+      "She has a keen interest in environmental issues.",
+      "His keen observation skills helped him notice the subtle change."
+    ],
+    "collocations": [
+      "keen interest",
+      "keen sense",
+      "keen observer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-launch",
+    "word": "launch",
+    "phonetic": "/lɔːntʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to set in motion; to start or introduce something new",
+    "definitionZh": "发起；推出；发射",
+    "examples": [
+      "The company launched a new product line last month.",
+      "NASA launched the satellite into orbit."
+    ],
+    "collocations": [
+      "launch a campaign",
+      "launch a product",
+      "launch an attack"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-legitimate",
+    "word": "legitimate",
+    "phonetic": "/lɪˈdʒɪtɪmət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "conforming to the law or rules; able to be defended with logic",
+    "definitionZh": "合法的；正当的",
+    "examples": [
+      "The government came to power through legitimate elections.",
+      "There are legitimate concerns about the safety of the product."
+    ],
+    "collocations": [
+      "legitimate concern",
+      "legitimate business",
+      "legitimate reason"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-liberal",
+    "word": "liberal",
+    "phonetic": "/ˈlɪbərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "open to new ideas; favorable to individual freedom and reform",
+    "definitionZh": "自由的；开明的；慷慨的",
+    "examples": [
+      "The university is known for its liberal approach to education.",
+      "She was liberal with her praise for the students."
+    ],
+    "collocations": [
+      "liberal arts",
+      "liberal democracy",
+      "liberal education"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-likelihood",
+    "word": "likelihood",
+    "phonetic": "/ˈlaɪklihʊd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state or fact of being likely; probability",
+    "definitionZh": "可能性",
+    "examples": [
+      "There is every likelihood that the project will succeed.",
+      "Regular exercise reduces the likelihood of heart disease."
+    ],
+    "collocations": [
+      "in all likelihood",
+      "increase the likelihood",
+      "strong likelihood"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-literal",
+    "word": "literal",
+    "phonetic": "/ˈlɪtərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "taking words in their usual or most basic sense without metaphor",
+    "definitionZh": "字面的；逐字的",
+    "examples": [
+      "A literal translation often fails to capture the spirit of the original.",
+      "He took her words in their literal sense."
+    ],
+    "collocations": [
+      "literal meaning",
+      "literal translation",
+      "literal interpretation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-linger",
+    "word": "linger",
+    "phonetic": "/ˈlɪŋɡər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to stay in a place longer than necessary; to be slow to disappear",
+    "definitionZh": "逗留；徘徊；持续",
+    "examples": [
+      "The smell of coffee lingered in the kitchen all morning.",
+      "Doubts about his sincerity lingered in her mind."
+    ],
+    "collocations": [
+      "linger on",
+      "linger in the mind",
+      "lingering doubt"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-luxury",
+    "word": "luxury",
+    "phonetic": "/ˈlʌkʃəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of great comfort and extravagant living; an inessential, desirable item",
+    "definitionZh": "奢侈；奢侈品",
+    "examples": [
+      "For many families, eating out is a luxury they cannot afford.",
+      "The hotel offers luxury accommodation at competitive prices."
+    ],
+    "collocations": [
+      "luxury goods",
+      "luxury hotel",
+      "afford the luxury"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-glimpse",
+    "word": "glimpse",
+    "phonetic": "/ɡlɪmps/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a momentary or partial view",
+    "definitionZh": "一瞥；瞥见",
+    "examples": [
+      "I caught a glimpse of her as she walked past the window.",
+      "The report offers a glimpse into the future of technology."
+    ],
+    "collocations": [
+      "catch a glimpse",
+      "brief glimpse",
+      "glimpse of"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grave",
+    "word": "grave",
+    "phonetic": "/ɡreɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "giving cause for alarm; serious",
+    "definitionZh": "严重的；严肃的",
+    "examples": [
+      "The doctor expressed grave concern about the patient's condition.",
+      "The situation is far graver than anyone had anticipated."
+    ],
+    "collocations": [
+      "grave concern",
+      "grave consequences",
+      "grave mistake"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gross",
+    "word": "gross",
+    "phonetic": "/ɡroʊs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "unattractively large; total before deductions",
+    "definitionZh": "总的；粗略的；严重的",
+    "examples": [
+      "The gross domestic product increased by three percent.",
+      "It was a gross violation of human rights."
+    ],
+    "collocations": [
+      "gross income",
+      "gross domestic product",
+      "gross negligence"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-haste",
+    "word": "haste",
+    "phonetic": "/heɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "excessive speed or urgency of movement or action",
+    "definitionZh": "匆忙；急忙",
+    "examples": [
+      "In her haste to leave, she forgot her umbrella.",
+      "Haste makes waste, as the old saying goes."
+    ],
+    "collocations": [
+      "in haste",
+      "make haste",
+      "undue haste"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hinder",
+    "word": "hinder",
+    "phonetic": "/ˈhɪndər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to create difficulties for, resulting in delay or obstruction",
+    "definitionZh": "阻碍；妨碍",
+    "examples": [
+      "Bad weather hindered the rescue efforts.",
+      "Lack of funding hinders scientific research in many countries."
+    ],
+    "collocations": [
+      "hinder progress",
+      "hinder development",
+      "hinder efforts"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hostile",
+    "word": "hostile",
+    "phonetic": "/ˈhɒstaɪl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "unfriendly; antagonistic",
+    "definitionZh": "敌对的；不友好的",
+    "examples": [
+      "The proposal met with a hostile reception from the board.",
+      "The desert is one of the most hostile environments on Earth."
+    ],
+    "collocations": [
+      "hostile environment",
+      "hostile takeover",
+      "hostile attitude"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-humble",
+    "word": "humble",
+    "phonetic": "/ˈhʌmbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a modest or low view of one's importance",
+    "definitionZh": "谦逊的；卑微的",
+    "examples": [
+      "Despite his fame, he remained humble and approachable.",
+      "She came from humble beginnings but achieved great success."
+    ],
+    "collocations": [
+      "humble beginnings",
+      "humble opinion",
+      "stay humble"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ignorance",
+    "word": "ignorance",
+    "phonetic": "/ˈɪɡnərəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "lack of knowledge or information",
+    "definitionZh": "无知；愚昧",
+    "examples": [
+      "Ignorance of the law is no excuse for breaking it.",
+      "Public ignorance about climate change is a major obstacle."
+    ],
+    "collocations": [
+      "out of ignorance",
+      "blissful ignorance",
+      "ignorance of"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-immerse",
+    "word": "immerse",
+    "phonetic": "/ɪˈmɜːrs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to dip or submerge; to involve oneself deeply",
+    "definitionZh": "沉浸；使浸没",
+    "examples": [
+      "She immersed herself in the local culture during her stay abroad.",
+      "The best way to learn a language is to immerse yourself in it."
+    ],
+    "collocations": [
+      "immerse in",
+      "fully immersed",
+      "immerse oneself"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-immune",
+    "word": "immune",
+    "phonetic": "/ɪˈmjuːn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "resistant to a particular infection or toxin; not affected by",
+    "definitionZh": "免疫的；不受影响的",
+    "examples": [
+      "No country is immune to the effects of global warming.",
+      "Vaccination helps the body become immune to certain diseases."
+    ],
+    "collocations": [
+      "immune system",
+      "immune to",
+      "immune response"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-imply",
+    "word": "imply",
+    "phonetic": "/ɪmˈplaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to strongly suggest the truth of something not expressly stated",
+    "definitionZh": "暗示；意味着",
+    "examples": [
+      "Are you implying that I am not qualified for this job?",
+      "The results imply a strong connection between diet and health."
+    ],
+    "collocations": [
+      "imply that",
+      "strongly imply",
+      "implicitly implied"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-indifferent",
+    "word": "indifferent",
+    "phonetic": "/ɪnˈdɪfrənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having no particular interest or sympathy; unconcerned",
+    "definitionZh": "冷漠的；漠不关心的",
+    "examples": [
+      "She seemed indifferent to the suffering of others.",
+      "The public is not indifferent to these environmental issues."
+    ],
+    "collocations": [
+      "indifferent to",
+      "remain indifferent",
+      "seemingly indifferent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-induce",
+    "word": "induce",
+    "phonetic": "/ɪnˈdjuːs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to succeed in persuading someone; to bring about",
+    "definitionZh": "引诱；导致；诱发",
+    "examples": [
+      "Nothing could induce him to change his mind.",
+      "Stress can induce a variety of health problems."
+    ],
+    "collocations": [
+      "induce change",
+      "induce labor",
+      "induce a response"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inflate",
+    "word": "inflate",
+    "phonetic": "/ɪnˈfleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to fill with air; to increase artificially",
+    "definitionZh": "使膨胀；使通货膨胀",
+    "examples": [
+      "Companies sometimes inflate their earnings to attract investors.",
+      "Rising demand has inflated property prices in the city."
+    ],
+    "collocations": [
+      "inflate prices",
+      "inflate the numbers",
+      "inflation rate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infrastructure",
+    "word": "infrastructure",
+    "phonetic": "/ˈɪnfrəstrʌktʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the basic physical and organizational structures needed for operation",
+    "definitionZh": "基础设施",
+    "examples": [
+      "The country needs to invest heavily in its aging infrastructure.",
+      "Digital infrastructure is as important as physical roads and bridges."
+    ],
+    "collocations": [
+      "critical infrastructure",
+      "infrastructure investment",
+      "infrastructure development"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inhabit",
+    "word": "inhabit",
+    "phonetic": "/ɪnˈhæbɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to live in or occupy a place",
+    "definitionZh": "居住于；栖息于",
+    "examples": [
+      "Many rare species inhabit the tropical rainforest.",
+      "The island has been inhabited for over a thousand years."
+    ],
+    "collocations": [
+      "inhabit a region",
+      "densely inhabited",
+      "inhabit the earth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inquiry",
+    "word": "inquiry",
+    "phonetic": "/ɪnˈkwaɪəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an act of asking for information; a formal investigation",
+    "definitionZh": "询问；调查",
+    "examples": [
+      "The police launched an inquiry into the cause of the fire.",
+      "For further inquiries, please contact our customer service."
+    ],
+    "collocations": [
+      "formal inquiry",
+      "public inquiry",
+      "make an inquiry"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inspect",
+    "word": "inspect",
+    "phonetic": "/ɪnˈspekt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to look at something closely; to examine officially",
+    "definitionZh": "检查；视察",
+    "examples": [
+      "Officials regularly inspect restaurants for hygiene standards.",
+      "The engineer inspected the bridge for structural damage."
+    ],
+    "collocations": [
+      "inspect the premises",
+      "closely inspect",
+      "inspect for damage"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-instinct",
+    "word": "instinct",
+    "phonetic": "/ˈɪnstɪŋkt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an innate pattern of behavior; a natural tendency",
+    "definitionZh": "本能；直觉",
+    "examples": [
+      "Birds migrate by instinct, not by learning.",
+      "Trust your instincts when making important decisions."
+    ],
+    "collocations": [
+      "natural instinct",
+      "survival instinct",
+      "gut instinct"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intact",
+    "word": "intact",
+    "phonetic": "/ɪnˈtækt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not damaged or impaired in any way; complete",
+    "definitionZh": "完整的；未受损的",
+    "examples": [
+      "The ancient temple has remained largely intact over the centuries.",
+      "Despite the accident, the cargo arrived intact."
+    ],
+    "collocations": [
+      "remain intact",
+      "keep intact",
+      "largely intact"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jurisdiction",
+    "word": "jurisdiction",
+    "phonetic": "/ˌdʒʊrɪsˈdɪkʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the official power to make legal decisions",
+    "definitionZh": "司法权；管辖权",
+    "examples": [
+      "The case falls outside the jurisdiction of this court.",
+      "Different jurisdictions have different tax laws."
+    ],
+    "collocations": [
+      "within jurisdiction",
+      "outside jurisdiction",
+      "legal jurisdiction"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lag",
+    "word": "lag",
+    "phonetic": "/læɡ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to fall behind; to fail to keep pace",
+    "definitionZh": "落后；滞后",
+    "examples": [
+      "The country lags behind its neighbors in economic development.",
+      "Internet lag can cause problems during online gaming."
+    ],
+    "collocations": [
+      "lag behind",
+      "time lag",
+      "jet lag"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-legislation",
+    "word": "legislation",
+    "phonetic": "/ˌledʒɪsˈleɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "laws considered collectively; the process of making laws",
+    "definitionZh": "立法；法规",
+    "examples": [
+      "New legislation was introduced to protect consumers online.",
+      "The government passed legislation banning single-use plastics."
+    ],
+    "collocations": [
+      "pass legislation",
+      "introduce legislation",
+      "environmental legislation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-liable",
+    "word": "liable",
+    "phonetic": "/ˈlaɪəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "responsible by law; legally answerable; likely to",
+    "definitionZh": "有责任的；易于...的",
+    "examples": [
+      "The manufacturer is liable for any defects in the product.",
+      "You are liable to catch a cold if you go out in the rain."
+    ],
+    "collocations": [
+      "liable for",
+      "liable to",
+      "held liable"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-loom",
+    "word": "loom",
+    "phonetic": "/luːm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to appear as a shadowy form; to be imminent",
+    "definitionZh": "隐约出现；逼近",
+    "examples": [
+      "The threat of recession looms over the economy.",
+      "A dark figure loomed in the doorway."
+    ],
+    "collocations": [
+      "loom large",
+      "loom over",
+      "looming crisis"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lure",
+    "word": "lure",
+    "phonetic": "/lʊr/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to tempt or attract with something desirable",
+    "definitionZh": "引诱；诱惑",
+    "examples": [
+      "The company tried to lure customers with special discounts.",
+      "Many young people are lured to the city by the promise of better jobs."
+    ],
+    "collocations": [
+      "lure away",
+      "lure into",
+      "lure of"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grieve",
+    "word": "grieve",
+    "phonetic": "/ɡriːv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to feel intense sorrow, especially after a death",
+    "definitionZh": "悲伤；悲痛；使伤心",
+    "examples": [
+      "The whole nation grieved for the victims of the disaster.",
+      "She is still grieving over the loss of her father."
+    ],
+    "collocations": [
+      "grieve for",
+      "grieve over",
+      "deeply grieve"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hazard",
+    "word": "hazard",
+    "phonetic": "/ˈhæzərd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a danger or risk",
+    "definitionZh": "危险；危害；隐患",
+    "examples": [
+      "Smoking is a serious health hazard.",
+      "Ice on the roads presents a hazard to drivers."
+    ],
+    "collocations": [
+      "health hazard",
+      "fire hazard",
+      "hazard assessment"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-imperative",
+    "word": "imperative",
+    "phonetic": "/ɪmˈperətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of vital importance; crucial",
+    "definitionZh": "必要的；紧急的；命令式的",
+    "examples": [
+      "It is imperative that we act quickly to address climate change.",
+      "The imperative need for reform was recognized by all parties."
+    ],
+    "collocations": [
+      "moral imperative",
+      "imperative that",
+      "imperative need"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impulse",
+    "word": "impulse",
+    "phonetic": "/ˈɪmpʌls/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden strong urge to act; a driving force",
+    "definitionZh": "冲动；推动力；脉冲",
+    "examples": [
+      "She resisted the impulse to check her phone during the meeting.",
+      "He bought the car on impulse without thinking about the cost."
+    ],
+    "collocations": [
+      "on impulse",
+      "impulse buying",
+      "resist the impulse"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-indigenous",
+    "word": "indigenous",
+    "phonetic": "/ɪnˈdɪdʒənəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "originating or occurring naturally in a particular place",
+    "definitionZh": "本土的；土著的",
+    "examples": [
+      "The indigenous peoples of Australia have a rich cultural history.",
+      "Many indigenous species are threatened by habitat destruction."
+    ],
+    "collocations": [
+      "indigenous people",
+      "indigenous culture",
+      "indigenous species"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inherit",
+    "word": "inherit",
+    "phonetic": "/ɪnˈherɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to receive property or a quality from a predecessor",
+    "definitionZh": "继承；遗传",
+    "examples": [
+      "She inherited a large fortune from her grandmother.",
+      "Children can inherit certain traits from their parents."
+    ],
+    "collocations": [
+      "inherit property",
+      "inherit traits",
+      "inherited wealth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-innovate",
+    "word": "innovate",
+    "phonetic": "/ˈɪnəveɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make changes in something established by introducing new methods",
+    "definitionZh": "创新；革新",
+    "examples": [
+      "Companies that fail to innovate risk falling behind their competitors.",
+      "The tech industry continues to innovate at a rapid pace."
+    ],
+    "collocations": [
+      "innovate constantly",
+      "innovate in",
+      "drive innovation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inventory",
+    "word": "inventory",
+    "phonetic": "/ˈɪnvəntɔːri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a complete list of items; stock of goods",
+    "definitionZh": "清单；库存；存货",
+    "examples": [
+      "The store conducts a full inventory check at the end of each month.",
+      "We need to reduce our inventory to cut storage costs."
+    ],
+    "collocations": [
+      "take inventory",
+      "inventory management",
+      "inventory control"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-invoke",
+    "word": "invoke",
+    "phonetic": "/ɪnˈvoʊk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cite or appeal to as an authority; to call on",
+    "definitionZh": "援引；调用；祈求",
+    "examples": [
+      "The lawyer invoked the First Amendment to defend his client.",
+      "The protesters invoked the spirit of the civil rights movement."
+    ],
+    "collocations": [
+      "invoke a law",
+      "invoke the name",
+      "invoke a right"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bestow",
+    "word": "bestow",
+    "phonetic": "/bɪˈstoʊ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to confer or present an honor, right, or gift",
+    "definitionZh": "授予；赋予；给予",
+    "examples": [
+      "The university bestowed an honorary degree on the famous author.",
+      "Nature has bestowed great beauty upon this region."
+    ],
+    "collocations": [
+      "bestow upon",
+      "bestow an honor",
+      "bestow a title"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blunder",
+    "word": "blunder",
+    "phonetic": "/ˈblʌndər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stupid or careless mistake",
+    "definitionZh": "大错；失误；愚蠢的错误",
+    "examples": [
+      "The president's speech was full of diplomatic blunders.",
+      "Hiring him turned out to be a costly blunder."
+    ],
+    "collocations": [
+      "make a blunder",
+      "costly blunder",
+      "political blunder"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bolster",
+    "word": "bolster",
+    "phonetic": "/ˈboʊlstər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to support or strengthen; to prop up",
+    "definitionZh": "支持；加强；增强",
+    "examples": [
+      "The new evidence bolstered the prosecution's case.",
+      "The government took measures to bolster the economy."
+    ],
+    "collocations": [
+      "bolster confidence",
+      "bolster support",
+      "bolster the economy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brink",
+    "word": "brink",
+    "phonetic": "/brɪŋk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the extreme edge of land before a steep slope; the verge",
+    "definitionZh": "边缘；濒临",
+    "examples": [
+      "The country was on the brink of economic collapse.",
+      "Scientists warn that several species are on the brink of extinction."
+    ],
+    "collocations": [
+      "on the brink",
+      "brink of war",
+      "brink of disaster"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-candid",
+    "word": "candid",
+    "phonetic": "/ˈkændɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "truthful and straightforward; frank",
+    "definitionZh": "坦率的；直言不讳的",
+    "examples": [
+      "She gave a candid interview about her struggles with addiction.",
+      "To be candid, I don't think the plan will work."
+    ],
+    "collocations": [
+      "candid opinion",
+      "candid conversation",
+      "candid about"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coerce",
+    "word": "coerce",
+    "phonetic": "/koʊˈɜːrs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to persuade someone by using force or threats",
+    "definitionZh": "强迫；胁迫",
+    "examples": [
+      "The suspect claimed he was coerced into making a false confession.",
+      "No one should be coerced into signing a contract."
+    ],
+    "collocations": [
+      "coerce into",
+      "coerced confession",
+      "coerce someone"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commodity",
+    "word": "commodity",
+    "phonetic": "/kəˈmɒdəti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a raw material or primary agricultural product; something useful",
+    "definitionZh": "商品；日用品；有用的东西",
+    "examples": [
+      "Oil is one of the most traded commodities in the world.",
+      "In the digital age, personal data has become a valuable commodity."
+    ],
+    "collocations": [
+      "commodity prices",
+      "commodity market",
+      "valuable commodity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compile",
+    "word": "compile",
+    "phonetic": "/kəmˈpaɪl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to produce by assembling information collected from various sources",
+    "definitionZh": "编辑；汇编；编纂",
+    "examples": [
+      "Researchers compiled data from over 200 studies.",
+      "The editor compiled an anthology of modern poetry."
+    ],
+    "collocations": [
+      "compile a list",
+      "compile data",
+      "compile a report"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compound",
+    "word": "compound",
+    "phonetic": "/ˈkɒmpaʊnd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something bad worse; to intensify",
+    "definitionZh": "使加重；使恶化；混合",
+    "examples": [
+      "The error was compounded by a lack of communication.",
+      "Heavy rain compounded the flooding problems in the region."
+    ],
+    "collocations": [
+      "compound the problem",
+      "compound interest",
+      "compound effect"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-comprise",
+    "word": "comprise",
+    "phonetic": "/kəmˈpraɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to consist of; to be made up of",
+    "definitionZh": "包含；由...组成",
+    "examples": [
+      "The committee comprises twelve members from different departments.",
+      "Women comprise nearly half of the workforce."
+    ],
+    "collocations": [
+      "comprise of",
+      "mainly comprise",
+      "comprise a majority"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

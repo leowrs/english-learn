@@ -1,0 +1,79 @@
+{
+  "characters": [
+    {
+      "id": "player",
+      "name": "Player",
+      "nameZh": "玩家",
+      "role": "protagonist",
+      "description": "The silent protagonist with a rare Resonance ability. Arrives at the Academy of Linguistic Arts with raw talent but weak fundamentals.",
+      "portraits": {
+        "default": "",
+        "determined": "",
+        "worried": ""
+      }
+    },
+    {
+      "id": "shenhe",
+      "name": "Shen He",
+      "nameZh": "沈鹤",
+      "role": "mentor",
+      "description": "The youngest instructor at the Academy. Warm and encouraging on the surface, but occasionally sharp when standards slip. Known for discovering hidden potential in students others overlook.",
+      "portraits": {
+        "default": "",
+        "smile": "",
+        "serious": "",
+        "surprised": ""
+      }
+    },
+    {
+      "id": "luyan",
+      "name": "Lu Yan",
+      "nameZh": "陆砚",
+      "role": "rival-friend",
+      "description": "A same-year student with natural linguistic talent but terrible grammar discipline. Hot-blooded, direct, and fiercely loyal once trust is earned. Speaks before thinking.",
+      "portraits": {
+        "default": "",
+        "excited": "",
+        "worried": "",
+        "angry": "",
+        "grin": ""
+      }
+    },
+    {
+      "id": "suwan",
+      "name": "Su Wan",
+      "nameZh": "苏晚",
+      "role": "senior",
+      "description": "A second-year senior with a cold exterior and razor-sharp analytical mind. Rarely wastes words, but every sentence she speaks carries weight. Rumored to have the highest exam score in Academy history.",
+      "portraits": {
+        "default": "",
+        "thinking": "",
+        "smirk": "",
+        "stern": ""
+      }
+    },
+    {
+      "id": "jibai",
+      "name": "Ji Bai",
+      "nameZh": "季白",
+      "role": "antagonist",
+      "description": "The ace student of the rival Helix Academy. A cold perfectionist who views language mastery as absolute precision. Sees Resonance users as cheaters who bypass true understanding.",
+      "portraits": {
+        "default": "",
+        "cold": "",
+        "interested": ""
+      }
+    },
+    {
+      "id": "peizheng",
+      "name": "Pei Zheng",
+      "nameZh": "裴正",
+      "role": "mysterious",
+      "description": "A mysterious auditor who appears at the Academy under unclear authority. His true purpose and allegiance remain unknown. Watches everything, reveals nothing.",
+      "portraits": {
+        "default": "",
+        "enigmatic": ""
+      }
+    }
+  ]
+}

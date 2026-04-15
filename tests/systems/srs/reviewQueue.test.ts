@@ -1,0 +1,141 @@
+import { describe, it, expect } from 'vitest';
+import {
+  getDueCards,
+  getNewCards,
+  sortReviewQueue,
+} from '../../../src/systems/srs/reviewQueue';
+import type { SrsCard } from '../../../src/systems/srs/sm2';
+
+// ---------------------------------------------------------------------------
+// Helpers
+// ---------------------------------------------------------------------------
+
+function makeCard(overrides: Partial<SrsCard> & { vocabularyId: string }): SrsCard {
+  return {
+    easeFactor: 2.5,
+    interval: 1,
+    repetitions: 0,
+    nextReviewDate: '2024-06-01',
+    leechCount: 0,
+    ...overrides,
+  };
+}
+
+// ---------------------------------------------------------------------------
+// getDueCards
+// ---------------------------------------------------------------------------
+
+describe('getDueCards', () => {
+  const cards: SrsCard[] = [
+    makeCard({ vocabularyId: 'a', nextReviewDate: '2024-05-30' }),
+    makeCard({ vocabularyId: 'b', nextReviewDate: '2024-06-01' }),
+    makeCard({ vocabularyId: 'c', nextReviewDate: '2024-06-02' }),
+    makeCard({ vocabularyId: 'd', nextReviewDate: '2024-06-10' }),
+  ];
+
+  it('returns cards whose nextReviewDate is on or before today', () => {
+    const due = getDueCards(cards, '2024-06-01');
+    const ids = due.map((c) => c.vocabularyId);
+    expect(ids).toEqual(['a', 'b']);
+  });
+
+  it('returns all cards when today is far in the future', () => {
+    const due = getDueCards(cards, '2099-01-01');
+    expect(due).toHaveLength(4);
+  });
+
+  it('returns empty when no cards are due', () => {
+    const due = getDueCards(cards, '2024-01-01');
+    expect(due).toHaveLength(0);
+  });
+
+  it('returns empty for empty input', () => {
+    expect(getDueCards([], '2024-06-01')).toEqual([]);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// getNewCards
+// ---------------------------------------------------------------------------
+
+describe('getNewCards', () => {
+  it('returns IDs not yet in existing cards, up to limit', () => {
+    const result = getNewCards(
+      ['a', 'b', 'c', 'd', 'e'],
+      ['b', 'd'],
+      2,
+    );
+    expect(result).toEqual(['a', 'c']);
+  });
+
+  it('returns fewer than limit when not enough new cards', () => {
+    const result = getNewCards(['a', 'b'], ['a', 'b'], 5);
+    expect(result).toEqual([]);
+  });
+
+  it('respects limit', () => {
+    const result = getNewCards(['a', 'b', 'c', 'd'], [], 2);
+    expect(result).toEqual(['a', 'b']);
+  });
+
+  it('preserves order of allVocabIds', () => {
+    const result = getNewCards(['z', 'y', 'x'], [], 3);
+    expect(result).toEqual(['z', 'y', 'x']);
+  });
+
+  it('returns empty for empty vocab list', () => {
+    expect(getNewCards([], [], 10)).toEqual([]);
+  });
+
+  it('handles limit of 0', () => {
+    expect(getNewCards(['a', 'b'], [], 0)).toEqual([]);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// sortReviewQueue
+// ---------------------------------------------------------------------------
+
+describe('sortReviewQueue', () => {
+  it('sorts overdue cards first (earlier date first)', () => {
+    const cards: SrsCard[] = [
+      makeCard({ vocabularyId: 'late', nextReviewDate: '2024-06-05' }),
+      makeCard({ vocabularyId: 'early', nextReviewDate: '2024-05-01' }),
+      makeCard({ vocabularyId: 'mid', nextReviewDate: '2024-05-20' }),
+    ];
+
+    const sorted = sortReviewQueue(cards);
+    expect(sorted.map((c) => c.vocabularyId)).toEqual(['early', 'mid', 'late']);
+  });
+
+  it('sorts by easeFactor (ascending) when dates are equal', () => {
+    const cards: SrsCard[] = [
+      makeCard({ vocabularyId: 'easy', nextReviewDate: '2024-06-01', easeFactor: 2.8 }),
+      makeCard({ vocabularyId: 'hard', nextReviewDate: '2024-06-01', easeFactor: 1.5 }),
+      makeCard({ vocabularyId: 'medium', nextReviewDate: '2024-06-01', easeFactor: 2.2 }),
+    ];
+
+    const sorted = sortReviewQueue(cards);
+    expect(sorted.map((c) => c.vocabularyId)).toEqual(['hard', 'medium', 'easy']);
+  });
+
+  it('does not mutate the input array', () => {
+    const cards: SrsCard[] = [
+      makeCard({ vocabularyId: 'b', nextReviewDate: '2024-06-02' }),
+      makeCard({ vocabularyId: 'a', nextReviewDate: '2024-06-01' }),
+    ];
+    const original = [...cards];
+    sortReviewQueue(cards);
+
+    expect(cards.map((c) => c.vocabularyId)).toEqual(original.map((c) => c.vocabularyId));
+  });
+
+  it('handles empty array', () => {
+    expect(sortReviewQueue([])).toEqual([]);
+  });
+
+  it('handles single card', () => {
+    const cards = [makeCard({ vocabularyId: 'only' })];
+    expect(sortReviewQueue(cards)).toHaveLength(1);
+  });
+});

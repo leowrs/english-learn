@@ -1,0 +1,2330 @@
+[
+  {
+    "id": "vocab-magnificent",
+    "word": "magnificent",
+    "phonetic": "/mæɡˈnɪfɪsnt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "extremely beautiful, elaborate, or impressive",
+    "definitionZh": "壮丽的；宏伟的",
+    "examples": [
+      "The palace has a magnificent view of the mountains.",
+      "She gave a magnificent performance at the concert."
+    ],
+    "collocations": [
+      "magnificent view",
+      "magnificent achievement",
+      "truly magnificent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-magnitude",
+    "word": "magnitude",
+    "phonetic": "/ˈmæɡnɪtjuːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the great size or extent of something; importance",
+    "definitionZh": "巨大；重要性；震级",
+    "examples": [
+      "They failed to grasp the magnitude of the problem.",
+      "An earthquake of this magnitude can cause severe damage."
+    ],
+    "collocations": [
+      "order of magnitude",
+      "of great magnitude",
+      "the magnitude of"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manipulate",
+    "word": "manipulate",
+    "phonetic": "/məˈnɪpjuleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to handle or control in a skillful manner; to influence cleverly",
+    "definitionZh": "操纵；操控；巧妙处理",
+    "examples": [
+      "Politicians often manipulate public opinion through the media.",
+      "She learned to manipulate data using statistical software."
+    ],
+    "collocations": [
+      "manipulate data",
+      "manipulate emotions",
+      "easily manipulated"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marginal",
+    "word": "marginal",
+    "phonetic": "/ˈmɑːrdʒɪnl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or at the edge; minor and not important",
+    "definitionZh": "边缘的；微不足道的",
+    "examples": [
+      "The improvement in test scores was marginal at best.",
+      "Marginal communities are often overlooked in policy decisions."
+    ],
+    "collocations": [
+      "marginal cost",
+      "marginal improvement",
+      "marginal role"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mature",
+    "word": "mature",
+    "phonetic": "/məˈtʃʊər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "fully developed physically or mentally; having reached an advanced stage",
+    "definitionZh": "成熟的；成年的",
+    "examples": [
+      "He has a very mature attitude for someone his age.",
+      "The wine needs several years to mature properly."
+    ],
+    "collocations": [
+      "mature student",
+      "emotionally mature",
+      "mature market"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mechanism",
+    "word": "mechanism",
+    "phonetic": "/ˈmekənɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of parts working together; a natural or established process",
+    "definitionZh": "机制；机械装置",
+    "examples": [
+      "The body has natural defense mechanisms against infection.",
+      "The mechanism for resolving disputes needs to be improved."
+    ],
+    "collocations": [
+      "defense mechanism",
+      "feedback mechanism",
+      "coping mechanism"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mediate",
+    "word": "mediate",
+    "phonetic": "/ˈmiːdieɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to intervene between people in a dispute to bring about an agreement",
+    "definitionZh": "调解；斡旋",
+    "examples": [
+      "A neutral party was asked to mediate between the two sides.",
+      "The ambassador mediated the peace negotiations."
+    ],
+    "collocations": [
+      "mediate a dispute",
+      "mediate between",
+      "mediate conflict"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-merely",
+    "word": "merely",
+    "phonetic": "/ˈmɪərli/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "just; only; simply",
+    "definitionZh": "仅仅；只不过",
+    "examples": [
+      "I merely suggested that we consider other options.",
+      "He is not merely a teacher; he is a mentor."
+    ],
+    "collocations": [
+      "merely a coincidence",
+      "merely suggest",
+      "not merely"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-metaphor",
+    "word": "metaphor",
+    "phonetic": "/ˈmetəfɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a figure of speech in which a word is applied to something it does not literally denote",
+    "definitionZh": "隐喻；比喻",
+    "examples": [
+      "Life is a journey is a common metaphor.",
+      "The poet used powerful metaphors to convey his emotions."
+    ],
+    "collocations": [
+      "mixed metaphor",
+      "extended metaphor",
+      "use a metaphor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-minimize",
+    "word": "minimize",
+    "phonetic": "/ˈmɪnɪmaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to reduce something to the smallest possible amount or degree",
+    "definitionZh": "最小化；使减到最少",
+    "examples": [
+      "We must take steps to minimize the risk of infection.",
+      "The company tried to minimize costs without sacrificing quality."
+    ],
+    "collocations": [
+      "minimize risk",
+      "minimize damage",
+      "minimize costs"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-modify",
+    "word": "modify",
+    "phonetic": "/ˈmɒdɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make partial or minor changes to something",
+    "definitionZh": "修改；调整",
+    "examples": [
+      "The design was modified to improve safety.",
+      "You may need to modify your approach based on the results."
+    ],
+    "collocations": [
+      "genetically modified",
+      "modify behavior",
+      "slightly modified"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monopoly",
+    "word": "monopoly",
+    "phonetic": "/məˈnɒpəli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the exclusive possession or control of the supply of a commodity or service",
+    "definitionZh": "垄断；独占",
+    "examples": [
+      "The company had a virtual monopoly on the telecommunications market.",
+      "No single organization should have a monopoly on information."
+    ],
+    "collocations": [
+      "state monopoly",
+      "natural monopoly",
+      "monopoly on"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-motive",
+    "word": "motive",
+    "phonetic": "/ˈmoʊtɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a reason for doing something; a driving force",
+    "definitionZh": "动机；目的",
+    "examples": [
+      "The police are still trying to establish a motive for the crime.",
+      "Profit is not the only motive for starting a business."
+    ],
+    "collocations": [
+      "ulterior motive",
+      "motive for",
+      "hidden motive"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mutual",
+    "word": "mutual",
+    "phonetic": "/ˈmjuːtʃuəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "experienced or done by each of two or more parties toward the other",
+    "definitionZh": "相互的；共同的",
+    "examples": [
+      "The agreement was based on mutual respect and trust.",
+      "They discovered a mutual interest in classical music."
+    ],
+    "collocations": [
+      "mutual benefit",
+      "mutual respect",
+      "mutual agreement"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-navigate",
+    "word": "navigate",
+    "phonetic": "/ˈnævɪɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to plan and direct the route of a journey; to find one's way through",
+    "definitionZh": "导航；航行；应对",
+    "examples": [
+      "It can be difficult to navigate the complex tax system.",
+      "Early sailors navigated by the stars."
+    ],
+    "collocations": [
+      "navigate through",
+      "navigate the system",
+      "navigate challenges"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neglect",
+    "word": "neglect",
+    "phonetic": "/nɪˈɡlekt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to fail to care for properly; to fail to do something",
+    "definitionZh": "忽视；疏忽",
+    "examples": [
+      "The garden had been neglected for years.",
+      "We must not neglect the needs of the elderly."
+    ],
+    "collocations": [
+      "neglect duties",
+      "child neglect",
+      "neglect to mention"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-negotiate",
+    "word": "negotiate",
+    "phonetic": "/nɪˈɡoʊʃieɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to try to reach an agreement or compromise by discussion",
+    "definitionZh": "谈判；协商",
+    "examples": [
+      "The union negotiated a better deal for its members.",
+      "Both parties are willing to negotiate a settlement."
+    ],
+    "collocations": [
+      "negotiate a deal",
+      "negotiate terms",
+      "negotiate with"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nonetheless",
+    "word": "nonetheless",
+    "phonetic": "/ˌnʌnðəˈles/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in spite of that; nevertheless",
+    "definitionZh": "尽管如此；然而",
+    "examples": [
+      "The evidence was weak; nonetheless, the jury found him guilty.",
+      "The task was difficult, but she completed it nonetheless."
+    ],
+    "collocations": [
+      "but nonetheless",
+      "nonetheless important",
+      "nonetheless true"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-norm",
+    "word": "norm",
+    "phonetic": "/nɔːrm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "something that is usual, typical, or standard",
+    "definitionZh": "规范；准则；常态",
+    "examples": [
+      "Working from home has become the new norm for many people.",
+      "Social norms vary greatly between cultures."
+    ],
+    "collocations": [
+      "social norm",
+      "cultural norm",
+      "the norm"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-notable",
+    "word": "notable",
+    "phonetic": "/ˈnoʊtəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "worthy of attention or notice; remarkable",
+    "definitionZh": "显著的；值得注意的",
+    "examples": [
+      "There has been a notable increase in online learning.",
+      "Several notable figures attended the ceremony."
+    ],
+    "collocations": [
+      "notable exception",
+      "notable achievement",
+      "most notable"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-notion",
+    "word": "notion",
+    "phonetic": "/ˈnoʊʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a conception of or belief about something; an idea",
+    "definitionZh": "概念；观念；想法",
+    "examples": [
+      "The notion that money buys happiness is widely debated.",
+      "She rejected the notion that women are less capable than men."
+    ],
+    "collocations": [
+      "preconceived notion",
+      "reject the notion",
+      "the notion that"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-novice",
+    "word": "novice",
+    "phonetic": "/ˈnɒvɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person new to or inexperienced in a field or situation",
+    "definitionZh": "新手；初学者",
+    "examples": [
+      "The course is designed for novice programmers.",
+      "As a novice, she found the terminology confusing."
+    ],
+    "collocations": [
+      "complete novice",
+      "novice user",
+      "novice level"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nuance",
+    "word": "nuance",
+    "phonetic": "/ˈnjuːɑːns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a subtle difference in or shade of meaning, expression, or sound",
+    "definitionZh": "细微差别；微妙之处",
+    "examples": [
+      "The translation failed to capture the nuances of the original text.",
+      "Understanding cultural nuances is essential for effective communication."
+    ],
+    "collocations": [
+      "subtle nuance",
+      "linguistic nuance",
+      "nuances of"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oblige",
+    "word": "oblige",
+    "phonetic": "/əˈblaɪdʒ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make someone legally or morally bound to do something",
+    "definitionZh": "强制；迫使；施恩惠",
+    "examples": [
+      "The law obliges employers to provide a safe working environment.",
+      "I would be much obliged if you could help me with this."
+    ],
+    "collocations": [
+      "be obliged to",
+      "feel obliged",
+      "much obliged"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obscure",
+    "word": "obscure",
+    "phonetic": "/əbˈskjʊər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not discovered or known about; uncertain; difficult to understand",
+    "definitionZh": "模糊的；晦涩的；不知名的",
+    "examples": [
+      "The meaning of the poem is deliberately obscure.",
+      "He quoted from an obscure 18th-century text."
+    ],
+    "collocations": [
+      "obscure reference",
+      "obscure meaning",
+      "relatively obscure"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obsolete",
+    "word": "obsolete",
+    "phonetic": "/ˈɒbsəliːt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "no longer produced or used; out of date",
+    "definitionZh": "过时的；废弃的",
+    "examples": [
+      "The technology became obsolete within just a few years.",
+      "Many traditional skills are becoming obsolete in the digital age."
+    ],
+    "collocations": [
+      "become obsolete",
+      "render obsolete",
+      "obsolete technology"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obtain",
+    "word": "obtain",
+    "phonetic": "/əbˈteɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to get, acquire, or secure something",
+    "definitionZh": "获得；得到",
+    "examples": [
+      "Further information can be obtained from the website.",
+      "She obtained a degree in linguistics from Oxford."
+    ],
+    "collocations": [
+      "obtain permission",
+      "obtain information",
+      "obtain a degree"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-occupy",
+    "word": "occupy",
+    "phonetic": "/ˈɒkjupaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to reside or have one's place in; to fill or take up space or time",
+    "definitionZh": "占据；居住；使忙碌",
+    "examples": [
+      "The company occupies the entire top floor of the building.",
+      "Reading occupies most of her free time."
+    ],
+    "collocations": [
+      "occupy a position",
+      "occupy space",
+      "occupied with"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-omit",
+    "word": "omit",
+    "phonetic": "/oʊˈmɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to leave out or exclude; to fail to do something",
+    "definitionZh": "省略；遗漏",
+    "examples": [
+      "Several important details were omitted from the report.",
+      "She omitted to mention that she had already applied."
+    ],
+    "collocations": [
+      "omit a detail",
+      "deliberately omit",
+      "omit to do"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oppress",
+    "word": "oppress",
+    "phonetic": "/əˈpres/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to keep someone in subservience and hardship; to cause to feel distressed",
+    "definitionZh": "压迫；压制",
+    "examples": [
+      "The regime oppressed its citizens for decades.",
+      "She felt oppressed by the weight of her responsibilities."
+    ],
+    "collocations": [
+      "oppressed people",
+      "oppressive regime",
+      "feel oppressed"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-orient",
+    "word": "orient",
+    "phonetic": "/ˈɔːrient/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to align or position relative to a reference point; to familiarize",
+    "definitionZh": "使适应；确定方向",
+    "examples": [
+      "The program helps new students orient themselves to campus life.",
+      "The building is oriented toward the south for maximum sunlight."
+    ],
+    "collocations": [
+      "orient toward",
+      "orientation program",
+      "result-oriented"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-orthodox",
+    "word": "orthodox",
+    "phonetic": "/ˈɔːrθədɒks/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "following or conforming to the traditional or generally accepted beliefs",
+    "definitionZh": "正统的；传统的",
+    "examples": [
+      "His views are quite orthodox by the standards of his profession.",
+      "Orthodox methods of teaching have been challenged by new approaches."
+    ],
+    "collocations": [
+      "orthodox view",
+      "orthodox approach",
+      "orthodox belief"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overwhelming",
+    "word": "overwhelming",
+    "phonetic": "/ˌoʊvərˈwelmɪŋ/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "very great in amount; very strong in effect",
+    "definitionZh": "压倒性的；势不可挡的",
+    "examples": [
+      "The response to the appeal was overwhelming.",
+      "She felt an overwhelming sense of gratitude."
+    ],
+    "collocations": [
+      "overwhelming majority",
+      "overwhelming evidence",
+      "overwhelming support"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paradox",
+    "word": "paradox",
+    "phonetic": "/ˈpærədɒks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a seemingly absurd or contradictory statement that may be true",
+    "definitionZh": "矛盾；悖论",
+    "examples": [
+      "It is a paradox that the richest countries often have the highest rates of depression.",
+      "The paradox of choice suggests that too many options can lead to unhappiness."
+    ],
+    "collocations": [
+      "apparent paradox",
+      "paradox of",
+      "resolve the paradox"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parallel",
+    "word": "parallel",
+    "phonetic": "/ˈpærəlel/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "side by side and having the same distance continuously between them; similar",
+    "definitionZh": "平行的；类似的",
+    "examples": [
+      "The road runs parallel to the river for several miles.",
+      "There are interesting parallels between the two historical events."
+    ],
+    "collocations": [
+      "run parallel",
+      "draw a parallel",
+      "parallel universe"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peculiar",
+    "word": "peculiar",
+    "phonetic": "/pɪˈkjuːliər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "strange or odd; unusual; belonging exclusively to",
+    "definitionZh": "奇特的；特有的",
+    "examples": [
+      "She noticed something peculiar about his behavior.",
+      "This species is peculiar to the island."
+    ],
+    "collocations": [
+      "peculiar to",
+      "peculiar behavior",
+      "rather peculiar"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-perceive",
+    "word": "perceive",
+    "phonetic": "/pərˈsiːv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to become aware of through the senses; to interpret or regard in a particular way",
+    "definitionZh": "感知；察觉；认为",
+    "examples": [
+      "How do others perceive your leadership style?",
+      "Children perceive the world differently from adults."
+    ],
+    "collocations": [
+      "perceive as",
+      "perceived threat",
+      "widely perceived"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-persist",
+    "word": "persist",
+    "phonetic": "/pərˈsɪst/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to continue firmly in an opinion or course of action despite difficulty",
+    "definitionZh": "坚持；持续",
+    "examples": [
+      "If symptoms persist, consult your doctor.",
+      "She persisted in her efforts despite repeated failures."
+    ],
+    "collocations": [
+      "persist in",
+      "problems persist",
+      "persistent effort"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-perspective",
+    "word": "perspective",
+    "phonetic": "/pərˈspektɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a particular attitude toward or way of regarding something; a point of view",
+    "definitionZh": "观点；视角；透视",
+    "examples": [
+      "Traveling abroad gives you a different perspective on life.",
+      "From a historical perspective, this event was a turning point."
+    ],
+    "collocations": [
+      "from the perspective of",
+      "gain perspective",
+      "put into perspective"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plausible",
+    "word": "plausible",
+    "phonetic": "/ˈplɔːzəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "seeming reasonable or probable",
+    "definitionZh": "似乎合理的；貌似可信的",
+    "examples": [
+      "His explanation sounded plausible, but I had my doubts.",
+      "There is no plausible alternative to the current plan."
+    ],
+    "collocations": [
+      "plausible explanation",
+      "plausible argument",
+      "seem plausible"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pledge",
+    "word": "pledge",
+    "phonetic": "/pledʒ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to commit by a solemn promise; to promise formally",
+    "definitionZh": "保证；承诺；抵押",
+    "examples": [
+      "The president pledged to reduce carbon emissions by 50%.",
+      "Several countries pledged financial aid to the disaster zone."
+    ],
+    "collocations": [
+      "pledge support",
+      "pledge allegiance",
+      "pledge to"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-portray",
+    "word": "portray",
+    "phonetic": "/pɔːrˈtreɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to depict in a work of art or literature; to describe in a particular way",
+    "definitionZh": "描绘；描述；扮演",
+    "examples": [
+      "The film portrays the life of a famous scientist.",
+      "The media often portrays the city as dangerous."
+    ],
+    "collocations": [
+      "portray as",
+      "accurately portray",
+      "portray a character"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-postpone",
+    "word": "postpone",
+    "phonetic": "/poʊstˈpoʊn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause something to take place at a time later than originally planned",
+    "definitionZh": "推迟；延期",
+    "examples": [
+      "The meeting has been postponed until next week.",
+      "They decided to postpone their wedding due to the pandemic."
+    ],
+    "collocations": [
+      "postpone a meeting",
+      "postpone indefinitely",
+      "postpone the decision"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-precede",
+    "word": "precede",
+    "phonetic": "/prɪˈsiːd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to come before something in time or order",
+    "definitionZh": "在...之前；先于",
+    "examples": [
+      "A brief introduction preceded the main lecture.",
+      "The economic crisis was preceded by years of reckless spending."
+    ],
+    "collocations": [
+      "precede by",
+      "preceding year",
+      "immediately precede"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prejudice",
+    "word": "prejudice",
+    "phonetic": "/ˈpredʒʊdɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "preconceived opinion not based on reason or actual experience",
+    "definitionZh": "偏见；歧视",
+    "examples": [
+      "Racial prejudice remains a serious social problem.",
+      "We should judge people without prejudice."
+    ],
+    "collocations": [
+      "racial prejudice",
+      "without prejudice",
+      "deep-rooted prejudice"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-premise",
+    "word": "premise",
+    "phonetic": "/ˈpremɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a previous statement from which another is inferred; a proposition supporting a conclusion",
+    "definitionZh": "前提；假设",
+    "examples": [
+      "The study is based on the premise that education improves earning potential.",
+      "If the premise is false, the entire argument falls apart."
+    ],
+    "collocations": [
+      "basic premise",
+      "on the premise that",
+      "underlying premise"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prevail",
+    "word": "prevail",
+    "phonetic": "/prɪˈveɪl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to prove more powerful than opposing forces; to be widespread",
+    "definitionZh": "盛行；占优势；说服",
+    "examples": [
+      "Justice will ultimately prevail.",
+      "A sense of optimism prevailed throughout the organization."
+    ],
+    "collocations": [
+      "prevail upon",
+      "prevailing wind",
+      "common sense prevailed"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-privilege",
+    "word": "privilege",
+    "phonetic": "/ˈprɪvəlɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a special right, advantage, or immunity granted to a particular person or group",
+    "definitionZh": "特权；优待；荣幸",
+    "examples": [
+      "Education should be a right, not a privilege.",
+      "It was a privilege to work alongside such talented colleagues."
+    ],
+    "collocations": [
+      "social privilege",
+      "privileged few",
+      "special privilege"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-profound",
+    "word": "profound",
+    "phonetic": "/prəˈfaʊnd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "very great or intense; showing great knowledge or insight",
+    "definitionZh": "深刻的；深远的；渊博的",
+    "examples": [
+      "The experience had a profound effect on her worldview.",
+      "The book offers a profound analysis of modern society."
+    ],
+    "collocations": [
+      "profound impact",
+      "profound effect",
+      "profound understanding"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prohibit",
+    "word": "prohibit",
+    "phonetic": "/prəˈhɪbɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to formally forbid something by law, rule, or authority",
+    "definitionZh": "禁止；阻止",
+    "examples": [
+      "Smoking is prohibited in all public buildings.",
+      "The law prohibits discrimination based on gender."
+    ],
+    "collocations": [
+      "strictly prohibited",
+      "prohibit the use",
+      "prohibit from"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prominent",
+    "word": "prominent",
+    "phonetic": "/ˈprɒmɪnənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "important; famous; projecting from something",
+    "definitionZh": "突出的；著名的",
+    "examples": [
+      "She is a prominent figure in the field of linguistics.",
+      "The castle occupies a prominent position overlooking the valley."
+    ],
+    "collocations": [
+      "prominent role",
+      "prominent figure",
+      "prominent feature"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-propaganda",
+    "word": "propaganda",
+    "phonetic": "/ˌprɒpəˈɡændə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "information used to promote a particular political cause or point of view",
+    "definitionZh": "宣传；鼓吹",
+    "examples": [
+      "The regime used propaganda to control public opinion.",
+      "Social media has become a new channel for propaganda."
+    ],
+    "collocations": [
+      "political propaganda",
+      "propaganda campaign",
+      "spread propaganda"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proportion",
+    "word": "proportion",
+    "phonetic": "/prəˈpɔːrʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a part or share of a whole; the comparative relation between things",
+    "definitionZh": "比例；部分",
+    "examples": [
+      "A large proportion of the budget is spent on education.",
+      "The problem has been blown out of all proportion."
+    ],
+    "collocations": [
+      "in proportion to",
+      "large proportion",
+      "out of proportion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prospect",
+    "word": "prospect",
+    "phonetic": "/ˈprɒspekt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the possibility or likelihood of some future event occurring; chances",
+    "definitionZh": "前景；可能性",
+    "examples": [
+      "The prospects for economic recovery look promising.",
+      "She was excited by the prospect of studying abroad."
+    ],
+    "collocations": [
+      "career prospects",
+      "bright prospect",
+      "the prospect of"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-provoke",
+    "word": "provoke",
+    "phonetic": "/prəˈvoʊk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to stimulate or give rise to a reaction; to deliberately anger",
+    "definitionZh": "激怒；引起；挑衅",
+    "examples": [
+      "The announcement provoked a strong reaction from the public.",
+      "He was provoked into losing his temper."
+    ],
+    "collocations": [
+      "provoke a response",
+      "provoke debate",
+      "deliberately provoke"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pursue",
+    "word": "pursue",
+    "phonetic": "/pərˈsuː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to follow or chase; to seek to attain or accomplish a goal",
+    "definitionZh": "追求；追赶；从事",
+    "examples": [
+      "She decided to pursue a career in medicine.",
+      "The police pursued the suspect for several miles."
+    ],
+    "collocations": [
+      "pursue a career",
+      "pursue a goal",
+      "pursue knowledge"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mandatory",
+    "word": "mandatory",
+    "phonetic": "/ˈmændətɔːri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "required by law or rules; compulsory",
+    "definitionZh": "强制的；法定的",
+    "examples": [
+      "Wearing helmets is mandatory for all motorcycle riders.",
+      "The company has mandatory training sessions for new employees."
+    ],
+    "collocations": [
+      "mandatory requirement",
+      "mandatory reporting",
+      "mandatory attendance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manifest",
+    "word": "manifest",
+    "phonetic": "/ˈmænɪfest/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to display or show a quality or feeling; to become apparent",
+    "definitionZh": "表明；显示；显现",
+    "examples": [
+      "The disease can manifest itself in many different ways.",
+      "His frustration manifested as anger during the meeting."
+    ],
+    "collocations": [
+      "manifest itself",
+      "clearly manifest",
+      "manifest in"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-merit",
+    "word": "merit",
+    "phonetic": "/ˈmerɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of being particularly good or worthy",
+    "definitionZh": "优点；功绩；价值",
+    "examples": [
+      "Each proposal should be judged on its own merits.",
+      "The idea has considerable merit and deserves further discussion."
+    ],
+    "collocations": [
+      "on merit",
+      "merit attention",
+      "without merit"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-migrate",
+    "word": "migrate",
+    "phonetic": "/maɪˈɡreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to move from one region or habitat to another",
+    "definitionZh": "迁移；移居",
+    "examples": [
+      "Millions of birds migrate south for the winter.",
+      "Many people migrated to the cities in search of better opportunities."
+    ],
+    "collocations": [
+      "migrate to",
+      "migrate south",
+      "mass migration"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mingle",
+    "word": "mingle",
+    "phonetic": "/ˈmɪŋɡl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to move around and talk to other people; to mix together",
+    "definitionZh": "混合；交往；交流",
+    "examples": [
+      "Guests mingled freely at the reception.",
+      "The sound of music mingled with laughter and conversation."
+    ],
+    "collocations": [
+      "mingle with",
+      "freely mingle",
+      "mingle together"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monitor",
+    "word": "monitor",
+    "phonetic": "/ˈmɒnɪtər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to observe and check the progress or quality of over time",
+    "definitionZh": "监控；监视；监测",
+    "examples": [
+      "Doctors need to monitor the patient's blood pressure regularly.",
+      "The organization monitors environmental pollution levels."
+    ],
+    "collocations": [
+      "closely monitor",
+      "monitor progress",
+      "monitor performance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nourish",
+    "word": "nourish",
+    "phonetic": "/ˈnʌrɪʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to provide with food or substances necessary for growth",
+    "definitionZh": "滋养；培育",
+    "examples": [
+      "A balanced diet nourishes both the body and the mind.",
+      "Teachers nourish the intellectual growth of their students."
+    ],
+    "collocations": [
+      "nourish the body",
+      "nourish the soul",
+      "well-nourished"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-offset",
+    "word": "offset",
+    "phonetic": "/ˌɒfˈset/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to counterbalance; to compensate for",
+    "definitionZh": "抵消；补偿",
+    "examples": [
+      "The losses were offset by gains in other areas.",
+      "Planting trees can help offset carbon emissions."
+    ],
+    "collocations": [
+      "offset costs",
+      "offset by",
+      "carbon offset"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-opt",
+    "word": "opt",
+    "phonetic": "/ɒpt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a choice from a range of possibilities",
+    "definitionZh": "选择；决定",
+    "examples": [
+      "Many students opt for online learning for its flexibility.",
+      "She opted to take early retirement."
+    ],
+    "collocations": [
+      "opt for",
+      "opt out",
+      "opt to"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outweigh",
+    "word": "outweigh",
+    "phonetic": "/aʊtˈweɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to be more significant or important than",
+    "definitionZh": "超过；比...重要",
+    "examples": [
+      "The benefits of the new policy outweigh the costs.",
+      "His experience outweighs his lack of formal qualifications."
+    ],
+    "collocations": [
+      "outweigh the risks",
+      "outweigh the benefits",
+      "far outweigh"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overlook",
+    "word": "overlook",
+    "phonetic": "/ˌoʊvərˈlʊk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to fail to notice; to ignore deliberately",
+    "definitionZh": "忽视；俯瞰",
+    "examples": [
+      "The report overlooked several important factors.",
+      "The hotel room overlooks the beautiful harbor."
+    ],
+    "collocations": [
+      "overlook the fact",
+      "easily overlooked",
+      "cannot overlook"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-patent",
+    "word": "patent",
+    "phonetic": "/ˈpætnt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a government authority giving exclusive rights to an invention",
+    "definitionZh": "专利；专利权",
+    "examples": [
+      "The company holds several patents for its innovative technology.",
+      "She filed a patent for her new invention."
+    ],
+    "collocations": [
+      "file a patent",
+      "patent protection",
+      "patent pending"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-penetrate",
+    "word": "penetrate",
+    "phonetic": "/ˈpenɪtreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to succeed in forcing a way into or through",
+    "definitionZh": "渗透；穿透；进入",
+    "examples": [
+      "Sunlight barely penetrates the dense forest canopy.",
+      "The company is trying to penetrate the Asian market."
+    ],
+    "collocations": [
+      "penetrate the market",
+      "penetrate deeply",
+      "penetrate through"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-petition",
+    "word": "petition",
+    "phonetic": "/pəˈtɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal written request signed by many people",
+    "definitionZh": "请愿书；申请",
+    "examples": [
+      "The residents signed a petition against the new construction.",
+      "An online petition gathered over 100,000 signatures."
+    ],
+    "collocations": [
+      "sign a petition",
+      "file a petition",
+      "online petition"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pose",
+    "word": "pose",
+    "phonetic": "/poʊz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to present or constitute a problem or threat",
+    "definitionZh": "构成；提出；摆姿势",
+    "examples": [
+      "Climate change poses a serious threat to biodiversity.",
+      "The interviewer posed a difficult question about the budget."
+    ],
+    "collocations": [
+      "pose a threat",
+      "pose a challenge",
+      "pose a question"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-precaution",
+    "word": "precaution",
+    "phonetic": "/prɪˈkɔːʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a measure taken in advance to prevent something dangerous",
+    "definitionZh": "预防措施；防备",
+    "examples": [
+      "Travelers should take precautions against tropical diseases.",
+      "As a precaution, all passengers were evacuated from the building."
+    ],
+    "collocations": [
+      "take precautions",
+      "safety precaution",
+      "as a precaution"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prescribe",
+    "word": "prescribe",
+    "phonetic": "/prɪˈskraɪb/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to advise and authorize the use of a medicine; to state authoritatively",
+    "definitionZh": "开处方；规定",
+    "examples": [
+      "The doctor prescribed antibiotics for the infection.",
+      "The law prescribes harsh penalties for tax evasion."
+    ],
+    "collocations": [
+      "prescribe medicine",
+      "prescribe treatment",
+      "prescribed by law"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prestige",
+    "word": "prestige",
+    "phonetic": "/preˈstiːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "widespread respect and admiration",
+    "definitionZh": "威望；声誉",
+    "examples": [
+      "Working for a prestigious law firm carries great prestige.",
+      "The university has gained international prestige for its research."
+    ],
+    "collocations": [
+      "national prestige",
+      "prestige and reputation",
+      "loss of prestige"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-presume",
+    "word": "presume",
+    "phonetic": "/prɪˈzjuːm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to suppose that something is the case on the basis of probability",
+    "definitionZh": "假定；推测；擅自",
+    "examples": [
+      "I presume you have read the report before the meeting.",
+      "The defendant is presumed innocent until proven guilty."
+    ],
+    "collocations": [
+      "presume to",
+      "presumably",
+      "presumed innocent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proclaim",
+    "word": "proclaim",
+    "phonetic": "/prəˈkleɪm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to announce officially or publicly",
+    "definitionZh": "宣布；声明；宣告",
+    "examples": [
+      "The country proclaimed its independence in 1960.",
+      "The mayor proclaimed a state of emergency after the earthquake."
+    ],
+    "collocations": [
+      "proclaim independence",
+      "proudly proclaim",
+      "proclaim a victory"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prone",
+    "word": "prone",
+    "phonetic": "/proʊn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "likely to or liable to suffer from",
+    "definitionZh": "易于...的；俯卧的",
+    "examples": [
+      "Children are more prone to infections than adults.",
+      "The coastal region is prone to flooding during the monsoon season."
+    ],
+    "collocations": [
+      "prone to",
+      "accident-prone",
+      "prone to error"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prototype",
+    "word": "prototype",
+    "phonetic": "/ˈproʊtətaɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a first or preliminary model from which other forms are developed",
+    "definitionZh": "原型；雏形",
+    "examples": [
+      "The engineers built a prototype of the new electric car.",
+      "This design will serve as the prototype for future products."
+    ],
+    "collocations": [
+      "build a prototype",
+      "prototype model",
+      "working prototype"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-medieval",
+    "word": "medieval",
+    "phonetic": "/ˌmedɪˈiːvl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the Middle Ages",
+    "definitionZh": "中世纪的；中古的",
+    "examples": [
+      "The town still has its medieval castle and city walls.",
+      "Medieval Europe was characterized by feudalism and the power of the Church."
+    ],
+    "collocations": [
+      "medieval period",
+      "medieval times",
+      "medieval architecture"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-miniature",
+    "word": "miniature",
+    "phonetic": "/ˈmɪnɪtʃər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "very small of its kind; a thing much smaller than normal",
+    "definitionZh": "微型的；小型的",
+    "examples": [
+      "The museum has a collection of miniature paintings from the 18th century.",
+      "She built a miniature model of the Eiffel Tower."
+    ],
+    "collocations": [
+      "in miniature",
+      "miniature version",
+      "miniature model"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mobilize",
+    "word": "mobilize",
+    "phonetic": "/ˈmoʊbɪlaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to organize and encourage people to act collectively",
+    "definitionZh": "动员；调动",
+    "examples": [
+      "The organization mobilized thousands of volunteers for the relief effort.",
+      "The army was mobilized in response to the threat."
+    ],
+    "collocations": [
+      "mobilize resources",
+      "mobilize support",
+      "mobilize troops"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-moderate",
+    "word": "moderate",
+    "phonetic": "/ˈmɒdərət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "average in amount, intensity, or degree; not extreme",
+    "definitionZh": "适度的；温和的；中等的",
+    "examples": [
+      "The doctor recommended moderate exercise three times a week.",
+      "She holds moderate political views and avoids extremes."
+    ],
+    "collocations": [
+      "moderate amount",
+      "moderate climate",
+      "moderate views"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-municipal",
+    "word": "municipal",
+    "phonetic": "/mjuːˈnɪsɪpl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a town or city or its governing body",
+    "definitionZh": "市政的；地方的",
+    "examples": [
+      "The municipal government invested in new public transportation.",
+      "Municipal elections will be held next month."
+    ],
+    "collocations": [
+      "municipal government",
+      "municipal services",
+      "municipal bonds"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nurture",
+    "word": "nurture",
+    "phonetic": "/ˈnɜːrtʃər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to care for and encourage growth or development",
+    "definitionZh": "培育；养育；培养",
+    "examples": [
+      "Parents play a crucial role in nurturing their children's talents.",
+      "The program nurtures young entrepreneurs with mentoring and funding."
+    ],
+    "collocations": [
+      "nurture talent",
+      "nature vs nurture",
+      "nurture growth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obesity",
+    "word": "obesity",
+    "phonetic": "/oʊˈbiːsəti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the condition of being grossly fat or overweight",
+    "definitionZh": "肥胖；肥胖症",
+    "examples": [
+      "Childhood obesity has become a major public health concern.",
+      "Obesity increases the risk of heart disease and diabetes."
+    ],
+    "collocations": [
+      "childhood obesity",
+      "obesity rate",
+      "combat obesity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obstacle",
+    "word": "obstacle",
+    "phonetic": "/ˈɒbstəkl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing that blocks one's way or prevents progress",
+    "definitionZh": "障碍；阻碍",
+    "examples": [
+      "Lack of education is a major obstacle to economic development.",
+      "She overcame many obstacles on her path to success."
+    ],
+    "collocations": [
+      "overcome obstacles",
+      "major obstacle",
+      "obstacle to"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-persistent",
+    "word": "persistent",
+    "phonetic": "/pərˈsɪstənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "continuing firmly despite difficulty or opposition",
+    "definitionZh": "坚持不懈的；持续的",
+    "examples": [
+      "Her persistent efforts finally paid off when she got the promotion.",
+      "The region suffers from persistent drought conditions."
+    ],
+    "collocations": [
+      "persistent effort",
+      "persistent problem",
+      "persistent rumor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conception",
+    "word": "conception",
+    "phonetic": "/kənˈsepʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an abstract idea; the way in which something is perceived",
+    "definitionZh": "概念；构想；观念",
+    "examples": [
+      "Our conception of beauty varies across cultures.",
+      "The project was flawed from its very conception."
+    ],
+    "collocations": [
+      "popular conception",
+      "conception of",
+      "from conception"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-concession",
+    "word": "concession",
+    "phonetic": "/kənˈseʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing that is granted, especially in response to demands",
+    "definitionZh": "让步；妥协；特许权",
+    "examples": [
+      "Both sides made concessions to reach a compromise.",
+      "The government granted tax concessions to attract foreign investors."
+    ],
+    "collocations": [
+      "make concessions",
+      "concession to",
+      "major concession"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-civic",
+    "word": "civic",
+    "phonetic": "/ˈsɪvɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a city or town and its citizens",
+    "definitionZh": "市民的；公民的；城市的",
+    "examples": [
+      "Voting is an important civic duty in a democratic society.",
+      "The new civic center includes a library and community hall."
+    ],
+    "collocations": [
+      "civic duty",
+      "civic engagement",
+      "civic leader"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-consensus",
+    "word": "consensus",
+    "phonetic": "/kənˈsensəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a general agreement among a group",
+    "definitionZh": "共识；一致意见",
+    "examples": [
+      "There is a growing consensus that climate change is a serious threat.",
+      "The committee reached a consensus after hours of debate."
+    ],
+    "collocations": [
+      "reach a consensus",
+      "general consensus",
+      "consensus building"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compliance",
+    "word": "compliance",
+    "phonetic": "/kəmˈplaɪəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of complying with a wish, command, or rule",
+    "definitionZh": "遵守；服从；合规",
+    "examples": [
+      "The company was fined for non-compliance with safety regulations.",
+      "Compliance with international law is mandatory for all member states."
+    ],
+    "collocations": [
+      "in compliance with",
+      "regulatory compliance",
+      "compliance officer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-convene",
+    "word": "convene",
+    "phonetic": "/kənˈviːn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to come or bring together for a meeting",
+    "definitionZh": "召集；召开；集合",
+    "examples": [
+      "The president convened an emergency meeting of the security council.",
+      "Parliament will convene again in September after the summer recess."
+    ],
+    "collocations": [
+      "convene a meeting",
+      "convene a session",
+      "newly convened"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-counterpart",
+    "word": "counterpart",
+    "phonetic": "/ˈkaʊntərpɑːrt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or thing holding a position corresponding to another",
+    "definitionZh": "对应的人或物；相对应者",
+    "examples": [
+      "The foreign minister met with her American counterpart.",
+      "The urban population grew faster than its rural counterpart."
+    ],
+    "collocations": [
+      "foreign counterpart",
+      "male counterpart",
+      "counterpart in"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-curriculum",
+    "word": "curriculum",
+    "phonetic": "/kəˈrɪkjələm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the subjects comprising a course of study",
+    "definitionZh": "课程；课程设置",
+    "examples": [
+      "The school has updated its curriculum to include computer science.",
+      "Physical education is an important part of the curriculum."
+    ],
+    "collocations": [
+      "school curriculum",
+      "curriculum design",
+      "curriculum vitae"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-debris",
+    "word": "debris",
+    "phonetic": "/dəˈbriː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "scattered pieces of waste or remains",
+    "definitionZh": "碎片；残骸；废墟",
+    "examples": [
+      "Rescue workers searched through the debris for survivors.",
+      "Space debris poses a growing threat to satellites in orbit."
+    ],
+    "collocations": [
+      "debris field",
+      "clear the debris",
+      "space debris"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dedicate",
+    "word": "dedicate",
+    "phonetic": "/ˈdedɪkeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to devote time, effort, or oneself to a particular purpose",
+    "definitionZh": "致力于；奉献；献身",
+    "examples": [
+      "She dedicated her life to helping underprivileged children.",
+      "The scientist dedicated years of research to finding a cure."
+    ],
+    "collocations": [
+      "dedicate to",
+      "dedicated team",
+      "dedicated to the cause"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "tem4-core",
+      "academic"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

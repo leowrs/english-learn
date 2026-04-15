@@ -1,0 +1,305 @@
+/**
+ * ReviewScreen — SRS flashcard review session.
+ *
+ * Displays due cards one-by-one using FlashCard, records grades via SM-2,
+ * shows session progress and a summary at the end.
+ */
+
+import { useState, useCallback, useMemo } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { FlashCard } from '../components/common/FlashCard';
+import { ProgressBar } from '../components/ui/ProgressBar';
+import { useSrsStore } from '../stores/srsStore';
+import { usePlayerStore } from '../stores/playerStore';
+import { calculateSm2 } from '../systems/srs/sm2';
+import type { ReviewGrade } from '../types/srs';
+
+interface SessionSummary {
+  readonly totalCards: number;
+  readonly correctCount: number;
+  readonly incorrectCount: number;
+  readonly xpEarned: number;
+  readonly averageResponseMs: number;
+}
+
+function gradeToXp(grade: ReviewGrade): number {
+  if (grade >= 4) return 15;
+  if (grade === 3) return 10;
+  return 0;
+}
+
+function buildSummary(
+  results: ReadonlyArray<{
+    readonly grade: ReviewGrade;
+    readonly responseTimeMs: number;
+  }>,
+): SessionSummary {
+  const totalCards = results.length;
+  const correctCount = results.filter((r) => r.grade >= 3).length;
+  const incorrectCount = totalCards - correctCount;
+  const xpEarned = results.reduce((sum, r) => sum + gradeToXp(r.grade as ReviewGrade), 0);
+  const averageResponseMs =
+    totalCards > 0
+      ? Math.round(results.reduce((sum, r) => sum + r.responseTimeMs, 0) / totalCards)
+      : 0;
+
+  return { totalCards, correctCount, incorrectCount, xpEarned, averageResponseMs };
+}
+
+export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
+  const {
+    reviewQueue,
+    currentIndex,
+    sessionResults,
+    isReviewActive,
+    recordResult,
+    advanceCard,
+    endReview,
+  } = useSrsStore();
+
+  const addXp = usePlayerStore((s) => s.addXp);
+  const addSkillXp = usePlayerStore((s) => s.addSkillXp);
+
+  const [cardStartTime, setCardStartTime] = useState(() => Date.now());
+  const [showSummary, setShowSummary] = useState(false);
+
+  const currentCard = useMemo(
+    () => (currentIndex < reviewQueue.length ? reviewQueue[currentIndex] : undefined),
+    [reviewQueue, currentIndex],
+  );
+
+  const handleRate = useCallback(
+    (grade: number) => {
+      if (!currentCard) return;
+
+      const responseTimeMs = Date.now() - cardStartTime;
+      const reviewGrade = grade as ReviewGrade;
+      const today = new Date().toISOString().split('T')[0]!;
+
+      // Calculate SM-2 result (pure function, result used for persistence later)
+      calculateSm2(
+        {
+          easeFactor: currentCard.easeFactor,
+          interval: currentCard.interval,
+          repetitions: currentCard.repetitions,
+        },
+        reviewGrade,
+        today,
+      );
+
+      // Record result in store
+      recordResult({
+        cardId: currentCard.id,
+        grade: reviewGrade,
+        reviewedAt: new Date().toISOString(),
+        responseTimeMs,
+      });
+
+      // Award XP for correct responses
+      const xp = gradeToXp(reviewGrade);
+      if (xp > 0) {
+        addXp(xp);
+        addSkillXp('lexicon', Math.ceil(xp / 2));
+      }
+
+      // Advance to next card or finish
+      if (currentIndex + 1 < reviewQueue.length) {
+        advanceCard();
+        setCardStartTime(Date.now());
+      } else {
+        setShowSummary(true);
+        endReview();
+      }
+    },
+    [currentCard, cardStartTime, currentIndex, reviewQueue.length, recordResult, advanceCard, endReview, addXp, addSkillXp],
+  );
+
+  const summary = useMemo(
+    () => (showSummary ? buildSummary(sessionResults) : null),
+    [showSummary, sessionResults],
+  );
+
+  const handleBack = useCallback(() => {
+    setShowSummary(false);
+    onBack?.();
+  }, [onBack]);
+
+  // --- Empty state: no cards to review ---
+  if (!isReviewActive && !showSummary) {
+    return (
+      <div className="flex flex-col items-center justify-center min-h-[60vh] gap-4 px-4">
+        <div
+          className="text-5xl mb-2"
+          style={{ color: 'var(--color-academy-primary)' }}
+        >
+          {'\u2728'}
+        </div>
+        <h2
+          className="text-2xl font-bold"
+          style={{ color: 'var(--color-academy-text)' }}
+        >
+          Morning Meditation
+        </h2>
+        <p
+          className="text-center max-w-md"
+          style={{ color: 'var(--color-academy-muted)' }}
+        >
+          No cards due for review right now. Come back later or learn new words
+          to add them to your review queue.
+        </p>
+        {onBack && (
+          <button
+            className="mt-4 px-6 py-2 rounded-lg font-medium cursor-pointer transition-transform hover:scale-105"
+            style={{
+              backgroundColor: 'var(--color-academy-primary)',
+              color: '#1a1a2e',
+            }}
+            onClick={onBack}
+          >
+            Back to Menu
+          </button>
+        )}
+      </div>
+    );
+  }
+
+  // --- Summary screen ---
+  if (showSummary && summary) {
+    const accuracy =
+      summary.totalCards > 0
+        ? Math.round((summary.correctCount / summary.totalCards) * 100)
+        : 0;
+
+    return (
+      <motion.div
+        className="flex flex-col items-center justify-center min-h-[60vh] gap-6 px-4"
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+      >
+        <h2
+          className="text-2xl font-bold"
+          style={{ color: 'var(--color-academy-text)' }}
+        >
+          Review Complete
+        </h2>
+
+        <div
+          className="w-full max-w-sm rounded-xl p-6"
+          style={{
+            backgroundColor: 'var(--color-academy-surface)',
+            border: '1px solid rgba(226, 179, 64, 0.2)',
+          }}
+        >
+          <div className="flex flex-col gap-3">
+            <SummaryRow label="Cards Reviewed" value={String(summary.totalCards)} />
+            <SummaryRow
+              label="Correct"
+              value={String(summary.correctCount)}
+              color="#27ae60"
+            />
+            <SummaryRow
+              label="Incorrect"
+              value={String(summary.incorrectCount)}
+              color="#e74c3c"
+            />
+            <SummaryRow label="Accuracy" value={`${accuracy}%`} />
+            <SummaryRow
+              label="XP Earned"
+              value={`+${summary.xpEarned}`}
+              color="var(--color-academy-primary)"
+            />
+            <SummaryRow
+              label="Avg. Time"
+              value={`${(summary.averageResponseMs / 1000).toFixed(1)}s`}
+            />
+          </div>
+        </div>
+
+        <button
+          className="px-6 py-2 rounded-lg font-medium cursor-pointer transition-transform hover:scale-105"
+          style={{
+            backgroundColor: 'var(--color-academy-primary)',
+            color: '#1a1a2e',
+          }}
+          onClick={handleBack}
+        >
+          Back to Menu
+        </button>
+      </motion.div>
+    );
+  }
+
+  // --- Active review ---
+  return (
+    <div className="flex flex-col items-center gap-6 px-4 py-8">
+      <div className="w-full max-w-lg">
+        <div className="flex justify-between items-center mb-2">
+          <span
+            className="text-sm font-medium"
+            style={{ color: 'var(--color-academy-muted)' }}
+          >
+            Card {currentIndex + 1} of {reviewQueue.length}
+          </span>
+          <span
+            className="text-sm"
+            style={{ color: 'var(--color-academy-muted)' }}
+          >
+            {sessionResults.filter((r) => r.grade >= 3).length} correct
+          </span>
+        </div>
+        <ProgressBar
+          current={currentIndex}
+          max={reviewQueue.length}
+          color="var(--color-academy-primary)"
+          height={6}
+        />
+      </div>
+
+      <AnimatePresence mode="wait">
+        {currentCard && (
+          <motion.div
+            key={currentCard.id}
+            initial={{ opacity: 0, x: 40 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: -40 }}
+            transition={{ duration: 0.2 }}
+            className="w-full flex justify-center"
+          >
+            <FlashCard
+              front={currentCard.vocabularyId}
+              back={currentCard.vocabularyId}
+              onRate={handleRate}
+            />
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+}
+
+function SummaryRow({
+  label,
+  value,
+  color,
+}: {
+  readonly label: string;
+  readonly value: string;
+  readonly color?: string;
+}) {
+  return (
+    <div className="flex justify-between items-center">
+      <span
+        className="text-sm"
+        style={{ color: 'var(--color-academy-muted)' }}
+      >
+        {label}
+      </span>
+      <span
+        className="text-sm font-semibold"
+        style={{ color: color ?? 'var(--color-academy-text)' }}
+      >
+        {value}
+      </span>
+    </div>
+  );
+}

@@ -1,0 +1,57 @@
+// ============================================================
+// Review Queue Management — Pure Functions
+// ============================================================
+
+import type { SrsCard } from './sm2';
+
+/**
+ * Return cards that are due for review on or before `today`.
+ *
+ * @param cards  All SRS cards.
+ * @param today  ISO date string (YYYY-MM-DD).
+ */
+export function getDueCards(cards: readonly SrsCard[], today: string): SrsCard[] {
+  return cards.filter((c) => c.nextReviewDate <= today);
+}
+
+/**
+ * Select vocabulary IDs that have no existing SRS card yet,
+ * up to the given `limit`.
+ *
+ * @param allVocabIds      Full list of vocabulary IDs in the course.
+ * @param existingCardIds  Vocabulary IDs that already have an SRS card.
+ * @param limit            Maximum number of new IDs to return.
+ */
+export function getNewCards(
+  allVocabIds: readonly string[],
+  existingCardIds: readonly string[],
+  limit: number,
+): string[] {
+  const existing = new Set(existingCardIds);
+  const result: string[] = [];
+
+  for (const id of allVocabIds) {
+    if (result.length >= limit) break;
+    if (!existing.has(id)) {
+      result.push(id);
+    }
+  }
+
+  return result;
+}
+
+/**
+ * Sort a review queue so that:
+ *   1. Overdue cards come first (earlier nextReviewDate = more overdue).
+ *   2. Among cards with the same nextReviewDate, lower easeFactor first
+ *      (harder words get priority).
+ *
+ * Returns a new array; the input is not mutated.
+ */
+export function sortReviewQueue(cards: readonly SrsCard[]): SrsCard[] {
+  return [...cards].sort((a, b) => {
+    const dateCompare = a.nextReviewDate.localeCompare(b.nextReviewDate);
+    if (dateCompare !== 0) return dateCompare;
+    return a.easeFactor - b.easeFactor;
+  });
+}

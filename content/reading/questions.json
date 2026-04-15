@@ -1,0 +1,302 @@
+[
+  {
+    "id": "rq-reading-001-01",
+    "passageId": "reading-001",
+    "stem": "What is the main idea of this passage?",
+    "options": [
+      "Habits follow a three-step loop and can be changed by understanding how they work.",
+      "Neuroscientists have recently discovered that humans have no free will.",
+      "The Golden Rule of Habit Change was invented by a famous psychologist.",
+      "Driving a car is an example of a bad habit that should be broken."
+    ],
+    "correctIndex": 0,
+    "explanationEn": "The passage explains the cue-routine-reward loop that forms habits and emphasizes that habits can be reshaped by keeping the cue and reward while changing the routine.",
+    "explanationZh": "文章解释了形成习惯的\"提示-惯例-奖励\"循环，并强调可以通过保留提示和奖励、改变惯例来重塑习惯。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-001-02",
+    "passageId": "reading-001",
+    "stem": "According to the passage, what percentage of daily actions are habits rather than conscious decisions?",
+    "options": [
+      "About twenty percent",
+      "About thirty percent",
+      "About forty percent",
+      "About fifty percent"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The first paragraph states that 'nearly forty percent of our daily actions are not actual decisions but habits.'",
+    "explanationZh": "第一段指出\"近百分之四十的日常行为不是真正的决定，而是习惯\"。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-001-03",
+    "passageId": "reading-001",
+    "stem": "It can be inferred from the passage that breaking a bad habit is most likely to succeed when a person:",
+    "options": [
+      "Eliminates the cue that triggers the habit entirely.",
+      "Finds a different behavior that still provides a similar reward.",
+      "Uses willpower to resist the craving without any replacement.",
+      "Avoids thinking about the habit until it disappears naturally."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The Golden Rule of Habit Change described in the passage states that the most effective strategy is to keep the cue and reward but substitute a new routine, implying the new behavior must still deliver a satisfying reward.",
+    "explanationZh": "文章描述的\"习惯改变黄金法则\"指出，最有效的策略是保留提示和奖励，但替换新的惯例，这意味着新行为仍需提供令人满意的奖励。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-001-04",
+    "passageId": "reading-001",
+    "stem": "In the context of the passage, the word 'intertwined' most nearly means:",
+    "options": [
+      "Separated into distinct parts",
+      "Closely connected or linked together",
+      "Weakened over a period of time",
+      "Replaced by something entirely new"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "'Intertwined' means twisted or woven together. In context, it describes how the cue and reward become closely linked, creating a craving.",
+    "explanationZh": "\"intertwined\"意为交织或紧密联系在一起。在上下文中，它描述了提示和奖励如何紧密关联，从而产生渴望。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-002-01",
+    "passageId": "reading-002",
+    "stem": "What is the author's overall position on banning social media at universities?",
+    "options": [
+      "Universities should impose a complete and immediate ban.",
+      "Social media has no place in any educational setting.",
+      "A balanced approach focusing on education about responsible use is preferable to an outright ban.",
+      "Students should be free to use social media without any institutional guidance."
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The author presents both sides but concludes that institutions should seek 'evidence-based policies' and that educating students about responsible digital habits is more effective than blanket restrictions.",
+    "explanationZh": "作者展示了双方观点，但最终得出结论：机构应寻求\"基于证据的政策\"，教育学生养成负责任的数字习惯比全面禁令更有效。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-002-02",
+    "passageId": "reading-002",
+    "stem": "Which of the following is cited as an argument AGAINST banning social media on campuses?",
+    "options": [
+      "Social media algorithms are designed to maximize engagement.",
+      "Heavy social media use correlates with lower exam scores.",
+      "Many courses now incorporate digital literacy and online research skills.",
+      "Misinformation spreads rapidly on social media platforms."
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The passage states that opponents of a ban argue that 'many courses now incorporate digital literacy and online research skills, making it unreasonable to cut students off from the platforms.'",
+    "explanationZh": "文章指出反对禁令者认为\"许多课程现在已纳入数字素养和在线研究技能，切断学生与平台的联系是不合理的\"。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-002-03",
+    "passageId": "reading-002",
+    "stem": "The author implies that the most lasting solution to social media misuse among students would be:",
+    "options": [
+      "Developing stricter algorithms that limit screen time automatically.",
+      "Providing students with critical thinking and self-regulation skills.",
+      "Requiring all students to delete their social media accounts.",
+      "Hiring campus staff to monitor students' online activity."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The author suggests that teaching students to use social media 'mindfully' and integrating workshops on time management and critical evaluation would provide skills that 'extend far beyond the classroom,' implying a lasting solution.",
+    "explanationZh": "作者建议教学生\"有意识地\"使用社交媒体，并将时间管理和批判性评估研讨会纳入课程，这些技能\"远远超出课堂\"，暗示这是一个持久的解决方案。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-002-04",
+    "passageId": "reading-002",
+    "stem": "In the passage, the word 'counterproductive' most nearly means:",
+    "options": [
+      "Extremely expensive to implement",
+      "Having the opposite of the desired effect",
+      "Popular among a majority of students",
+      "Difficult to enforce consistently"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "'Counterproductive' means producing an effect opposite to the one intended. The passage uses it to suggest that a ban could backfire rather than help.",
+    "explanationZh": "\"counterproductive\"意为产生与预期相反的效果。文章用它暗示禁令可能适得其反，而非有所帮助。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-003-01",
+    "passageId": "reading-003",
+    "stem": "What is the central theme of this passage?",
+    "options": [
+      "The dangers of working in Victorian-era shipping firms.",
+      "A portrayal of ordinary daily life in 1860s London.",
+      "The political events that shaped the British Empire.",
+      "A comparison between modern and Victorian transportation."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage follows Thomas through a typical day -- his commute, work, lunch, and walk home -- painting a picture of routine daily life in Victorian London rather than focusing on any single event or argument.",
+    "explanationZh": "文章跟随托马斯度过典型的一天——通勤、工作、午餐和步行回家——描绘了维多利亚时代伦敦日常生活的画面，而非聚焦于单一事件或论点。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-003-02",
+    "passageId": "reading-003",
+    "stem": "How much did Thomas earn per week as a clerk?",
+    "options": [
+      "Six shillings",
+      "Ten shillings",
+      "Twelve shillings",
+      "Fifteen shillings"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The passage states that Thomas's work 'paid twelve shillings a week -- enough to cover rent and a modest supper.'",
+    "explanationZh": "文章指出托马斯的工作\"每周支付十二先令——足以支付房租和简单的晚餐\"。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-003-03",
+    "passageId": "reading-003",
+    "stem": "From the final paragraph, it can be inferred that the author views routine in Victorian life as:",
+    "options": [
+      "A source of misery that trapped ordinary workers.",
+      "An unimportant detail that historians tend to overlook.",
+      "A stabilizing force that helped sustain society.",
+      "A luxury available only to the wealthy classes."
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The passage concludes that 'the rhythm of daily life -- the work, the meals, the familiar walk -- gave it a comforting order that even the greatest empire on earth depended upon,' suggesting routine was a stabilizing force.",
+    "explanationZh": "文章最后指出\"日常生活的节奏——工作、用餐、熟悉的步行——赋予了它一种令人安心的秩序，即使是地球上最伟大的帝国也依赖于此\"，暗示日常秩序是一种稳定力量。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-003-04",
+    "passageId": "reading-003",
+    "stem": "In the passage, the word 'tedious' most nearly means:",
+    "options": [
+      "Physically exhausting",
+      "Extremely dangerous",
+      "Dull and repetitive",
+      "Highly rewarding"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "'Tedious' means too long, slow, or dull. In context, it describes the repetitive nature of copying figures into ledgers all day.",
+    "explanationZh": "\"tedious\"意为冗长、缓慢或乏味。在上下文中，它描述了整天将数字抄入账簿的重复性工作。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-004-01",
+    "passageId": "reading-004",
+    "stem": "What is the main purpose of this passage?",
+    "options": [
+      "To argue that Eastern education is superior to Western education.",
+      "To compare Eastern and Western education systems and suggest a balanced approach.",
+      "To criticize standardized testing in all countries.",
+      "To explain why Scandinavian schools are the best in the world."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage systematically compares Eastern and Western approaches, presents criticisms of both, and concludes that the most effective systems may combine strengths from each side.",
+    "explanationZh": "文章系统地比较了东西方教育方法，提出了对两者的批评，并得出结论：最有效的系统可能结合了双方的优势。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-004-02",
+    "passageId": "reading-004",
+    "stem": "According to the passage, which international assessment is mentioned as evidence of East Asian academic achievement?",
+    "options": [
+      "TOEFL",
+      "SAT",
+      "PISA",
+      "IELTS"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The passage states that 'this approach consistently produces impressive results on international assessments such as PISA, where East Asian students regularly outperform their Western counterparts.'",
+    "explanationZh": "文章指出\"这种方法在PISA等国际评估中始终产生令人印象深刻的成绩，东亚学生经常超越西方同龄人\"。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-004-03",
+    "passageId": "reading-004",
+    "stem": "It can be inferred from the passage that the author believes the ideal education system would:",
+    "options": [
+      "Focus exclusively on standardized test preparation.",
+      "Eliminate all forms of homework and examinations.",
+      "Integrate rigorous foundational training with opportunities for creative thinking.",
+      "Allow students to choose their own curriculum without any structure."
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The final paragraph states that 'the most effective systems may ultimately be those that combine disciplined mastery of core knowledge with the freedom to think independently and creatively,' pointing to an integration of both approaches.",
+    "explanationZh": "最后一段指出\"最有效的系统最终可能是那些将对核心知识的严格掌握与独立和创造性思维的自由相结合的系统\"，指向两种方法的融合。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-004-04",
+    "passageId": "reading-004",
+    "stem": "In the passage, the word 'rigor' most nearly means:",
+    "options": [
+      "Flexibility and freedom in learning",
+      "Strictness and thoroughness in academic standards",
+      "Entertainment and enjoyment in the classroom",
+      "Competition between students for top grades"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "'Rigor' refers to the quality of being strict, thorough, and demanding. Critics say 'insufficient rigor' in Western systems leaves students with weaker foundational skills, meaning academic standards are not strict enough.",
+    "explanationZh": "\"rigor\"指严格、彻底和高要求的品质。批评者说西方体系\"rigor不足\"导致学生基础技能较弱，意味着学术标准不够严格。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-005-01",
+    "passageId": "reading-005",
+    "stem": "What is the main idea of this passage?",
+    "options": [
+      "Artificial intelligence will inevitably replace all human workers within a decade.",
+      "AI is advancing rapidly and society must make deliberate choices to address its opportunities and challenges.",
+      "Deep learning has solved all major problems in computer science.",
+      "Governments should ban AI research to protect jobs and privacy."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage surveys AI's current state, its limitations, societal implications, and ethical concerns, concluding that 'the future of artificial intelligence is not predetermined; it will be shaped by the choices societies make today.'",
+    "explanationZh": "文章概述了人工智能的现状、局限性、社会影响和伦理关切，最后总结\"人工智能的未来不是预先确定的；它将由社会今天做出的选择来塑造\"。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-005-02",
+    "passageId": "reading-005",
+    "stem": "According to the passage, what is 'artificial general intelligence' (AGI)?",
+    "options": [
+      "An AI system that can only play chess at a world-champion level.",
+      "A system capable of performing any intellectual task a human can.",
+      "A type of algorithm used exclusively for facial recognition.",
+      "A government program to regulate artificial intelligence research."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage defines AGI as 'a system capable of performing any intellectual task a human can,' distinguishing it from current narrow AI systems.",
+    "explanationZh": "文章将AGI定义为\"一个能够执行人类可以完成的任何智力任务的系统\"，将其与当前的窄人工智能系统区分开来。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-005-03",
+    "passageId": "reading-005",
+    "stem": "The author mentions that a chess-playing program cannot hold a basic conversation in order to suggest that:",
+    "options": [
+      "Chess is not a valuable skill for AI to master.",
+      "Current AI systems are impressive in specific tasks but lack broad human-like reasoning.",
+      "Conversation is easier for computers than playing chess.",
+      "Researchers have given up on creating general-purpose AI."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The chess example illustrates that current AI is 'narrow in scope' -- it excels at specific tasks but cannot generalize, highlighting the gap between specialized AI and true general intelligence.",
+    "explanationZh": "国际象棋的例子说明当前人工智能\"范围狭窄\"——它在特定任务上表现出色，但无法泛化，突显了专用人工智能与真正通用智能之间的差距。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-005-04",
+    "passageId": "reading-005",
+    "stem": "In the passage, the word 'perpetuate' most nearly means:",
+    "options": [
+      "To bring something to an end",
+      "To cause something to continue indefinitely",
+      "To examine something in great detail",
+      "To reduce the severity of something"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "'Perpetuate' means to make something continue indefinitely. In context, 'algorithmic bias can perpetuate discrimination' means AI systems can cause existing unfair practices to persist.",
+    "explanationZh": "\"perpetuate\"意为使某事物无限期地持续下去。在上下文中，\"算法偏见可以able perpetuate歧视\"意味着人工智能系统可以使现有的不公平做法持续存在。",
+    "questionType": "vocabulary"
+  }
+]

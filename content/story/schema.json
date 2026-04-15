@@ -1,0 +1,130 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "story-content",
+  "title": "Story/Dialogue Content",
+  "description": "Schema for story chapters, dialogue nodes, and characters",
+  "definitions": {
+    "character": {
+      "type": "object",
+      "required": ["id", "name", "nameZh", "role", "description", "portraits"],
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "nameZh": { "type": "string" },
+        "role": { "type": "string" },
+        "description": { "type": "string" },
+        "portraits": {
+          "type": "object",
+          "additionalProperties": { "type": "string" },
+          "description": "Map of expression name to image path"
+        }
+      },
+      "additionalProperties": false
+    },
+    "dialogueChoice": {
+      "type": "object",
+      "required": ["text", "nextNodeId"],
+      "properties": {
+        "text": { "type": "string" },
+        "nextNodeId": { "type": "string" },
+        "requiredSkill": {
+          "type": "string",
+          "enum": ["hearing", "reading", "grammar", "lexicon", "expression", "synthesis"]
+        },
+        "requiredLevel": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "isHidden": {
+          "type": "boolean",
+          "default": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "dialogueNode": {
+      "type": "object",
+      "required": ["id", "text"],
+      "properties": {
+        "id": { "type": "string" },
+        "characterId": { "type": "string" },
+        "text": { "type": "string" },
+        "expression": { "type": "string" },
+        "nextNodeId": { "type": "string" },
+        "choices": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/dialogueChoice" }
+        },
+        "triggerChallenge": {
+          "type": "object",
+          "required": ["type", "challengeId"],
+          "properties": {
+            "type": {
+              "type": "string",
+              "enum": ["grammar", "reading", "vocabulary"]
+            },
+            "challengeId": { "type": "string" }
+          },
+          "additionalProperties": false
+        },
+        "skillGate": {
+          "type": "object",
+          "required": ["skill", "minLevel", "failNodeId"],
+          "properties": {
+            "skill": {
+              "type": "string",
+              "enum": ["hearing", "reading", "grammar", "lexicon", "expression", "synthesis"]
+            },
+            "minLevel": { "type": "integer" },
+            "failNodeId": { "type": "string" }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "chapter": {
+      "type": "object",
+      "required": ["id", "number", "title", "titleZh", "nodes", "characters"],
+      "properties": {
+        "id": { "type": "string" },
+        "number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "title": { "type": "string" },
+        "titleZh": { "type": "string" },
+        "requiredSkills": {
+          "type": "object",
+          "propertyNames": {
+            "enum": ["hearing", "reading", "grammar", "lexicon", "expression", "synthesis"]
+          },
+          "additionalProperties": { "type": "integer" },
+          "default": {}
+        },
+        "nodes": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/dialogueNode" }
+        },
+        "characters": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Character IDs used in this chapter"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "properties": {
+    "characters": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/character" }
+    },
+    "chapters": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/chapter" }
+    }
+  }
+}

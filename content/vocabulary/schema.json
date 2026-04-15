@@ -1,0 +1,91 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "vocabulary-entry",
+  "title": "Vocabulary Entry",
+  "description": "Schema for TEM-4 vocabulary entries",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "word",
+      "phonetic",
+      "partOfSpeech",
+      "definitionEn",
+      "definitionZh",
+      "examples",
+      "difficulty",
+      "source"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "word": {
+        "type": "string",
+        "minLength": 1
+      },
+      "phonetic": {
+        "type": "string"
+      },
+      "partOfSpeech": {
+        "type": "string",
+        "enum": [
+          "noun",
+          "verb",
+          "adjective",
+          "adverb",
+          "preposition",
+          "conjunction",
+          "pronoun",
+          "determiner",
+          "interjection",
+          "phrase"
+        ]
+      },
+      "definitionEn": {
+        "type": "string",
+        "minLength": 1
+      },
+      "definitionZh": {
+        "type": "string",
+        "minLength": 1
+      },
+      "examples": {
+        "type": "array",
+        "items": { "type": "string" },
+        "minItems": 1,
+        "maxItems": 5
+      },
+      "collocations": {
+        "type": "array",
+        "items": { "type": "string" },
+        "default": []
+      },
+      "difficulty": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 5
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "default": []
+      },
+      "source": {
+        "type": "string",
+        "enum": ["internet", "ai-generated", "manual"]
+      },
+      "sourceUrl": {
+        "type": "string",
+        "format": "uri"
+      },
+      "chapterIds": {
+        "type": "array",
+        "items": { "type": "string" },
+        "default": []
+      }
+    },
+    "additionalProperties": false
+  }
+}
