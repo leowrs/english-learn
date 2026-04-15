@@ -1,9 +1,10 @@
 import { create } from 'zustand';
+import { persist, createJSONStorage } from 'zustand/middleware';
 
 interface StoryStoreState {
   readonly currentChapterId: string;
   readonly currentNodeId: string;
-  readonly visitedNodes: ReadonlySet<string>;
+  readonly visitedNodes: readonly string[];
   readonly choicesMade: Readonly<Record<string, number>>;
   readonly isDialogueActive: boolean;
 }
@@ -16,10 +17,12 @@ interface StoryStoreActions {
   readonly resetChapter: () => void;
 }
 
-export const useStoryStore = create<StoryStoreState & StoryStoreActions>()((set) => ({
+export const useStoryStore = create<StoryStoreState & StoryStoreActions>()(
+  persist(
+  (set) => ({
   currentChapterId: '',
   currentNodeId: '',
-  visitedNodes: new Set<string>(),
+  visitedNodes: [],
   choicesMade: {},
   isDialogueActive: false,
 
@@ -27,7 +30,7 @@ export const useStoryStore = create<StoryStoreState & StoryStoreActions>()((set)
     set({
       currentChapterId: chapterId,
       currentNodeId: startNodeId,
-      visitedNodes: new Set([startNodeId]),
+      visitedNodes: [startNodeId],
       choicesMade: {},
       isDialogueActive: true,
     }),
@@ -35,13 +38,17 @@ export const useStoryStore = create<StoryStoreState & StoryStoreActions>()((set)
   advanceToNode: (nodeId) =>
     set((state) => ({
       currentNodeId: nodeId,
-      visitedNodes: new Set([...state.visitedNodes, nodeId]),
+      visitedNodes: state.visitedNodes.includes(nodeId)
+        ? state.visitedNodes
+        : [...state.visitedNodes, nodeId],
     })),
 
   makeChoice: (nodeId, choiceIndex, nextNodeId) =>
     set((state) => ({
       currentNodeId: nextNodeId,
-      visitedNodes: new Set([...state.visitedNodes, nextNodeId]),
+      visitedNodes: state.visitedNodes.includes(nextNodeId)
+        ? state.visitedNodes
+        : [...state.visitedNodes, nextNodeId],
       choicesMade: { ...state.choicesMade, [nodeId]: choiceIndex },
     })),
 
@@ -50,8 +57,14 @@ export const useStoryStore = create<StoryStoreState & StoryStoreActions>()((set)
   resetChapter: () =>
     set({
       currentNodeId: '',
-      visitedNodes: new Set<string>(),
+      visitedNodes: [],
       choicesMade: {},
       isDialogueActive: false,
     }),
-}));
+}),
+    {
+      name: 'wkc-story-store',
+      storage: createJSONStorage(() => localStorage),
+    },
+  ),
+);

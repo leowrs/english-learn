@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { persist, createJSONStorage } from 'zustand/middleware';
 import type { SrsCard, ReviewResult, SrsStats } from '../types/srs';
 
 interface SrsStoreState {
@@ -16,6 +17,7 @@ interface SrsStoreActions {
   readonly endReview: () => void;
   readonly updateStats: (stats: SrsStats) => void;
   readonly setQueue: (cards: readonly SrsCard[]) => void;
+  readonly updateCard: (cardId: string, updates: Partial<Pick<SrsCard, 'easeFactor' | 'interval' | 'repetitions' | 'nextReviewDate' | 'lastReviewDate' | 'isLeech' | 'leechCount'>>) => void;
 }
 
 const DEFAULT_STATS: SrsStats = {
@@ -26,7 +28,9 @@ const DEFAULT_STATS: SrsStats = {
   correctRate: 0,
 };
 
-export const useSrsStore = create<SrsStoreState & SrsStoreActions>()((set) => ({
+export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
+  persist(
+  (set) => ({
   reviewQueue: [],
   currentIndex: 0,
   sessionResults: [],
@@ -56,4 +60,21 @@ export const useSrsStore = create<SrsStoreState & SrsStoreActions>()((set) => ({
   updateStats: (stats) => set({ stats }),
 
   setQueue: (cards) => set({ reviewQueue: cards }),
-}));
+
+  updateCard: (cardId, updates) =>
+    set((state) => ({
+      reviewQueue: state.reviewQueue.map((card) =>
+        card.id === cardId ? { ...card, ...updates } : card,
+      ),
+    })),
+}),
+    {
+      name: 'wkc-srs-store',
+      storage: createJSONStorage(() => localStorage),
+      partialize: (state) => ({
+        reviewQueue: state.reviewQueue,
+        stats: state.stats,
+      }),
+    },
+  ),
+);

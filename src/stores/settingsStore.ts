@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { persist, createJSONStorage } from 'zustand/middleware';
 
 interface SettingsStoreState {
   readonly musicVolume: number;
@@ -18,7 +19,9 @@ interface SettingsStoreActions {
   readonly setAutoPlayDialogue: (auto: boolean) => void;
 }
 
-export const useSettingsStore = create<SettingsStoreState & SettingsStoreActions>()((set) => ({
+export const useSettingsStore = create<SettingsStoreState & SettingsStoreActions>()(
+  persist(
+  (set) => ({
   musicVolume: 0.7,
   sfxVolume: 0.8,
   textSpeed: 'normal',
@@ -32,4 +35,10 @@ export const useSettingsStore = create<SettingsStoreState & SettingsStoreActions
   setLanguage: (lang) => set({ language: lang }),
   setDailyNewWordLimit: (limit) => set({ dailyNewWordLimit: Math.max(5, Math.min(50, limit)) }),
   setAutoPlayDialogue: (auto) => set({ autoPlayDialogue: auto }),
-}));
+}),
+    {
+      name: 'wkc-settings-store',
+      storage: createJSONStorage(() => localStorage),
+    },
+  ),
+);

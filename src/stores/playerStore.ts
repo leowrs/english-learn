@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { persist, createJSONStorage } from 'zustand/middleware';
 import type { AcademyRank, SkillDimension, SkillProfile, SkillState, PlayerProfile } from '../types/game';
 import { RANK_THRESHOLDS } from '../types/game';
 
@@ -63,7 +64,9 @@ function levelUpSkill(skill: SkillState, xpToAdd: number): SkillState {
   return { level, xp, maxXp };
 }
 
-export const usePlayerStore = create<PlayerStoreState & PlayerStoreActions>()((set) => ({
+export const usePlayerStore = create<PlayerStoreState & PlayerStoreActions>()(
+  persist(
+  (set) => ({
   profile: DEFAULT_PROFILE,
   skills: DEFAULT_SKILLS,
   rank: 'novice',
@@ -105,4 +108,15 @@ export const usePlayerStore = create<PlayerStoreState & PlayerStoreActions>()((s
     set((state) => ({
       profile: { ...state.profile, lastLoginDate: date },
     })),
-}));
+}),
+    {
+      name: 'wkc-player-store',
+      storage: createJSONStorage(() => localStorage),
+      partialize: (state) => ({
+        profile: state.profile,
+        skills: state.skills,
+        rank: state.rank,
+      }),
+    },
+  ),
+);

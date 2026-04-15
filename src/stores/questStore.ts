@@ -1,4 +1,5 @@
 import { create } from 'zustand';
+import { persist, createJSONStorage } from 'zustand/middleware';
 import type { DailyQuest } from '../types/game';
 
 interface QuestStoreState {
@@ -16,7 +17,9 @@ interface QuestStoreActions {
   readonly setStreak: (days: number) => void;
 }
 
-export const useQuestStore = create<QuestStoreState & QuestStoreActions>()((set) => ({
+export const useQuestStore = create<QuestStoreState & QuestStoreActions>()(
+  persist(
+  (set) => ({
   dailyQuests: [],
   streakDays: 0,
   lastCheckInDate: null,
@@ -47,4 +50,10 @@ export const useQuestStore = create<QuestStoreState & QuestStoreActions>()((set)
     }),
 
   setStreak: (days) => set({ streakDays: days }),
-}));
+}),
+    {
+      name: 'wkc-quest-store',
+      storage: createJSONStorage(() => localStorage),
+    },
+  ),
+);
