@@ -55,6 +55,7 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
     recordResult,
     advanceCard,
     endReview,
+    updateCard,
   } = useSrsStore();
 
   const addXp = usePlayerStore((s) => s.addXp);
@@ -76,8 +77,8 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
       const reviewGrade = grade as ReviewGrade;
       const today = new Date().toISOString().split('T')[0]!;
 
-      // Calculate SM-2 result (pure function, result used for persistence later)
-      calculateSm2(
+      // Calculate SM-2 result and persist scheduling updates
+      const sm2Result = calculateSm2(
         {
           easeFactor: currentCard.easeFactor,
           interval: currentCard.interval,
@@ -86,6 +87,14 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
         reviewGrade,
         today,
       );
+
+      updateCard(currentCard.id, {
+        easeFactor: sm2Result.easeFactor,
+        interval: sm2Result.interval,
+        repetitions: sm2Result.repetitions,
+        nextReviewDate: sm2Result.nextReviewDate,
+        lastReviewDate: today,
+      });
 
       // Record result in store
       recordResult({
@@ -266,8 +275,11 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
             className="w-full flex justify-center"
           >
             <FlashCard
-              front={currentCard.vocabularyId}
-              back={currentCard.vocabularyId}
+              front={currentCard.word ?? currentCard.vocabularyId}
+              back={currentCard.definitionZh ?? currentCard.vocabularyId}
+              phonetic={currentCard.phonetic}
+              partOfSpeech={currentCard.partOfSpeech}
+              examples={currentCard.examples}
               onRate={handleRate}
             />
           </motion.div>

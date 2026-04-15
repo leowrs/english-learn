@@ -14,6 +14,12 @@ export interface SrsCard {
   readonly lastReviewDate: string | null;
   readonly isLeech: boolean;
   readonly leechCount: number;
+  /** Display fields populated when card is loaded into review queue */
+  readonly word?: string;
+  readonly definitionZh?: string;
+  readonly phonetic?: string;
+  readonly partOfSpeech?: string;
+  readonly examples?: readonly string[];
 }
 
 /** Result of a single review */
