@@ -63,6 +63,7 @@ export function DialogueBox({
         <div
           className="text-lg leading-relaxed min-h-[3.5rem]"
           style={{ color: 'var(--color-academy-text)' }}
+          aria-live="polite"
         >
           {displayedText}
           {!isComplete && (
