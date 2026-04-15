@@ -63,14 +63,30 @@ function validateArray<T>(
 }
 
 /**
+ * Safely parse a JSON string, returning validation errors on failure.
+ */
+function safeJsonParse(
+  jsonString: string,
+  fileName: string,
+): { data: unknown; error?: undefined } | { data?: undefined; error: ContentValidationError } {
+  try {
+    return { data: JSON.parse(jsonString) };
+  } catch (e) {
+    const message = e instanceof Error ? e.message : 'Unknown JSON parse error';
+    return { error: { file: fileName, errors: [`Invalid JSON: ${message}`] } };
+  }
+}
+
+/**
  * Load and validate vocabulary entries from a JSON string.
  */
 export function loadVocabulary(
   jsonString: string,
   fileName = 'vocabulary.json',
 ): { items: readonly VocabularyEntry[]; errors: readonly ContentValidationError[] } {
-  const data: unknown = JSON.parse(jsonString);
-  return validateArray(data, vocabularyEntrySchema, fileName);
+  const parsed = safeJsonParse(jsonString, fileName);
+  if (parsed.error) return { items: [], errors: [parsed.error] };
+  return validateArray(parsed.data, vocabularyEntrySchema, fileName);
 }
 
 /**
@@ -80,8 +96,9 @@ export function loadGrammarQuestions(
   jsonString: string,
   fileName = 'grammar.json',
 ): { items: readonly GrammarQuestion[]; errors: readonly ContentValidationError[] } {
-  const data: unknown = JSON.parse(jsonString);
-  return validateArray(data, grammarQuestionSchema, fileName);
+  const parsed = safeJsonParse(jsonString, fileName);
+  if (parsed.error) return { items: [], errors: [parsed.error] };
+  return validateArray(parsed.data, grammarQuestionSchema, fileName);
 }
 
 /**
@@ -91,8 +108,9 @@ export function loadReadingPassages(
   jsonString: string,
   fileName = 'passages.json',
 ): { items: readonly ReadingPassage[]; errors: readonly ContentValidationError[] } {
-  const data: unknown = JSON.parse(jsonString);
-  return validateArray(data, readingPassageSchema, fileName);
+  const parsed = safeJsonParse(jsonString, fileName);
+  if (parsed.error) return { items: [], errors: [parsed.error] };
+  return validateArray(parsed.data, readingPassageSchema, fileName);
 }
 
 /**
@@ -102,8 +120,9 @@ export function loadReadingQuestions(
   jsonString: string,
   fileName = 'questions.json',
 ): { items: readonly ReadingQuestion[]; errors: readonly ContentValidationError[] } {
-  const data: unknown = JSON.parse(jsonString);
-  return validateArray(data, readingQuestionSchema, fileName);
+  const parsed = safeJsonParse(jsonString, fileName);
+  if (parsed.error) return { items: [], errors: [parsed.error] };
+  return validateArray(parsed.data, readingQuestionSchema, fileName);
 }
 
 /**
