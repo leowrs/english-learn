@@ -47,6 +47,8 @@ export interface DialogueNode {
   readonly text: string;
   /** Character expression/portrait variant */
   readonly expression?: string;
+  /** Background image path for this node (overrides current background) */
+  readonly background?: string;
   /** Next node (linear flow). Null = end or choices required */
   readonly nextNodeId?: string;
   /** Branching choices */

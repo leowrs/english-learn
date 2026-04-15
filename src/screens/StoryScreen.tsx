@@ -134,7 +134,7 @@ export function StoryScreen({
 
   return (
     <div className="w-full h-full relative overflow-hidden">
-      <Background imageUrl="/assets/backgrounds/academy-hall.jpg" />
+      <Background imageUrl={currentNode.background ?? '/assets/backgrounds/academy-hall.jpg'} />
 
       <CharacterDisplay characters={activeCharacters} />
 
