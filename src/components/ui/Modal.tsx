@@ -1,4 +1,4 @@
-import { useCallback, useEffect } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export interface ModalProps {
@@ -23,10 +23,17 @@ export function Modal({
     [onClose],
   );
 
+  const dialogRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
     if (isOpen) {
       document.addEventListener('keydown', handleKeyDown);
-      return () => document.removeEventListener('keydown', handleKeyDown);
+      // Focus the dialog when it opens for accessibility
+      const timer = setTimeout(() => dialogRef.current?.focus(), 50);
+      return () => {
+        document.removeEventListener('keydown', handleKeyDown);
+        clearTimeout(timer);
+      };
     }
   }, [isOpen, handleKeyDown]);
 
@@ -45,7 +52,12 @@ export function Modal({
             onClick={onClose}
           />
           <motion.div
-            className="relative z-10 w-full max-w-md mx-4 rounded-xl p-6"
+            ref={dialogRef}
+            role="dialog"
+            aria-modal="true"
+            aria-label={title ?? 'Dialog'}
+            tabIndex={-1}
+            className="relative z-10 w-full max-w-md mx-4 rounded-xl p-6 outline-none"
             style={{
               backgroundColor: 'var(--color-academy-surface)',
               border: '1px solid rgba(226, 179, 64, 0.3)',
