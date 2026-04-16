@@ -233,8 +233,10 @@ describe('loadVocabulary', () => {
     expect(items[0]!.chapterIds).toEqual([]);
   });
 
-  it('throws on invalid JSON string', () => {
-    expect(() => loadVocabulary('{not valid json')).toThrow();
+  it('returns errors on invalid JSON string', () => {
+    const { items, errors } = loadVocabulary('{not valid json');
+    expect(items).toHaveLength(0);
+    expect(errors.length).toBeGreaterThan(0);
   });
 });
 
