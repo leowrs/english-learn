@@ -10,7 +10,7 @@ import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
 import type { DailyQuest } from '../types/game';
 
-export type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings';
+export type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing';
 
 export interface MainMenuScreenProps {
   readonly onNavigate: (screen: Screen) => void;
@@ -20,6 +20,10 @@ export interface MainMenuScreenProps {
   readonly isLoading: boolean;
   readonly grammarCount: number;
   readonly readingCount: number;
+  readonly vocabularyCount: number;
+  readonly clozeCount: number;
+  readonly writingCount: number;
+  readonly chapterCount: number;
 }
 
 export function MainMenuScreen({
@@ -30,18 +34,23 @@ export function MainMenuScreen({
   isLoading,
   grammarCount,
   readingCount,
+  vocabularyCount,
+  clozeCount,
+  writingCount,
+  chapterCount,
 }: MainMenuScreenProps) {
   const challengeSubLabel = isLoading
     ? 'Loading content...'
-    : `${grammarCount} grammar questions, ${readingCount} passages`;
+    : `${grammarCount} grammar, ${readingCount} reading, ${vocabularyCount} vocab, ${clozeCount} cloze`;
 
   const menuItems = useMemo<ReadonlyArray<{ screen: Screen; label: string; sublabel: string }>>(() => [
-    { screen: 'story', label: 'Continue Story', sublabel: 'Chapter 1: The First Word' },
+    { screen: 'chapter-select', label: 'Story Chapters', sublabel: `${chapterCount} chapter${chapterCount !== 1 ? 's' : ''} available` },
     { screen: 'review', label: 'Morning Meditation', sublabel: dueToday > 0 ? `${dueToday} cards due` : 'All caught up!' },
     { screen: 'challenge', label: 'Challenge Arena', sublabel: challengeSubLabel },
+    { screen: 'writing', label: 'Writing Workshop', sublabel: writingCount > 0 ? `${writingCount} exercises available` : 'Coming soon' },
     { screen: 'profile', label: 'Scholar Profile', sublabel: 'Skills & Progress' },
     { screen: 'settings', label: 'Settings', sublabel: 'Audio, Display, Data' },
-  ], [dueToday, challengeSubLabel]);
+  ], [dueToday, challengeSubLabel, chapterCount, writingCount]);
 
   const [focusedIndex, setFocusedIndex] = useState(-1);
 

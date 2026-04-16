@@ -20,9 +20,14 @@ import { useStoryStore } from '../stores/storyStore';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
 import { useChallengeSession } from '../hooks/useChallengeSession';
-import { useGrammarQuestions } from '../hooks/useContent';
+import { useGrammarQuestions, useVocabulary, useClozeQuestions } from '../hooks/useContent';
 import { GrammarQuiz } from '../components/mini-games/grammar/GrammarQuiz';
+import { VocabularyQuiz, type VocabQuizQuestion } from '../components/mini-games/vocabulary/VocabularyQuiz';
+import { shuffle } from '../utils/shuffle';
+import { ClozeQuiz } from '../components/mini-games/cloze/ClozeQuiz';
 import type { GrammarAnswerResult } from '../systems/scoring/grammarScorer';
+import type { VocabAnswerResult } from '../systems/scoring/vocabScorer';
+import type { ClozeAnswerResult } from '../systems/scoring/clozeScorer';
 import type { ChapterData, Character } from '../types/story';
 import type { SkillProfile } from '../types/game';
 
@@ -48,6 +53,8 @@ export function StoryScreen({
   const storyStore = useStoryStore();
   const challengeSession = useChallengeSession();
   const grammarContent = useGrammarQuestions();
+  const vocabularyContent = useVocabulary();
+  const clozeContent = useClozeQuestions();
   const firstNodeId = chapter.nodes[0]?.id ?? '';
 
   // Resume from saved progress or start fresh
@@ -144,6 +151,7 @@ export function StoryScreen({
     if (currentResult.isEnd) {
       setPhase('ended');
       playSfx(SFX_KEYS.LEVEL_UP);
+      storyStore.completeChapter(chapter.id);
       onChapterEnd();
       return;
     }
@@ -151,7 +159,7 @@ export function StoryScreen({
     if (currentResult.challengeTriggered && currentNode?.triggerChallenge) {
       const { type, challengeId } = currentNode.triggerChallenge;
       playSfx(SFX_KEYS.CHALLENGE_START);
-      challengeSession.startChallenge(type, challengeId);
+      challengeSession.startChallenge(type, challengeId ?? '');
       setPhase('challenge');
       return;
     }
@@ -177,29 +185,69 @@ export function StoryScreen({
     }
   }, [chapter, currentState, skills]);
 
-  // Inline challenge: pick up to 5 grammar questions for the mini-game
+  // Inline challenge: pick up to 5 questions for the mini-game
   const [challengeQuestionIndex, setChallengeQuestionIndex] = useState(0);
   const challengeQuestions = useMemo(() => {
     if (grammarContent.data.length === 0) return [];
-    const shuffled = [...grammarContent.data].sort(() => Math.random() - 0.5);
+    const shuffled = shuffle(grammarContent.data);
     return shuffled.slice(0, 5);
   }, [grammarContent.data]);
 
+  // Build vocab quiz questions for inline challenges
+  const challengeVocabQuestions = useMemo((): readonly VocabQuizQuestion[] => {
+    if (vocabularyContent.data.length < 4) return [];
+    const entries = shuffle(vocabularyContent.data).slice(0, 5);
+    return entries.map((entry) => {
+      const others = vocabularyContent.data.filter((e) => e.id !== entry.id);
+      const shuffledOthers = shuffle(others).slice(0, 3);
+      const options = [entry.definitionZh, ...shuffledOthers.map((o) => o.definitionZh)];
+      const indexed = options.map((opt, i) => ({ opt, isCorrect: i === 0 }));
+      const shuffledOptions = shuffle(indexed);
+      const finalOptions = shuffledOptions.map((o) => o.opt);
+      return {
+        id: entry.id,
+        prompt: entry.word,
+        options: finalOptions as unknown as readonly [string, string, string, string],
+        correctIndex: shuffledOptions.findIndex((o) => o.isCorrect) as 0 | 1 | 2 | 3,
+        difficulty: entry.difficulty,
+        mode: 'word-to-def' as const,
+      };
+    });
+  }, [vocabularyContent.data]);
+
+  // Pick cloze questions for inline challenges
+  const challengeClozeQuestions = useMemo(() => {
+    if (clozeContent.data.length === 0) return [];
+    const shuffled = shuffle(clozeContent.data);
+    return shuffled.slice(0, 5);
+  }, [clozeContent.data]);
+
+  // Determine challenge type from current node
+  const currentChallengeType = useMemo(() => {
+    if (!currentNode?.triggerChallenge) return 'grammar';
+    return currentNode.triggerChallenge.type;
+  }, [currentNode]);
+
   const [challengeCorrect, setChallengeCorrect] = useState(0);
 
-  const handleChallengeAnswer = useCallback((result: GrammarAnswerResult) => {
+  const handleChallengeAnswer = useCallback((result: GrammarAnswerResult | VocabAnswerResult | ClozeAnswerResult) => {
     const newCorrect = result.isCorrect ? challengeCorrect + 1 : challengeCorrect;
     setChallengeCorrect(newCorrect);
     playSfx(result.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
 
-    if (challengeQuestionIndex + 1 >= challengeQuestions.length) {
-      // Challenge complete
+    const totalQuestions = currentChallengeType === 'vocabulary'
+      ? challengeVocabQuestions.length
+      : currentChallengeType === 'cloze'
+        ? challengeClozeQuestions.length
+        : challengeQuestions.length;
+
+    if (challengeQuestionIndex + 1 >= totalQuestions) {
       playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
-      challengeSession.completeChallenge(newCorrect, challengeQuestions.length);
+      challengeSession.completeChallenge(newCorrect, totalQuestions);
     } else {
       setChallengeQuestionIndex((prev) => prev + 1);
     }
-  }, [challengeCorrect, challengeQuestionIndex, challengeQuestions.length, challengeSession]);
+  }, [challengeCorrect, challengeQuestionIndex, challengeQuestions.length, challengeVocabQuestions.length, challengeClozeQuestions.length, currentChallengeType, challengeSession]);
 
   const handleDismissChallenge = useCallback(() => {
     challengeSession.dismissChallenge();
@@ -301,40 +349,73 @@ export function StoryScreen({
 
       {phase === 'challenge' && (
         <div className="absolute inset-0 z-40 flex flex-col bg-black/80">
-          {challengeSession.session.phase === 'active' && challengeQuestions.length > 0 && (
-            <div className="flex-1 flex flex-col overflow-hidden">
-              <div className="flex items-center gap-3 px-6 py-3"
-                   style={{ borderBottom: '1px solid var(--color-academy-secondary)' }}>
-                <span className="text-sm font-semibold"
-                      style={{ color: 'var(--color-academy-primary)' }}>
-                  Story Challenge
-                </span>
-                <div className="flex-1 flex gap-1">
-                  {challengeQuestions.map((_, i) => (
-                    <div key={i} className="h-1 flex-1 rounded-full"
-                         style={{
-                           backgroundColor: i < challengeQuestionIndex
-                             ? 'var(--color-academy-success)'
-                             : i === challengeQuestionIndex
-                               ? 'var(--color-academy-primary)'
-                               : 'var(--color-academy-secondary)',
-                         }} />
-                  ))}
+          {challengeSession.session.phase === 'active' && (() => {
+            const challengeType = currentChallengeType;
+            const totalQuestions = challengeType === 'vocabulary'
+              ? challengeVocabQuestions.length
+              : challengeType === 'cloze'
+                ? challengeClozeQuestions.length
+                : challengeQuestions.length;
+
+            if (totalQuestions === 0) {
+              return (
+                <div className="flex-1 flex items-center justify-center">
+                  <p style={{ color: 'var(--color-academy-muted)' }}>No questions available</p>
                 </div>
-                <span className="text-xs" style={{ color: 'var(--color-academy-muted)' }}>
-                  {challengeQuestionIndex + 1}/{challengeQuestions.length}
-                </span>
+              );
+            }
+
+            return (
+              <div className="flex-1 flex flex-col overflow-hidden">
+                <div className="flex items-center gap-3 px-6 py-3"
+                     style={{ borderBottom: '1px solid var(--color-academy-secondary)' }}>
+                  <span className="text-sm font-semibold"
+                        style={{ color: 'var(--color-academy-primary)' }}>
+                    Story Challenge
+                  </span>
+                  <div className="flex-1 flex gap-1">
+                    {Array.from({ length: totalQuestions }).map((_, i) => (
+                      <div key={i} className="h-1 flex-1 rounded-full"
+                           style={{
+                             backgroundColor: i < challengeQuestionIndex
+                               ? 'var(--color-academy-success)'
+                               : i === challengeQuestionIndex
+                                 ? 'var(--color-academy-primary)'
+                                 : 'var(--color-academy-secondary)',
+                           }} />
+                    ))}
+                  </div>
+                  <span className="text-xs" style={{ color: 'var(--color-academy-muted)' }}>
+                    {challengeQuestionIndex + 1}/{totalQuestions}
+                  </span>
+                </div>
+                <div className="flex-1 overflow-y-auto"
+                     style={{ backgroundColor: 'var(--color-academy-bg)' }}>
+                  {challengeType === 'grammar' && challengeQuestions[challengeQuestionIndex] && (
+                    <GrammarQuiz
+                      key={challengeQuestions[challengeQuestionIndex]!.id}
+                      question={challengeQuestions[challengeQuestionIndex]!}
+                      onComplete={handleChallengeAnswer}
+                    />
+                  )}
+                  {challengeType === 'vocabulary' && challengeVocabQuestions[challengeQuestionIndex] && (
+                    <VocabularyQuiz
+                      key={challengeVocabQuestions[challengeQuestionIndex]!.id}
+                      question={challengeVocabQuestions[challengeQuestionIndex]!}
+                      onComplete={handleChallengeAnswer}
+                    />
+                  )}
+                  {challengeType === 'cloze' && challengeClozeQuestions[challengeQuestionIndex] && (
+                    <ClozeQuiz
+                      key={challengeClozeQuestions[challengeQuestionIndex]!.id}
+                      question={challengeClozeQuestions[challengeQuestionIndex]!}
+                      onComplete={handleChallengeAnswer}
+                    />
+                  )}
+                </div>
               </div>
-              <div className="flex-1 overflow-y-auto"
-                   style={{ backgroundColor: 'var(--color-academy-bg)' }}>
-                <GrammarQuiz
-                  key={challengeQuestions[challengeQuestionIndex]!.id}
-                  question={challengeQuestions[challengeQuestionIndex]!}
-                  onComplete={handleChallengeAnswer}
-                />
-              </div>
-            </div>
-          )}
+            );
+          })()}
           {challengeSession.session.phase === 'complete' && (
             <div className="flex-1 flex items-center justify-center">
               <div className="text-center p-8 rounded-xl"

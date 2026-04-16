@@ -7,11 +7,16 @@ import { ChallengeScreen } from './screens/ChallengeScreen';
 import { MainMenuScreen } from './screens/MainMenuScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { ChallengeSelectScreen } from './screens/ChallengeSelectScreen';
+import { ChapterSelectScreen } from './screens/ChapterSelectScreen';
+import { WritingScreen } from './screens/WritingScreen';
 import { LoadingScreen } from './components/ui/LoadingScreen';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
+import type { VocabQuizQuestion } from './components/mini-games/vocabulary/VocabularyQuiz';
 import type { ChapterData, Character } from './types/story';
+import { shuffle } from './utils/shuffle';
 import { useQuestStore } from './stores/questStore';
 import { usePlayerStore } from './stores/playerStore';
+import { useStoryStore } from './stores/storyStore';
 import { useSrsStore } from './stores/srsStore';
 import { generateDailyQuests } from './systems/quest/dailyQuestGen';
 import { checkStreak } from './systems/quest/streakManager';
@@ -20,19 +25,25 @@ import {
   useGrammarQuestions,
   useReadingPassages,
   useReadingQuestions,
+  useVocabulary,
+  useClozeQuestions,
+  useWritingPrompts,
 } from './hooks/useContent';
 import { useAudio } from './hooks/useAudio';
 import { FALLBACK_CHAPTER, FALLBACK_CHARACTERS } from './data/fallbackContent';
 
-type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings';
-type ChallengeMode = 'grammar' | 'reading' | null;
+type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing';
+type ChallengeMode = 'grammar' | 'reading' | 'vocabulary' | 'cloze' | null;
 
 export function App() {
   const [currentScreen, setCurrentScreen] = useState<Screen>('main-menu');
   const [challengeMode, setChallengeMode] = useState<ChallengeMode>(null);
+  const [selectedChapter, setSelectedChapter] = useState<ChapterData | null>(null);
 
   const { dailyQuests, setQuests, streakDays, todayCheckedIn, lastCheckInDate, checkIn, setStreak } = useQuestStore();
   const playerLevel = usePlayerStore((s) => s.profile.level);
+  const skills = usePlayerStore((s) => s.skills);
+  const completedChapters = useStoryStore((s) => s.completedChapters);
   const dueToday = useSrsStore((s) => s.stats.dueToday);
 
   // Initialize audio system
@@ -43,6 +54,9 @@ export function App() {
   const grammarContent = useGrammarQuestions();
   const passagesContent = useReadingPassages();
   const readingQContent = useReadingQuestions();
+  const vocabularyContent = useVocabulary();
+  const clozeContent = useClozeQuestions();
+  const writingContent = useWritingPrompts();
 
   // Derive chapter and characters from loaded content, fallback to demo
   const chapter: ChapterData = useMemo(() => {
@@ -83,11 +97,17 @@ export function App() {
   const goBack = useCallback(() => {
     setCurrentScreen('main-menu');
     setChallengeMode(null);
+    setSelectedChapter(null);
   }, []);
 
   const openChallenge = useCallback((mode: ChallengeMode) => {
     setChallengeMode(mode);
     setCurrentScreen('challenge');
+  }, []);
+
+  const handleSelectChapter = useCallback((chapter: ChapterData) => {
+    setSelectedChapter(chapter);
+    setCurrentScreen('story');
   }, []);
 
   // Pick a random reading passage for the challenge
@@ -105,11 +125,50 @@ export function App() {
   // Pick random grammar questions for a session
   const grammarQuestionsForSession = useMemo(() => {
     if (grammarContent.data.length === 0) return [];
-    const shuffled = [...grammarContent.data].sort(() => Math.random() - 0.5);
+    const shuffled = shuffle(grammarContent.data);
     return shuffled.slice(0, 10);
   }, [grammarContent.data]);
 
-  const isLoading = storyContent.loading || grammarContent.loading || passagesContent.loading || readingQContent.loading;
+  // Build vocab quiz questions from vocabulary entries
+  const vocabQuestionsForSession = useMemo((): readonly VocabQuizQuestion[] => {
+    if (vocabularyContent.data.length < 4) return [];
+    const entries = shuffle(vocabularyContent.data).slice(0, 10);
+    return entries.map((entry) => {
+      const others = vocabularyContent.data.filter((e) => e.id !== entry.id);
+      const shuffledOthers = shuffle(others).slice(0, 3);
+      const options = [entry.definitionZh, ...shuffledOthers.map((o) => o.definitionZh)];
+      const correctIndex = 0;
+      // Shuffle options and track correct index
+      const indexed = options.map((opt, i) => ({ opt, isCorrect: i === correctIndex }));
+      const shuffledOptions = shuffle(indexed);
+      const newCorrectIndex = shuffledOptions.findIndex((o) => o.isCorrect);
+      const finalOptions = shuffledOptions.map((o) => o.opt);
+      return {
+        id: entry.id,
+        prompt: entry.word,
+        options: finalOptions as unknown as readonly [string, string, string, string],
+        correctIndex: newCorrectIndex as 0 | 1 | 2 | 3,
+        difficulty: entry.difficulty,
+        mode: 'word-to-def' as const,
+      };
+    });
+  }, [vocabularyContent.data]);
+
+  // Pick random cloze questions for a session
+  const clozeQuestionsForSession = useMemo(() => {
+    if (clozeContent.data.length === 0) return [];
+    const shuffled = shuffle(clozeContent.data);
+    return shuffled.slice(0, 10);
+  }, [clozeContent.data]);
+
+  // Pick writing prompts for a session
+  const writingPromptsForSession = useMemo(() => {
+    if (writingContent.data.length === 0) return [];
+    const shuffled = shuffle(writingContent.data);
+    return shuffled.slice(0, 5);
+  }, [writingContent.data]);
+
+  const isLoading = storyContent.loading || grammarContent.loading || passagesContent.loading || readingQContent.loading || vocabularyContent.loading || clozeContent.loading || writingContent.loading;
 
   if (isLoading && currentScreen === 'main-menu') {
     return <LoadingScreen message="Preparing the Academy..." />;
@@ -139,14 +198,27 @@ export function App() {
                 isLoading={isLoading}
                 grammarCount={grammarContent.data.length}
                 readingCount={passagesContent.data.length}
+                vocabularyCount={vocabularyContent.data.length}
+                clozeCount={clozeContent.data.length}
+                writingCount={writingContent.data.length}
+                chapterCount={storyContent.chapters.length}
               />
             )}
             {currentScreen === 'story' && (
               <StoryScreen
-                chapter={chapter}
+                chapter={selectedChapter ?? chapter}
                 characters={characters}
-                skills={usePlayerStore.getState().skills}
+                skills={skills}
                 onChapterEnd={goBack}
+                onBack={goBack}
+              />
+            )}
+            {currentScreen === 'chapter-select' && (
+              <ChapterSelectScreen
+                chapters={storyContent.chapters.length > 0 ? storyContent.chapters : [FALLBACK_CHAPTER]}
+                completedChapters={completedChapters}
+                skills={skills}
+                onSelectChapter={handleSelectChapter}
                 onBack={goBack}
               />
             )}
@@ -167,13 +239,37 @@ export function App() {
                 onContinue={goBack}
               />
             )}
+            {currentScreen === 'challenge' && challengeMode === 'vocabulary' && vocabQuestionsForSession.length > 0 && (
+              <ChallengeScreen
+                type="vocabulary"
+                vocabQuestions={vocabQuestionsForSession}
+                onContinue={goBack}
+              />
+            )}
+            {currentScreen === 'challenge' && challengeMode === 'cloze' && clozeQuestionsForSession.length > 0 && (
+              <ChallengeScreen
+                type="cloze"
+                clozeQuestions={clozeQuestionsForSession}
+                onContinue={goBack}
+              />
+            )}
             {currentScreen === 'challenge' && !challengeMode && (
               <ChallengeSelectScreen
                 onSelectGrammar={() => openChallenge('grammar')}
                 onSelectReading={() => openChallenge('reading')}
+                onSelectVocabulary={() => openChallenge('vocabulary')}
+                onSelectCloze={() => openChallenge('cloze')}
                 onBack={goBack}
                 grammarAvailable={grammarContent.data.length > 0}
                 readingAvailable={passagesContent.data.length > 0 && readingQContent.data.length > 0}
+                vocabularyAvailable={vocabularyContent.data.length >= 4}
+                clozeAvailable={clozeContent.data.length > 0}
+              />
+            )}
+            {currentScreen === 'writing' && (
+              <WritingScreen
+                prompts={writingPromptsForSession}
+                onBack={goBack}
               />
             )}
             {currentScreen === 'settings' && <SettingsScreen onBack={goBack} />}

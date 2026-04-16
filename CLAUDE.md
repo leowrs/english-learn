@@ -31,7 +31,7 @@ npm run electron:build  # Production build (.exe)
 - **UI:** React 19 + Tailwind CSS v4
 - **State:** Zustand with `persist` middleware (`localStorage`, prefix `wkc-*-store`)
 - **Animation:** Framer Motion
-- **Audio:** Howler.js (BGM) + Web Audio API (programmatic SFX)
+- **Audio:** Howler.js (BGM fallback) + Web Audio API (programmatic SFX & BGM)
 - **Build:** Vite
 - **Desktop:** Electron + electron-builder
 - **Testing:** Vitest + React Testing Library
@@ -42,27 +42,28 @@ npm run electron:build  # Production build (.exe)
 ```
 src/
   assets/
-    backgrounds/  SVG scene backgrounds (GateEntrance, Courtyard, AcademyHall, StudyHall, Dormitory)
+    backgrounds/  SVG scene backgrounds (GateEntrance, Courtyard, AcademyHall, StudyHall, Dormitory, Library, Garden)
     portraits/    SVG character portraits with expression variants (ShenHe, LuYan, SuWan, JiBai, PeiZheng)
   screens/        Page-level components (StoryScreen, ReviewScreen, ChallengeScreen, ProfileScreen,
-                  MainMenuScreen, SettingsScreen, ChallengeSelectScreen)
+                  MainMenuScreen, SettingsScreen, ChallengeSelectScreen, ChapterSelectScreen, WritingScreen)
   components/
     common/       Shared UI (FlashCard, ErrorBoundary, ContentErrorState)
     story/        Visual novel (DialogueBox, CharacterDisplay, ChoicePanel, Background)
-    mini-games/   Grammar quiz, reading comprehension, vocabulary
+    mini-games/   Grammar quiz, reading comprehension, vocabulary quiz, cloze fill-in-blank, writing exercise
     ui/           SkillRadar, DailyQuestList, ProgressBar, Modal, StreakBanner, LoadingScreen, Timer
   systems/        Pure logic, zero UI dependencies
     srs/          SM-2 algorithm (sm2.ts, reviewQueue.ts, leechDetector.ts, cardSeeder.ts)
-    audio/        Audio manager, programmatic SFX synthesis, audio key constants
+    audio/        Audio manager, programmatic SFX synthesis, programmatic BGM synthesis, audio key constants
     dialogue/     JSON-driven branching dialogue state machine (dialogueEngine.ts)
-    scoring/      grammarScorer.ts, readingScorer.ts
+    scoring/      grammarScorer.ts, readingScorer.ts, vocabScorer.ts, clozeScorer.ts, writingScorer.ts
     progression/  xpCalculator.ts, rankSystem.ts, skillSystem.ts
     quest/        dailyQuestGen.ts, questTracker.ts, streakManager.ts
   stores/         Zustand stores (playerStore, srsStore, storyStore, questStore, settingsStore)
   data/           database.ts (sql.js), contentLoader.ts, fallbackContent.ts, repositories/
   types/          TypeScript type definitions (game.ts, story.ts, srs.ts, content.ts)
   hooks/          React hooks (useContent, useAudio, useTypewriter, useChallengeSession)
-content/          Educational content JSON (vocabulary/, grammar/, reading/, story/)
+  utils/          Utility functions (shuffle.ts — Fisher-Yates shuffle)
+content/          Educational content JSON (vocabulary/, grammar/, reading/, story/, cloze/, writing/)
 tests/            Mirrors src/ structure
 tools/            CLI tools (validate-content.ts)
 ```
@@ -74,15 +75,17 @@ tools/            CLI tools (validate-content.ts)
 - **Portrait system:** SVG components with expression props in `src/assets/portraits/index.ts`
 - **Scene transitions:** Background key stored per node in chapter JSON; tracked via React state in StoryScreen
 - **Keyboard navigation:** Space/Enter advances dialogue; 1-4 selects choices; Escape returns to menu
-- **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz overlay via `useChallengeSession` hook (no screen navigation)
-- **Story persistence:** Progress saved to `storyStore` (chapterId, nodeId, visitedNodes, choicesMade)
+- **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz, VocabularyQuiz, or ClozeQuiz overlay via `useChallengeSession` hook (no screen navigation)
+- **Story persistence:** Progress saved to `storyStore` (chapterId, nodeId, visitedNodes, choicesMade, completedChapters)
+- **Chapter select:** ChapterSelectScreen shows all chapters with lock/unlock status based on completion and skill requirements
 
 ### Audio
-- `src/systems/audio/audioManager.ts` — singleton managing BGM (Howler.js) and SFX
+- `src/systems/audio/audioManager.ts` — singleton managing BGM (Howler.js fallback + programmatic) and SFX
 - `src/systems/audio/programmaticSfx.ts` — Web Audio API synthesis (no audio files needed for SFX)
+- `src/systems/audio/programmaticBgm.ts` — Web Audio API BGM synthesis (4 tracks: main-menu, story, challenge, review)
 - SFX keys: page-turn, choice-select, correct, incorrect, level-up, button-click, challenge-start/complete
 - **SFX integrated into UI:** StoryScreen (page-turn, level-up, challenge-start), ChallengeScreen (correct/incorrect, challenge-complete), ReviewScreen (correct/incorrect), ChoicePanel (choice-select), MainMenuScreen (button-click)
-- BGM keys registered but no audio files yet (placeholder paths)
+- BGM: programmatic synthesis used as primary; Howler.js fallback for file-based BGM if files exist
 - Listens to settingsStore for volume changes
 
 ### SRS (Spaced Repetition)
@@ -109,6 +112,9 @@ tools/            CLI tools (validate-content.ts)
 ### Scoring
 - `readingScorer.ts`: main-idea questions = 15 points, standard = 10 points
 - `grammarScorer.ts`: standard scoring with time bonus
+- `vocabScorer.ts`: BASE_POINTS=10, TIME_BONUS_THRESHOLD=10s, difficulty scaling
+- `clozeScorer.ts`: BASE_POINTS=10, TIME_BONUS_THRESHOLD=20s, difficulty scaling
+- `writingScorer.ts`: keyword matching (10pts each) + length bonus (5pts if ≥10 chars)
 
 ### Streak System
 - `streakManager.ts`: `checkStreak(lastCheckInDate, today)` returns `{ streakDays, isNewDay, streakBroken }`
@@ -132,7 +138,9 @@ content/
   vocabulary/   tem4-core-batch{1-5}.json  (500 words total, Zod-validated)
   grammar/      Organized by grammar point (subjunctive, non-finite, etc.)
   reading/      Passages + question sets
-  story/        Chapter JSON with per-node backgrounds (chapter-01.json, characters.json)
+  story/        Chapter JSON with per-node backgrounds (chapter-01.json, chapter-02.json, characters.json)
+  cloze/        Fill-in-the-blank exercises (cloze-grammar-01.json)
+  writing/      Sentence rewrite and composition prompts (sentence-rewrite-01.json)
 ```
 
 Vocabulary JSON schema: `{ id, word, phonetic, partOfSpeech, definitionZh, examples[], tags[], difficulty }`
@@ -147,20 +155,22 @@ Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextN
 | ChoicePanel | 1-4 | Select choice |
 | GrammarQuiz | 1-4 | Select answer |
 | GrammarQuiz | Enter/Space | Continue after answering |
+| VocabularyQuiz | 1-4 | Select answer |
+| VocabularyQuiz | Enter/Space | Continue after answering |
+| ClozeQuiz | 1-4 | Select answer |
+| WritingExercise | Ctrl+Enter | Submit answer |
 | MainMenuScreen | Arrow Up/Down | Navigate menu items |
 | MainMenuScreen | Enter | Select focused item |
 
 ## Testing
 
-- 25 test files, 509 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring, quest system, card seeder, registries, audio
+- 30 test files, 595 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing), quest system, card seeder, registries, audio, schemas
 - Run `npx vitest run` before every commit
 
 ## Known Limitations
 
-- No audio files yet (BGM placeholder paths registered but commented out)
-- No writing module (Phase 3)
-- Cloze/fill-in-blank not implemented (Phase 2+)
+- BGM uses programmatic Web Audio API synthesis (no audio files); Howler.js fallback available if files are added
 - Database layer uses sql.js (SQLite WASM) but repository layer is minimal
-- Only Chapter 1 story content exists
 - No app icon yet (electron-builder uses default)
+- Writing scorer uses simple keyword matching (no NLP)

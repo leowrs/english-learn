@@ -36,12 +36,13 @@ export const dialogueNodeSchema = z.object({
   text: z.string(),
   expression: z.string().optional(),
   background: z.string().optional(),
-  nextNodeId: z.string().optional(),
+  nextNodeId: z.string().nullable().optional(),
   choices: z.array(dialogueChoiceSchema).optional(),
   triggerChallenge: z
     .object({
-      type: z.enum(['grammar', 'reading', 'vocabulary']),
-      challengeId: z.string(),
+      type: z.enum(['grammar', 'reading', 'vocabulary', 'cloze']),
+      challengeId: z.string().optional(),
+      difficulty: z.number().int().min(1).max(5).optional(),
     })
     .optional(),
   skillGate: z

@@ -97,7 +97,7 @@ const dialogueNodeSchema = z.object({
   text: z.string().min(1),
   expression: z.string().optional(),
   background: z.string().optional(),
-  nextNodeId: z.string().optional(),
+  nextNodeId: z.string().nullable().optional(),
   choices: z.array(z.object({
     text: z.string().min(1),
     nextNodeId: z.string().min(1),
@@ -107,7 +107,8 @@ const dialogueNodeSchema = z.object({
   })).optional(),
   triggerChallenge: z.object({
     type: z.string(),
-    challengeId: z.string(),
+    challengeId: z.string().optional(),
+    difficulty: z.number().int().min(1).max(5).optional(),
   }).optional(),
   skillGate: z.object({
     skill: z.string(),
@@ -133,6 +134,32 @@ const characterSchema = z.object({
   role: z.string(),
   description: z.string(),
   portraits: z.record(z.string(), z.string()),
+});
+
+const clozeBlankSchema = z.object({
+  index: z.number().int().min(0),
+  answer: z.string().min(1),
+  distractors: z.array(z.string()).length(3),
+});
+
+const clozeQuestionSchema = z.object({
+  id: z.string().min(1),
+  sentence: z.string().min(10),
+  blanks: z.array(clozeBlankSchema).min(1),
+  explanation: z.string().min(5),
+  difficulty: z.number().int().min(1).max(5),
+  tags: z.array(z.string()).default([]),
+});
+
+const writingPromptSchema = z.object({
+  id: z.string().min(1),
+  type: z.enum(['rewrite', 'compose']),
+  prompt: z.string().min(10),
+  referenceAnswer: z.string().min(5),
+  keywords: z.array(z.string()).min(1),
+  hints: z.array(z.string()).default([]),
+  difficulty: z.number().int().min(1).max(5),
+  tags: z.array(z.string()).default([]),
 });
 
 // --- Validation functions ---
@@ -331,6 +358,85 @@ function validateStory(): void {
   console.log(`  Characters: ${characterIds.size} total`);
 }
 
+function validateCloze(): void {
+  const clozeDir = join(contentDir, 'cloze');
+  if (!existsSync(clozeDir)) {
+    warnings.push('cloze/ directory not found');
+    return;
+  }
+
+  const files = readdirSync(clozeDir).filter((f) => f.endsWith('.json') && f !== 'schema.json');
+  const allIds = new Set<string>();
+
+  for (const file of files) {
+    const filePath = join(clozeDir, file);
+    const data = readJson(filePath);
+    if (!data) continue;
+
+    const items = (data as { questions?: unknown[] }).questions ?? (Array.isArray(data) ? data : []);
+    if (!Array.isArray(items)) {
+      addError(filePath, 'Expected array of cloze questions or { questions: [...] }');
+      continue;
+    }
+
+    for (let i = 0; i < items.length; i++) {
+      const result = clozeQuestionSchema.safeParse(items[i]);
+      if (!result.success) {
+        addError(filePath, `Entry ${i}: ${result.error.issues.map((e) => e.message).join(', ')}`);
+      } else {
+        if (allIds.has(result.data.id)) {
+          addError(filePath, `Duplicate cloze ID: ${result.data.id}`);
+        }
+        allIds.add(result.data.id);
+
+        // Check that sentence contains {{blank}}
+        if (!result.data.sentence.includes('{{blank}}')) {
+          addError(filePath, `Cloze "${result.data.id}": sentence missing {{blank}} marker`);
+        }
+      }
+    }
+  }
+
+  console.log(`  Cloze: ${allIds.size} questions validated across ${files.length} files`);
+}
+
+function validateWriting(): void {
+  const writingDir = join(contentDir, 'writing');
+  if (!existsSync(writingDir)) {
+    warnings.push('writing/ directory not found');
+    return;
+  }
+
+  const files = readdirSync(writingDir).filter((f) => f.endsWith('.json') && f !== 'schema.json');
+  const allIds = new Set<string>();
+
+  for (const file of files) {
+    const filePath = join(writingDir, file);
+    const data = readJson(filePath);
+    if (!data) continue;
+
+    const items = (data as { prompts?: unknown[] }).prompts ?? (Array.isArray(data) ? data : []);
+    if (!Array.isArray(items)) {
+      addError(filePath, 'Expected array of writing prompts or { prompts: [...] }');
+      continue;
+    }
+
+    for (let i = 0; i < items.length; i++) {
+      const result = writingPromptSchema.safeParse(items[i]);
+      if (!result.success) {
+        addError(filePath, `Entry ${i}: ${result.error.issues.map((e) => e.message).join(', ')}`);
+      } else {
+        if (allIds.has(result.data.id)) {
+          addError(filePath, `Duplicate writing ID: ${result.data.id}`);
+        }
+        allIds.add(result.data.id);
+      }
+    }
+  }
+
+  console.log(`  Writing: ${allIds.size} prompts validated across ${files.length} files`);
+}
+
 // --- Main ---
 
 console.log('\n=== Content Validation ===\n');
@@ -339,6 +445,8 @@ validateVocabulary();
 validateGrammar();
 validateReading();
 validateStory();
+validateCloze();
+validateWriting();
 
 console.log('\n=== Results ===\n');
 

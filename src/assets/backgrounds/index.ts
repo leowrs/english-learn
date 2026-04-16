@@ -8,6 +8,8 @@ import { Courtyard } from './Courtyard';
 import { AcademyHall } from './AcademyHall';
 import { StudyHall } from './StudyHall';
 import { Dormitory } from './Dormitory';
+import { Library } from './Library';
+import { Garden } from './Garden';
 
 const backgroundRegistry: Readonly<Record<string, ComponentType>> = {
   'gate-entrance': GateEntrance,
@@ -15,6 +17,8 @@ const backgroundRegistry: Readonly<Record<string, ComponentType>> = {
   'academy-hall': AcademyHall,
   'study-hall': StudyHall,
   'dormitory': Dormitory,
+  'library': Library,
+  'garden': Garden,
 };
 
 /**

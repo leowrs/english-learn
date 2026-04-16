@@ -7,7 +7,7 @@
 import { Howl, Howler } from 'howler';
 import { useSettingsStore } from '../../stores/settingsStore';
 import type { BgmKey, SfxKey } from './audioKeys';
-import { SFX_KEYS } from './audioKeys';
+import { BGM_KEYS, SFX_KEYS } from './audioKeys';
 import {
   resumeAudioContext,
   playPageTurn,
@@ -19,11 +19,25 @@ import {
   playChallengeStart,
   playChallengeComplete,
 } from './programmaticSfx';
+import {
+  startProgrammaticBgm,
+  stopProgrammaticBgm,
+  updateProgrammaticBgmVolume,
+  type BgmTrack,
+} from './programmaticBgm';
 
 /** BGM file mapping — empty until real audio files are added */
 const BGM_FILES: Partial<Record<BgmKey, string>> = {
   // [BGM_KEYS.MAIN_MENU]: '/assets/music/main-menu.mp3',
   // [BGM_KEYS.STORY]: '/assets/music/story.mp3',
+};
+
+/** Map BGM keys to programmatic track names */
+const BGM_TRACK_MAP: Record<BgmKey, BgmTrack> = {
+  [BGM_KEYS.MAIN_MENU]: 'main-menu',
+  [BGM_KEYS.STORY]: 'story',
+  [BGM_KEYS.CHALLENGE]: 'challenge',
+  [BGM_KEYS.REVIEW]: 'review',
 };
 
 /** SFX handler mapping */
@@ -64,11 +78,21 @@ export function unlockAudio(): void {
 /** Play background music by key. Skips if same BGM already playing. */
 export function playBgm(key: BgmKey): void {
   if (state.currentBgm === key && state.bgmHowl?.playing()) return;
+  if (state.currentBgm === key && !state.bgmHowl) return; // programmatic BGM already active
 
   stopBgm();
 
   const file = BGM_FILES[key];
-  if (!file) return; // No audio file registered for this key yet
+  if (!file) {
+    // Use programmatic BGM fallback
+    const { musicVolume } = getSettings();
+    const track = BGM_TRACK_MAP[key];
+    if (track) {
+      startProgrammaticBgm(track, musicVolume);
+      state = { ...state, currentBgm: key, bgmHowl: null };
+    }
+    return;
+  }
 
   const { musicVolume } = getSettings();
   const howl = new Howl({
@@ -91,6 +115,7 @@ export function stopBgm(): void {
       oldHowl.unload();
     }, 600);
   }
+  stopProgrammaticBgm();
   state = { ...state, currentBgm: null, bgmHowl: null };
 }
 
@@ -112,6 +137,7 @@ export function updateBgmVolume(volume: number): void {
   if (state.bgmHowl) {
     state.bgmHowl.volume(volume);
   }
+  updateProgrammaticBgmVolume(volume);
 }
 
 /** Set global volume via Howler (affects all Howl instances). */

@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Cloze Questions",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "sentence", "blanks", "explanation", "difficulty", "tags"],
+    "properties": {
+      "id": { "type": "string" },
+      "sentence": { "type": "string", "minLength": 10 },
+      "blanks": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["index", "answer", "distractors"],
+          "properties": {
+            "index": { "type": "integer", "minimum": 0 },
+            "answer": { "type": "string", "minLength": 1 },
+            "distractors": { "type": "array", "items": { "type": "string" }, "minItems": 3, "maxItems": 3 }
+          }
+        }
+      },
+      "explanation": { "type": "string" },
+      "difficulty": { "type": "integer", "minimum": 1, "maximum": 5 },
+      "tags": { "type": "array", "items": { "type": "string" } }
+    }
+  }
+}

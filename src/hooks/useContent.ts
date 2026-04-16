@@ -9,10 +9,14 @@ import {
   loadGrammarQuestions,
   loadReadingPassages,
   loadReadingQuestions,
+  loadClozeQuestions,
+  loadWritingPrompts,
   type VocabularyEntry,
   type GrammarQuestion,
   type ReadingPassage,
   type ReadingQuestion,
+  type ClozeQuestion,
+  type WritingPrompt,
   type ContentValidationError,
 } from '../data/contentLoader';
 import { characterSchema, chapterSchema } from '../data/schemas/storySchema';
@@ -143,6 +147,20 @@ export function useReadingQuestions(): ContentState<ReadingQuestion> {
   });
 }
 
+export function useClozeQuestions(): ContentState<ClozeQuestion> {
+  return useContentLoader(async () => {
+    const json = await fetchJson('/content/cloze/cloze-grammar-01.json');
+    return loadClozeQuestions(json, 'cloze/cloze-grammar-01.json');
+  });
+}
+
+export function useWritingPrompts(): ContentState<WritingPrompt> {
+  return useContentLoader(async () => {
+    const json = await fetchJson('/content/writing/sentence-rewrite-01.json');
+    return loadWritingPrompts(json, 'writing/sentence-rewrite-01.json');
+  });
+}
+
 // --- Story content ---
 
 export interface StoryContentState {
@@ -165,21 +183,50 @@ export function useStoryContent(): StoryContentState {
 
     async function load() {
       try {
-        const [charsJson, ch01Json] = await Promise.all([
+        const chapterFiles = [
+          '/content/story/chapter-01.json',
+          '/content/story/chapter-02.json',
+        ];
+
+        const [charsJson, ...chapterJsons] = await Promise.all([
           fetchJson('/content/story/characters.json'),
-          fetchJson('/content/story/chapter-01.json'),
+          ...chapterFiles.map((f) => fetchJson(f).catch(() => null)),
         ]);
 
         const charsData: unknown = JSON.parse(charsJson);
-        const ch01Data: unknown = JSON.parse(ch01Json);
-
         const charsResult = z
           .object({ characters: z.array(characterSchema) })
           .safeParse(charsData);
 
-        const ch01Result = z
-          .object({ chapters: z.array(chapterSchema) })
-          .safeParse(ch01Data);
+        const chapters: ChapterData[] = [];
+        let hasError = false;
+
+        for (const json of chapterJsons) {
+          if (!json) continue;
+          try {
+            const data: unknown = JSON.parse(json);
+            const result = z
+              .object({ chapters: z.array(chapterSchema) })
+              .safeParse(data);
+            if (result.success) {
+              chapters.push(
+                ...result.data.chapters.map((ch) => ({
+                  id: ch.id,
+                  number: ch.number,
+                  title: ch.title,
+                  titleZh: ch.titleZh,
+                  requiredSkills: ch.requiredSkills,
+                  nodes: ch.nodes,
+                  characters: ch.characters,
+                })),
+              );
+            } else {
+              hasError = true;
+            }
+          } catch {
+            hasError = true;
+          }
+        }
 
         if (!cancelled) {
           const characters: Character[] = charsResult.success
@@ -193,23 +240,11 @@ export function useStoryContent(): StoryContentState {
               }))
             : [];
 
-          const chapters: ChapterData[] = ch01Result.success
-            ? ch01Result.data.chapters.map((ch) => ({
-                id: ch.id,
-                number: ch.number,
-                title: ch.title,
-                titleZh: ch.titleZh,
-                requiredSkills: ch.requiredSkills,
-                nodes: ch.nodes,
-                characters: ch.characters,
-              }))
-            : [];
-
           setState({
             characters,
             chapters,
             loading: false,
-            error: !charsResult.success || !ch01Result.success
+            error: !charsResult.success || hasError
               ? 'Some story content failed validation'
               : null,
           });

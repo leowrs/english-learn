@@ -1,0 +1,122 @@
+[
+  {
+    "id": "write-rewrite-001",
+    "type": "rewrite",
+    "prompt": "Rewrite the sentence using the subjunctive mood: 'I don't have enough time, so I can't help you.'",
+    "referenceAnswer": "If I had enough time, I would help you.",
+    "keywords": ["if", "had", "would"],
+    "hints": ["Use 'If I had...' to express an unreal condition", "The main clause uses 'would + verb'"],
+    "difficulty": 2,
+    "tags": ["subjunctive", "conditional"]
+  },
+  {
+    "id": "write-rewrite-002",
+    "type": "rewrite",
+    "prompt": "Rewrite using a participial phrase: 'Because she was tired, she went to bed early.'",
+    "referenceAnswer": "Being tired, she went to bed early.",
+    "keywords": ["being", "tired"],
+    "hints": ["Replace 'Because she was' with a present participle", "Start the sentence with the participial phrase"],
+    "difficulty": 2,
+    "tags": ["non-finite", "participle"]
+  },
+  {
+    "id": "write-rewrite-003",
+    "type": "rewrite",
+    "prompt": "Rewrite with inversion: 'She had hardly finished speaking when the audience applauded.'",
+    "referenceAnswer": "Hardly had she finished speaking when the audience applauded.",
+    "keywords": ["hardly", "had", "she", "when"],
+    "hints": ["Move 'Hardly' to the beginning", "Use inverted word order: auxiliary + subject"],
+    "difficulty": 4,
+    "tags": ["inversion", "hardly-when"]
+  },
+  {
+    "id": "write-rewrite-004",
+    "type": "rewrite",
+    "prompt": "Rewrite using 'It is suggested that...': 'They should start the project immediately.'",
+    "referenceAnswer": "It is suggested that they start the project immediately.",
+    "keywords": ["suggested", "that", "start"],
+    "hints": ["Use mandative subjunctive after 'It is suggested that'", "The verb should be in base form"],
+    "difficulty": 3,
+    "tags": ["subjunctive", "mandative"]
+  },
+  {
+    "id": "write-rewrite-005",
+    "type": "rewrite",
+    "prompt": "Rewrite using 'Not only...but also': 'She is beautiful. She is also intelligent.'",
+    "referenceAnswer": "Not only is she beautiful, but she is also intelligent.",
+    "keywords": ["not only", "but", "also"],
+    "hints": ["'Not only' at the start triggers inversion", "The second clause uses normal word order"],
+    "difficulty": 3,
+    "tags": ["inversion", "not-only"]
+  },
+  {
+    "id": "write-compose-001",
+    "type": "compose",
+    "prompt": "Write a sentence using 'would rather' to express a preference about what someone else did yesterday. (e.g., about a friend's decision)",
+    "referenceAnswer": "I would rather you had told me the truth yesterday.",
+    "keywords": ["would rather", "had"],
+    "hints": ["'would rather + subject + past perfect' for past events", "Express a wish about someone else's past action"],
+    "difficulty": 4,
+    "tags": ["subjunctive", "would-rather"]
+  },
+  {
+    "id": "write-compose-002",
+    "type": "compose",
+    "prompt": "Write a sentence using 'as if' to describe someone who acts like they know everything about a topic.",
+    "referenceAnswer": "He talks as if he knew everything about quantum physics.",
+    "keywords": ["as if"],
+    "hints": ["'as if + past tense' for unreal present situations", "Describe the behavior first, then use 'as if'"],
+    "difficulty": 2,
+    "tags": ["subjunctive", "as-if"]
+  },
+  {
+    "id": "write-rewrite-006",
+    "type": "rewrite",
+    "prompt": "Rewrite using a relative clause: 'The book is very interesting. I bought it yesterday.'",
+    "referenceAnswer": "The book which I bought yesterday is very interesting.",
+    "keywords": ["which", "bought", "yesterday"],
+    "hints": ["Combine the two sentences using 'which' or 'that'", "Place the relative clause after the noun it modifies"],
+    "difficulty": 1,
+    "tags": ["clause", "relative"]
+  },
+  {
+    "id": "write-rewrite-007",
+    "type": "rewrite",
+    "prompt": "Rewrite using passive voice: 'Someone stole my bicycle last night.'",
+    "referenceAnswer": "My bicycle was stolen last night.",
+    "keywords": ["was", "stolen"],
+    "hints": ["Move the object to subject position", "Use 'was/were + past participle'"],
+    "difficulty": 1,
+    "tags": ["tense", "passive"]
+  },
+  {
+    "id": "write-compose-003",
+    "type": "compose",
+    "prompt": "Write a sentence using 'It is high time' to express urgency about environmental protection.",
+    "referenceAnswer": "It is high time we took action to protect the environment.",
+    "keywords": ["high time", "took"],
+    "hints": ["'It is high time + subject + past tense'", "Express something that should have been done already"],
+    "difficulty": 3,
+    "tags": ["subjunctive", "high-time"]
+  },
+  {
+    "id": "write-rewrite-008",
+    "type": "rewrite",
+    "prompt": "Rewrite using a gerund as subject: 'It is no use crying over spilt milk.'",
+    "referenceAnswer": "Crying over spilt milk is no use.",
+    "keywords": ["crying", "no use"],
+    "hints": ["Move the gerund phrase to the subject position", "Remove the introductory 'It is'"],
+    "difficulty": 2,
+    "tags": ["non-finite", "gerund"]
+  },
+  {
+    "id": "write-compose-004",
+    "type": "compose",
+    "prompt": "Write a conditional sentence about what you would do if you could travel back in time.",
+    "referenceAnswer": "If I could travel back in time, I would visit ancient Rome.",
+    "keywords": ["if", "could", "would"],
+    "hints": ["Use second conditional: If + past simple, would + verb", "Express an unreal/hypothetical situation"],
+    "difficulty": 2,
+    "tags": ["subjunctive", "conditional"]
+  }
+]

@@ -1,5 +1,5 @@
 /**
- * ChallengeScreen -- container screen for grammar quizzes and reading challenges.
+ * ChallengeScreen -- container screen for grammar, reading, vocabulary, and cloze challenges.
  * Manages question cycling, session scoring, and summary display.
  */
 
@@ -7,10 +7,13 @@ import { useState, useCallback, useMemo, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { GrammarQuiz } from '../components/mini-games/grammar/GrammarQuiz';
 import { ReadingChallenge } from '../components/mini-games/reading/ReadingChallenge';
+import { VocabularyQuiz, type VocabQuizQuestion } from '../components/mini-games/vocabulary/VocabularyQuiz';
+import { ClozeQuiz } from '../components/mini-games/cloze/ClozeQuiz';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
 import type { GrammarQuestion } from '../data/schemas/grammarSchema';
 import type { ReadingPassage, ReadingQuestion } from '../data/schemas/readingSchema';
+import type { ClozeQuestion } from '../data/schemas/clozeSchema';
 import {
   scoreGrammarSession,
   type GrammarAnswerResult,
@@ -21,6 +24,16 @@ import {
   type ReadingAnswerResult,
   type ReadingSessionResult,
 } from '../systems/scoring/readingScorer';
+import {
+  scoreVocabSession,
+  type VocabAnswerResult,
+  type VocabSessionResult,
+} from '../systems/scoring/vocabScorer';
+import {
+  scoreClozeSession,
+  type ClozeAnswerResult,
+  type ClozeSessionResult,
+} from '../systems/scoring/clozeScorer';
 
 // --- Prop types ---
 
@@ -29,6 +42,8 @@ interface GrammarChallengeData {
   readonly questions: readonly GrammarQuestion[];
   readonly passage?: undefined;
   readonly readingQuestions?: undefined;
+  readonly vocabQuestions?: undefined;
+  readonly clozeQuestions?: undefined;
 }
 
 interface ReadingChallengeData {
@@ -36,9 +51,29 @@ interface ReadingChallengeData {
   readonly passage: ReadingPassage;
   readonly readingQuestions: readonly ReadingQuestion[];
   readonly questions?: undefined;
+  readonly vocabQuestions?: undefined;
+  readonly clozeQuestions?: undefined;
 }
 
-type ChallengeData = GrammarChallengeData | ReadingChallengeData;
+interface VocabChallengeData {
+  readonly type: 'vocabulary';
+  readonly vocabQuestions: readonly VocabQuizQuestion[];
+  readonly questions?: undefined;
+  readonly passage?: undefined;
+  readonly readingQuestions?: undefined;
+  readonly clozeQuestions?: undefined;
+}
+
+interface ClozeChallengeData {
+  readonly type: 'cloze';
+  readonly clozeQuestions: readonly ClozeQuestion[];
+  readonly questions?: undefined;
+  readonly passage?: undefined;
+  readonly readingQuestions?: undefined;
+  readonly vocabQuestions?: undefined;
+}
+
+type ChallengeData = GrammarChallengeData | ReadingChallengeData | VocabChallengeData | ClozeChallengeData;
 
 export type ChallengeScreenProps = ChallengeData & {
   readonly onContinue: () => void;
@@ -63,6 +98,21 @@ interface ReadingQuestionRecord {
   readonly maxScore: number;
 }
 
+interface VocabQuestionRecord {
+  readonly questionIndex: number;
+  readonly isCorrect: boolean;
+  readonly score: number;
+  readonly maxScore: number;
+  readonly timeBonus: number;
+}
+
+interface ClozeQuestionRecord {
+  readonly questionIndex: number;
+  readonly isCorrect: boolean;
+  readonly score: number;
+  readonly maxScore: number;
+}
+
 // --- Component ---
 
 export function ChallengeScreen(props: ChallengeScreenProps) {
@@ -77,24 +127,34 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
   const [readingRecords, setReadingRecords] = useState<readonly ReadingQuestionRecord[]>([]);
   const [readingSession, setReadingSession] = useState<ReadingSessionResult | null>(null);
 
+  // --- Vocabulary state ---
+  const [vocabIndex, setVocabIndex] = useState(0);
+  const [vocabRecords, setVocabRecords] = useState<readonly VocabQuestionRecord[]>([]);
+  const [vocabSession, setVocabSession] = useState<VocabSessionResult | null>(null);
+
+  // --- Cloze state ---
+  const [clozeIndex, setClozeIndex] = useState(0);
+  const [clozeRecords, setClozeRecords] = useState<readonly ClozeQuestionRecord[]>([]);
+  const [clozeSession, setClozeSession] = useState<ClozeSessionResult | null>(null);
+
   // --- Shared state ---
   const [phase, setPhase] = useState<Phase>('playing');
   const sessionStartRef = useRef(Date.now());
   const [totalTimeMs, setTotalTimeMs] = useState(0);
 
   const totalScore = useMemo(() => {
-    if (type === 'grammar') {
-      return grammarRecords.reduce((sum, r) => sum + r.score, 0);
-    }
+    if (type === 'grammar') return grammarRecords.reduce((sum, r) => sum + r.score, 0);
+    if (type === 'vocabulary') return vocabRecords.reduce((sum, r) => sum + r.score, 0);
+    if (type === 'cloze') return clozeRecords.reduce((sum, r) => sum + r.score, 0);
     return readingRecords.reduce((sum, r) => sum + r.score, 0);
-  }, [type, grammarRecords, readingRecords]);
+  }, [type, grammarRecords, readingRecords, vocabRecords, clozeRecords]);
 
   const maxPossibleScore = useMemo(() => {
-    if (type === 'grammar') {
-      return grammarRecords.reduce((sum, r) => sum + r.maxScore, 0);
-    }
+    if (type === 'grammar') return grammarRecords.reduce((sum, r) => sum + r.maxScore, 0);
+    if (type === 'vocabulary') return vocabRecords.reduce((sum, r) => sum + r.maxScore, 0);
+    if (type === 'cloze') return clozeRecords.reduce((sum, r) => sum + r.maxScore, 0);
     return readingRecords.reduce((sum, r) => sum + r.maxScore, 0);
-  }, [type, grammarRecords, readingRecords]);
+  }, [type, grammarRecords, readingRecords, vocabRecords, clozeRecords]);
 
   // --- Grammar handlers ---
 
@@ -159,6 +219,73 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
       setPhase('summary');
     },
     [type, props],
+  );
+
+  // --- Vocabulary handler ---
+
+  const handleVocabComplete = useCallback(
+    (result: VocabAnswerResult) => {
+      if (type !== 'vocabulary' || !props.vocabQuestions) return;
+
+      const record: VocabQuestionRecord = {
+        questionIndex: vocabIndex,
+        isCorrect: result.isCorrect,
+        score: result.score,
+        maxScore: result.maxScore,
+        timeBonus: result.timeBonus,
+      };
+
+      const updatedRecords = [...vocabRecords, record];
+      setVocabRecords(updatedRecords);
+      playSfx(result.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
+
+      if (vocabIndex >= props.vocabQuestions.length - 1) {
+        const sessionResults = updatedRecords.map((r, i) => ({
+          isCorrect: r.isCorrect,
+          difficulty: props.vocabQuestions![i]?.difficulty ?? 1,
+        }));
+        setVocabSession(scoreVocabSession(sessionResults));
+        setTotalTimeMs(Date.now() - sessionStartRef.current);
+        playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
+        setPhase('summary');
+      } else {
+        setVocabIndex((prev) => prev + 1);
+      }
+    },
+    [type, props, vocabIndex, vocabRecords],
+  );
+
+  // --- Cloze handler ---
+
+  const handleClozeComplete = useCallback(
+    (result: ClozeAnswerResult) => {
+      if (type !== 'cloze' || !props.clozeQuestions) return;
+
+      const record: ClozeQuestionRecord = {
+        questionIndex: clozeIndex,
+        isCorrect: result.isCorrect,
+        score: result.score,
+        maxScore: result.maxScore,
+      };
+
+      const updatedRecords = [...clozeRecords, record];
+      setClozeRecords(updatedRecords);
+      playSfx(result.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
+
+      if (clozeIndex >= props.clozeQuestions.length - 1) {
+        const sessionResults = updatedRecords.map((r, i) => ({
+          isCorrect: r.isCorrect,
+          difficulty: props.clozeQuestions![i]?.difficulty ?? 1,
+        }));
+        setClozeSession(scoreClozeSession(sessionResults));
+        setTotalTimeMs(Date.now() - sessionStartRef.current);
+        playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
+        setPhase('summary');
+      } else {
+        setClozeIndex((prev) => prev + 1);
+      }
+    },
+    [type, props, clozeIndex, clozeRecords],
   );
 
   // --- Render helpers ---
@@ -261,13 +388,119 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
       );
     }
 
+    if (type === 'vocabulary' && props.vocabQuestions) {
+      const currentQuestion = props.vocabQuestions[vocabIndex];
+      if (!currentQuestion) return null;
+
+      return (
+        <div
+          className="w-full h-full flex flex-col"
+          style={{ backgroundColor: 'var(--color-academy-bg)' }}
+        >
+          <div
+            className="flex items-center gap-3 px-6 py-3"
+            style={{ borderBottom: '1px solid var(--color-academy-secondary)' }}
+          >
+            <span className="text-sm font-semibold" style={{ color: 'var(--color-academy-primary)' }}>
+              Vocabulary Quiz
+            </span>
+            <div className="flex-1 flex gap-1">
+              {props.vocabQuestions.map((_, i) => (
+                <div
+                  key={i}
+                  className="h-1 flex-1 rounded-full"
+                  style={{
+                    backgroundColor:
+                      i < vocabIndex
+                        ? 'var(--color-academy-success)'
+                        : i === vocabIndex
+                          ? 'var(--color-academy-primary)'
+                          : 'var(--color-academy-secondary)',
+                  }}
+                />
+              ))}
+            </div>
+            <span className="text-xs" style={{ color: 'var(--color-academy-muted)' }}>
+              {vocabIndex + 1}/{props.vocabQuestions.length}
+            </span>
+          </div>
+          <div className="flex-1 overflow-y-auto">
+            <VocabularyQuiz
+              key={currentQuestion.id}
+              question={currentQuestion}
+              onComplete={handleVocabComplete}
+            />
+          </div>
+        </div>
+      );
+    }
+
+    if (type === 'cloze' && props.clozeQuestions) {
+      const currentQuestion = props.clozeQuestions[clozeIndex];
+      if (!currentQuestion) return null;
+
+      return (
+        <div
+          className="w-full h-full flex flex-col"
+          style={{ backgroundColor: 'var(--color-academy-bg)' }}
+        >
+          <div
+            className="flex items-center gap-3 px-6 py-3"
+            style={{ borderBottom: '1px solid var(--color-academy-secondary)' }}
+          >
+            <span className="text-sm font-semibold" style={{ color: 'var(--color-academy-primary)' }}>
+              Fill in the Blank
+            </span>
+            <div className="flex-1 flex gap-1">
+              {props.clozeQuestions.map((_, i) => (
+                <div
+                  key={i}
+                  className="h-1 flex-1 rounded-full"
+                  style={{
+                    backgroundColor:
+                      i < clozeIndex
+                        ? 'var(--color-academy-success)'
+                        : i === clozeIndex
+                          ? 'var(--color-academy-primary)'
+                          : 'var(--color-academy-secondary)',
+                  }}
+                />
+              ))}
+            </div>
+            <span className="text-xs" style={{ color: 'var(--color-academy-muted)' }}>
+              {clozeIndex + 1}/{props.clozeQuestions.length}
+            </span>
+          </div>
+          <div className="flex-1 overflow-y-auto">
+            <ClozeQuiz
+              key={currentQuestion.id}
+              question={currentQuestion}
+              onComplete={handleClozeComplete}
+            />
+          </div>
+        </div>
+      );
+    }
+
     return null;
   }
 
   // --- Summary phase ---
 
-  const records = type === 'grammar' ? grammarRecords : readingRecords;
-  const session = type === 'grammar' ? grammarSession : readingSession;
+  const records = type === 'grammar'
+    ? grammarRecords
+    : type === 'vocabulary'
+      ? vocabRecords
+      : type === 'cloze'
+        ? clozeRecords
+        : readingRecords;
+  const session = type === 'grammar'
+    ? grammarSession
+    : type === 'vocabulary'
+      ? vocabSession
+      : type === 'cloze'
+        ? clozeSession
+        : readingSession;
   const percentage = maxPossibleScore > 0 ? Math.round((totalScore / maxPossibleScore) * 100) : 0;
 
   return (
@@ -286,7 +519,13 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
             className="text-2xl font-bold mb-2"
             style={{ color: 'var(--color-academy-primary)' }}
           >
-            {type === 'grammar' ? 'Grammar Quiz' : 'Reading Challenge'} Complete
+            {type === 'grammar'
+              ? 'Grammar Quiz'
+              : type === 'vocabulary'
+                ? 'Vocabulary Quiz'
+                : type === 'cloze'
+                  ? 'Fill in the Blank'
+                  : 'Reading Challenge'} Complete
           </h2>
           <p className="text-sm" style={{ color: 'var(--color-academy-muted)' }}>
             Time: {formatTime(totalTimeMs)}

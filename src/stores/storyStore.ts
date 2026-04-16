@@ -7,6 +7,7 @@ interface StoryStoreState {
   readonly visitedNodes: readonly string[];
   readonly choicesMade: Readonly<Record<string, number>>;
   readonly isDialogueActive: boolean;
+  readonly completedChapters: readonly string[];
 }
 
 interface StoryStoreActions {
@@ -15,6 +16,7 @@ interface StoryStoreActions {
   readonly makeChoice: (nodeId: string, choiceIndex: number, nextNodeId: string) => void;
   readonly endDialogue: () => void;
   readonly resetChapter: () => void;
+  readonly completeChapter: (chapterId: string) => void;
 }
 
 export const useStoryStore = create<StoryStoreState & StoryStoreActions>()(
@@ -25,6 +27,7 @@ export const useStoryStore = create<StoryStoreState & StoryStoreActions>()(
   visitedNodes: [],
   choicesMade: {},
   isDialogueActive: false,
+  completedChapters: [],
 
   startChapter: (chapterId, startNodeId) =>
     set({
@@ -61,6 +64,13 @@ export const useStoryStore = create<StoryStoreState & StoryStoreActions>()(
       choicesMade: {},
       isDialogueActive: false,
     }),
+
+  completeChapter: (chapterId) =>
+    set((state) => ({
+      completedChapters: state.completedChapters.includes(chapterId)
+        ? state.completedChapters
+        : [...state.completedChapters, chapterId],
+    })),
 }),
     {
       name: 'wkc-story-store',

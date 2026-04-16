@@ -91,3 +91,46 @@ export interface ReadingQuestion {
   readonly explanationZh: string;
   readonly questionType: ReadingQuestionType;
 }
+
+/** Cloze blank definition */
+export interface ClozeBlank {
+  readonly index: number;
+  readonly answer: string;
+  readonly distractors: readonly [string, string, string];
+}
+
+/** Cloze (fill-in-the-blank) question */
+export interface ClozeQuestion {
+  readonly id: string;
+  readonly sentence: string;
+  readonly blanks: readonly ClozeBlank[];
+  readonly explanation: string;
+  readonly difficulty: 1 | 2 | 3 | 4 | 5;
+  readonly tags: readonly string[];
+}
+
+/** Vocabulary quiz question — derived from VocabularyEntry at runtime */
+export interface VocabQuestion {
+  readonly id: string;
+  readonly word: string;
+  readonly correctDefinition: string;
+  readonly distractors: readonly [string, string, string];
+  readonly difficulty: 1 | 2 | 3 | 4 | 5;
+  /** 'word-to-def' = show word, pick definition; 'def-to-word' = show definition, pick word */
+  readonly mode: 'word-to-def' | 'def-to-word';
+}
+
+/** Writing prompt types */
+export type WritingPromptType = 'rewrite' | 'compose';
+
+/** Writing exercise prompt */
+export interface WritingPrompt {
+  readonly id: string;
+  readonly type: WritingPromptType;
+  readonly prompt: string;
+  readonly referenceAnswer: string;
+  readonly keywords: readonly string[];
+  readonly hints: readonly string[];
+  readonly difficulty: 1 | 2 | 3 | 4 | 5;
+  readonly tags: readonly string[];
+}

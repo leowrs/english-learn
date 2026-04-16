@@ -35,8 +35,9 @@ export interface SkillGate {
 
 /** Challenge trigger — launches a mini-game mid-dialogue */
 export interface ChallengeTrigger {
-  readonly type: 'grammar' | 'reading' | 'vocabulary';
-  readonly challengeId: string;
+  readonly type: 'grammar' | 'reading' | 'vocabulary' | 'cloze';
+  readonly challengeId?: string;
+  readonly difficulty?: number;
 }
 
 /** Single dialogue node in the story graph */
@@ -49,8 +50,8 @@ export interface DialogueNode {
   readonly expression?: string;
   /** Background image path for this node (overrides current background) */
   readonly background?: string;
-  /** Next node (linear flow). Null = end or choices required */
-  readonly nextNodeId?: string;
+  /** Next node (linear flow). Null/undefined = end or choices required */
+  readonly nextNodeId?: string | null;
   /** Branching choices */
   readonly choices?: readonly DialogueChoice[];
   /** Trigger a mini-game challenge */

@@ -18,8 +18,16 @@ import {
   type ReadingPassage,
   type ReadingQuestion,
 } from './schemas/readingSchema';
+import {
+  clozeQuestionSchema,
+  type ClozeQuestion,
+} from './schemas/clozeSchema';
+import {
+  writingPromptSchema,
+  type WritingPrompt,
+} from './schemas/writingSchema';
 
-export type { VocabularyEntry, GrammarQuestion, ReadingPassage, ReadingQuestion };
+export type { VocabularyEntry, GrammarQuestion, ReadingPassage, ReadingQuestion, ClozeQuestion, WritingPrompt };
 
 export interface ContentValidationError {
   readonly file: string;
@@ -147,4 +155,28 @@ export function filterByTags<T extends { tags: readonly string[] }>(
 ): readonly T[] {
   const tagSet = new Set(tags);
   return items.filter((item) => item.tags.some((t) => tagSet.has(t)));
+}
+
+/**
+ * Load and validate cloze questions from a JSON string.
+ */
+export function loadClozeQuestions(
+  jsonString: string,
+  fileName = 'cloze.json',
+): { items: readonly ClozeQuestion[]; errors: readonly ContentValidationError[] } {
+  const parsed = safeJsonParse(jsonString, fileName);
+  if (parsed.error) return { items: [], errors: [parsed.error] };
+  return validateArray(parsed.data, clozeQuestionSchema, fileName);
+}
+
+/**
+ * Load and validate writing prompts from a JSON string.
+ */
+export function loadWritingPrompts(
+  jsonString: string,
+  fileName = 'writing.json',
+): { items: readonly WritingPrompt[]; errors: readonly ContentValidationError[] } {
+  const parsed = safeJsonParse(jsonString, fileName);
+  if (parsed.error) return { items: [], errors: [parsed.error] };
+  return validateArray(parsed.data, writingPromptSchema, fileName);
 }

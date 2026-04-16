@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Writing Prompts",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "type", "prompt", "referenceAnswer", "keywords", "difficulty", "tags"],
+    "properties": {
+      "id": { "type": "string" },
+      "type": { "type": "string", "enum": ["rewrite", "compose"] },
+      "prompt": { "type": "string", "minLength": 10 },
+      "referenceAnswer": { "type": "string", "minLength": 5 },
+      "keywords": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+      "hints": { "type": "array", "items": { "type": "string" } },
+      "difficulty": { "type": "integer", "minimum": 1, "maximum": 5 },
+      "tags": { "type": "array", "items": { "type": "string" } }
+    }
+  }
+}

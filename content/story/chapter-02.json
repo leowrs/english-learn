@@ -1,0 +1,291 @@
+{
+  "chapters": [
+    {
+  "id": "chapter-02",
+  "number": 2,
+  "title": "The Library of Echoes",
+  "titleZh": "回响之图书馆",
+  "requiredSkills": {},
+  "characters": ["shenhe", "luyan", "suwan"],
+  "nodes": [
+    {
+      "id": "ch2-start",
+      "text": "The morning light filters through tall windows as you approach the Academy's legendary Library of Echoes.",
+      "background": "library",
+      "nextNodeId": "ch2-entrance"
+    },
+    {
+      "id": "ch2-entrance",
+      "text": "Ancient bookshelves line every wall, stretching up toward a vaulted ceiling painted with constellations.",
+      "background": "library",
+      "nextNodeId": "ch2-shenhe-greet"
+    },
+    {
+      "id": "ch2-shenhe-greet",
+      "characterId": "shenhe",
+      "expression": "smile",
+      "text": "Good morning! Welcome to the Library of Echoes. Every word spoken here resonates with centuries of wisdom.",
+      "background": "library",
+      "nextNodeId": "ch2-shenhe-explain"
+    },
+    {
+      "id": "ch2-shenhe-explain",
+      "characterId": "shenhe",
+      "expression": "default",
+      "text": "Today we'll explore the deeper structures of English — the subjunctive mood and conditional forms.",
+      "background": "library",
+      "nextNodeId": "ch2-grammar-intro"
+    },
+    {
+      "id": "ch2-grammar-intro",
+      "characterId": "shenhe",
+      "expression": "thinking",
+      "text": "Consider this: 'If I were you, I would study harder.' Why do we say 'were' instead of 'was'?",
+      "background": "library",
+      "nextNodeId": "ch2-choice-1"
+    },
+    {
+      "id": "ch2-choice-1",
+      "text": "How would you respond to Shen He's question?",
+      "background": "library",
+      "choices": [
+        {
+          "text": "Because it's the subjunctive mood for hypothetical situations.",
+          "nextNodeId": "ch2-correct-1"
+        },
+        {
+          "text": "I'm not sure, could you explain more?",
+          "nextNodeId": "ch2-explain-1"
+        },
+        {
+          "text": "Is it just an old-fashioned way of speaking?",
+          "nextNodeId": "ch2-partial-1"
+        }
+      ]
+    },
+    {
+      "id": "ch2-correct-1",
+      "characterId": "shenhe",
+      "expression": "smile",
+      "text": "Excellent! The subjunctive mood expresses wishes, hypotheticals, and demands. 'Were' is used regardless of the subject.",
+      "background": "library",
+      "nextNodeId": "ch2-quiz-1"
+    },
+    {
+      "id": "ch2-explain-1",
+      "characterId": "shenhe",
+      "expression": "default",
+      "text": "Of course! In English, the subjunctive mood uses 'were' for all subjects when expressing something contrary to fact.",
+      "background": "library",
+      "nextNodeId": "ch2-quiz-1"
+    },
+    {
+      "id": "ch2-partial-1",
+      "characterId": "shenhe",
+      "expression": "thinking",
+      "text": "Not quite — it's actually a grammatical mood called the subjunctive. It's still very much alive in modern English!",
+      "background": "library",
+      "nextNodeId": "ch2-quiz-1"
+    },
+    {
+      "id": "ch2-quiz-1",
+      "text": "Shen He opens a glowing tome. Golden letters float from the pages, forming a grammar challenge.",
+      "background": "library",
+      "triggerChallenge": {
+        "type": "grammar",
+        "difficulty": 2
+      },
+      "nextNodeId": "ch2-after-quiz-1"
+    },
+    {
+      "id": "ch2-after-quiz-1",
+      "characterId": "shenhe",
+      "expression": "smile",
+      "text": "Well done! The echoes of the library seem to hum with approval.",
+      "background": "library",
+      "nextNodeId": "ch2-garden-transition"
+    },
+    {
+      "id": "ch2-garden-transition",
+      "text": "Shen He leads you through a hidden door at the back of the library, opening onto a sunlit garden.",
+      "background": "garden",
+      "nextNodeId": "ch2-garden-arrive"
+    },
+    {
+      "id": "ch2-garden-arrive",
+      "text": "The Academy Garden is alive with color — flower beds border a stone path leading to a quiet study bench.",
+      "background": "garden",
+      "nextNodeId": "ch2-luyan-appear"
+    },
+    {
+      "id": "ch2-luyan-appear",
+      "characterId": "luyan",
+      "expression": "default",
+      "text": "Ah, there you are! I was just reviewing some vocabulary flashcards. Care to test your word knowledge?",
+      "background": "garden",
+      "nextNodeId": "ch2-vocab-choice"
+    },
+    {
+      "id": "ch2-vocab-choice",
+      "text": "Lu Yan holds up a deck of shimmering vocabulary cards.",
+      "background": "garden",
+      "choices": [
+        {
+          "text": "Sure, let's practice together!",
+          "nextNodeId": "ch2-vocab-challenge"
+        },
+        {
+          "text": "Can we start with easier words?",
+          "nextNodeId": "ch2-vocab-encourage"
+        }
+      ]
+    },
+    {
+      "id": "ch2-vocab-encourage",
+      "characterId": "luyan",
+      "expression": "smile",
+      "text": "Don't worry, I'll start with the basics. Every expert was once a beginner!",
+      "background": "garden",
+      "nextNodeId": "ch2-vocab-challenge"
+    },
+    {
+      "id": "ch2-vocab-challenge",
+      "text": "The vocabulary cards glow and rise into the air, transforming into a quiz.",
+      "background": "garden",
+      "triggerChallenge": {
+        "type": "vocabulary",
+        "difficulty": 2
+      },
+      "nextNodeId": "ch2-after-vocab"
+    },
+    {
+      "id": "ch2-after-vocab",
+      "characterId": "luyan",
+      "expression": "smile",
+      "text": "Impressive! Building a strong vocabulary is the foundation of language mastery.",
+      "background": "garden",
+      "nextNodeId": "ch2-suwan-arrive"
+    },
+    {
+      "id": "ch2-suwan-arrive",
+      "characterId": "suwan",
+      "expression": "default",
+      "text": "I couldn't help but overhear. Shall we try something more challenging? A fill-in-the-blank exercise!",
+      "background": "garden",
+      "nextNodeId": "ch2-cloze-intro"
+    },
+    {
+      "id": "ch2-cloze-intro",
+      "characterId": "suwan",
+      "expression": "thinking",
+      "text": "These exercises test your understanding of context and grammar together. Ready?",
+      "background": "garden",
+      "nextNodeId": "ch2-cloze-choice"
+    },
+    {
+      "id": "ch2-cloze-choice",
+      "text": "Su Wan traces patterns in the air, forming sentences with missing words.",
+      "background": "garden",
+      "choices": [
+        {
+          "text": "Bring it on!",
+          "nextNodeId": "ch2-cloze-challenge"
+        },
+        {
+          "text": "Could you give me some tips first?",
+          "nextNodeId": "ch2-cloze-tips"
+        }
+      ]
+    },
+    {
+      "id": "ch2-cloze-tips",
+      "characterId": "suwan",
+      "expression": "smile",
+      "text": "Read the whole sentence first. Look for clues in the surrounding words — they often hint at the correct form.",
+      "background": "garden",
+      "nextNodeId": "ch2-cloze-challenge"
+    },
+    {
+      "id": "ch2-cloze-challenge",
+      "text": "The floating sentences shimmer and solidify into a cloze exercise.",
+      "background": "garden",
+      "triggerChallenge": {
+        "type": "cloze",
+        "difficulty": 2
+      },
+      "nextNodeId": "ch2-after-cloze"
+    },
+    {
+      "id": "ch2-after-cloze",
+      "characterId": "suwan",
+      "expression": "smile",
+      "text": "Wonderful work! You're growing stronger with every challenge.",
+      "background": "garden",
+      "nextNodeId": "ch2-return-library"
+    },
+    {
+      "id": "ch2-return-library",
+      "text": "As the afternoon sun begins to set, you return to the library for one final lesson.",
+      "background": "library",
+      "nextNodeId": "ch2-shenhe-final"
+    },
+    {
+      "id": "ch2-shenhe-final",
+      "characterId": "shenhe",
+      "expression": "default",
+      "text": "You've made remarkable progress today. The Library of Echoes recognizes those who seek knowledge earnestly.",
+      "background": "library",
+      "nextNodeId": "ch2-choice-final"
+    },
+    {
+      "id": "ch2-choice-final",
+      "text": "A mysterious bookshelf slides open, revealing a hidden passage.",
+      "background": "library",
+      "choices": [
+        {
+          "text": "Step into the passage to explore.",
+          "nextNodeId": "ch2-explore-passage"
+        },
+        {
+          "text": "Ask Shen He about the passage first.",
+          "nextNodeId": "ch2-ask-passage"
+        },
+        {
+          "text": "Note it for later and continue studying.",
+          "nextNodeId": "ch2-study-more"
+        }
+      ]
+    },
+    {
+      "id": "ch2-explore-passage",
+      "text": "The passage leads to a small chamber filled with ancient scrolls — a preview of challenges yet to come.",
+      "background": "library",
+      "nextNodeId": "ch2-ending"
+    },
+    {
+      "id": "ch2-ask-passage",
+      "characterId": "shenhe",
+      "expression": "smile",
+      "text": "That passage leads to the Examination Hall. When you're ready, greater challenges await there.",
+      "background": "library",
+      "nextNodeId": "ch2-ending"
+    },
+    {
+      "id": "ch2-study-more",
+      "characterId": "shenhe",
+      "expression": "default",
+      "text": "A wise choice. Patience and diligence are the marks of a true scholar.",
+      "background": "library",
+      "nextNodeId": "ch2-ending"
+    },
+    {
+      "id": "ch2-ending",
+      "text": "The Library of Echoes falls silent as evening descends. Your journey through the Academy continues...",
+      "background": "library",
+      "nextNodeId": null
+    }
+  ]
+}
+  ]
+}
+

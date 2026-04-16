@@ -1,0 +1,162 @@
+[
+  {
+    "id": "cloze-001",
+    "sentence": "If I {{blank}} you, I would accept the offer.",
+    "blanks": [{ "index": 0, "answer": "were", "distractors": ["am", "was", "be"] }],
+    "explanation": "虚拟语气：与现在事实相反，用 were",
+    "difficulty": 3,
+    "tags": ["subjunctive", "conditional"]
+  },
+  {
+    "id": "cloze-002",
+    "sentence": "It is essential that every student {{blank}} the assignment on time.",
+    "blanks": [{ "index": 0, "answer": "submit", "distractors": ["submits", "submitted", "will submit"] }],
+    "explanation": "mandative subjunctive: essential that + 主语 + 动词原形",
+    "difficulty": 3,
+    "tags": ["subjunctive", "mandative"]
+  },
+  {
+    "id": "cloze-003",
+    "sentence": "She wishes she {{blank}} harder for the exam last week.",
+    "blanks": [{ "index": 0, "answer": "had studied", "distractors": ["studied", "has studied", "would study"] }],
+    "explanation": "wish + 过去完成时，表示对过去的遗憾",
+    "difficulty": 3,
+    "tags": ["subjunctive", "wish"]
+  },
+  {
+    "id": "cloze-004",
+    "sentence": "The manager insisted that the report {{blank}} before Friday.",
+    "blanks": [{ "index": 0, "answer": "be completed", "distractors": ["is completed", "was completed", "will be completed"] }],
+    "explanation": "insist that + 主语 + (should) + 动词原形",
+    "difficulty": 4,
+    "tags": ["subjunctive", "mandative"]
+  },
+  {
+    "id": "cloze-005",
+    "sentence": "{{blank}} the weather fine, we would go on a picnic.",
+    "blanks": [{ "index": 0, "answer": "Were", "distractors": ["Was", "Is", "If"] }],
+    "explanation": "虚拟语气倒装：Were + 主语 ... = If + 主语 + were ...",
+    "difficulty": 4,
+    "tags": ["subjunctive", "inversion"]
+  },
+  {
+    "id": "cloze-006",
+    "sentence": "I would rather you {{blank}} me the truth yesterday.",
+    "blanks": [{ "index": 0, "answer": "had told", "distractors": ["told", "tell", "have told"] }],
+    "explanation": "would rather + 主语 + 过去完成时（对过去的虚拟）",
+    "difficulty": 4,
+    "tags": ["subjunctive", "would-rather"]
+  },
+  {
+    "id": "cloze-007",
+    "sentence": "The teacher suggested that we {{blank}} more attention to pronunciation.",
+    "blanks": [{ "index": 0, "answer": "pay", "distractors": ["paid", "should paid", "paying"] }],
+    "explanation": "suggest that + 主语 + (should) + 动词原形",
+    "difficulty": 2,
+    "tags": ["subjunctive", "mandative"]
+  },
+  {
+    "id": "cloze-008",
+    "sentence": "Not only {{blank}} the book, but she also wrote a review.",
+    "blanks": [{ "index": 0, "answer": "did she read", "distractors": ["she read", "she did read", "had she read"] }],
+    "explanation": "Not only 位于句首引起部分倒装",
+    "difficulty": 3,
+    "tags": ["inversion", "not-only"]
+  },
+  {
+    "id": "cloze-009",
+    "sentence": "It is high time we {{blank}} measures to protect the environment.",
+    "blanks": [{ "index": 0, "answer": "took", "distractors": ["take", "taken", "will take"] }],
+    "explanation": "It is high time + 过去式（虚拟语气）",
+    "difficulty": 3,
+    "tags": ["subjunctive", "high-time"]
+  },
+  {
+    "id": "cloze-010",
+    "sentence": "He speaks as if he {{blank}} everything about the topic.",
+    "blanks": [{ "index": 0, "answer": "knew", "distractors": ["knows", "has known", "knowing"] }],
+    "explanation": "as if + 过去式，表示与现在事实相反的虚拟",
+    "difficulty": 2,
+    "tags": ["subjunctive", "as-if"]
+  },
+  {
+    "id": "cloze-011",
+    "sentence": "The project, along with its associated costs, {{blank}} approved by the board.",
+    "blanks": [{ "index": 0, "answer": "was", "distractors": ["were", "have been", "are"] }],
+    "explanation": "along with 不影响主语单复数，主语 project 为单数",
+    "difficulty": 2,
+    "tags": ["agreement", "subject-verb"]
+  },
+  {
+    "id": "cloze-012",
+    "sentence": "Having {{blank}} the letter, she put it back in the envelope.",
+    "blanks": [{ "index": 0, "answer": "read", "distractors": ["reading", "been read", "to read"] }],
+    "explanation": "现在分词完成式：Having + 过去分词",
+    "difficulty": 2,
+    "tags": ["non-finite", "participle"]
+  },
+  {
+    "id": "cloze-013",
+    "sentence": "The children were made {{blank}} their homework before watching TV.",
+    "blanks": [{ "index": 0, "answer": "to finish", "distractors": ["finish", "finishing", "finished"] }],
+    "explanation": "be made to do（被动语态中需要加 to）",
+    "difficulty": 3,
+    "tags": ["non-finite", "infinitive"]
+  },
+  {
+    "id": "cloze-014",
+    "sentence": "There is no point {{blank}} about something you cannot change.",
+    "blanks": [{ "index": 0, "answer": "worrying", "distractors": ["to worry", "worry", "worried"] }],
+    "explanation": "There is no point (in) doing sth. 固定搭配",
+    "difficulty": 2,
+    "tags": ["non-finite", "gerund"]
+  },
+  {
+    "id": "cloze-015",
+    "sentence": "Hardly {{blank}} the station when the train departed.",
+    "blanks": [{ "index": 0, "answer": "had we reached", "distractors": ["we had reached", "did we reach", "we reached"] }],
+    "explanation": "Hardly ... when ... 倒装结构，主句用过去完成时",
+    "difficulty": 4,
+    "tags": ["inversion", "hardly-when"]
+  },
+  {
+    "id": "cloze-016",
+    "sentence": "The theory {{blank}} by scientists for decades is now widely accepted.",
+    "blanks": [{ "index": 0, "answer": "studied", "distractors": ["studying", "to study", "having studied"] }],
+    "explanation": "过去分词作后置定语，表示被动含义",
+    "difficulty": 3,
+    "tags": ["non-finite", "participle"]
+  },
+  {
+    "id": "cloze-017",
+    "sentence": "Were it not for your help, I {{blank}} the exam.",
+    "blanks": [{ "index": 0, "answer": "would have failed", "distractors": ["will fail", "had failed", "would fail"] }],
+    "explanation": "虚拟语气倒装 + 对过去的虚拟：would have + 过去分词",
+    "difficulty": 5,
+    "tags": ["subjunctive", "inversion", "conditional"]
+  },
+  {
+    "id": "cloze-018",
+    "sentence": "She demanded that he {{blank}} an apology to the whole class.",
+    "blanks": [{ "index": 0, "answer": "make", "distractors": ["makes", "made", "would make"] }],
+    "explanation": "demand that + 主语 + (should) + 动词原形",
+    "difficulty": 3,
+    "tags": ["subjunctive", "mandative"]
+  },
+  {
+    "id": "cloze-019",
+    "sentence": "Neither the students nor the teacher {{blank}} aware of the schedule change.",
+    "blanks": [{ "index": 0, "answer": "was", "distractors": ["were", "is", "are"] }],
+    "explanation": "neither...nor... 就近原则，teacher 为单数",
+    "difficulty": 2,
+    "tags": ["agreement", "neither-nor"]
+  },
+  {
+    "id": "cloze-020",
+    "sentence": "He avoided {{blank}} the question by changing the subject.",
+    "blanks": [{ "index": 0, "answer": "answering", "distractors": ["to answer", "answer", "answered"] }],
+    "explanation": "avoid + doing（动名词作宾语）",
+    "difficulty": 1,
+    "tags": ["non-finite", "gerund"]
+  }
+]
