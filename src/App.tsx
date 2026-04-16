@@ -12,6 +12,7 @@ import { usePlayerStore } from './stores/playerStore';
 import { useSrsStore } from './stores/srsStore';
 import { useSettingsStore } from './stores/settingsStore';
 import { generateDailyQuests } from './systems/quest/dailyQuestGen';
+import { checkStreak } from './systems/quest/streakManager';
 import {
   useStoryContent,
   useGrammarQuestions,
@@ -27,9 +28,8 @@ export function App() {
   const [currentScreen, setCurrentScreen] = useState<Screen>('main-menu');
   const [challengeMode, setChallengeMode] = useState<ChallengeMode>(null);
 
-  const { dailyQuests, setQuests, streakDays, todayCheckedIn, checkIn, setStreak } = useQuestStore();
+  const { dailyQuests, setQuests, streakDays, todayCheckedIn, lastCheckInDate, checkIn, setStreak } = useQuestStore();
   const playerLevel = usePlayerStore((s) => s.profile.level);
-  const playerStreak = usePlayerStore((s) => s.profile.streakDays);
   const dueToday = useSrsStore((s) => s.stats.dueToday);
 
   // Load content
@@ -66,10 +66,13 @@ export function App() {
   useEffect(() => {
     if (!todayCheckedIn) {
       const today = new Date().toISOString().split('T')[0]!;
-      checkIn(today);
-      setStreak(playerStreak + 1);
+      const result = checkStreak(lastCheckInDate, today);
+      if (result.isNewDay) {
+        checkIn(today);
+        setStreak(result.streakBroken ? 1 : streakDays + 1);
+      }
     }
-  }, [todayCheckedIn, checkIn, setStreak, playerStreak]);
+  }, [todayCheckedIn, lastCheckInDate, checkIn, setStreak, streakDays]);
 
   const goBack = useCallback(() => {
     setCurrentScreen('main-menu');
