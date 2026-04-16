@@ -8,3 +8,5 @@ dist-electron/
 !.env.example
 coverage/
 *.tsbuildinfo
+release/
+*.exe
