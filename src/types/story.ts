@@ -87,6 +87,6 @@ export interface ChapterData {
 export interface StoryState {
   readonly currentChapterId: string;
   readonly currentNodeId: string;
-  readonly visitedNodes: ReadonlySet<string>;
+  readonly visitedNodes: readonly string[];
   readonly choicesMade: Readonly<Record<string, number>>;
 }

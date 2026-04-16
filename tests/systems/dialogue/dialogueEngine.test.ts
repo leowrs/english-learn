@@ -116,7 +116,7 @@ describe('createStoryState', () => {
     const state = createStoryState('chapter-01', 'start');
     expect(state.currentChapterId).toBe('chapter-01');
     expect(state.currentNodeId).toBe('start');
-    expect(state.visitedNodes.size).toBe(0);
+    expect(state.visitedNodes.length).toBe(0);
     expect(Object.keys(state.choicesMade)).toHaveLength(0);
   });
 });
@@ -261,7 +261,7 @@ describe('advanceToNode', () => {
     expect(result).not.toBeNull();
     expect(result?.node.id).toBe('intro-2');
     expect(result?.state.currentNodeId).toBe('intro-2');
-    expect(result?.state.visitedNodes.has('intro-2')).toBe(true);
+    expect(result?.state.visitedNodes.includes('intro-2')).toBe(true);
     expect(result?.isEnd).toBe(false);
   });
 
@@ -291,9 +291,9 @@ describe('advanceToNode', () => {
 
   it('should not mutate original state', () => {
     const state = createStoryState('chapter-01', 'start');
-    const originalSize = state.visitedNodes.size;
+    const originalLength = state.visitedNodes.length;
     advanceToNode(sampleChapter, state, 'intro-2', makeSkills());
-    expect(state.visitedNodes.size).toBe(originalSize);
+    expect(state.visitedNodes.length).toBe(originalLength);
     expect(state.currentNodeId).toBe('start');
   });
 

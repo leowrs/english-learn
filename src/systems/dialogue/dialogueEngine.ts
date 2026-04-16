@@ -38,7 +38,7 @@ export function createStoryState(
   return {
     currentChapterId: chapterId,
     currentNodeId: startNodeId,
-    visitedNodes: new Set<string>(),
+    visitedNodes: [],
     choicesMade: {},
   };
 }
@@ -143,8 +143,9 @@ export function advanceToNode(
   const node = findNode(chapter, nodeId);
   if (!node) return null;
 
-  const newVisitedNodes = new Set(state.visitedNodes);
-  newVisitedNodes.add(nodeId);
+  const newVisitedNodes = state.visitedNodes.includes(nodeId)
+    ? state.visitedNodes
+    : [...state.visitedNodes, nodeId];
 
   const newState: StoryState = {
     ...state,
@@ -228,7 +229,7 @@ export function getChapterProgress(
   state: StoryState,
 ): { readonly total: number; readonly visited: number; readonly percentage: number } {
   const total = chapter.nodes.length;
-  const visited = state.visitedNodes.size;
+  const visited = state.visitedNodes.length;
   const percentage = total > 0 ? Math.round((visited / total) * 100) : 0;
   return { total, visited, percentage };
 }
