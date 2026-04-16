@@ -1,9 +1,10 @@
 /**
  * StoryScreen — the visual novel gameplay screen.
  * Manages dialogue flow, character display, choices, and challenge triggers.
+ * Persists story progress via storyStore and supports background transitions.
  */
 
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import { Background } from '../components/story/Background';
 import { CharacterDisplay, type CharacterSlot } from '../components/story/CharacterDisplay';
 import { DialogueBox } from '../components/story/DialogueBox';
@@ -15,6 +16,7 @@ import {
   makeChoice,
   type DialogueAdvanceResult,
 } from '../systems/dialogue/dialogueEngine';
+import { useStoryStore } from '../stores/storyStore';
 import type { ChapterData, Character } from '../types/story';
 import type { SkillProfile } from '../types/game';
 
@@ -39,21 +41,44 @@ export function StoryScreen({
   onChallengeTriggered,
   onBack,
 }: StoryScreenProps) {
+  const storyStore = useStoryStore();
   const firstNodeId = chapter.nodes[0]?.id ?? '';
+
+  // Resume from saved progress or start fresh
+  const startNodeId = useMemo(() => {
+    if (storyStore.currentChapterId === chapter.id && storyStore.currentNodeId) {
+      const savedNode = chapter.nodes.find((n) => n.id === storyStore.currentNodeId);
+      if (savedNode) return storyStore.currentNodeId;
+    }
+    return firstNodeId;
+  }, [chapter.id, chapter.nodes, storyStore.currentChapterId, storyStore.currentNodeId, firstNodeId]);
+
   const initialState = useMemo(
-    () => createStoryState(chapter.id, firstNodeId),
-    [chapter.id, firstNodeId],
+    () => createStoryState(chapter.id, startNodeId),
+    [chapter.id, startNodeId],
   );
 
   const initialResult = useMemo(
-    () => advanceToNode(chapter, initialState, firstNodeId, skills),
-    [chapter, initialState, firstNodeId, skills],
+    () => advanceToNode(chapter, initialState, startNodeId, skills),
+    [chapter, initialState, startNodeId, skills],
   );
 
   const [currentResult, setCurrentResult] = useState<DialogueAdvanceResult | null>(initialResult);
   const [phase, setPhase] = useState<StoryPhase>(
     initialResult?.availableChoices.length ? 'choices' : 'dialogue',
   );
+
+  // Derive initial background from chapter nodes up to the starting node
+  const initialBackground = useMemo(() => {
+    let bg = 'academy-hall';
+    for (const node of chapter.nodes) {
+      if (node.background) bg = node.background;
+      if (node.id === startNodeId) break;
+    }
+    return bg;
+  }, [chapter.nodes, startNodeId]);
+
+  const [currentBackground, setCurrentBackground] = useState<string>(initialBackground);
 
   const characterMap = useMemo(() => {
     const map = new Map<string, Character>();
@@ -65,6 +90,26 @@ export function StoryScreen({
 
   const currentNode = currentResult?.node;
   const currentState = currentResult?.state ?? initialState;
+
+  // Update background when node changes
+  useEffect(() => {
+    if (currentNode?.background) {
+      setCurrentBackground(currentNode.background);
+    }
+  }, [currentNode]);
+
+  // Persist progress to storyStore
+  const prevNodeIdRef = useRef<string | undefined>(undefined);
+  useEffect(() => {
+    if (currentNode && currentNode.id !== prevNodeIdRef.current) {
+      prevNodeIdRef.current = currentNode.id;
+      if (storyStore.currentChapterId !== chapter.id) {
+        storyStore.startChapter(chapter.id, currentNode.id);
+      } else {
+        storyStore.advanceToNode(currentNode.id);
+      }
+    }
+  }, [currentNode, chapter.id, storyStore]);
 
   const speakingCharacter = currentNode?.characterId
     ? characterMap.get(currentNode.characterId)
@@ -123,6 +168,18 @@ export function StoryScreen({
     }
   }, [chapter, currentState, skills]);
 
+  // Keyboard navigation: Space/Enter to advance dialogue
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (phase === 'dialogue' && (e.key === ' ' || e.key === 'Enter')) {
+        e.preventDefault();
+        handleAdvance();
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [phase, handleAdvance]);
+
   if (!currentNode) {
     return (
       <div className="w-full h-full flex items-center justify-center"
@@ -134,7 +191,7 @@ export function StoryScreen({
 
   return (
     <div className="w-full h-full relative overflow-hidden">
-      <Background imageUrl={currentNode.background ?? '/assets/backgrounds/academy-hall.jpg'} />
+      <Background imageUrl={currentBackground} />
 
       <CharacterDisplay characters={activeCharacters} />
 

@@ -17,6 +17,7 @@ interface SrsStoreActions {
   readonly endReview: () => void;
   readonly updateStats: (stats: SrsStats) => void;
   readonly setQueue: (cards: readonly SrsCard[]) => void;
+  readonly addCards: (cards: readonly SrsCard[]) => void;
   readonly updateCard: (cardId: string, updates: Partial<Pick<SrsCard, 'easeFactor' | 'interval' | 'repetitions' | 'nextReviewDate' | 'lastReviewDate' | 'isLeech' | 'leechCount'>>) => void;
 }
 
@@ -60,6 +61,15 @@ export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
   updateStats: (stats) => set({ stats }),
 
   setQueue: (cards) => set({ reviewQueue: cards }),
+
+  addCards: (cards) =>
+    set((state) => {
+      const existingIds = new Set(state.reviewQueue.map((c) => c.id));
+      const newCards = cards.filter((c) => !existingIds.has(c.id));
+      return newCards.length > 0
+        ? { reviewQueue: [...state.reviewQueue, ...newCards] }
+        : {};
+    }),
 
   updateCard: (cardId, updates) =>
     set((state) => ({

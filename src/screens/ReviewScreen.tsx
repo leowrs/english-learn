@@ -3,15 +3,19 @@
  *
  * Displays due cards one-by-one using FlashCard, records grades via SM-2,
  * shows session progress and a summary at the end.
+ * Auto-seeds cards from vocabulary if queue is empty.
  */
 
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FlashCard } from '../components/common/FlashCard';
 import { ProgressBar } from '../components/ui/ProgressBar';
 import { useSrsStore } from '../stores/srsStore';
 import { usePlayerStore } from '../stores/playerStore';
+import { useSettingsStore } from '../stores/settingsStore';
 import { calculateSm2 } from '../systems/srs/sm2';
+import { seedNewCards } from '../systems/srs/cardSeeder';
+import { useVocabulary } from '../hooks/useContent';
 import type { ReviewGrade } from '../types/srs';
 
 interface SessionSummary {
@@ -56,13 +60,29 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
     advanceCard,
     endReview,
     updateCard,
+    addCards,
+    startReview,
   } = useSrsStore();
 
   const addXp = usePlayerStore((s) => s.addXp);
   const addSkillXp = usePlayerStore((s) => s.addSkillXp);
+  const dailyNewWordLimit = useSettingsStore((s) => s.dailyNewWordLimit);
+  const vocabContent = useVocabulary();
 
   const [cardStartTime, setCardStartTime] = useState(() => Date.now());
   const [showSummary, setShowSummary] = useState(false);
+
+  // Auto-seed SRS cards from vocabulary when queue is empty
+  useEffect(() => {
+    if (reviewQueue.length === 0 && vocabContent.data.length > 0 && !isReviewActive) {
+      const existingIds = new Set(reviewQueue.map((c) => c.vocabularyId));
+      const newCards = seedNewCards(vocabContent.data, existingIds, dailyNewWordLimit);
+      if (newCards.length > 0) {
+        addCards(newCards);
+        startReview(newCards);
+      }
+    }
+  }, [reviewQueue.length, vocabContent.data, isReviewActive, dailyNewWordLimit, addCards, startReview]);
 
   const currentCard = useMemo(
     () => (currentIndex < reviewQueue.length ? reviewQueue[currentIndex] : undefined),

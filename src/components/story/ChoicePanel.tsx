@@ -1,8 +1,9 @@
 /**
  * ChoicePanel — displays branching dialogue options for the player.
- * Supports skill-gated choices with visual indicators.
+ * Supports skill-gated choices with visual indicators and keyboard navigation (1-4).
  */
 
+import { useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import type { DialogueChoice } from '../../types/story';
 import type { SkillProfile } from '../../types/game';
@@ -15,6 +16,24 @@ export interface ChoicePanelProps {
 }
 
 export function ChoicePanel({ choices, skills, onChoose }: ChoicePanelProps) {
+  const handleKeyDown = useCallback(
+    (e: KeyboardEvent) => {
+      const num = parseInt(e.key, 10);
+      if (num >= 1 && num <= choices.length) {
+        const index = num - 1;
+        const choice = choices[index];
+        if (choice && isChoiceAvailable(choice, skills)) {
+          onChoose(index);
+        }
+      }
+    },
+    [choices, skills, onChoose],
+  );
+
+  useEffect(() => {
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [handleKeyDown]);
   return (
     <div className="absolute bottom-0 left-0 right-0 mx-auto max-w-2xl px-4 pb-6">
       <div className="flex flex-col gap-2">
@@ -56,6 +75,7 @@ export function ChoicePanel({ choices, skills, onChoose }: ChoicePanelProps) {
                       : 'var(--color-academy-muted)',
                   }}
                 >
+                  <span className="text-xs opacity-50 mr-2">[{index + 1}]</span>
                   {choice.text}
                 </span>
                 {hasRequirement && !available && (

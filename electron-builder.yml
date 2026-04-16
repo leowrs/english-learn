@@ -1,0 +1,38 @@
+appId: com.wordkeeper.chronicle
+productName: "The Word Keeper's Chronicle"
+copyright: Copyright 2024
+
+directories:
+  output: release
+  buildResources: assets
+
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+
+extraResources:
+  - from: content
+    to: content
+    filter:
+      - "**/*.json"
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: assets/images/icon.ico
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: "Word Keeper's Chronicle"
+
+portable:
+  artifactName: "${productName}-${version}-portable.${ext}"

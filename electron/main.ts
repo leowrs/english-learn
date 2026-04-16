@@ -1,5 +1,6 @@
-import { app, BrowserWindow } from 'electron';
+import { app, BrowserWindow, protocol, net } from 'electron';
 import path from 'path';
+import { pathToFileURL } from 'url';
 
 const isDev = !app.isPackaged;
 
@@ -27,7 +28,16 @@ function createWindow() {
   }
 }
 
-app.whenReady().then(createWindow);
+// Register custom protocol for content access in production
+app.whenReady().then(() => {
+  if (!isDev) {
+    protocol.handle('content', (request) => {
+      const filePath = path.join(__dirname, '../dist/content', request.url.slice('content://'.length));
+      return net.fetch(pathToFileURL(filePath).toString());
+    });
+  }
+  createWindow();
+});
 
 app.on('window-all-closed', () => {
   if (process.platform !== 'darwin') {

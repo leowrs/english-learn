@@ -1,0 +1,99 @@
+/**
+ * MainMenuScreen — Main navigation hub.
+ */
+
+import { motion } from 'framer-motion';
+import { StreakBanner } from '../components/ui/StreakBanner';
+import { DailyQuestList } from '../components/ui/DailyQuestList';
+import type { DailyQuest } from '../types/game';
+
+export type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings';
+
+export interface MainMenuScreenProps {
+  readonly onNavigate: (screen: Screen) => void;
+  readonly streakDays: number;
+  readonly dailyQuests: readonly DailyQuest[];
+  readonly dueToday: number;
+  readonly isLoading: boolean;
+  readonly grammarCount: number;
+  readonly readingCount: number;
+}
+
+export function MainMenuScreen({
+  onNavigate,
+  streakDays,
+  dailyQuests,
+  dueToday,
+  isLoading,
+  grammarCount,
+  readingCount,
+}: MainMenuScreenProps) {
+  const challengeSubLabel = isLoading
+    ? 'Loading content...'
+    : `${grammarCount} grammar questions, ${readingCount} passages`;
+
+  const menuItems: ReadonlyArray<{ screen: Screen; label: string; sublabel: string }> = [
+    { screen: 'story', label: 'Continue Story', sublabel: 'Chapter 1: The First Word' },
+    { screen: 'review', label: 'Morning Meditation', sublabel: dueToday > 0 ? `${dueToday} cards due` : 'All caught up!' },
+    { screen: 'challenge', label: 'Challenge Arena', sublabel: challengeSubLabel },
+    { screen: 'profile', label: 'Scholar Profile', sublabel: 'Skills & Progress' },
+    { screen: 'settings', label: 'Settings', sublabel: 'Audio, Display, Data' },
+  ];
+
+  return (
+    <div className="flex-1 flex flex-col items-center px-4 py-8 overflow-y-auto">
+      <motion.h1
+        className="text-4xl font-bold tracking-wide mb-1"
+        style={{ color: 'var(--color-academy-primary)' }}
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+      >
+        The Word Keeper&apos;s Chronicle
+      </motion.h1>
+      <motion.p
+        className="text-lg mb-6"
+        style={{ color: 'var(--color-academy-muted)' }}
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.1 }}
+      >
+        Academy of Linguistic Arts
+      </motion.p>
+
+      <div className="w-full max-w-md mb-6">
+        <StreakBanner streakDays={streakDays} isNewDay={streakDays > 0} />
+      </div>
+
+      <div className="flex flex-col gap-3 w-full max-w-md mb-6">
+        {menuItems.map(({ screen, label, sublabel }, index) => (
+          <motion.button
+            key={screen}
+            className="px-6 py-4 rounded-lg text-left transition-colors cursor-pointer"
+            style={{
+              backgroundColor: 'var(--color-academy-surface)',
+              borderLeft: '3px solid var(--color-academy-primary)',
+            }}
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ delay: 0.15 + index * 0.05 }}
+            whileHover={{ scale: 1.02 }}
+            onClick={() => onNavigate(screen)}
+          >
+            <div className="font-semibold" style={{ color: 'var(--color-academy-text)' }}>
+              {label}
+            </div>
+            <div className="text-sm" style={{ color: 'var(--color-academy-muted)' }}>
+              {sublabel}
+            </div>
+          </motion.button>
+        ))}
+      </div>
+
+      {dailyQuests.length > 0 && (
+        <div className="w-full max-w-md">
+          <DailyQuestList quests={dailyQuests} />
+        </div>
+      )}
+    </div>
+  );
+}

@@ -35,6 +35,7 @@ export const dialogueNodeSchema = z.object({
   characterId: z.string().optional(),
   text: z.string(),
   expression: z.string().optional(),
+  background: z.string().optional(),
   nextNodeId: z.string().optional(),
   choices: z.array(dialogueChoiceSchema).optional(),
   triggerChallenge: z

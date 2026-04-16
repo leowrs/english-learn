@@ -13,6 +13,7 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "lint": "tsc --noEmit",
+    "validate": "npx tsx tools/validate-content.ts",
     "electron:dev": "tsc -p tsconfig.electron.json && concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
     "electron:build": "tsc -p tsconfig.electron.json && npm run build && electron-builder"
   },
@@ -24,7 +25,6 @@
     "howler": "^2.2.4",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
-    "react-router-dom": "^7.14.1",
     "sql.js": "^1.14.1",
     "zod": "^4.3.6",
     "zustand": "^5.0.12"

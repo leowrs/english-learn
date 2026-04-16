@@ -11,6 +11,7 @@
         {
           "id": "c01-001",
           "text": "The iron gates of the Academy of Linguistic Arts loom ahead, carved with words in a dozen languages. Each inscription pulses faintly, as if the letters themselves are breathing.",
+          "background": "gate-entrance",
           "nextNodeId": "c01-002"
         },
         {
@@ -66,6 +67,7 @@
         {
           "id": "c01-010",
           "text": "Before you can respond, a voice cuts across the courtyard like a firecracker.",
+          "background": "courtyard",
           "nextNodeId": "c01-011"
         },
         {
@@ -242,6 +244,7 @@
         {
           "id": "c01-029",
           "text": "The next few hours blur together. Lu Yan's vocabulary knowledge is genuinely impressive -- he knows words you've never even seen. In return, you work through sentence structures together, drilling patterns until they stick.",
+          "background": "study-hall",
           "nextNodeId": "c01-030"
         },
         {
@@ -294,6 +297,7 @@
           "characterId": "luyan",
           "text": "Hey. Whatever happens tomorrow -- thanks for today. I mean it. First time anyone actually made grammar make sense to me.",
           "expression": "default",
+          "background": "dormitory",
           "nextNodeId": "c01-038"
         },
         {
