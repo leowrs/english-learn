@@ -7,6 +7,8 @@ import { useState, useCallback, useMemo, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { GrammarQuiz } from '../components/mini-games/grammar/GrammarQuiz';
 import { ReadingChallenge } from '../components/mini-games/reading/ReadingChallenge';
+import { playSfx } from '../systems/audio/audioManager';
+import { SFX_KEYS } from '../systems/audio/audioKeys';
 import type { GrammarQuestion } from '../data/schemas/grammarSchema';
 import type { ReadingPassage, ReadingQuestion } from '../data/schemas/readingSchema';
 import {
@@ -114,6 +116,9 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
       const updatedRecords = [...grammarRecords, record];
       setGrammarRecords(updatedRecords);
 
+      // Play audio feedback
+      playSfx(result.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
+
       if (grammarIndex >= props.questions.length - 1) {
         const sessionResults = updatedRecords.map((r, i) => ({
           isCorrect: r.isCorrect,
@@ -121,6 +126,7 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
         }));
         setGrammarSession(scoreGrammarSession(sessionResults));
         setTotalTimeMs(Date.now() - sessionStartRef.current);
+        playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
         setPhase('summary');
       } else {
         setGrammarIndex((prev) => prev + 1);
@@ -149,6 +155,7 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
       }));
       setReadingSession(scoreReadingSession(sessionResults));
       setTotalTimeMs(Date.now() - sessionStartRef.current);
+      playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
       setPhase('summary');
     },
     [type, props],

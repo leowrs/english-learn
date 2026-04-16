@@ -2,9 +2,12 @@
  * MainMenuScreen — Main navigation hub.
  */
 
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import { motion } from 'framer-motion';
 import { StreakBanner } from '../components/ui/StreakBanner';
 import { DailyQuestList } from '../components/ui/DailyQuestList';
+import { playSfx } from '../systems/audio/audioManager';
+import { SFX_KEYS } from '../systems/audio/audioKeys';
 import type { DailyQuest } from '../types/game';
 
 export type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings';
@@ -32,13 +35,40 @@ export function MainMenuScreen({
     ? 'Loading content...'
     : `${grammarCount} grammar questions, ${readingCount} passages`;
 
-  const menuItems: ReadonlyArray<{ screen: Screen; label: string; sublabel: string }> = [
+  const menuItems = useMemo<ReadonlyArray<{ screen: Screen; label: string; sublabel: string }>>(() => [
     { screen: 'story', label: 'Continue Story', sublabel: 'Chapter 1: The First Word' },
     { screen: 'review', label: 'Morning Meditation', sublabel: dueToday > 0 ? `${dueToday} cards due` : 'All caught up!' },
     { screen: 'challenge', label: 'Challenge Arena', sublabel: challengeSubLabel },
     { screen: 'profile', label: 'Scholar Profile', sublabel: 'Skills & Progress' },
     { screen: 'settings', label: 'Settings', sublabel: 'Audio, Display, Data' },
-  ];
+  ], [dueToday, challengeSubLabel]);
+
+  const [focusedIndex, setFocusedIndex] = useState(-1);
+
+  const handleMenuKeyDown = useCallback(
+    (e: KeyboardEvent) => {
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        setFocusedIndex((prev) => (prev + 1) % menuItems.length);
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        setFocusedIndex((prev) => (prev <= 0 ? menuItems.length - 1 : prev - 1));
+      } else if (e.key === 'Enter' && focusedIndex >= 0 && focusedIndex < menuItems.length) {
+        e.preventDefault();
+        const item = menuItems[focusedIndex];
+        if (item) {
+          playSfx(SFX_KEYS.BUTTON_CLICK);
+          onNavigate(item.screen);
+        }
+      }
+    },
+    [menuItems, focusedIndex, onNavigate],
+  );
+
+  useEffect(() => {
+    window.addEventListener('keydown', handleMenuKeyDown);
+    return () => window.removeEventListener('keydown', handleMenuKeyDown);
+  }, [handleMenuKeyDown]);
 
   return (
     <div className="flex-1 flex flex-col items-center px-4 py-8 overflow-y-auto">
@@ -70,14 +100,20 @@ export function MainMenuScreen({
             key={screen}
             className="px-6 py-4 rounded-lg text-left transition-colors cursor-pointer"
             style={{
-              backgroundColor: 'var(--color-academy-surface)',
-              borderLeft: '3px solid var(--color-academy-primary)',
+              backgroundColor: index === focusedIndex
+                ? 'var(--color-academy-secondary)'
+                : 'var(--color-academy-surface)',
+              borderLeft: `3px solid var(--color-academy-primary)`,
+              outline: index === focusedIndex ? '2px solid var(--color-academy-primary)' : 'none',
             }}
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.15 + index * 0.05 }}
             whileHover={{ scale: 1.02 }}
-            onClick={() => onNavigate(screen)}
+            onClick={() => {
+              playSfx(SFX_KEYS.BUTTON_CLICK);
+              onNavigate(screen);
+            }}
           >
             <div className="font-semibold" style={{ color: 'var(--color-academy-text)' }}>
               {label}

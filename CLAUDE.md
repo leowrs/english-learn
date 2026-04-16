@@ -22,6 +22,7 @@ npm run validate
 
 # Electron
 npm run electron:dev
+npm run electron:build  # Production build (.exe)
 ```
 
 ## Tech Stack
@@ -72,13 +73,15 @@ tools/            CLI tools (validate-content.ts)
 - **Background system:** SVG React components registered by string key in `src/assets/backgrounds/index.ts`
 - **Portrait system:** SVG components with expression props in `src/assets/portraits/index.ts`
 - **Scene transitions:** Background key stored per node in chapter JSON; tracked via React state in StoryScreen
-- **Keyboard navigation:** Space/Enter advances dialogue; 1-4 selects choices
+- **Keyboard navigation:** Space/Enter advances dialogue; 1-4 selects choices; Escape returns to menu
+- **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz overlay via `useChallengeSession` hook (no screen navigation)
 - **Story persistence:** Progress saved to `storyStore` (chapterId, nodeId, visitedNodes, choicesMade)
 
 ### Audio
 - `src/systems/audio/audioManager.ts` — singleton managing BGM (Howler.js) and SFX
 - `src/systems/audio/programmaticSfx.ts` — Web Audio API synthesis (no audio files needed for SFX)
 - SFX keys: page-turn, choice-select, correct, incorrect, level-up, button-click, challenge-start/complete
+- **SFX integrated into UI:** StoryScreen (page-turn, level-up, challenge-start), ChallengeScreen (correct/incorrect, challenge-complete), ReviewScreen (correct/incorrect), ChoicePanel (choice-select), MainMenuScreen (button-click)
 - BGM keys registered but no audio files yet (placeholder paths)
 - Listens to settingsStore for volume changes
 
@@ -135,6 +138,18 @@ content/
 Vocabulary JSON schema: `{ id, word, phonetic, partOfSpeech, definitionZh, examples[], tags[], difficulty }`
 Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextNodeId?, choices?, triggerChallenge?, skillGate? }`
 
+## Keyboard Navigation
+
+| Screen | Key | Action |
+|--------|-----|--------|
+| StoryScreen | Space/Enter | Advance dialogue |
+| StoryScreen | Escape | Return to menu |
+| ChoicePanel | 1-4 | Select choice |
+| GrammarQuiz | 1-4 | Select answer |
+| GrammarQuiz | Enter/Space | Continue after answering |
+| MainMenuScreen | Arrow Up/Down | Navigate menu items |
+| MainMenuScreen | Enter | Select focused item |
+
 ## Testing
 
 - 25 test files, 509 tests, all passing
@@ -148,4 +163,4 @@ Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextN
 - Cloze/fill-in-blank not implemented (Phase 2+)
 - Database layer uses sql.js (SQLite WASM) but repository layer is minimal
 - Only Chapter 1 story content exists
-- Electron packaging configured but not fully tested
+- No app icon yet (electron-builder uses default)

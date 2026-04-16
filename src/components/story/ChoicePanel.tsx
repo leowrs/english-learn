@@ -8,6 +8,8 @@ import { motion } from 'framer-motion';
 import type { DialogueChoice } from '../../types/story';
 import type { SkillProfile } from '../../types/game';
 import { isChoiceAvailable } from '../../systems/dialogue/dialogueEngine';
+import { playSfx } from '../../systems/audio/audioManager';
+import { SFX_KEYS } from '../../systems/audio/audioKeys';
 
 export interface ChoicePanelProps {
   readonly choices: readonly DialogueChoice[];
@@ -23,6 +25,7 @@ export function ChoicePanel({ choices, skills, onChoose }: ChoicePanelProps) {
         const index = num - 1;
         const choice = choices[index];
         if (choice && isChoiceAvailable(choice, skills)) {
+          playSfx(SFX_KEYS.CHOICE_SELECT);
           onChoose(index);
         }
       }

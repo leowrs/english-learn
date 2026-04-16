@@ -17,6 +17,12 @@ import {
   type DialogueAdvanceResult,
 } from '../systems/dialogue/dialogueEngine';
 import { useStoryStore } from '../stores/storyStore';
+import { playSfx } from '../systems/audio/audioManager';
+import { SFX_KEYS } from '../systems/audio/audioKeys';
+import { useChallengeSession } from '../hooks/useChallengeSession';
+import { useGrammarQuestions } from '../hooks/useContent';
+import { GrammarQuiz } from '../components/mini-games/grammar/GrammarQuiz';
+import type { GrammarAnswerResult } from '../systems/scoring/grammarScorer';
 import type { ChapterData, Character } from '../types/story';
 import type { SkillProfile } from '../types/game';
 
@@ -26,7 +32,6 @@ export interface StoryScreenProps {
   readonly skills: SkillProfile;
   readonly textSpeed?: number;
   readonly onChapterEnd: () => void;
-  readonly onChallengeTriggered: (type: string, challengeId: string) => void;
   readonly onBack: () => void;
 }
 
@@ -38,10 +43,11 @@ export function StoryScreen({
   skills,
   textSpeed = 30,
   onChapterEnd,
-  onChallengeTriggered,
   onBack,
 }: StoryScreenProps) {
   const storyStore = useStoryStore();
+  const challengeSession = useChallengeSession();
+  const grammarContent = useGrammarQuestions();
   const firstNodeId = chapter.nodes[0]?.id ?? '';
 
   // Resume from saved progress or start fresh
@@ -137,14 +143,16 @@ export function StoryScreen({
 
     if (currentResult.isEnd) {
       setPhase('ended');
+      playSfx(SFX_KEYS.LEVEL_UP);
       onChapterEnd();
       return;
     }
 
     if (currentResult.challengeTriggered && currentNode?.triggerChallenge) {
       const { type, challengeId } = currentNode.triggerChallenge;
+      playSfx(SFX_KEYS.CHALLENGE_START);
+      challengeSession.startChallenge(type, challengeId);
       setPhase('challenge');
-      onChallengeTriggered(type, challengeId);
       return;
     }
 
@@ -155,10 +163,11 @@ export function StoryScreen({
 
     const nextResult = advanceNext(chapter, currentState, skills);
     if (nextResult) {
+      playSfx(SFX_KEYS.PAGE_TURN);
       setCurrentResult(nextResult);
       setPhase(nextResult.availableChoices.length > 0 ? 'choices' : 'dialogue');
     }
-  }, [currentResult, currentNode, currentState, chapter, skills, onChapterEnd, onChallengeTriggered]);
+  }, [currentResult, currentNode, currentState, chapter, skills, onChapterEnd]);
 
   const handleChoice = useCallback((index: number) => {
     const nextResult = makeChoice(chapter, currentState, index, skills);
@@ -168,9 +177,53 @@ export function StoryScreen({
     }
   }, [chapter, currentState, skills]);
 
-  // Keyboard navigation: Space/Enter to advance dialogue
+  // Inline challenge: pick up to 5 grammar questions for the mini-game
+  const [challengeQuestionIndex, setChallengeQuestionIndex] = useState(0);
+  const challengeQuestions = useMemo(() => {
+    if (grammarContent.data.length === 0) return [];
+    const shuffled = [...grammarContent.data].sort(() => Math.random() - 0.5);
+    return shuffled.slice(0, 5);
+  }, [grammarContent.data]);
+
+  const [challengeCorrect, setChallengeCorrect] = useState(0);
+
+  const handleChallengeAnswer = useCallback((result: GrammarAnswerResult) => {
+    const newCorrect = result.isCorrect ? challengeCorrect + 1 : challengeCorrect;
+    setChallengeCorrect(newCorrect);
+    playSfx(result.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
+
+    if (challengeQuestionIndex + 1 >= challengeQuestions.length) {
+      // Challenge complete
+      playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
+      challengeSession.completeChallenge(newCorrect, challengeQuestions.length);
+    } else {
+      setChallengeQuestionIndex((prev) => prev + 1);
+    }
+  }, [challengeCorrect, challengeQuestionIndex, challengeQuestions.length, challengeSession]);
+
+  const handleDismissChallenge = useCallback(() => {
+    challengeSession.dismissChallenge();
+    setChallengeQuestionIndex(0);
+    setChallengeCorrect(0);
+    // Advance to next node after challenge
+    const nextResult = advanceNext(chapter, currentState, skills);
+    if (nextResult) {
+      setCurrentResult(nextResult);
+      setPhase(nextResult.availableChoices.length > 0 ? 'choices' : 'dialogue');
+    } else {
+      setPhase('dialogue');
+    }
+  }, [challengeSession, chapter, currentState, skills]);
+
+  // Keyboard navigation: Space/Enter to advance dialogue, Escape to go back
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
+      // Don't handle Escape during challenge — let the challenge UI handle it
+      if (e.key === 'Escape' && phase !== 'challenge') {
+        e.preventDefault();
+        onBack();
+        return;
+      }
       if (phase === 'dialogue' && (e.key === ' ' || e.key === 'Enter')) {
         e.preventDefault();
         handleAdvance();
@@ -178,7 +231,7 @@ export function StoryScreen({
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [phase, handleAdvance]);
+  }, [phase, handleAdvance, onBack]);
 
   if (!currentNode) {
     return (
@@ -247,16 +300,72 @@ export function StoryScreen({
       )}
 
       {phase === 'challenge' && (
-        <div className="absolute inset-0 flex items-center justify-center bg-black/60">
-          <div className="text-center">
-            <h2 className="text-2xl font-bold mb-2"
-                style={{ color: 'var(--color-academy-primary)' }}>
-              Challenge Time!
-            </h2>
-            <p style={{ color: 'var(--color-academy-muted)' }}>
-              Loading challenge...
-            </p>
-          </div>
+        <div className="absolute inset-0 z-40 flex flex-col bg-black/80">
+          {challengeSession.session.phase === 'active' && challengeQuestions.length > 0 && (
+            <div className="flex-1 flex flex-col overflow-hidden">
+              <div className="flex items-center gap-3 px-6 py-3"
+                   style={{ borderBottom: '1px solid var(--color-academy-secondary)' }}>
+                <span className="text-sm font-semibold"
+                      style={{ color: 'var(--color-academy-primary)' }}>
+                  Story Challenge
+                </span>
+                <div className="flex-1 flex gap-1">
+                  {challengeQuestions.map((_, i) => (
+                    <div key={i} className="h-1 flex-1 rounded-full"
+                         style={{
+                           backgroundColor: i < challengeQuestionIndex
+                             ? 'var(--color-academy-success)'
+                             : i === challengeQuestionIndex
+                               ? 'var(--color-academy-primary)'
+                               : 'var(--color-academy-secondary)',
+                         }} />
+                  ))}
+                </div>
+                <span className="text-xs" style={{ color: 'var(--color-academy-muted)' }}>
+                  {challengeQuestionIndex + 1}/{challengeQuestions.length}
+                </span>
+              </div>
+              <div className="flex-1 overflow-y-auto"
+                   style={{ backgroundColor: 'var(--color-academy-bg)' }}>
+                <GrammarQuiz
+                  key={challengeQuestions[challengeQuestionIndex]!.id}
+                  question={challengeQuestions[challengeQuestionIndex]!}
+                  onComplete={handleChallengeAnswer}
+                />
+              </div>
+            </div>
+          )}
+          {challengeSession.session.phase === 'complete' && (
+            <div className="flex-1 flex items-center justify-center">
+              <div className="text-center p-8 rounded-xl"
+                   style={{ backgroundColor: 'var(--color-academy-surface)' }}>
+                <h2 className="text-2xl font-bold mb-2"
+                    style={{ color: 'var(--color-academy-primary)' }}>
+                  Challenge Complete!
+                </h2>
+                <p className="text-lg mb-4" style={{ color: 'var(--color-academy-text)' }}>
+                  Score: {challengeSession.session.score}/{challengeSession.session.totalQuestions}
+                </p>
+                <button
+                  className="px-6 py-3 rounded-lg cursor-pointer font-medium"
+                  style={{
+                    backgroundColor: 'var(--color-academy-primary)',
+                    color: 'var(--color-academy-bg)',
+                  }}
+                  onClick={handleDismissChallenge}
+                >
+                  Continue Story
+                </button>
+              </div>
+            </div>
+          )}
+          {challengeSession.session.phase === 'idle' && (
+            <div className="flex-1 flex items-center justify-center">
+              <p style={{ color: 'var(--color-academy-muted)' }}>
+                Loading challenge...
+              </p>
+            </div>
+          )}
         </div>
       )}
     </div>

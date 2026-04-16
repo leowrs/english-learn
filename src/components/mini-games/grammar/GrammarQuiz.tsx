@@ -86,6 +86,26 @@ export function GrammarQuiz({ question, onComplete }: GrammarQuizProps) {
     }
   }, [result, onComplete]);
 
+  // Keyboard navigation: 1-4 to select, Enter/Space to continue after answering
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (result !== null) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          handleContinue();
+        }
+        return;
+      }
+      const num = parseInt(e.key, 10);
+      if (num >= 1 && num <= question.options.length) {
+        e.preventDefault();
+        handleSelect(num - 1);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [result, question.options.length, handleSelect, handleContinue]);
+
   function getOptionStyle(index: number): {
     bg: string;
     border: string;

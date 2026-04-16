@@ -147,7 +147,6 @@ export function App() {
                 characters={characters}
                 skills={usePlayerStore.getState().skills}
                 onChapterEnd={goBack}
-                onChallengeTriggered={(type) => openChallenge(type === 'reading' ? 'reading' : 'grammar')}
                 onBack={goBack}
               />
             )}

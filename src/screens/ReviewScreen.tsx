@@ -15,6 +15,8 @@ import { usePlayerStore } from '../stores/playerStore';
 import { useSettingsStore } from '../stores/settingsStore';
 import { calculateSm2 } from '../systems/srs/sm2';
 import { seedNewCards } from '../systems/srs/cardSeeder';
+import { playSfx } from '../systems/audio/audioManager';
+import { SFX_KEYS } from '../systems/audio/audioKeys';
 import { useVocabulary } from '../hooks/useContent';
 import type { ReviewGrade } from '../types/srs';
 
@@ -96,6 +98,9 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
       const responseTimeMs = Date.now() - cardStartTime;
       const reviewGrade = grade as ReviewGrade;
       const today = new Date().toISOString().split('T')[0]!;
+
+      // Play audio feedback
+      playSfx(reviewGrade >= 3 ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
 
       // Calculate SM-2 result and persist scheduling updates
       const sm2Result = calculateSm2(

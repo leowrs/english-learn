@@ -6,9 +6,12 @@
  */
 
 import { readFileSync, readdirSync, existsSync } from 'fs';
-import { join, resolve } from 'path';
+import { join, resolve, dirname } from 'path';
+import { fileURLToPath } from 'url';
 import { z } from 'zod';
 
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
 const contentDir = resolve(__dirname, '../content');
 
 interface ValidationError {
@@ -28,7 +31,8 @@ function readJson(filePath: string): unknown {
     const raw = readFileSync(filePath, 'utf-8');
     return JSON.parse(raw);
   } catch (e) {
-    addError(filePath, `Failed to parse JSON: ${(e as Error).message}`);
+    const message = e instanceof Error ? e.message : String(e);
+    addError(filePath, `Failed to parse JSON: ${message}`);
     return null;
   }
 }
@@ -117,7 +121,7 @@ const chapterSchema = z.object({
   number: z.number().int().min(1),
   title: z.string().min(1),
   titleZh: z.string().min(1),
-  requiredSkills: z.record(z.number()).default({}),
+  requiredSkills: z.record(z.string(), z.number()).default({}),
   characters: z.array(z.string()),
   nodes: z.array(dialogueNodeSchema),
 });
@@ -128,7 +132,7 @@ const characterSchema = z.object({
   nameZh: z.string().min(1),
   role: z.string(),
   description: z.string(),
-  portraits: z.record(z.string()),
+  portraits: z.record(z.string(), z.string()),
 });
 
 // --- Validation functions ---
