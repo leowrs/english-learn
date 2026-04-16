@@ -33,8 +33,15 @@ describe('scoreReadingAnswer', () => {
     expect(result.maxScore).toBe(15);
   });
 
-  it('should treat unknown question types as standard (10 points)', () => {
+  it('should score main-idea questions at higher weight (15 points)', () => {
     const result = scoreReadingAnswer(3, 3, 'main-idea');
+    expect(result.isCorrect).toBe(true);
+    expect(result.score).toBe(15);
+    expect(result.maxScore).toBe(15);
+  });
+
+  it('should treat unknown question types as standard (10 points)', () => {
+    const result = scoreReadingAnswer(2, 2, 'some-future-type');
     expect(result.isCorrect).toBe(true);
     expect(result.score).toBe(10);
     expect(result.maxScore).toBe(10);
