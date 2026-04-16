@@ -67,6 +67,16 @@ export function Modal({
             exit={{ scale: 0.9, opacity: 0 }}
             transition={{ type: 'spring', damping: 25, stiffness: 300 }}
           >
+            {showCloseButton && (
+              <button
+                onClick={onClose}
+                className="absolute top-4 right-4 text-lg cursor-pointer"
+                style={{ color: 'var(--color-academy-muted)' }}
+                aria-label="Close"
+              >
+                ×
+              </button>
+            )}
             {title && (
               <div className="flex items-center justify-between mb-4">
                 <h2
@@ -75,16 +85,6 @@ export function Modal({
                 >
                   {title}
                 </h2>
-                {showCloseButton && (
-                  <button
-                    onClick={onClose}
-                    className="text-lg cursor-pointer"
-                    style={{ color: 'var(--color-academy-muted)' }}
-                    aria-label="Close"
-                  >
-                    ×
-                  </button>
-                )}
               </div>
             )}
             {children}
