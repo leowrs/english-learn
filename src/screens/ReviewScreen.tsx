@@ -120,7 +120,7 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
         endReview();
       }
     },
-    [currentCard, cardStartTime, currentIndex, reviewQueue.length, recordResult, advanceCard, endReview, addXp, addSkillXp],
+    [currentCard, cardStartTime, currentIndex, reviewQueue.length, updateCard, recordResult, advanceCard, endReview, addXp, addSkillXp],
   );
 
   const summary = useMemo(
