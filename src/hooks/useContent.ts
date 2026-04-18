@@ -11,12 +11,14 @@ import {
   loadReadingQuestions,
   loadClozeQuestions,
   loadWritingPrompts,
+  loadListeningQuestions,
   type VocabularyEntry,
   type GrammarQuestion,
   type ReadingPassage,
   type ReadingQuestion,
   type ClozeQuestion,
   type WritingPrompt,
+  type ListeningQuestion,
   type ContentValidationError,
 } from '../data/contentLoader';
 import { characterSchema, chapterSchema } from '../data/schemas/storySchema';
@@ -238,6 +240,7 @@ export function useStoryContent(): StoryContentState {
           '/content/story/chapter-01.json',
           '/content/story/chapter-02.json',
           '/content/story/chapter-03.json',
+          '/content/story/chapter-04.json',
         ];
 
         const [charsJson, ...chapterJsons] = await Promise.all([
@@ -318,4 +321,13 @@ export function useStoryContent(): StoryContentState {
   }, []);
 
   return state;
+}
+
+// --- Listening content ---
+
+export function useListeningQuestions(): ContentState<ListeningQuestion> {
+  return useContentLoader(async () => {
+    const json = await fetchJson('/content/listening/listening-01.json');
+    return loadListeningQuestions(json, 'listening/listening-01.json');
+  });
 }

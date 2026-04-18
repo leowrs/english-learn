@@ -74,6 +74,17 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
   const [cardStartTime, setCardStartTime] = useState(() => Date.now());
   const [showSummary, setShowSummary] = useState(false);
 
+  // Escape key to go back
+  useEffect(() => {
+    function handleKeyDown(e: KeyboardEvent) {
+      if (e.key === 'Escape' && onBack) {
+        onBack();
+      }
+    }
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [onBack]);
+
   // Auto-seed SRS cards from vocabulary when queue is empty
   useEffect(() => {
     if (reviewQueue.length === 0 && vocabContent.data.length > 0 && !isReviewActive) {

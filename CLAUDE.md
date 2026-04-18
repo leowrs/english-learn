@@ -35,7 +35,7 @@ npm run electron:build  # Production build (.exe)
 - **UI:** React 19 + Tailwind CSS v4
 - **State:** Zustand with `persist` middleware (`localStorage`, prefix `wkc-*-store`)
 - **Animation:** Framer Motion
-- **Audio:** Howler.js (BGM fallback) + Web Audio API (programmatic SFX & BGM)
+- **Audio:** Howler.js (BGM fallback) + Web Audio API (programmatic SFX & BGM) + SpeechSynthesis API (TTS pronunciation)
 - **Build:** Vite
 - **Desktop:** Electron + electron-builder
 - **Testing:** Vitest + React Testing Library
@@ -53,15 +53,16 @@ src/
   screens/        Page-level components (StoryScreen, ReviewScreen, ChallengeScreen, ProfileScreen,
                   MainMenuScreen, SettingsScreen, ChallengeSelectScreen, ChapterSelectScreen, WritingScreen, StatsScreen)
   components/
-    common/       Shared UI (FlashCard, ErrorBoundary, ContentErrorState)
+    common/       Shared UI (FlashCard with TTS pronunciation, ErrorBoundary, ContentErrorState)
     story/        Visual novel (DialogueBox, CharacterDisplay, ChoicePanel, Background)
-    mini-games/   Grammar quiz, reading comprehension, vocabulary quiz, cloze fill-in-blank (multi-blank), writing exercise
+    mini-games/   Grammar quiz, reading comprehension, vocabulary quiz, cloze fill-in-blank (multi-blank), writing exercise, listening comprehension
     ui/           SkillRadar, DailyQuestList, ProgressBar, Modal, StreakBanner, LoadingScreen, Timer, StatsChart, AchievementToast
+    challenge/    Reusable challenge components (ProgressHeader, ChallengeSummary)
   systems/        Pure logic, zero UI dependencies
     srs/          SM-2 algorithm (sm2.ts, reviewQueue.ts, leechDetector.ts, cardSeeder.ts)
-    audio/        Audio manager, programmatic SFX synthesis, programmatic BGM synthesis, audio key constants
+    audio/        Audio manager, programmatic SFX synthesis, programmatic BGM synthesis, audio key constants, speechService (TTS)
     dialogue/     JSON-driven branching dialogue state machine (dialogueEngine.ts)
-    scoring/      grammarScorer.ts, readingScorer.ts, vocabScorer.ts, clozeScorer.ts (multi-blank), writingScorer.ts
+    scoring/      grammarScorer.ts, readingScorer.ts, vocabScorer.ts, clozeScorer.ts (multi-blank), writingScorer.ts, listeningScorer.ts
     progression/  xpCalculator.ts, rankSystem.ts, skillSystem.ts
     quest/        dailyQuestGen.ts, questTracker.ts, streakManager.ts
     adaptive/     difficultyEngine.ts — ELO-style adaptive difficulty recommendations
@@ -69,9 +70,9 @@ src/
   stores/         Zustand stores (playerStore, srsStore, storyStore, questStore, settingsStore, achievementStore)
   data/           database.ts (sql.js), contentLoader.ts, fallbackContent.ts, repositories/
   types/          TypeScript type definitions (game.ts, story.ts, srs.ts, content.ts)
-  hooks/          React hooks (useContent, useAudio, useTypewriter, useChallengeSession)
-  utils/          Utility functions (shuffle.ts — Fisher-Yates shuffle)
-content/          Educational content JSON (vocabulary/, grammar/, reading/, story/, cloze/, writing/)
+  hooks/          React hooks (useContent, useAudio, useTypewriter, useChallengeSession, useChallengeFlow)
+  utils/          Utility functions (shuffle.ts — Fisher-Yates shuffle, formatTime.ts)
+content/          Educational content JSON (vocabulary/, grammar/, reading/, story/, cloze/, writing/, listening/)
 tests/            Mirrors src/ structure
 e2e/              Playwright E2E tests (story-playthrough, challenge-session, navigation)
 tools/            CLI tools (validate-content.ts)
@@ -94,6 +95,7 @@ tools/            CLI tools (validate-content.ts)
 - `src/systems/audio/audioManager.ts` — singleton managing BGM (Howler.js fallback + programmatic) and SFX
 - `src/systems/audio/programmaticSfx.ts` — Web Audio API synthesis (no audio files needed for SFX)
 - `src/systems/audio/programmaticBgm.ts` — Web Audio API BGM synthesis (4 tracks: main-menu, story, challenge, review)
+- `src/systems/audio/speechService.ts` — SpeechSynthesis API wrapper for TTS pronunciation
 - SFX keys: page-turn, choice-select, correct, incorrect, level-up, button-click, challenge-start/complete
 - **SFX integrated into UI:** StoryScreen (page-turn, level-up, challenge-start), ChallengeScreen (correct/incorrect, challenge-complete), ReviewScreen (correct/incorrect), ChoicePanel (choice-select), MainMenuScreen (button-click)
 - BGM: programmatic synthesis used as primary; Howler.js fallback for file-based BGM if files exist
@@ -126,6 +128,7 @@ tools/            CLI tools (validate-content.ts)
 - `vocabScorer.ts`: BASE_POINTS=10, TIME_BONUS_THRESHOLD=10s, difficulty scaling
 - `clozeScorer.ts`: BASE_POINTS=10, TIME_BONUS_THRESHOLD=20s, difficulty scaling; `scoreMultiBlankCloze` for multi-blank (per-blank scoring, time bonus only if all correct)
 - `writingScorer.ts`: keyword matching (10pts each) + length bonus (5pts if ≥10 chars)
+- `listeningScorer.ts`: BASE_POINTS=10 * difficulty, replay penalty (-2 per extra replay), first play free
 
 ### Streak System
 - `streakManager.ts`: `checkStreak(lastCheckInDate, today)` returns `{ streakDays, isNewDay, streakBroken }`
@@ -139,7 +142,7 @@ tools/            CLI tools (validate-content.ts)
 - `filterByDifficulty(items, recommendation)` filters questions by difficulty range
 - `calculateTagAccuracy(records)` identifies weak tags (sorted weakest first)
 - Performance records stored in `playerStore.recentPerformance` (max 100)
-- Integrated into App.tsx: grammar, vocabulary, and cloze question selection uses adaptive filtering
+- Integrated into App.tsx: grammar, vocabulary, cloze, and listening question selection uses adaptive filtering
 
 ### Achievement System
 - `src/systems/achievement/achievementDefs.ts` — 20 achievements across 4 categories (learning, streak, mastery, exploration)
@@ -157,7 +160,23 @@ tools/            CLI tools (validate-content.ts)
 ### Performance Recording
 - `playerStore.recordPerformance(record)` — feeds adaptive difficulty engine (max 100 records)
 - `playerStore.recordLearning(entry)` — feeds stats dashboard + achievement checker (max 500 entries)
-- Both called from ChallengeScreen handlers for grammar, reading, vocabulary, and cloze
+- Both called from ChallengeScreen handlers for grammar, reading, vocabulary, cloze, and listening
+
+### Challenge System
+- `src/components/challenge/ProgressHeader.tsx` — reusable progress dots bar for all challenge types
+- `src/components/challenge/ChallengeSummary.tsx` — result display after challenge completion (score circle, stats, breakdown)
+- `src/hooks/useChallengeFlow.ts` — generic hook for challenge question cycling, performance/learning recording
+- `src/screens/ChallengeScreen.tsx` — container with GrammarChallengeView, ReadingChallengeView, VocabChallengeView, ClozeChallengeView, ListeningChallengeView
+- ChallengeSelectScreen offers 5 challenge types: Grammar, Reading, Vocabulary, Cloze, Listening
+
+### Listening Comprehension
+- `src/systems/audio/speechService.ts` — SpeechSynthesis API wrapper (speak, getVoices, isSupported)
+- `src/components/mini-games/listening/ListeningQuiz.tsx` — listen to sentence, choose correct Chinese translation
+- `src/systems/scoring/listeningScorer.ts` — score with replay penalty (pure functions)
+- `src/data/schemas/listeningSchema.ts` — Zod schema for listening questions
+- Content: `content/listening/listening-01.json` (15 questions, difficulty 2-5)
+- Keyboard: 1-4 select answer, R replay audio, Enter/Space continue
+- Adaptive difficulty filtering applied to listening question selection
 
 ### E2E Testing
 - Playwright configured in `playwright.config.ts` (Chromium desktop, auto-start dev server)
@@ -187,9 +206,10 @@ content/
   vocabulary/   tem4-core-batch{1-5}.json  (500 words total, Zod-validated)
   grammar/      questions.json + advanced-grammar.json (108 questions, difficulty 1-5)
   reading/      Passages + question sets
-  story/        Chapter JSON with per-node backgrounds (chapter-01.json, chapter-02.json, chapter-03.json, characters.json)
-  cloze/        Fill-in-the-blank exercises (cloze-grammar-01.json, cloze-grammar-02.json, cloze-grammar-03.json — 40 total)
+  story/        Chapter JSON with per-node backgrounds (chapter-01 through chapter-04, characters.json)
+  cloze/        Fill-in-the-blank exercises (cloze-grammar-01 through 03 — 40 total)
   writing/      Sentence rewrite and composition prompts (sentence-rewrite-01.json)
+  listening/    Listening comprehension (listening-01.json — 15 questions, difficulty 2-5)
 ```
 
 Vocabulary JSON schema: `{ id, word, phonetic, partOfSpeech, definitionZh, examples[], tags[], difficulty }`
@@ -208,16 +228,22 @@ Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextN
 | VocabularyQuiz | Enter/Space | Continue after answering |
 | ClozeQuiz | 1-4 | Select answer |
 | ClozeQuiz | Tab | Switch between blanks (multi-blank) |
+| ListeningQuiz | 1-4 | Select answer |
+| ListeningQuiz | R | Replay audio |
+| ListeningQuiz | Enter/Space | Continue after answering |
 | WritingExercise | Ctrl+Enter | Submit answer |
 | MainMenuScreen | Arrow Up/Down | Navigate menu items |
 | MainMenuScreen | Enter | Select focused item |
+| ReviewScreen | Escape | Return to menu |
+| WritingScreen | Escape | Return to menu |
+| ChallengeSummary | Escape | Continue / return |
 | StatsScreen | Escape | Return to menu |
 | ProfileScreen | Escape | Return to menu |
 
 ## Testing
 
-- 35 test files, 663 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing), quest system, card seeder, registries, audio, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 3 content validation
+- 43 test files, 720 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 3-4 content validation, listening content validation, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
 - E2E: 3 Playwright spec files covering story, challenges, navigation
 - Run `npx vitest run` before every commit
 

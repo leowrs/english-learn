@@ -26,8 +26,12 @@ import {
   writingPromptSchema,
   type WritingPrompt,
 } from './schemas/writingSchema';
+import {
+  listeningQuestionSchema,
+  type ListeningQuestion,
+} from './schemas/listeningSchema';
 
-export type { VocabularyEntry, GrammarQuestion, ReadingPassage, ReadingQuestion, ClozeQuestion, WritingPrompt };
+export type { VocabularyEntry, GrammarQuestion, ReadingPassage, ReadingQuestion, ClozeQuestion, WritingPrompt, ListeningQuestion };
 
 export interface ContentValidationError {
   readonly file: string;
@@ -179,4 +183,16 @@ export function loadWritingPrompts(
   const parsed = safeJsonParse(jsonString, fileName);
   if (parsed.error) return { items: [], errors: [parsed.error] };
   return validateArray(parsed.data, writingPromptSchema, fileName);
+}
+
+/**
+ * Load and validate listening questions from a JSON string.
+ */
+export function loadListeningQuestions(
+  jsonString: string,
+  fileName = 'listening.json',
+): { items: readonly ListeningQuestion[]; errors: readonly ContentValidationError[] } {
+  const parsed = safeJsonParse(jsonString, fileName);
+  if (parsed.error) return { items: [], errors: [parsed.error] };
+  return validateArray(parsed.data, listeningQuestionSchema, fileName);
 }

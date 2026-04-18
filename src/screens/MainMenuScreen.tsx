@@ -23,6 +23,7 @@ export interface MainMenuScreenProps {
   readonly vocabularyCount: number;
   readonly clozeCount: number;
   readonly writingCount: number;
+  readonly listeningCount: number;
   readonly chapterCount: number;
 }
 
@@ -37,11 +38,12 @@ export function MainMenuScreen({
   vocabularyCount,
   clozeCount,
   writingCount,
+  listeningCount,
   chapterCount,
 }: MainMenuScreenProps) {
   const challengeSubLabel = isLoading
     ? 'Loading content...'
-    : `${grammarCount} grammar, ${readingCount} reading, ${vocabularyCount} vocab, ${clozeCount} cloze`;
+    : `${grammarCount} grammar, ${readingCount} reading, ${vocabularyCount} vocab, ${clozeCount} cloze, ${listeningCount} listening`;
 
   const menuItems = useMemo<ReadonlyArray<{ screen: Screen; label: string; sublabel: string }>>(() => [
     { screen: 'chapter-select', label: 'Story Chapters', sublabel: `${chapterCount} chapter${chapterCount !== 1 ? 's' : ''} available` },

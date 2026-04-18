@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "id": "listen-01",
+      "sentence": "The committee has decided to postpone the conference until further notice.",
+      "translation": "委员会决定将会议推迟，另行通知。",
+      "distractors": [
+        "委员会决定立即召开紧急会议。",
+        "委员会同意了会议的所有议程。",
+        "委员会拒绝参加本次会议。"
+      ],
+      "difficulty": 2,
+      "tags": ["vocabulary", "formal"]
+    },
+    {
+      "id": "listen-02",
+      "sentence": "She couldn't help but admire the breathtaking scenery along the coastline.",
+      "translation": "她忍不住赞叹海岸线沿途令人叹为观止的风景。",
+      "distractors": [
+        "她不喜欢海边的天气和环境。",
+        "她决定沿着海岸线跑步锻炼。",
+        "她帮助朋友拍摄了海岸线的照片。"
+      ],
+      "difficulty": 2,
+      "tags": ["description", "nature"]
+    },
+    {
+      "id": "listen-03",
+      "sentence": "The professor emphasized the importance of critical thinking in academic research.",
+      "translation": "教授强调了批判性思维在学术研究中的重要性。",
+      "distractors": [
+        "教授取消了本学期的学术研究课程。",
+        "教授认为学术研究不需要太多思考。",
+        "教授批评了学生们的研究方法。"
+      ],
+      "difficulty": 3,
+      "tags": ["academic", "education"]
+    },
+    {
+      "id": "listen-04",
+      "sentence": "Despite the heavy rainfall, the outdoor event proceeded as planned.",
+      "translation": "尽管下了大雨，户外活动仍按计划进行。",
+      "distractors": [
+        "由于大雨，户外活动被迫取消。",
+        "大雨过后，户外活动才正式开始。",
+        "户外活动因天气晴朗而提前举行。"
+      ],
+      "difficulty": 2,
+      "tags": ["concession", "events"]
+    },
+    {
+      "id": "listen-05",
+      "sentence": "The government implemented new policies to address the housing shortage.",
+      "translation": "政府实施了新政策以解决住房短缺问题。",
+      "distractors": [
+        "政府取消了所有与住房相关的优惠政策。",
+        "政府承认住房政策存在严重缺陷。",
+        "政府鼓励居民自行解决住房问题。"
+      ],
+      "difficulty": 3,
+      "tags": ["policy", "society"]
+    },
+    {
+      "id": "listen-06",
+      "sentence": "Had I known about the deadline earlier, I would have submitted my application on time.",
+      "translation": "如果我早知道截止日期，我就会按时提交申请了。",
+      "distractors": [
+        "我知道截止日期，但还是迟交了申请。",
+        "我提前提交了申请，赶上了截止日期。",
+        "截止日期延长了，所以我不着急提交。"
+      ],
+      "difficulty": 4,
+      "tags": ["subjunctive", "grammar"]
+    },
+    {
+      "id": "listen-07",
+      "sentence": "The novel's protagonist undergoes a remarkable transformation throughout the story.",
+      "translation": "小说的主人公在整个故事中经历了显著的转变。",
+      "distractors": [
+        "小说的主人公从始至终性格没有变化。",
+        "小说的作者在故事中做了很多改动。",
+        "小说的主人公在故事开头就去世了。"
+      ],
+      "difficulty": 3,
+      "tags": ["literature", "narrative"]
+    },
+    {
+      "id": "listen-08",
+      "sentence": "Renewable energy sources are becoming increasingly cost-effective compared to fossil fuels.",
+      "translation": "与化石燃料相比，可再生能源正变得越来越具有成本效益。",
+      "distractors": [
+        "化石燃料比可再生能源更加经济实惠。",
+        "可再生能源的开发已经完全停止。",
+        "化石燃料和可再生能源的价格完全相同。"
+      ],
+      "difficulty": 3,
+      "tags": ["environment", "comparison"]
+    },
+    {
+      "id": "listen-09",
+      "sentence": "The surgeon assured the patient's family that the operation had been a complete success.",
+      "translation": "外科医生向患者家属保证手术已经完全成功。",
+      "distractors": [
+        "外科医生建议患者家属准备进行第二次手术。",
+        "外科医生拒绝向患者家属透露手术结果。",
+        "外科医生表示手术中出现了意外情况。"
+      ],
+      "difficulty": 3,
+      "tags": ["medical", "communication"]
+    },
+    {
+      "id": "listen-10",
+      "sentence": "It is imperative that every student submit their thesis before the end of the semester.",
+      "translation": "每个学生必须在学期结束前提交论文，这是强制要求。",
+      "distractors": [
+        "学生可以在下学期再提交论文。",
+        "只有优秀学生需要在学期末提交论文。",
+        "学生的论文已经在学期初全部提交完毕。"
+      ],
+      "difficulty": 4,
+      "tags": ["subjunctive", "academic"]
+    },
+    {
+      "id": "listen-11",
+      "sentence": "The archaeological discovery shed new light on the ancient civilization's trading practices.",
+      "translation": "这一考古发现为古代文明的贸易活动提供了新的认识。",
+      "distractors": [
+        "考古学家否认了古代文明存在贸易活动的说法。",
+        "古代文明的贸易活动与现代完全相同。",
+        "考古发现证明古代文明没有任何商业活动。"
+      ],
+      "difficulty": 4,
+      "tags": ["history", "academic"]
+    },
+    {
+      "id": "listen-12",
+      "sentence": "The company's quarterly earnings exceeded analysts' expectations by a significant margin.",
+      "translation": "该公司的季度收益大幅超出了分析师的预期。",
+      "distractors": [
+        "该公司的季度收益远低于分析师的预期。",
+        "分析师拒绝对该公司的季度收益发表评论。",
+        "该公司决定不再公布季度收益报告。"
+      ],
+      "difficulty": 4,
+      "tags": ["business", "finance"]
+    },
+    {
+      "id": "listen-13",
+      "sentence": "Were it not for the timely intervention of the firefighters, the building would have collapsed entirely.",
+      "translation": "要不是消防员及时干预，整栋大楼就会完全倒塌。",
+      "distractors": [
+        "消防员到达后大楼已经完全倒塌了。",
+        "消防员的干预导致大楼部分倒塌。",
+        "大楼在消防员到达之前就已经被修复了。"
+      ],
+      "difficulty": 5,
+      "tags": ["subjunctive", "narrative"]
+    },
+    {
+      "id": "listen-14",
+      "sentence": "The symposium brought together experts from diverse fields to discuss interdisciplinary approaches to climate change.",
+      "translation": "研讨会汇集了来自不同领域的专家，讨论应对气候变化的跨学科方法。",
+      "distractors": [
+        "研讨会只邀请了气候学家参加讨论。",
+        "研讨会的主题是关于经济发展而非气候变化。",
+        "专家们在研讨会上未能达成任何共识。"
+      ],
+      "difficulty": 5,
+      "tags": ["academic", "environment"]
+    },
+    {
+      "id": "listen-15",
+      "sentence": "Not until the evidence was thoroughly examined did the jury reach a unanimous verdict.",
+      "translation": "直到证据被彻底审查之后，陪审团才达成了一致裁决。",
+      "distractors": [
+        "陪审团在审查证据之前就已经做出了裁决。",
+        "陪审团最终未能达成一致意见。",
+        "证据审查过程中陪审团出现了严重分歧。"
+      ],
+      "difficulty": 5,
+      "tags": ["inversion", "legal"]
+    }
+  ]
+}

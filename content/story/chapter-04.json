@@ -1,0 +1,301 @@
+{
+  "chapters": [
+    {
+      "id": "chapter-04",
+      "number": 4,
+      "title": "Midnight Resonance",
+      "titleZh": "午夜共鸣",
+      "requiredSkills": { "lexicon": 3 },
+      "characters": ["shenhe", "luyan", "suwan"],
+      "nodes": [
+        {
+          "id": "c04-001",
+          "text": "Evening descends over the Academy. The corridors empty as students retreat to the dormitory wing — a sprawling network of shared rooms, study alcoves, and candlelit hallways.",
+          "background": "dormitory",
+          "nextNodeId": "c04-002"
+        },
+        {
+          "id": "c04-002",
+          "text": "Your room is small but comfortable: a desk stacked with grammar manuals, a narrow bed, and a window overlooking the Academy Garden. The stone circle is barely visible in the twilight.",
+          "nextNodeId": "c04-003"
+        },
+        {
+          "id": "c04-003",
+          "text": "A sharp knock at the door breaks the silence. Before you can answer, it swings open.",
+          "nextNodeId": "c04-004"
+        },
+        {
+          "id": "c04-004",
+          "characterId": "luyan",
+          "text": "Hey! Are you busy? I found something weird in my textbook — half the pages turned blank after I tried that advanced conjugation exercise. Can you help?",
+          "expression": "worried",
+          "nextNodeId": "c04-005"
+        },
+        {
+          "id": "c04-005",
+          "text": "Lu Yan drops a thick grammar tome on your desk. Several pages are indeed blank, their content seemingly erased. Faint traces of text shimmer at certain angles.",
+          "nextNodeId": "c04-006"
+        },
+        {
+          "id": "c04-006",
+          "text": "How do you approach the problem?",
+          "choices": [
+            {
+              "text": "Examine the blank pages carefully with your Resonance ability",
+              "nextNodeId": "c04-007a"
+            },
+            {
+              "text": "Suggest asking Shen He for help tomorrow",
+              "nextNodeId": "c04-007b"
+            }
+          ]
+        },
+        {
+          "id": "c04-007a",
+          "text": "You place your hand on the blank page. Your Resonance stirs — the hidden text is encrypted with a grammar cipher. If you can parse the structure, the content should reappear.",
+          "nextNodeId": "c04-008"
+        },
+        {
+          "id": "c04-007b",
+          "characterId": "luyan",
+          "text": "Tomorrow? The midterm review is TOMORROW. I need those pages tonight! Come on, you're the Resonance prodigy — just try something!",
+          "expression": "excited",
+          "nextNodeId": "c04-008"
+        },
+        {
+          "id": "c04-008",
+          "text": "The grammar cipher on the blank pages pulses with hidden structure. You must decode it to restore the content.",
+          "triggerChallenge": {
+            "type": "grammar",
+            "difficulty": 3
+          },
+          "nextNodeId": "c04-009"
+        },
+        {
+          "id": "c04-009",
+          "text": "Text floods back onto the pages in elegant script. Lu Yan's eyes widen as words reassemble themselves before him.",
+          "nextNodeId": "c04-010"
+        },
+        {
+          "id": "c04-010",
+          "characterId": "luyan",
+          "text": "That was incredible! The words just... came back to life. You really can interact with language on a completely different level, can't you?",
+          "expression": "excited",
+          "nextNodeId": "c04-011"
+        },
+        {
+          "id": "c04-011",
+          "text": "As you flip through the restored pages, you notice something strange — there's an extra chapter at the back that wasn't in the original table of contents. It's titled 'Resonance Theory: Forbidden Applications.'",
+          "nextNodeId": "c04-012"
+        },
+        {
+          "id": "c04-012",
+          "characterId": "luyan",
+          "text": "That chapter definitely wasn't there before. Should we read it? It might explain what's been happening with the stone circle and the weird energy in the library.",
+          "expression": "default",
+          "nextNodeId": "c04-013"
+        },
+        {
+          "id": "c04-013",
+          "text": "What do you decide?",
+          "choices": [
+            {
+              "text": "Read the forbidden chapter together with Lu Yan",
+              "nextNodeId": "c04-014a"
+            },
+            {
+              "text": "Close the book — forbidden content is forbidden for a reason",
+              "nextNodeId": "c04-014b"
+            },
+            {
+              "text": "Read it, but only after checking that no one is watching",
+              "nextNodeId": "c04-014c",
+              "requiredSkill": "lexicon",
+              "requiredLevel": 3
+            }
+          ]
+        },
+        {
+          "id": "c04-014a",
+          "text": "You and Lu Yan huddle over the book. The forbidden chapter describes how Resonance users can project their understanding of language into physical reality — shaping barriers, unlocking sealed spaces, even rewriting inscriptions.",
+          "nextNodeId": "c04-016"
+        },
+        {
+          "id": "c04-014b",
+          "characterId": "luyan",
+          "text": "You're probably right. Last time someone ignored a 'forbidden' label at this Academy, they ended up scrubbing corridors for a month. Let's just study the normal chapters.",
+          "expression": "grin",
+          "nextNodeId": "c04-015"
+        },
+        {
+          "id": "c04-014c",
+          "text": "You check the hallway — empty. You lock the door and dim the candle. The chapter reveals that Resonance is not just an amplifier for learning, but a bridge between language and reality itself.",
+          "nextNodeId": "c04-016"
+        },
+        {
+          "id": "c04-015",
+          "text": "You study the standard chapters together. Despite the distraction, you make solid progress on vocabulary and sentence structure. Lu Yan's energy is infectious, even when he gets answers wrong.",
+          "nextNodeId": "c04-017"
+        },
+        {
+          "id": "c04-016",
+          "text": "A passage in the forbidden chapter catches your eye: 'The Dormitory Wards were originally designed as Resonance amplifiers, not mere protections. A sufficiently skilled user could activate the old ward network to...' — the rest is smudged beyond reading.",
+          "nextNodeId": "c04-017"
+        },
+        {
+          "id": "c04-017",
+          "text": "A soft knock at the door. This time, it's precise — three taps, evenly spaced.",
+          "nextNodeId": "c04-018"
+        },
+        {
+          "id": "c04-018",
+          "characterId": "suwan",
+          "text": "I heard your Resonance from down the hall. You should learn to contain it — the entire floor can feel when you use it carelessly.",
+          "expression": "stern",
+          "nextNodeId": "c04-019"
+        },
+        {
+          "id": "c04-019",
+          "text": "Su Wan stands in the doorway, arms crossed. Her gaze flickers to the book on your desk, then back to you. Her expression gives nothing away.",
+          "nextNodeId": "c04-020"
+        },
+        {
+          "id": "c04-020",
+          "characterId": "suwan",
+          "text": "The midterm isn't just a written exam. There's a practical component — a vocabulary gauntlet. I've been preparing study materials. If you're serious about passing, you should practice.",
+          "expression": "default",
+          "nextNodeId": "c04-021"
+        },
+        {
+          "id": "c04-021",
+          "text": "Su Wan produces a set of flashcards covered in dense vocabulary. The words shimmer with difficulty — these are advanced TEM-4 terms that require precise understanding.",
+          "triggerChallenge": {
+            "type": "cloze",
+            "difficulty": 4
+          },
+          "nextNodeId": "c04-022"
+        },
+        {
+          "id": "c04-022",
+          "characterId": "suwan",
+          "text": "Not bad. You have raw comprehension, but your precision needs work. In the gauntlet, a single misplaced word can cascade into failure.",
+          "expression": "thinking",
+          "nextNodeId": "c04-023"
+        },
+        {
+          "id": "c04-023",
+          "characterId": "luyan",
+          "text": "Su Wan, are you actually being helpful right now? I thought you only cared about your own ranking.",
+          "expression": "grin",
+          "nextNodeId": "c04-024"
+        },
+        {
+          "id": "c04-024",
+          "characterId": "suwan",
+          "text": "Rankings are irrelevant if the entire Academy's reputation suffers. A strong cohort benefits everyone. Besides... there are things happening at this Academy that concern me more than exams.",
+          "expression": "thinking",
+          "nextNodeId": "c04-025"
+        },
+        {
+          "id": "c04-025",
+          "text": "Su Wan's eyes drift toward the window — toward the Garden and the stone circle below. For a moment, her composed mask slips, revealing something like worry.",
+          "nextNodeId": "c04-026"
+        },
+        {
+          "id": "c04-026",
+          "text": "How do you respond?",
+          "choices": [
+            {
+              "text": "Ask Su Wan what she knows about the stone circle",
+              "nextNodeId": "c04-027a"
+            },
+            {
+              "text": "Change the subject back to exam preparation",
+              "nextNodeId": "c04-027b"
+            }
+          ]
+        },
+        {
+          "id": "c04-027a",
+          "characterId": "suwan",
+          "text": "The circle predates the Academy itself. Old records in the senior archive mention it as a 'Convergence Point' — a place where linguistic energy naturally concentrates. Recently, the energy readings have been... anomalous.",
+          "expression": "thinking",
+          "nextNodeId": "c04-028"
+        },
+        {
+          "id": "c04-027b",
+          "characterId": "suwan",
+          "text": "Smart. Focus on what you can control. But when the exam is over, we should talk. There are things in the senior archive that a Resonance user should know.",
+          "expression": "default",
+          "nextNodeId": "c04-030"
+        },
+        {
+          "id": "c04-028",
+          "characterId": "luyan",
+          "text": "Wait — anomalous how? Is the Academy in danger? Because if so, I'm definitely not going to be able to focus on studying.",
+          "expression": "worried",
+          "nextNodeId": "c04-029"
+        },
+        {
+          "id": "c04-029",
+          "characterId": "suwan",
+          "text": "Not danger. Not yet. But the energy fluctuations coincide with the arrival of a certain new student with Resonance abilities. Draw your own conclusions.",
+          "expression": "smirk",
+          "nextNodeId": "c04-030"
+        },
+        {
+          "id": "c04-030",
+          "text": "The conversation trails off as midnight approaches. Su Wan leaves with a curt nod. Lu Yan lingers, fidgeting with the corner of his restored textbook.",
+          "nextNodeId": "c04-031"
+        },
+        {
+          "id": "c04-031",
+          "characterId": "luyan",
+          "text": "Hey, before I go — I know I joke around a lot, but I'm glad we're at this Academy together. Whatever's going on with that circle, or the forbidden chapters, or Ji Bai's scheming... we'll figure it out.",
+          "expression": "default",
+          "nextNodeId": "c04-032"
+        },
+        {
+          "id": "c04-032",
+          "text": "Lu Yan heads back to his room. You're alone now, the dormitory quiet except for the distant hum of ward-stones embedded in the walls.",
+          "nextNodeId": "c04-033"
+        },
+        {
+          "id": "c04-033",
+          "text": "You try to sleep, but your Resonance stirs. Through the window, the stone circle in the Garden is glowing — a steady, pulsing blue light that wasn't there an hour ago.",
+          "background": "dormitory",
+          "nextNodeId": "c04-034"
+        },
+        {
+          "id": "c04-034",
+          "text": "The ward-stones in the dormitory walls begin to hum in response, creating a low vibration you feel in your bones. Your Resonance is reacting to something — a reading challenge materializes in your mind.",
+          "triggerChallenge": {
+            "type": "reading",
+            "difficulty": 5
+          },
+          "nextNodeId": "c04-035"
+        },
+        {
+          "id": "c04-035",
+          "text": "As you parse the resonant patterns, you glimpse fragments of meaning: the wards are old, far older than the Academy. They were built not to protect students, but to contain something underneath the Garden.",
+          "nextNodeId": "c04-036"
+        },
+        {
+          "id": "c04-036",
+          "text": "The blue glow fades. The wards fall silent. But the knowledge lingers — whatever lies beneath the stone circle is stirring, and your Resonance may be the key that awakens it.",
+          "background": "dormitory",
+          "nextNodeId": "c04-037"
+        },
+        {
+          "id": "c04-037",
+          "text": "Dawn breaks over the Academy. As you prepare for the midterm, one thought dominates your mind: the Academy's secrets are deeper than anyone suspects, and your journey has only begun.",
+          "nextNodeId": "c04-end"
+        },
+        {
+          "id": "c04-end",
+          "text": "Through the morning mist, you see Shen He standing by the Garden entrance, staring at the stone circle with an expression you've never seen on her face before — fear."
+        }
+      ]
+    }
+  ]
+}

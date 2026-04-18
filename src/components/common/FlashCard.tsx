@@ -4,6 +4,7 @@
 
 import { useState, useCallback } from 'react';
 import { motion } from 'framer-motion';
+import { speak, isSupported } from '../../systems/audio/speechService';
 
 export interface FlashCardProps {
   readonly front: string;
@@ -23,10 +24,20 @@ export function FlashCard({
   onRate,
 }: FlashCardProps) {
   const [isFlipped, setIsFlipped] = useState(false);
+  const [isSpeaking, setIsSpeaking] = useState(false);
 
   const flip = useCallback(() => {
-    if (!isFlipped) setIsFlipped(true);
-  }, [isFlipped]);
+    setIsFlipped(true);
+  }, []);
+
+  const handleSpeak = useCallback((e: React.MouseEvent) => {
+    e.stopPropagation();
+    if (isSpeaking || !isSupported()) return;
+    setIsSpeaking(true);
+    speak(front, 'en-US', 0.9)
+      .then(() => setIsSpeaking(false))
+      .catch(() => setIsSpeaking(false));
+  }, [front, isSpeaking]);
 
   const ratingButtons = [
     { grade: 0, label: 'Again', color: '#e74c3c' },
@@ -53,11 +64,23 @@ export function FlashCard({
         }}
       >
         <div className="flex flex-col items-center justify-center min-h-[240px]">
-          <div
-            className="text-3xl font-bold mb-2"
-            style={{ color: 'var(--color-academy-primary)' }}
-          >
-            {front}
+          <div className="flex items-center gap-2">
+            <div
+              className="text-3xl font-bold"
+              style={{ color: 'var(--color-academy-primary)' }}
+            >
+              {front}
+            </div>
+            {isSupported() && (
+              <button
+                onClick={handleSpeak}
+                className="text-xl cursor-pointer opacity-60 hover:opacity-100 transition-opacity"
+                title="Pronounce"
+                aria-label="Pronounce word"
+              >
+                {isSpeaking ? '🔊' : '🔈'}
+              </button>
+            )}
           </div>
 
           {!isFlipped && (

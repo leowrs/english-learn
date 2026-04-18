@@ -442,6 +442,52 @@ function validateWriting(): void {
   console.log(`  Writing: ${allIds.size} prompts validated across ${files.length} files`);
 }
 
+function validateListening(): void {
+  const listeningDir = join(contentDir, 'listening');
+  if (!existsSync(listeningDir)) {
+    warnings.push('listening/ directory not found');
+    return;
+  }
+
+  const listeningQuestionSchema = z.object({
+    id: z.string().min(1),
+    sentence: z.string().min(5),
+    translation: z.string().min(2),
+    distractors: z.array(z.string()).length(3),
+    difficulty: z.number().int().min(1).max(5),
+    tags: z.array(z.string()).default([]),
+  });
+
+  const files = readdirSync(listeningDir).filter((f) => f.endsWith('.json') && f !== 'schema.json');
+  const allIds = new Set<string>();
+
+  for (const file of files) {
+    const filePath = join(listeningDir, file);
+    const data = readJson(filePath);
+    if (!data) continue;
+
+    const items = (data as { questions?: unknown[] }).questions ?? (Array.isArray(data) ? data : []);
+    if (!Array.isArray(items)) {
+      addError(filePath, 'Expected array of listening questions or { questions: [...] }');
+      continue;
+    }
+
+    for (let i = 0; i < items.length; i++) {
+      const result = listeningQuestionSchema.safeParse(items[i]);
+      if (!result.success) {
+        addError(filePath, `Entry ${i}: ${result.error.issues.map((e) => e.message).join(', ')}`);
+      } else {
+        if (allIds.has(result.data.id)) {
+          addError(filePath, `Duplicate listening ID: ${result.data.id}`);
+        }
+        allIds.add(result.data.id);
+      }
+    }
+  }
+
+  console.log(`  Listening: ${allIds.size} questions validated across ${files.length} files`);
+}
+
 // --- Main ---
 
 console.log('\n=== Content Validation ===\n');
@@ -452,6 +498,7 @@ validateReading();
 validateStory();
 validateCloze();
 validateWriting();
+validateListening();
 
 console.log('\n=== Results ===\n');
 

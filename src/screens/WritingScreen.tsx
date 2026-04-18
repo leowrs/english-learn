@@ -3,7 +3,7 @@
  * Cycles through writing prompts with scoring and summary.
  */
 
-import { useState, useCallback, useMemo } from 'react';
+import { useState, useCallback, useMemo, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { WritingExercise } from '../components/mini-games/writing/WritingExercise';
 import { playSfx } from '../systems/audio/audioManager';
@@ -25,6 +25,17 @@ export function WritingScreen({ prompts, onBack }: WritingScreenProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [results, setResults] = useState<readonly WritingAnswerResult[]>([]);
   const [phase, setPhase] = useState<Phase>('playing');
+
+  // Escape key to go back
+  useEffect(() => {
+    function handleKeyDown(e: KeyboardEvent) {
+      if (e.key === 'Escape') {
+        onBack();
+      }
+    }
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [onBack]);
 
   const handleComplete = useCallback(
     (result: WritingAnswerResult) => {

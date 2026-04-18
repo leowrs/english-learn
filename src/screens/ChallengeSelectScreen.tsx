@@ -9,11 +9,13 @@ export interface ChallengeSelectScreenProps {
   readonly onSelectReading: () => void;
   readonly onSelectVocabulary: () => void;
   readonly onSelectCloze: () => void;
+  readonly onSelectListening: () => void;
   readonly onBack: () => void;
   readonly grammarAvailable: boolean;
   readonly readingAvailable: boolean;
   readonly vocabularyAvailable: boolean;
   readonly clozeAvailable: boolean;
+  readonly listeningAvailable: boolean;
 }
 
 interface ChallengeOption {
@@ -29,11 +31,13 @@ export function ChallengeSelectScreen({
   onSelectReading,
   onSelectVocabulary,
   onSelectCloze,
+  onSelectListening,
   onBack,
   grammarAvailable,
   readingAvailable,
   vocabularyAvailable,
   clozeAvailable,
+  listeningAvailable,
 }: ChallengeSelectScreenProps) {
   const options: readonly ChallengeOption[] = [
     {
@@ -63,6 +67,13 @@ export function ChallengeSelectScreen({
       loadingText: 'Loading exercises...',
       available: clozeAvailable,
       onSelect: onSelectCloze,
+    },
+    {
+      title: 'Listening Comprehension',
+      description: 'Listen to sentences and identify correct translations',
+      loadingText: 'Loading audio content...',
+      available: listeningAvailable,
+      onSelect: onSelectListening,
     },
   ];
 

@@ -7,7 +7,7 @@ import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
 /** A single learning history entry for stats tracking. */
 export interface LearningHistoryEntry {
   readonly date: string;
-  readonly type: 'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'writing' | 'review';
+  readonly type: 'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'writing' | 'review' | 'listening';
   readonly correct: boolean;
   readonly tags: readonly string[];
   readonly difficulty: number;

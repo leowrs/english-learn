@@ -38,6 +38,7 @@ const TYPE_LABELS: Record<ChallengeType, string> = {
   cloze: 'Cloze',
   writing: 'Writing',
   review: 'Review',
+  listening: 'Listening',
 };
 
 function getToday(): string {

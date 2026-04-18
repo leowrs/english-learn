@@ -29,6 +29,7 @@ import {
   useVocabulary,
   useClozeQuestions,
   useWritingPrompts,
+  useListeningQuestions,
 } from './hooks/useContent';
 import { useAudio } from './hooks/useAudio';
 import { FALLBACK_CHAPTER, FALLBACK_CHARACTERS } from './data/fallbackContent';
@@ -38,7 +39,7 @@ import { useAchievementStore } from './stores/achievementStore';
 import { checkNewAchievements, buildAchievementStats } from './systems/achievement/achievementChecker';
 
 type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing' | 'stats';
-type ChallengeMode = 'grammar' | 'reading' | 'vocabulary' | 'cloze' | null;
+type ChallengeMode = 'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening' | null;
 
 export function App() {
   const [currentScreen, setCurrentScreen] = useState<Screen>('main-menu');
@@ -67,6 +68,7 @@ export function App() {
   const vocabularyContent = useVocabulary();
   const clozeContent = useClozeQuestions();
   const writingContent = useWritingPrompts();
+  const listeningContent = useListeningQuestions();
 
   // Derive chapter and characters from loaded content, fallback to demo
   const chapter: ChapterData = useMemo(() => {
@@ -212,7 +214,17 @@ export function App() {
     return shuffled.slice(0, 5);
   }, [writingContent.data]);
 
-  const isLoading = storyContent.loading || grammarContent.loading || passagesContent.loading || readingQContent.loading || vocabularyContent.loading || clozeContent.loading || writingContent.loading;
+  // Pick listening questions for a session (adaptive difficulty)
+  const listeningQuestionsForSession = useMemo(() => {
+    if (listeningContent.data.length === 0) return [];
+    const recommendation = recommendDifficulty(recentPerformance);
+    const filtered = filterByDifficulty(listeningContent.data, recommendation);
+    const pool = filtered.length > 0 ? filtered : listeningContent.data;
+    const shuffled = shuffle(pool);
+    return shuffled.slice(0, 10);
+  }, [listeningContent.data, recentPerformance]);
+
+  const isLoading = storyContent.loading || grammarContent.loading || passagesContent.loading || readingQContent.loading || vocabularyContent.loading || clozeContent.loading || writingContent.loading || listeningContent.loading;
 
   if (isLoading && currentScreen === 'main-menu') {
     return <LoadingScreen message="Preparing the Academy..." />;
@@ -246,6 +258,7 @@ export function App() {
                 vocabularyCount={vocabularyContent.data.length}
                 clozeCount={clozeContent.data.length}
                 writingCount={writingContent.data.length}
+                listeningCount={listeningContent.data.length}
                 chapterCount={storyContent.chapters.length}
               />
             )}
@@ -298,17 +311,26 @@ export function App() {
                 onContinue={goBack}
               />
             )}
+            {currentScreen === 'challenge' && challengeMode === 'listening' && listeningQuestionsForSession.length > 0 && (
+              <ChallengeScreen
+                type="listening"
+                listeningQuestions={listeningQuestionsForSession}
+                onContinue={goBack}
+              />
+            )}
             {currentScreen === 'challenge' && !challengeMode && (
               <ChallengeSelectScreen
                 onSelectGrammar={() => openChallenge('grammar')}
                 onSelectReading={() => openChallenge('reading')}
                 onSelectVocabulary={() => openChallenge('vocabulary')}
                 onSelectCloze={() => openChallenge('cloze')}
+                onSelectListening={() => openChallenge('listening')}
                 onBack={goBack}
                 grammarAvailable={grammarContent.data.length > 0}
                 readingAvailable={passagesContent.data.length > 0 && readingQContent.data.length > 0}
                 vocabularyAvailable={vocabularyContent.data.length >= 4}
                 clozeAvailable={clozeContent.data.length > 0}
+                listeningAvailable={listeningContent.data.length > 0}
               />
             )}
             {currentScreen === 'writing' && (
