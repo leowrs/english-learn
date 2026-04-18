@@ -193,7 +193,7 @@ export function App() {
         mode: 'word-to-def' as const,
       };
     });
-  }, [vocabularyContent.data]);
+  }, [vocabularyContent.data, recentPerformance]);
 
   // Pick random cloze questions for a session (adaptive difficulty)
   const clozeQuestionsForSession = useMemo(() => {
@@ -231,7 +231,7 @@ export function App() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.2 }}
+            transition={{ duration: 0.3 }}
             className="flex-1 flex flex-col"
           >
             {currentScreen === 'main-menu' && (

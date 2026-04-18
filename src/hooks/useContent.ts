@@ -128,8 +128,33 @@ export function useVocabulary(): ContentState<VocabularyEntry> {
 
 export function useGrammarQuestions(): ContentState<GrammarQuestion> {
   return useContentLoader(async () => {
-    const json = await fetchJson('/content/grammar/questions.json');
-    return loadGrammarQuestions(json, 'grammar/questions.json');
+    const files = [
+      '/content/grammar/questions.json',
+      '/content/grammar/advanced-grammar.json',
+    ];
+
+    const allItems: GrammarQuestion[] = [];
+    const allErrors: ContentValidationError[] = [];
+
+    const results = await Promise.allSettled(
+      files.map(async (file) => {
+        try {
+          const json = await fetchJson(file);
+          return loadGrammarQuestions(json, file);
+        } catch {
+          return { items: [] as readonly GrammarQuestion[], errors: [] as readonly ContentValidationError[] };
+        }
+      }),
+    );
+
+    for (const result of results) {
+      if (result.status === 'fulfilled') {
+        allItems.push(...result.value.items);
+        allErrors.push(...result.value.errors);
+      }
+    }
+
+    return { items: allItems, errors: allErrors };
   });
 }
 
@@ -149,8 +174,34 @@ export function useReadingQuestions(): ContentState<ReadingQuestion> {
 
 export function useClozeQuestions(): ContentState<ClozeQuestion> {
   return useContentLoader(async () => {
-    const json = await fetchJson('/content/cloze/cloze-grammar-01.json');
-    return loadClozeQuestions(json, 'cloze/cloze-grammar-01.json');
+    const files = [
+      '/content/cloze/cloze-grammar-01.json',
+      '/content/cloze/cloze-grammar-02.json',
+      '/content/cloze/cloze-grammar-03.json',
+    ];
+
+    const allItems: ClozeQuestion[] = [];
+    const allErrors: ContentValidationError[] = [];
+
+    const results = await Promise.allSettled(
+      files.map(async (file) => {
+        try {
+          const json = await fetchJson(file);
+          return loadClozeQuestions(json, file);
+        } catch {
+          return { items: [] as readonly ClozeQuestion[], errors: [] as readonly ContentValidationError[] };
+        }
+      }),
+    );
+
+    for (const result of results) {
+      if (result.status === 'fulfilled') {
+        allItems.push(...result.value.items);
+        allErrors.push(...result.value.errors);
+      }
+    }
+
+    return { items: allItems, errors: allErrors };
   });
 }
 
@@ -186,6 +237,7 @@ export function useStoryContent(): StoryContentState {
         const chapterFiles = [
           '/content/story/chapter-01.json',
           '/content/story/chapter-02.json',
+          '/content/story/chapter-03.json',
         ];
 
         const [charsJson, ...chapterJsons] = await Promise.all([

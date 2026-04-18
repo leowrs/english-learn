@@ -1,0 +1,192 @@
+[
+  {
+    "id": "cloze-adv-001",
+    "sentence": "Had the witness {{blank}} the truth, the verdict {{blank}} entirely different.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "told",
+        "distractors": ["tells", "telling", "tell"]
+      },
+      {
+        "index": 1,
+        "answer": "would have been",
+        "distractors": ["will be", "would be", "had been"]
+      }
+    ],
+    "explanation": "第三条件句倒装形式：Had + S + p.p., S + would have + p.p.。表示与过去事实相反的假设。",
+    "difficulty": 4,
+    "tags": ["subjunctive", "conditionals", "inversion"]
+  },
+  {
+    "id": "cloze-adv-002",
+    "sentence": "Not until the results {{blank}} published {{blank}} the researchers celebrate their breakthrough.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "were",
+        "distractors": ["was", "are", "being"]
+      },
+      {
+        "index": 1,
+        "answer": "did",
+        "distractors": ["do", "had", "would"]
+      }
+    ],
+    "explanation": "Not until 位于句首时，主句需要倒装。Not until the results were published did the researchers celebrate。",
+    "difficulty": 5,
+    "tags": ["inversion", "negative-adverbials"]
+  },
+  {
+    "id": "cloze-adv-003",
+    "sentence": "The committee insists that the proposal {{blank}} reviewed by all members before it {{blank}} submitted to the board.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "be",
+        "distractors": ["is", "was", "were"]
+      },
+      {
+        "index": 1,
+        "answer": "is",
+        "distractors": ["be", "was", "were"]
+      }
+    ],
+    "explanation": "insist that 后面用虚拟语气（动词原形 be），但 before 引导的时间状语从句用一般现在时 is 表将来。",
+    "difficulty": 4,
+    "tags": ["subjunctive", "mandative", "tense"]
+  },
+  {
+    "id": "cloze-adv-004",
+    "sentence": "So {{blank}} was his performance that the audience {{blank}} to their feet in a standing ovation.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "remarkable",
+        "distractors": ["remarkably", "remarking", "remarked"]
+      },
+      {
+        "index": 1,
+        "answer": "rose",
+        "distractors": ["raised", "risen", "rising"]
+      }
+    ],
+    "explanation": "So + adj + be + S + that... 倒装结构强调程度。rise（不及物动词）的过去式是 rose。raise 是及物动词，不符合语境。",
+    "difficulty": 4,
+    "tags": ["inversion", "emphasis", "vocabulary"]
+  },
+  {
+    "id": "cloze-adv-005",
+    "sentence": "Were the government {{blank}} implement carbon taxes, industries {{blank}} forced to adopt cleaner technologies.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "to",
+        "distractors": ["will", "can", "shall"]
+      },
+      {
+        "index": 1,
+        "answer": "would be",
+        "distractors": ["will be", "are", "had been"]
+      }
+    ],
+    "explanation": "Were + S + to do = If S were to do（虚拟条件句倒装），主句用 would + 动词原形。",
+    "difficulty": 5,
+    "tags": ["subjunctive", "conditionals", "inversion"]
+  },
+  {
+    "id": "cloze-adv-006",
+    "sentence": "The novel, {{blank}} in the early twentieth century, is {{blank}} to be one of the greatest works of modernist literature.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "written",
+        "distractors": ["writing", "wrote", "having written"]
+      },
+      {
+        "index": 1,
+        "answer": "considered",
+        "distractors": ["considering", "considers", "consider"]
+      }
+    ],
+    "explanation": "过去分词 written 作后置定语修饰 novel（被写的）。is considered to be 是被动语态结构。",
+    "difficulty": 4,
+    "tags": ["non-finite", "participle", "passive"]
+  },
+  {
+    "id": "cloze-adv-007",
+    "sentence": "Only after {{blank}} all the evidence did the detective {{blank}} to a conclusion about the suspect's identity.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "examining",
+        "distractors": ["examined", "examine", "to examine"]
+      },
+      {
+        "index": 1,
+        "answer": "come",
+        "distractors": ["came", "coming", "comes"]
+      }
+    ],
+    "explanation": "Only after + v-ing 位于句首，主句倒装：did the detective come。after 后面接动名词 examining。did 后接动词原形 come。",
+    "difficulty": 5,
+    "tags": ["inversion", "non-finite", "gerund"]
+  },
+  {
+    "id": "cloze-adv-008",
+    "sentence": "It is imperative that every student {{blank}} familiar with the safety procedures before they {{blank}} allowed to enter the laboratory.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "be",
+        "distractors": ["is", "was", "are"]
+      },
+      {
+        "index": 1,
+        "answer": "are",
+        "distractors": ["be", "were", "will be"]
+      }
+    ],
+    "explanation": "It is imperative that 后面用虚拟语气（be）。before 引导的从句用一般现在时 are 表示将来。",
+    "difficulty": 4,
+    "tags": ["subjunctive", "mandative", "tense"]
+  },
+  {
+    "id": "cloze-adv-009",
+    "sentence": "Nowhere in the ancient texts {{blank}} any reference to the ritual {{blank}} found until the discovery of the hidden chamber.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "had",
+        "distractors": ["was", "is", "has"]
+      },
+      {
+        "index": 1,
+        "answer": "been",
+        "distractors": ["being", "be", "to be"]
+      }
+    ],
+    "explanation": "Nowhere 位于句首引起倒装。had ... been found 是过去完成时被动语态的倒装形式，表示在发现密室之前从未找到过。",
+    "difficulty": 5,
+    "tags": ["inversion", "negative-adverbials", "passive"]
+  },
+  {
+    "id": "cloze-adv-010",
+    "sentence": "The professor recommended that the thesis {{blank}} revised and that the student {{blank}} additional sources.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "be",
+        "distractors": ["is", "was", "were"]
+      },
+      {
+        "index": 1,
+        "answer": "consult",
+        "distractors": ["consults", "consulted", "consulting"]
+      }
+    ],
+    "explanation": "recommend that 后面用虚拟语气：be revised（被动虚拟语气）和 consult（主动虚拟语气，动词原形）。",
+    "difficulty": 4,
+    "tags": ["subjunctive", "mandative", "parallel-structure"]
+  }
+]

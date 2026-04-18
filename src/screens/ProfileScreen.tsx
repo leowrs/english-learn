@@ -4,6 +4,7 @@
  * and streak info with entrance animations.
  */
 
+import { useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { usePlayerStore } from '../stores/playerStore';
 import { useAchievementStore } from '../stores/achievementStore';
@@ -135,6 +136,21 @@ export function ProfileScreen({ onBack }: ProfileScreenProps) {
   const rank = usePlayerStore((s) => s.rank);
   const unlockedIds = useAchievementStore((s) => s.unlockedIds);
   const achievements = getAllAchievementsWithStatus(unlockedIds);
+
+  // Escape key to go back
+  const handleKeyDown = useCallback(
+    (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && onBack) {
+        onBack();
+      }
+    },
+    [onBack],
+  );
+
+  useEffect(() => {
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [handleKeyDown]);
 
   const rankInfo = RANK_DISPLAY[rank];
   const levelXp = profile.xp;

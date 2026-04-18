@@ -184,6 +184,14 @@ export const ACHIEVEMENTS: readonly AchievementDef[] = [
     condition: (s) => s.completedChapters.includes('chapter-02'),
   },
   {
+    id: 'chapter-3-complete',
+    title: 'Chapter 3 Clear',
+    description: 'Complete Chapter 3 of the story',
+    category: 'exploration',
+    xpReward: 75,
+    condition: (s) => s.completedChapters.includes('chapter-03'),
+  },
+  {
     id: 'perfect-accuracy',
     title: 'Perfect Round',
     description: 'Achieve 100% accuracy in at least 10 consecutive answers',

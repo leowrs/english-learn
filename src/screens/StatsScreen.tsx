@@ -3,7 +3,7 @@
  * Shows daily activity, accuracy by type, weak tags, and activity calendar.
  */
 
-import { useMemo } from 'react';
+import { useMemo, useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { usePlayerStore, type LearningHistoryEntry } from '../stores/playerStore';
 import { BarChart, AccuracyBar, ActivityCalendar } from '../components/ui/StatsChart';
@@ -55,6 +55,21 @@ export function StatsScreen({ onBack }: StatsScreenProps) {
 
   const today = getToday();
   const weekStart = getWeekStart();
+
+  // Escape key to go back
+  const handleKeyDown = useCallback(
+    (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && onBack) {
+        onBack();
+      }
+    },
+    [onBack],
+  );
+
+  useEffect(() => {
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [handleKeyDown]);
 
   // Summary stats
   const summaryStats = useMemo(() => {
@@ -334,6 +349,12 @@ export function StatsScreen({ onBack }: StatsScreenProps) {
               border: '1px solid rgba(226, 179, 64, 0.15)',
             }}
           >
+            <div
+              className="text-4xl mb-3"
+              style={{ color: 'var(--color-academy-primary)' }}
+            >
+              {'\ud83d\udcda'}
+            </div>
             <p
               className="text-lg font-semibold mb-2"
               style={{ color: 'var(--color-academy-text)' }}
@@ -341,11 +362,23 @@ export function StatsScreen({ onBack }: StatsScreenProps) {
               No Data Yet
             </p>
             <p
-              className="text-sm"
+              className="text-sm mb-4"
               style={{ color: 'var(--color-academy-muted)' }}
             >
-              Complete some challenges to see your learning statistics!
+              Start your first challenge to see stats here! Try the Challenge Arena or Morning Meditation to begin tracking your progress.
             </p>
+            {onBack && (
+              <button
+                className="px-5 py-2 rounded-lg text-sm font-medium cursor-pointer transition-transform hover:scale-105"
+                style={{
+                  backgroundColor: 'var(--color-academy-primary)',
+                  color: '#1a1a2e',
+                }}
+                onClick={onBack}
+              >
+                Go to Main Menu
+              </button>
+            )}
           </motion.section>
         )}
       </div>
