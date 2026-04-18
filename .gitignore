@@ -10,3 +10,6 @@ coverage/
 *.tsbuildinfo
 release/
 *.exe
+test-results/
+playwright-report/
+blob-report/

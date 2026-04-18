@@ -1,0 +1,293 @@
+{
+  "chapters": [
+    {
+      "id": "chapter-03",
+      "number": 3,
+      "title": "The Forbidden Archive",
+      "titleZh": "禁忌藏书阁",
+      "requiredSkills": { "grammar": 2 },
+      "characters": ["shenhe", "jibai", "peizheng"],
+      "nodes": [
+        {
+          "id": "c03-001",
+          "text": "The Library of Linguistic Arts sprawls across three floors of the Academy's east wing. Towering shelves hold thousands of volumes, their spines glowing softly with embedded lexical energy.",
+          "background": "library",
+          "nextNodeId": "c03-002"
+        },
+        {
+          "id": "c03-002",
+          "characterId": "shenhe",
+          "text": "Welcome to the Grand Library. This is where the Academy keeps its most valuable linguistic research. Today, I need you to help me locate a particular volume.",
+          "expression": "default",
+          "nextNodeId": "c03-003"
+        },
+        {
+          "id": "c03-003",
+          "characterId": "shenhe",
+          "text": "The book is called 'The Grammar of Subjunctive Realities.' It documents how the subjunctive mood can alter the fabric of linguistic space. Quite powerful, quite dangerous.",
+          "expression": "serious",
+          "nextNodeId": "c03-004"
+        },
+        {
+          "id": "c03-004",
+          "text": "As you walk deeper into the stacks, you notice that certain sections are roped off with shimmering barriers. Signs read: 'RESTRICTED — Advanced Clearance Required.'",
+          "nextNodeId": "c03-005"
+        },
+        {
+          "id": "c03-005",
+          "text": "A figure steps out from behind a shelf. Tall, impeccably dressed, with sharp eyes that seem to catalog everything they see.",
+          "nextNodeId": "c03-006"
+        },
+        {
+          "id": "c03-006",
+          "characterId": "jibai",
+          "text": "Instructor Shen He. And the Resonance prodigy. How convenient — I was just about to request access to the same section.",
+          "expression": "default",
+          "nextNodeId": "c03-007"
+        },
+        {
+          "id": "c03-007",
+          "characterId": "shenhe",
+          "text": "Ji Bai. I wasn't aware Helix Academy had business in our restricted archives.",
+          "expression": "serious",
+          "nextNodeId": "c03-008"
+        },
+        {
+          "id": "c03-008",
+          "characterId": "jibai",
+          "text": "Research collaboration, naturally. The Headmaster approved my access last week. But these barriers... they respond to grammatical precision, don't they? Perhaps your student can demonstrate.",
+          "expression": "confident",
+          "nextNodeId": "c03-009"
+        },
+        {
+          "id": "c03-009",
+          "text": "Ji Bai gestures toward a shimmering barrier blocking the restricted section. The barrier pulses with complex verb conjugations.",
+          "nextNodeId": "c03-010"
+        },
+        {
+          "id": "c03-010",
+          "text": "Before you can approach the barrier, you must prove your grammatical knowledge. The inscriptions on the barrier shift and reform into a challenge.",
+          "triggerChallenge": {
+            "type": "grammar",
+            "difficulty": 3
+          },
+          "nextNodeId": "c03-011"
+        },
+        {
+          "id": "c03-011",
+          "text": "The barrier shimmers and parts like a curtain of light. Beyond it, the restricted section opens up — rows of ancient tomes behind glass cases.",
+          "nextNodeId": "c03-012"
+        },
+        {
+          "id": "c03-012",
+          "characterId": "jibai",
+          "text": "Impressive. Raw talent, clearly, though your technique is rough. At Helix, we'd have refined that in the first semester.",
+          "expression": "confident",
+          "nextNodeId": "c03-013"
+        },
+        {
+          "id": "c03-013",
+          "text": "You notice Ji Bai studying you with an intensity that goes beyond casual interest. There's something calculating in his gaze.",
+          "nextNodeId": "c03-014"
+        },
+        {
+          "id": "c03-014",
+          "text": "How do you respond to Ji Bai's critique?",
+          "choices": [
+            {
+              "text": "Thank him politely and stay focused on the task",
+              "nextNodeId": "c03-015a"
+            },
+            {
+              "text": "Challenge him to prove his own skills",
+              "nextNodeId": "c03-015b"
+            }
+          ]
+        },
+        {
+          "id": "c03-015a",
+          "text": "You nod politely and turn your attention back to the shelves. Ji Bai raises an eyebrow but says nothing more.",
+          "nextNodeId": "c03-016"
+        },
+        {
+          "id": "c03-015b",
+          "characterId": "jibai",
+          "text": "A challenge? How quaint. Very well — when the time comes, I'll be happy to demonstrate the difference between natural talent and disciplined mastery.",
+          "expression": "confident",
+          "nextNodeId": "c03-016"
+        },
+        {
+          "id": "c03-016",
+          "characterId": "shenhe",
+          "text": "Focus, both of you. The book should be somewhere in this section. Look for anything with a subjunctive seal on the cover.",
+          "expression": "default",
+          "background": "library",
+          "nextNodeId": "c03-017"
+        },
+        {
+          "id": "c03-017",
+          "text": "You search through the shelves, running your fingers along the spines. Many of the titles are written in archaic scripts that shift as you read them.",
+          "nextNodeId": "c03-018"
+        },
+        {
+          "id": "c03-018",
+          "text": "One volume catches your eye — its cover is embossed with silver filigree that forms conditional sentences. When you touch it, the words rearrange into a vocabulary challenge.",
+          "triggerChallenge": {
+            "type": "vocabulary",
+            "difficulty": 4
+          },
+          "nextNodeId": "c03-019"
+        },
+        {
+          "id": "c03-019",
+          "text": "The book's lock clicks open. Inside, the pages are filled with complex grammatical diagrams and notes in a hurried hand.",
+          "nextNodeId": "c03-020"
+        },
+        {
+          "id": "c03-020",
+          "text": "A loose page slips out from between the chapters. It's a handwritten note, recent by the look of it.",
+          "nextNodeId": "c03-021"
+        },
+        {
+          "id": "c03-021",
+          "text": "The note reads: 'The subjunctive gateway beneath the Garden has been sealed. The Council insists the experiment was too dangerous. But if only they had seen what I saw—'",
+          "nextNodeId": "c03-022"
+        },
+        {
+          "id": "c03-022",
+          "text": "The rest of the note is torn away. A subjunctive gateway beneath the Garden? This was not in any official Academy record.",
+          "nextNodeId": "c03-023"
+        },
+        {
+          "id": "c03-023",
+          "text": "A shadow falls across the page. Someone is watching from the far end of the aisle.",
+          "nextNodeId": "c03-024"
+        },
+        {
+          "id": "c03-024",
+          "characterId": "peizheng",
+          "text": "That note was not meant for student eyes. I suggest you put it back.",
+          "expression": "default",
+          "nextNodeId": "c03-025"
+        },
+        {
+          "id": "c03-025",
+          "text": "The mysterious auditor, Pei Zheng, steps into the lamplight. His expression is unreadable, but there's an urgency in his voice you haven't heard before.",
+          "nextNodeId": "c03-026"
+        },
+        {
+          "id": "c03-026",
+          "text": "What do you do?",
+          "choices": [
+            {
+              "text": "Hand over the note to Pei Zheng immediately",
+              "nextNodeId": "c03-027a"
+            },
+            {
+              "text": "Ask Pei Zheng what the note means before returning it",
+              "nextNodeId": "c03-027b",
+              "requiredSkill": "grammar",
+              "requiredLevel": 3
+            },
+            {
+              "text": "Pocket the note while pretending to comply",
+              "nextNodeId": "c03-027c"
+            }
+          ]
+        },
+        {
+          "id": "c03-027a",
+          "text": "You hand the note to Pei Zheng without hesitation. He takes it, folds it carefully, and tucks it into his coat.",
+          "nextNodeId": "c03-029"
+        },
+        {
+          "id": "c03-027b",
+          "characterId": "peizheng",
+          "text": "You're perceptive. The note references an old experiment — an attempt to use subjunctive constructions to create pocket realities. It was abandoned for good reason.",
+          "expression": "default",
+          "nextNodeId": "c03-028"
+        },
+        {
+          "id": "c03-027c",
+          "text": "You make a show of placing the note back on the shelf, but slip it into your pocket when Pei Zheng looks away. Your heart pounds — this information feels important.",
+          "nextNodeId": "c03-029"
+        },
+        {
+          "id": "c03-028",
+          "characterId": "peizheng",
+          "text": "The Gateway was sealed because subjunctive energy, when concentrated, can rewrite reality itself. The Council feared it could be weaponized. Now hand me the note.",
+          "expression": "serious",
+          "nextNodeId": "c03-029"
+        },
+        {
+          "id": "c03-029",
+          "characterId": "shenhe",
+          "text": "I found the book we need. Let's take it to the reading garden — the light is better there, and I want to cross-reference a few passages.",
+          "expression": "default",
+          "nextNodeId": "c03-030"
+        },
+        {
+          "id": "c03-030",
+          "text": "You follow Shen He through a side door. The library gives way to the Academy Garden — a tranquil space of flowering hedges, stone benches, and a crystal-clear pond reflecting the sky.",
+          "background": "garden",
+          "nextNodeId": "c03-031"
+        },
+        {
+          "id": "c03-031",
+          "text": "In the center of the garden, partially hidden by ivy, is a stone circle etched with faded inscriptions. Could this be the sealed gateway mentioned in the note?",
+          "nextNodeId": "c03-032"
+        },
+        {
+          "id": "c03-032",
+          "characterId": "shenhe",
+          "text": "Don't touch that circle. The garden is full of old constructions — most are harmless decorations, but some still hold residual energy. Now, let's focus on our research.",
+          "expression": "serious",
+          "nextNodeId": "c03-033"
+        },
+        {
+          "id": "c03-033",
+          "text": "Shen He opens the book to a chapter on advanced conditional structures. The text shimmers with embedded grammar exercises.",
+          "nextNodeId": "c03-034"
+        },
+        {
+          "id": "c03-034",
+          "text": "As you study the chapter, the inscriptions on the page transform into a fill-in-the-blank challenge, testing your understanding of complex grammar structures.",
+          "triggerChallenge": {
+            "type": "cloze",
+            "difficulty": 4
+          },
+          "nextNodeId": "c03-035"
+        },
+        {
+          "id": "c03-035",
+          "text": "The book hums with satisfaction as you complete the exercise. New passages reveal themselves on previously blank pages.",
+          "nextNodeId": "c03-036"
+        },
+        {
+          "id": "c03-036",
+          "characterId": "shenhe",
+          "text": "Excellent work. Your comprehension of conditional structures is improving rapidly. The Resonance in you amplifies your learning — it's like watching someone absorb language in fast-forward.",
+          "expression": "smile",
+          "nextNodeId": "c03-037"
+        },
+        {
+          "id": "c03-037",
+          "text": "As the sun sets over the garden, the stone circle in the center briefly flickers with a pale blue light. Shen He notices but says nothing. Pei Zheng, standing at the garden's edge, watches with narrowed eyes.",
+          "nextNodeId": "c03-038"
+        },
+        {
+          "id": "c03-038",
+          "characterId": "shenhe",
+          "text": "That's enough for today. You've made remarkable progress. Return the book to the restricted section and get some rest. Tomorrow, we begin practical applications.",
+          "expression": "smile",
+          "background": "library",
+          "nextNodeId": "c03-end"
+        },
+        {
+          "id": "c03-end",
+          "text": "As you shelve the book, you catch a final glimpse of the garden through the window. The stone circle is dark again — but you could swear you see a figure standing beside it, tracing the inscriptions with one hand. The mysteries of the Academy run deeper than you imagined."
+        }
+      ]
+    }
+  ]
+}

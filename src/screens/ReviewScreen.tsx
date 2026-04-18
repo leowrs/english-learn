@@ -178,8 +178,13 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
           className="text-center max-w-md"
           style={{ color: 'var(--color-academy-muted)' }}
         >
-          No cards due for review right now. Come back later or learn new words
-          to add them to your review queue.
+          All caught up! No cards due for review right now. Keep exploring challenges to add new vocabulary to your review queue.
+        </p>
+        <p
+          className="text-center text-xs max-w-sm"
+          style={{ color: 'var(--color-academy-muted)' }}
+        >
+          New words from vocabulary quizzes are automatically added for spaced repetition review.
         </p>
         {onBack && (
           <button

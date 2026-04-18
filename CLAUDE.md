@@ -11,6 +11,10 @@ npx vitest run              # all tests
 npx vitest run --reporter=verbose  # verbose output
 npx vitest run tests/systems/srs   # specific directory
 
+# E2E Tests (Playwright)
+npm run e2e                 # run E2E tests
+npx playwright test --ui    # interactive UI mode
+
 # Type check
 npx tsc --noEmit
 
@@ -35,6 +39,8 @@ npm run electron:build  # Production build (.exe)
 - **Build:** Vite
 - **Desktop:** Electron + electron-builder
 - **Testing:** Vitest + React Testing Library
+- **E2E Testing:** Playwright (Chromium)
+- **CI:** GitHub Actions (type-check + test + validate)
 - **Content validation:** Zod schemas
 
 ## Architecture
@@ -67,7 +73,9 @@ src/
   utils/          Utility functions (shuffle.ts — Fisher-Yates shuffle)
 content/          Educational content JSON (vocabulary/, grammar/, reading/, story/, cloze/, writing/)
 tests/            Mirrors src/ structure
+e2e/              Playwright E2E tests (story-playthrough, challenge-session, navigation)
 tools/            CLI tools (validate-content.ts)
+.github/          GitHub Actions CI workflow
 ```
 
 ## Key Systems
@@ -80,6 +88,7 @@ tools/            CLI tools (validate-content.ts)
 - **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz, VocabularyQuiz, or ClozeQuiz overlay via `useChallengeSession` hook (no screen navigation)
 - **Story persistence:** Progress saved to `storyStore` (chapterId, nodeId, visitedNodes, choicesMade, completedChapters)
 - **Chapter select:** ChapterSelectScreen shows all chapters with lock/unlock status based on completion and skill requirements
+- **Screen transitions:** AnimatePresence + motion.div fade transitions (300ms enter, 200ms exit) on all screen changes
 
 ### Audio
 - `src/systems/audio/audioManager.ts` — singleton managing BGM (Howler.js fallback + programmatic) and SFX
@@ -150,6 +159,16 @@ tools/            CLI tools (validate-content.ts)
 - `playerStore.recordLearning(entry)` — feeds stats dashboard + achievement checker (max 500 entries)
 - Both called from ChallengeScreen handlers for grammar, reading, vocabulary, and cloze
 
+### E2E Testing
+- Playwright configured in `playwright.config.ts` (Chromium desktop, auto-start dev server)
+- `e2e/story-playthrough.spec.ts` — story navigation, dialogue advancement, choice selection, Escape return
+- `e2e/challenge-session.spec.ts` — challenge type selection, answering, scoring, back navigation
+- `e2e/navigation.spec.ts` — all menu entries reachable, keyboard nav, empty states, achievements display
+
+### CI/CD
+- `.github/workflows/ci.yml` — GitHub Actions: type-check, vitest, content validation on push/PR
+- Triggers on push to master, phase4-deliver, phase5-deliver branches and PRs to master
+
 ## Conventions
 
 - **Immutability:** All interface fields use `readonly`. Updates via spread operator. Never mutate.
@@ -166,10 +185,10 @@ tools/            CLI tools (validate-content.ts)
 ```
 content/
   vocabulary/   tem4-core-batch{1-5}.json  (500 words total, Zod-validated)
-  grammar/      Organized by grammar point (subjunctive, non-finite, etc.)
+  grammar/      questions.json + advanced-grammar.json (108 questions, difficulty 1-5)
   reading/      Passages + question sets
-  story/        Chapter JSON with per-node backgrounds (chapter-01.json, chapter-02.json, characters.json)
-  cloze/        Fill-in-the-blank exercises (cloze-grammar-01.json, cloze-grammar-02.json)
+  story/        Chapter JSON with per-node backgrounds (chapter-01.json, chapter-02.json, chapter-03.json, characters.json)
+  cloze/        Fill-in-the-blank exercises (cloze-grammar-01.json, cloze-grammar-02.json, cloze-grammar-03.json — 40 total)
   writing/      Sentence rewrite and composition prompts (sentence-rewrite-01.json)
 ```
 
@@ -192,11 +211,14 @@ Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextN
 | WritingExercise | Ctrl+Enter | Submit answer |
 | MainMenuScreen | Arrow Up/Down | Navigate menu items |
 | MainMenuScreen | Enter | Select focused item |
+| StatsScreen | Escape | Return to menu |
+| ProfileScreen | Escape | Return to menu |
 
 ## Testing
 
-- 34 test files, 646 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing), quest system, card seeder, registries, audio, schemas, adaptive difficulty, achievement checker, stats dashboard
+- 35 test files, 663 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing), quest system, card seeder, registries, audio, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 3 content validation
+- E2E: 3 Playwright spec files covering story, challenges, navigation
 - Run `npx vitest run` before every commit
 
 ## Known Limitations
@@ -205,3 +227,5 @@ Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextN
 - Database layer uses sql.js (SQLite WASM) but repository layer is minimal
 - No app icon yet (electron-builder uses default)
 - Writing scorer uses simple keyword matching (no NLP)
+- E2E tests require dev server running (auto-started by Playwright config)
+- CI does not run E2E tests (browser not available in CI without additional setup)

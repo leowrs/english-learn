@@ -202,33 +202,38 @@ function validateVocabulary(): void {
 }
 
 function validateGrammar(): void {
-  const filePath = join(contentDir, 'grammar', 'questions.json');
-  if (!existsSync(filePath)) {
-    warnings.push('grammar/questions.json not found');
+  const grammarDir = join(contentDir, 'grammar');
+  if (!existsSync(grammarDir)) {
+    warnings.push('grammar/ directory not found');
     return;
   }
 
-  const data = readJson(filePath);
-  if (!data) return;
+  const files = readdirSync(grammarDir).filter((f) => f.endsWith('.json') && f !== 'schema.json');
+  const allIds = new Set<string>();
 
-  const items = (data as { questions?: unknown[] }).questions ?? (Array.isArray(data) ? data : []);
-  if (!Array.isArray(items)) {
-    addError(filePath, 'Expected array of grammar questions');
-    return;
-  }
+  for (const file of files) {
+    const filePath = join(grammarDir, file);
+    const data = readJson(filePath);
+    if (!data) continue;
 
-  const ids = new Set<string>();
-  for (let i = 0; i < items.length; i++) {
-    const result = grammarQuestionSchema.safeParse(items[i]);
-    if (!result.success) {
-      addError(filePath, `Question ${i}: ${result.error.issues.map((e) => e.message).join(', ')}`);
-    } else {
-      if (ids.has(result.data.id)) addError(filePath, `Duplicate grammar ID: ${result.data.id}`);
-      ids.add(result.data.id);
+    const items = (data as { questions?: unknown[] }).questions ?? (Array.isArray(data) ? data : []);
+    if (!Array.isArray(items)) {
+      addError(filePath, 'Expected array of grammar questions');
+      continue;
+    }
+
+    for (let i = 0; i < items.length; i++) {
+      const result = grammarQuestionSchema.safeParse(items[i]);
+      if (!result.success) {
+        addError(filePath, `Question ${i}: ${result.error.issues.map((e) => e.message).join(', ')}`);
+      } else {
+        if (allIds.has(result.data.id)) addError(filePath, `Duplicate grammar ID: ${result.data.id}`);
+        allIds.add(result.data.id);
+      }
     }
   }
 
-  console.log(`  Grammar: ${ids.size} questions validated`);
+  console.log(`  Grammar: ${allIds.size} questions validated across ${files.length} files`);
 }
 
 function validateReading(): string[] {
