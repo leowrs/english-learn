@@ -11,6 +11,8 @@ import { VocabularyQuiz, type VocabQuizQuestion } from '../components/mini-games
 import { ClozeQuiz } from '../components/mini-games/cloze/ClozeQuiz';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
+import { usePlayerStore, type LearningHistoryEntry } from '../stores/playerStore';
+import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
 import type { GrammarQuestion } from '../data/schemas/grammarSchema';
 import type { ReadingPassage, ReadingQuestion } from '../data/schemas/readingSchema';
 import type { ClozeQuestion } from '../data/schemas/clozeSchema';
@@ -118,6 +120,9 @@ interface ClozeQuestionRecord {
 export function ChallengeScreen(props: ChallengeScreenProps) {
   const { type, onContinue } = props;
 
+  const recordPerformance = usePlayerStore((s) => s.recordPerformance);
+  const recordLearning = usePlayerStore((s) => s.recordLearning);
+
   // --- Grammar state ---
   const [grammarIndex, setGrammarIndex] = useState(0);
   const [grammarRecords, setGrammarRecords] = useState<readonly GrammarQuestionRecord[]>([]);
@@ -176,6 +181,25 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
       const updatedRecords = [...grammarRecords, record];
       setGrammarRecords(updatedRecords);
 
+      // Record for adaptive difficulty and stats
+      const perfRecord: PerformanceRecord = {
+        isCorrect: result.isCorrect,
+        difficulty: currentQ.difficulty,
+        timestamp: Date.now(),
+        tags: currentQ.tags ?? [],
+      };
+      recordPerformance(perfRecord);
+      const today = new Date().toISOString().split('T')[0]!;
+      const learningEntry: LearningHistoryEntry = {
+        date: today,
+        type: 'grammar',
+        correct: result.isCorrect,
+        tags: currentQ.tags ?? [],
+        difficulty: currentQ.difficulty,
+        score: result.score,
+      };
+      recordLearning(learningEntry);
+
       // Play audio feedback
       playSfx(result.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
 
@@ -192,7 +216,7 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
         setGrammarIndex((prev) => prev + 1);
       }
     },
-    [type, props, grammarIndex, grammarRecords],
+    [type, props, grammarIndex, grammarRecords, recordPerformance, recordLearning],
   );
 
   // --- Reading handler ---
@@ -209,6 +233,25 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
       }));
       setReadingRecords(records);
 
+      // Record each reading answer for adaptive difficulty and stats
+      const today = new Date().toISOString().split('T')[0]!;
+      for (const r of results) {
+        const perfRecord: PerformanceRecord = {
+          isCorrect: r.isCorrect,
+          difficulty: 3,
+          timestamp: Date.now(),
+        };
+        recordPerformance(perfRecord);
+        recordLearning({
+          date: today,
+          type: 'reading',
+          correct: r.isCorrect,
+          tags: [],
+          difficulty: 3,
+          score: r.score,
+        });
+      }
+
       const sessionResults = results.map((r, i) => ({
         isCorrect: r.isCorrect,
         questionType: props.readingQuestions[i]?.questionType ?? 'detail',
@@ -218,7 +261,7 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
       playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
       setPhase('summary');
     },
-    [type, props],
+    [type, props, recordPerformance, recordLearning],
   );
 
   // --- Vocabulary handler ---
@@ -227,6 +270,7 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
     (result: VocabAnswerResult) => {
       if (type !== 'vocabulary' || !props.vocabQuestions) return;
 
+      const currentQ = props.vocabQuestions[vocabIndex];
       const record: VocabQuestionRecord = {
         questionIndex: vocabIndex,
         isCorrect: result.isCorrect,
@@ -237,6 +281,24 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
 
       const updatedRecords = [...vocabRecords, record];
       setVocabRecords(updatedRecords);
+
+      // Record for adaptive difficulty and stats
+      const perfRecord: PerformanceRecord = {
+        isCorrect: result.isCorrect,
+        difficulty: currentQ?.difficulty ?? 1,
+        timestamp: Date.now(),
+      };
+      recordPerformance(perfRecord);
+      const today = new Date().toISOString().split('T')[0]!;
+      recordLearning({
+        date: today,
+        type: 'vocabulary',
+        correct: result.isCorrect,
+        tags: [],
+        difficulty: currentQ?.difficulty ?? 1,
+        score: result.score,
+      });
+
       playSfx(result.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
 
       if (vocabIndex >= props.vocabQuestions.length - 1) {
@@ -252,7 +314,7 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
         setVocabIndex((prev) => prev + 1);
       }
     },
-    [type, props, vocabIndex, vocabRecords],
+    [type, props, vocabIndex, vocabRecords, recordPerformance, recordLearning],
   );
 
   // --- Cloze handler ---
@@ -261,6 +323,7 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
     (result: ClozeAnswerResult) => {
       if (type !== 'cloze' || !props.clozeQuestions) return;
 
+      const currentQ = props.clozeQuestions[clozeIndex];
       const record: ClozeQuestionRecord = {
         questionIndex: clozeIndex,
         isCorrect: result.isCorrect,
@@ -270,6 +333,25 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
 
       const updatedRecords = [...clozeRecords, record];
       setClozeRecords(updatedRecords);
+
+      // Record for adaptive difficulty and stats
+      const perfRecord: PerformanceRecord = {
+        isCorrect: result.isCorrect,
+        difficulty: currentQ?.difficulty ?? 1,
+        timestamp: Date.now(),
+        tags: currentQ?.tags ?? [],
+      };
+      recordPerformance(perfRecord);
+      const today = new Date().toISOString().split('T')[0]!;
+      recordLearning({
+        date: today,
+        type: 'cloze',
+        correct: result.isCorrect,
+        tags: currentQ?.tags ?? [],
+        difficulty: currentQ?.difficulty ?? 1,
+        score: result.score,
+      });
+
       playSfx(result.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
 
       if (clozeIndex >= props.clozeQuestions.length - 1) {
@@ -285,7 +367,7 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
         setClozeIndex((prev) => prev + 1);
       }
     },
-    [type, props, clozeIndex, clozeRecords],
+    [type, props, clozeIndex, clozeRecords, recordPerformance, recordLearning],
   );
 
   // --- Render helpers ---

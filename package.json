@@ -13,7 +13,9 @@
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
     "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
     "validate": "npx tsx tools/validate-content.ts",
+    "check:all": "tsc --noEmit && vitest run && npx tsx tools/validate-content.ts",
     "electron:dev": "tsc -p tsconfig.electron.json && concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
     "electron:build": "tsc -p tsconfig.electron.json && npm run build && electron-builder"
   },

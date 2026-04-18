@@ -9,6 +9,7 @@ import { SettingsScreen } from './screens/SettingsScreen';
 import { ChallengeSelectScreen } from './screens/ChallengeSelectScreen';
 import { ChapterSelectScreen } from './screens/ChapterSelectScreen';
 import { WritingScreen } from './screens/WritingScreen';
+import { StatsScreen } from './screens/StatsScreen';
 import { LoadingScreen } from './components/ui/LoadingScreen';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 import type { VocabQuizQuestion } from './components/mini-games/vocabulary/VocabularyQuiz';
@@ -31,8 +32,12 @@ import {
 } from './hooks/useContent';
 import { useAudio } from './hooks/useAudio';
 import { FALLBACK_CHAPTER, FALLBACK_CHARACTERS } from './data/fallbackContent';
+import { recommendDifficulty, filterByDifficulty } from './systems/adaptive/difficultyEngine';
+import { AchievementToast } from './components/ui/AchievementToast';
+import { useAchievementStore } from './stores/achievementStore';
+import { checkNewAchievements, buildAchievementStats } from './systems/achievement/achievementChecker';
 
-type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing';
+type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing' | 'stats';
 type ChallengeMode = 'grammar' | 'reading' | 'vocabulary' | 'cloze' | null;
 
 export function App() {
@@ -45,6 +50,11 @@ export function App() {
   const skills = usePlayerStore((s) => s.skills);
   const completedChapters = useStoryStore((s) => s.completedChapters);
   const dueToday = useSrsStore((s) => s.stats.dueToday);
+  const recentPerformance = usePlayerStore((s) => s.recentPerformance);
+  const learningHistory = usePlayerStore((s) => s.learningHistory);
+  const unlockAchievement = useAchievementStore((s) => s.unlockAchievement);
+  const unlockedIds = useAchievementStore((s) => s.unlockedIds);
+  const addXp = usePlayerStore((s) => s.addXp);
 
   // Initialize audio system
   useAudio();
@@ -94,6 +104,31 @@ export function App() {
     }
   }, [todayCheckedIn, lastCheckInDate, checkIn, setStreak, streakDays]);
 
+  // Check achievements when learning history changes
+  useEffect(() => {
+    if (learningHistory.length === 0) return;
+    const skillLevels: Record<string, number> = {};
+    for (const [key, val] of Object.entries(skills)) {
+      skillLevels[key] = val.level;
+    }
+    const stats = buildAchievementStats({
+      learningHistory,
+      streakDays,
+      completedChapters,
+      skillLevels,
+    });
+    const newAchievements = checkNewAchievements(stats, unlockedIds);
+    for (const achievement of newAchievements) {
+      unlockAchievement({
+        id: achievement.id,
+        title: achievement.title,
+        description: achievement.description,
+        xpReward: achievement.xpReward,
+      });
+      addXp(achievement.xpReward);
+    }
+  }, [learningHistory, streakDays, completedChapters, skills, unlockedIds, unlockAchievement, addXp]);
+
   const goBack = useCallback(() => {
     setCurrentScreen('main-menu');
     setChallengeMode(null);
@@ -122,17 +157,23 @@ export function App() {
     return readingQContent.data.filter((q) => q.passageId === readingPassageForChallenge.id);
   }, [readingPassageForChallenge, readingQContent.data]);
 
-  // Pick random grammar questions for a session
+  // Pick random grammar questions for a session (adaptive difficulty)
   const grammarQuestionsForSession = useMemo(() => {
     if (grammarContent.data.length === 0) return [];
-    const shuffled = shuffle(grammarContent.data);
+    const recommendation = recommendDifficulty(recentPerformance);
+    const filtered = filterByDifficulty(grammarContent.data, recommendation);
+    const pool = filtered.length > 0 ? filtered : grammarContent.data;
+    const shuffled = shuffle(pool);
     return shuffled.slice(0, 10);
-  }, [grammarContent.data]);
+  }, [grammarContent.data, recentPerformance]);
 
-  // Build vocab quiz questions from vocabulary entries
+  // Build vocab quiz questions from vocabulary entries (adaptive difficulty)
   const vocabQuestionsForSession = useMemo((): readonly VocabQuizQuestion[] => {
     if (vocabularyContent.data.length < 4) return [];
-    const entries = shuffle(vocabularyContent.data).slice(0, 10);
+    const recommendation = recommendDifficulty(recentPerformance);
+    const filtered = filterByDifficulty(vocabularyContent.data, recommendation);
+    const pool = filtered.length >= 4 ? filtered : vocabularyContent.data;
+    const entries = shuffle(pool).slice(0, 10);
     return entries.map((entry) => {
       const others = vocabularyContent.data.filter((e) => e.id !== entry.id);
       const shuffledOthers = shuffle(others).slice(0, 3);
@@ -154,12 +195,15 @@ export function App() {
     });
   }, [vocabularyContent.data]);
 
-  // Pick random cloze questions for a session
+  // Pick random cloze questions for a session (adaptive difficulty)
   const clozeQuestionsForSession = useMemo(() => {
     if (clozeContent.data.length === 0) return [];
-    const shuffled = shuffle(clozeContent.data);
+    const recommendation = recommendDifficulty(recentPerformance);
+    const filtered = filterByDifficulty(clozeContent.data, recommendation);
+    const pool = filtered.length > 0 ? filtered : clozeContent.data;
+    const shuffled = shuffle(pool);
     return shuffled.slice(0, 10);
-  }, [clozeContent.data]);
+  }, [clozeContent.data, recentPerformance]);
 
   // Pick writing prompts for a session
   const writingPromptsForSession = useMemo(() => {
@@ -180,6 +224,7 @@ export function App() {
         className="w-full min-h-screen flex flex-col"
         style={{ backgroundColor: 'var(--color-academy-bg)' }}
       >
+        <AchievementToast />
         <AnimatePresence mode="wait">
           <motion.div
             key={currentScreen + (challengeMode ?? '')}
@@ -273,6 +318,7 @@ export function App() {
               />
             )}
             {currentScreen === 'settings' && <SettingsScreen onBack={goBack} />}
+            {currentScreen === 'stats' && <StatsScreen onBack={goBack} />}
           </motion.div>
         </AnimatePresence>
       </div>

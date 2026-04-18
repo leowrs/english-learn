@@ -10,7 +10,7 @@ import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
 import type { DailyQuest } from '../types/game';
 
-export type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing';
+export type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing' | 'stats';
 
 export interface MainMenuScreenProps {
   readonly onNavigate: (screen: Screen) => void;
@@ -49,6 +49,7 @@ export function MainMenuScreen({
     { screen: 'challenge', label: 'Challenge Arena', sublabel: challengeSubLabel },
     { screen: 'writing', label: 'Writing Workshop', sublabel: writingCount > 0 ? `${writingCount} exercises available` : 'Coming soon' },
     { screen: 'profile', label: 'Scholar Profile', sublabel: 'Skills & Progress' },
+    { screen: 'stats', label: 'Learning Stats', sublabel: 'Charts & Insights' },
     { screen: 'settings', label: 'Settings', sublabel: 'Audio, Display, Data' },
   ], [dueToday, challengeSubLabel, chapterCount, writingCount]);
 
