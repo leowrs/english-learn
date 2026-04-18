@@ -1,0 +1,2378 @@
+[
+  {
+    "id": "vocab-censorship-b4",
+    "word": "censorship",
+    "phonetic": "/ˈsɛnsərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the suppression or prohibition of speech, writing, or other forms of expression deemed objectionable",
+    "definitionZh": "审查制度；审查",
+    "examples": [
+      "Many artists have spoken out against government censorship of creative works.",
+      "Internet censorship restricts citizens' access to information in some countries."
+    ],
+    "collocations": [
+      "government censorship",
+      "media censorship",
+      "internet censorship"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-advertise",
+    "word": "advertise",
+    "phonetic": "/ˈædvərtaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to describe or draw attention to a product, service, or event in a public medium to promote sales",
+    "definitionZh": "做广告；宣传",
+    "examples": [
+      "The company spent millions to advertise its new product during the Super Bowl.",
+      "Small businesses often advertise on social media to reach local customers."
+    ],
+    "collocations": [
+      "advertise a product",
+      "advertise online",
+      "advertise widely"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-advertisement",
+    "word": "advertisement",
+    "phonetic": "/ˌædvərˈtaɪzmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a notice or announcement in a public medium promoting a product, service, or event",
+    "definitionZh": "广告；宣传",
+    "examples": [
+      "The full-page advertisement in the newspaper cost the company a fortune.",
+      "Online advertisements now generate more revenue than television commercials."
+    ],
+    "collocations": [
+      "place an advertisement",
+      "television advertisement",
+      "online advertisement"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-publicity-b4",
+    "word": "publicity",
+    "phonetic": "/pʌˈblɪsɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "notice or attention given to someone or something by the media",
+    "definitionZh": "宣传；知名度；公众关注",
+    "examples": [
+      "The film received enormous publicity before its release date.",
+      "Bad publicity from the scandal caused the company's stock price to plummet."
+    ],
+    "collocations": [
+      "negative publicity",
+      "publicity stunt",
+      "publicity campaign"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-publicist",
+    "word": "publicist",
+    "phonetic": "/ˈpʌblɪsɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person responsible for generating and managing publicity for a public figure or organization",
+    "definitionZh": "公关人员；宣传员",
+    "examples": [
+      "The celebrity's publicist arranged interviews with major television networks.",
+      "A skilled publicist can turn a negative story into a positive opportunity."
+    ],
+    "collocations": [
+      "celebrity publicist",
+      "hire a publicist",
+      "personal publicist"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spokesperson",
+    "word": "spokesperson",
+    "phonetic": "/ˈspoʊksˌpɜːrsən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who makes statements on behalf of a group or organization",
+    "definitionZh": "发言人；代言人",
+    "examples": [
+      "The government spokesperson addressed the media at a press conference.",
+      "She was appointed as the official spokesperson for the environmental campaign."
+    ],
+    "collocations": [
+      "government spokesperson",
+      "official spokesperson",
+      "company spokesperson"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-billboard-b4-b4",
+    "word": "billboard",
+    "phonetic": "/ˈbɪlbɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large outdoor board for displaying advertisements",
+    "definitionZh": "广告牌；布告牌",
+    "examples": [
+      "A massive billboard along the highway promoted the new smartphone model.",
+      "The city banned billboards in residential areas to reduce visual clutter."
+    ],
+    "collocations": [
+      "roadside billboard",
+      "digital billboard",
+      "billboard advertising"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commercial-b4",
+    "word": "commercial",
+    "phonetic": "/kəˈmɜːrʃəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a television or radio advertisement",
+    "definitionZh": "商业广告；电视广告",
+    "examples": [
+      "The funny commercial went viral on social media after it aired during the game.",
+      "Television commercials during the finals can cost millions of dollars per minute."
+    ],
+    "collocations": [
+      "television commercial",
+      "run a commercial",
+      "commercial break"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slogan-b4-b4",
+    "word": "slogan",
+    "phonetic": "/ˈsloʊɡən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short and striking phrase used in advertising or associated with a political party or group",
+    "definitionZh": "标语；口号；广告语",
+    "examples": [
+      "The company's slogan has remained unchanged for over fifty years.",
+      "A catchy slogan can make a brand instantly recognizable to consumers."
+    ],
+    "collocations": [
+      "catchy slogan",
+      "advertising slogan",
+      "campaign slogan"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jingle",
+    "word": "jingle",
+    "phonetic": "/ˈdʒɪŋɡəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short catchy tune used in advertising",
+    "definitionZh": "广告歌曲；叮当声",
+    "examples": [
+      "The cereal brand's jingle was so catchy that children sang it at school.",
+      "Advertising jingles from the 1980s are still remembered by many people today."
+    ],
+    "collocations": [
+      "advertising jingle",
+      "catchy jingle",
+      "write a jingle"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-testimonial-b4-b4",
+    "word": "testimonial",
+    "phonetic": "/ˌtɛstɪˈmoʊniəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal statement testifying to someone's character or qualifications, often used in advertising",
+    "definitionZh": "推荐书；证明书；好评",
+    "examples": [
+      "The website features customer testimonials praising the quality of the service.",
+      "Celebrity testimonials are a common strategy in television advertising."
+    ],
+    "collocations": [
+      "customer testimonial",
+      "celebrity testimonial",
+      "glowing testimonial"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infomercial",
+    "word": "infomercial",
+    "phonetic": "/ˌɪnfoʊˈmɜːrʃəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a television program that promotes a product in an informative and supposedly objective way",
+    "definitionZh": "电视购物节目；信息广告",
+    "examples": [
+      "Late-night infomercials often promise miraculous results from their products.",
+      "The company sold thousands of units through a series of persuasive infomercials."
+    ],
+    "collocations": [
+      "late-night infomercial",
+      "television infomercial",
+      "product infomercial"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-popup",
+    "word": "popup",
+    "phonetic": "/ˈpɑːpʌp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an advertisement or window that appears suddenly on a computer screen, typically over the content being viewed",
+    "definitionZh": "弹出广告；弹窗",
+    "examples": [
+      "Most internet users find popup advertisements annoying and intrusive.",
+      "Browser extensions can block unwanted popups while you browse the web."
+    ],
+    "collocations": [
+      "popup ad",
+      "block popups",
+      "popup window"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clickbait-b4",
+    "word": "clickbait",
+    "phonetic": "/ˈklɪkbeɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "online content whose main purpose is to attract attention and encourage visitors to click on a link",
+    "definitionZh": "标题党；诱导点击的内容",
+    "examples": [
+      "The article turned out to be clickbait with a misleading headline.",
+      "Reputable news sites avoid clickbait tactics to maintain reader trust."
+    ],
+    "collocations": [
+      "clickbait headline",
+      "avoid clickbait",
+      "clickbait article"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-influencer-b4-b4",
+    "word": "influencer",
+    "phonetic": "/ˈɪnfluənsər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person with the ability to influence potential buyers through social media",
+    "definitionZh": "网红；意见领袖；有影响力的人",
+    "examples": [
+      "The fashion influencer has over five million followers on Instagram.",
+      "Brands pay influencers to promote their products to a wider audience."
+    ],
+    "collocations": [
+      "social media influencer",
+      "influencer marketing",
+      "fashion influencer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-viral-b4-b4",
+    "word": "viral",
+    "phonetic": "/ˈvaɪrəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to content that spreads rapidly through online sharing",
+    "definitionZh": "病毒式传播的；爆红的",
+    "examples": [
+      "The video went viral overnight and was viewed by millions of people.",
+      "Creating viral content is the ultimate goal for many social media marketers."
+    ],
+    "collocations": [
+      "go viral",
+      "viral video",
+      "viral content"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trending-b4",
+    "word": "trending",
+    "phonetic": "/ˈtrɛndɪŋ/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "currently popular or widely discussed on social media",
+    "definitionZh": "热门的；趋势性的",
+    "examples": [
+      "The hashtag was trending on Twitter within hours of the announcement.",
+      "Trending topics on social media often reflect the most pressing public concerns."
+    ],
+    "collocations": [
+      "trending topic",
+      "trending hashtag",
+      "currently trending"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hashtag-b4",
+    "word": "hashtag",
+    "phonetic": "/ˈhæʃtæɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a word or phrase preceded by a hash sign, used on social media to identify messages on a specific topic",
+    "definitionZh": "话题标签；井号标签",
+    "examples": [
+      "The campaign encouraged people to share their stories using a specific hashtag.",
+      "The hashtag was used millions of times during the protest movement."
+    ],
+    "collocations": [
+      "popular hashtag",
+      "create a hashtag",
+      "hashtag campaign"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-follower-b4",
+    "word": "follower",
+    "phonetic": "/ˈfɑːloʊər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who subscribes to another user's account on social media",
+    "definitionZh": "粉丝；关注者；追随者",
+    "examples": [
+      "The celebrity gained a million followers within a week of joining the platform.",
+      "Brands often judge influencers by the number of followers they have."
+    ],
+    "collocations": [
+      "gain followers",
+      "loyal follower",
+      "follower count"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-analytics",
+    "word": "analytics",
+    "phonetic": "/ˌænəˈlɪtɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the systematic analysis of data or statistics, especially in digital media",
+    "definitionZh": "分析学；数据分析",
+    "examples": [
+      "The marketing team uses analytics to track how well their campaigns perform.",
+      "Web analytics reveal which articles attract the most reader engagement."
+    ],
+    "collocations": [
+      "data analytics",
+      "web analytics",
+      "analytics tool"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blogosphere",
+    "word": "blogosphere",
+    "phonetic": "/ˈblɑːɡəsfɪr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the collective community of all blogs and bloggers on the internet",
+    "definitionZh": "博客圈；博客世界",
+    "examples": [
+      "The controversy spread quickly through the blogosphere and mainstream media.",
+      "The blogosphere has given ordinary people a platform to share their views."
+    ],
+    "collocations": [
+      "political blogosphere",
+      "the blogosphere erupted",
+      "across the blogosphere"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-podcast-b4",
+    "word": "podcast",
+    "phonetic": "/ˈpɑːdkæst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a digital audio file available for downloading and listening, typically as a series",
+    "definitionZh": "播客；网络广播节目",
+    "examples": [
+      "She hosts a weekly podcast about technology and innovation.",
+      "Podcasts have become one of the fastest-growing media formats in recent years."
+    ],
+    "collocations": [
+      "host a podcast",
+      "listen to a podcast",
+      "podcast episode"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-webinar",
+    "word": "webinar",
+    "phonetic": "/ˈwɛbɪnɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a seminar or presentation conducted over the internet",
+    "definitionZh": "网络研讨会；线上讲座",
+    "examples": [
+      "The university hosted a webinar on the future of digital journalism.",
+      "Over five hundred participants joined the webinar to learn about marketing strategies."
+    ],
+    "collocations": [
+      "host a webinar",
+      "attend a webinar",
+      "online webinar"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-streamer",
+    "word": "streamer",
+    "phonetic": "/ˈstriːmər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who broadcasts live video content over the internet",
+    "definitionZh": "直播主播；网络主播",
+    "examples": [
+      "The popular streamer attracts thousands of viewers every evening.",
+      "Many young people now aspire to become professional streamers on platforms like Twitch."
+    ],
+    "collocations": [
+      "live streamer",
+      "popular streamer",
+      "gaming streamer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vlogger",
+    "word": "vlogger",
+    "phonetic": "/ˈvlɑːɡər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who regularly creates and posts video blogs on the internet",
+    "definitionZh": "视频博主；视频博客作者",
+    "examples": [
+      "The travel vlogger documents her adventures in exotic locations around the world.",
+      "Successful vloggers can earn substantial income through sponsorship deals."
+    ],
+    "collocations": [
+      "travel vlogger",
+      "popular vlogger",
+      "beauty vlogger"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blogger",
+    "word": "blogger",
+    "phonetic": "/ˈblɑːɡər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who regularly writes material for a blog",
+    "definitionZh": "博主；博客作者",
+    "examples": [
+      "The food blogger shared her recipe for the perfect chocolate cake.",
+      "Political bloggers often provide alternative perspectives to mainstream media coverage."
+    ],
+    "collocations": [
+      "fashion blogger",
+      "food blogger",
+      "political blogger"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-troll",
+    "word": "troll",
+    "phonetic": "/troʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who makes deliberately offensive or provocative online posts to upset others",
+    "definitionZh": "网络喷子；恶意挑衅者",
+    "examples": [
+      "The comment section was overrun by trolls posting inflammatory remarks.",
+      "Experienced internet users know not to engage with trolls online."
+    ],
+    "collocations": [
+      "internet troll",
+      "online troll",
+      "don't feed the troll"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cyberbullying",
+    "word": "cyberbullying",
+    "phonetic": "/ˈsaɪbərˌbʊliɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of electronic communication to bully, threaten, or harass a person",
+    "definitionZh": "网络霸凌；网络欺凌",
+    "examples": [
+      "Schools have implemented programs to educate students about the dangers of cyberbullying.",
+      "Cyberbullying can have devastating effects on the mental health of young people."
+    ],
+    "collocations": [
+      "prevent cyberbullying",
+      "cyberbullying victim",
+      "tackle cyberbullying"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-meme",
+    "word": "meme",
+    "phonetic": "/miːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an image, video, or text that is copied and spread rapidly by internet users, often with humorous variations",
+    "definitionZh": "梗；网络迷因",
+    "examples": [
+      "The politician's awkward speech became a viral meme within hours.",
+      "Internet memes have become an important form of cultural expression and communication."
+    ],
+    "collocations": [
+      "viral meme",
+      "internet meme",
+      "create a meme"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-curate-b4",
+    "word": "curate",
+    "phonetic": "/kjʊˈreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to select, organize, and present content or information, especially online",
+    "definitionZh": "策划；精选；整理内容",
+    "examples": [
+      "The editor curates a daily selection of the best articles from around the web.",
+      "Social media algorithms curate your news feed based on your browsing habits."
+    ],
+    "collocations": [
+      "curate content",
+      "curate a collection",
+      "carefully curated"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monetize-b4",
+    "word": "monetize",
+    "phonetic": "/ˈmɑːnɪtaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to earn revenue from something, especially a website, online content, or digital asset",
+    "definitionZh": "使货币化；实现盈利",
+    "examples": [
+      "Many content creators struggle to monetize their work on social media platforms.",
+      "The newspaper decided to monetize its website by introducing a subscription model."
+    ],
+    "collocations": [
+      "monetize content",
+      "monetize a website",
+      "monetize data"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paywall",
+    "word": "paywall",
+    "phonetic": "/ˈpeɪwɔːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system that prevents internet users from accessing content without a paid subscription",
+    "definitionZh": "付费墙；内容收费屏障",
+    "examples": [
+      "The newspaper placed its premium articles behind a paywall.",
+      "Some readers resent paywalls, while others accept them as necessary for quality journalism."
+    ],
+    "collocations": [
+      "behind a paywall",
+      "introduce a paywall",
+      "paywall subscription"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-engagement-b4",
+    "word": "engagement",
+    "phonetic": "/ɪnˈɡeɪdʒmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the level of interaction and involvement that people have with content, especially on social media",
+    "definitionZh": "互动；参与度",
+    "examples": [
+      "Posts with images tend to receive higher engagement than text-only updates.",
+      "The marketing team analyzed engagement metrics to improve their social media strategy."
+    ],
+    "collocations": [
+      "audience engagement",
+      "social media engagement",
+      "engagement rate"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impression",
+    "word": "impression",
+    "phonetic": "/ɪmˈprɛʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the number of times a piece of content or advertisement is displayed to users",
+    "definitionZh": "展示次数；印象",
+    "examples": [
+      "The advertisement received over ten million impressions in its first week.",
+      "Advertisers often pay based on the number of impressions their content generates."
+    ],
+    "collocations": [
+      "ad impression",
+      "total impressions",
+      "impression count"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-targeting",
+    "word": "targeting",
+    "phonetic": "/ˈtɑːrɡɪtɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of directing advertising or content at a specific group of consumers",
+    "definitionZh": "定向投放；目标锁定",
+    "examples": [
+      "Behavioral targeting uses browsing data to show users relevant advertisements.",
+      "Critics argue that micro-targeting in political campaigns can be manipulative."
+    ],
+    "collocations": [
+      "audience targeting",
+      "ad targeting",
+      "behavioral targeting"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rebrand",
+    "word": "rebrand",
+    "phonetic": "/riːˈbrænd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to change the corporate image of a company or product",
+    "definitionZh": "重新命名；品牌重塑",
+    "examples": [
+      "The company decided to rebrand itself after the public relations disaster.",
+      "The social media platform rebranded with a new name and logo last year."
+    ],
+    "collocations": [
+      "rebrand a company",
+      "rebrand a product",
+      "completely rebrand"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-logo-b4-b4",
+    "word": "logo",
+    "phonetic": "/ˈloʊɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a symbol or design adopted by an organization to identify its products or brand",
+    "definitionZh": "商标；标志",
+    "examples": [
+      "The company redesigned its logo to appeal to a younger demographic.",
+      "A well-designed logo can make a brand instantly recognizable worldwide."
+    ],
+    "collocations": [
+      "company logo",
+      "brand logo",
+      "design a logo"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mascot",
+    "word": "mascot",
+    "phonetic": "/ˈmæskɑːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person, animal, or object adopted as a symbol to represent a group or brand",
+    "definitionZh": "吉祥物",
+    "examples": [
+      "The Olympic mascot was designed to represent the host country's culture.",
+      "The fast-food chain's mascot is recognized by children around the world."
+    ],
+    "collocations": [
+      "team mascot",
+      "brand mascot",
+      "official mascot"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tagline",
+    "word": "tagline",
+    "phonetic": "/ˈtæɡlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a catchphrase or slogan used in advertising or marketing",
+    "definitionZh": "标语；宣传语",
+    "examples": [
+      "The brand's tagline is memorable and effectively communicates its values.",
+      "A great tagline can differentiate a product from its competitors."
+    ],
+    "collocations": [
+      "catchy tagline",
+      "brand tagline",
+      "memorable tagline"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sponsor-b4",
+    "word": "sponsor",
+    "phonetic": "/ˈspɑːnsər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or organization that pays for an event, activity, or broadcast in return for advertising",
+    "definitionZh": "赞助商；赞助人",
+    "examples": [
+      "The sports event attracted several major corporate sponsors.",
+      "Without a sponsor, the television program would have been cancelled."
+    ],
+    "collocations": [
+      "corporate sponsor",
+      "main sponsor",
+      "find a sponsor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sponsorship-b4",
+    "word": "sponsorship",
+    "phonetic": "/ˈspɑːnsərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the position of being a sponsor; financial support given in exchange for advertising",
+    "definitionZh": "赞助；资助",
+    "examples": [
+      "The team secured a lucrative sponsorship deal with a multinational corporation.",
+      "Sponsorship revenue has become essential for many media organizations."
+    ],
+    "collocations": [
+      "sponsorship deal",
+      "corporate sponsorship",
+      "sponsorship agreement"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ambassador",
+    "word": "ambassador",
+    "phonetic": "/æmˈbæsədər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who represents or promotes an organization or brand",
+    "definitionZh": "大使；品牌代言人",
+    "examples": [
+      "The actress was chosen as the brand ambassador for the luxury fashion house.",
+      "As a goodwill ambassador, he travels the world raising awareness for the charity."
+    ],
+    "collocations": [
+      "brand ambassador",
+      "goodwill ambassador",
+      "official ambassador"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-voucher",
+    "word": "voucher",
+    "phonetic": "/ˈvaʊtʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small printed piece of paper that entitles the holder to a discount or exchange for goods",
+    "definitionZh": "优惠券；代金券",
+    "examples": [
+      "The magazine included a voucher for twenty percent off at the clothing store.",
+      "Customers received gift vouchers as part of the promotional campaign."
+    ],
+    "collocations": [
+      "gift voucher",
+      "discount voucher",
+      "redeem a voucher"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-giveaway",
+    "word": "giveaway",
+    "phonetic": "/ˈɡɪvəweɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing that is given free, especially for promotional purposes",
+    "definitionZh": "赠品；免费赠送活动",
+    "examples": [
+      "The radio station held a giveaway where listeners could win concert tickets.",
+      "Social media giveaways are a popular way for brands to attract new followers."
+    ],
+    "collocations": [
+      "promotional giveaway",
+      "free giveaway",
+      "giveaway contest"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sweepstakes",
+    "word": "sweepstakes",
+    "phonetic": "/ˈswiːpsteɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a form of contest where a prize or prizes are awarded to randomly selected winners",
+    "definitionZh": "抽奖活动；有奖竞赛",
+    "examples": [
+      "She entered the sweepstakes and won a brand-new car.",
+      "The magazine runs an annual sweepstakes to boost subscription numbers."
+    ],
+    "collocations": [
+      "enter a sweepstakes",
+      "win a sweepstakes",
+      "sweepstakes prize"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-referral",
+    "word": "referral",
+    "phonetic": "/rɪˈfɜːrəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of directing someone to a different source for information or service; a recommendation",
+    "definitionZh": "推荐；转介；引荐",
+    "examples": [
+      "The company offers discounts to customers who make referrals to friends.",
+      "Referral marketing relies on word-of-mouth to attract new customers."
+    ],
+    "collocations": [
+      "referral program",
+      "customer referral",
+      "referral bonus"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-newsletter-b4",
+    "word": "newsletter",
+    "phonetic": "/ˈnjuːzˌlɛtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a bulletin issued periodically to members of a society or subscribers",
+    "definitionZh": "简报；通讯",
+    "examples": [
+      "The organization sends a monthly newsletter to keep members informed of upcoming events.",
+      "Email newsletters have become a key tool for digital marketing strategies."
+    ],
+    "collocations": [
+      "email newsletter",
+      "monthly newsletter",
+      "subscribe to a newsletter"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-telemarketing",
+    "word": "telemarketing",
+    "phonetic": "/ˌtɛlɪˈmɑːrkɪtɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the marketing of goods or services by means of telephone calls to potential customers",
+    "definitionZh": "电话营销；电话推销",
+    "examples": [
+      "Many consumers find telemarketing calls intrusive and annoying.",
+      "The company hired a telemarketing firm to promote its new insurance product."
+    ],
+    "collocations": [
+      "telemarketing call",
+      "telemarketing campaign",
+      "telemarketing firm"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-indoctrination",
+    "word": "indoctrination",
+    "phonetic": "/ɪnˌdɑːktrɪˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of teaching a person or group to accept a set of beliefs uncritically",
+    "definitionZh": "灌输；洗脑",
+    "examples": [
+      "Critics accused the regime of using state media for political indoctrination.",
+      "Education should promote critical thinking rather than indoctrination."
+    ],
+    "collocations": [
+      "political indoctrination",
+      "ideological indoctrination",
+      "religious indoctrination"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-censure",
+    "word": "censure",
+    "phonetic": "/ˈsɛnʃər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to express severe disapproval of someone or something, especially in a formal statement",
+    "definitionZh": "谴责；正式批评",
+    "examples": [
+      "The parliament voted to censure the minister for his inappropriate remarks.",
+      "The journalist was censured by her editors for publishing unverified claims."
+    ],
+    "collocations": [
+      "publicly censure",
+      "vote to censure",
+      "censure a member"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-censor",
+    "word": "censor",
+    "phonetic": "/ˈsɛnsər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to examine and suppress unacceptable parts of a book, film, or other media",
+    "definitionZh": "审查；删减",
+    "examples": [
+      "The government tried to censor news reports about the protests.",
+      "Several scenes were censored from the film before it was released in the country."
+    ],
+    "collocations": [
+      "censor content",
+      "censor the press",
+      "heavily censored"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-muzzle",
+    "word": "muzzle",
+    "phonetic": "/ˈmʌzəl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to prevent a person or group from expressing their opinions freely",
+    "definitionZh": "压制言论；使缄默",
+    "examples": [
+      "The new law was criticized for attempting to muzzle the free press.",
+      "Activists accused the authorities of trying to muzzle dissenting voices."
+    ],
+    "collocations": [
+      "muzzle the press",
+      "muzzle dissent",
+      "muzzle critics"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-redact-b4",
+    "word": "redact",
+    "phonetic": "/rɪˈdækt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to edit text for publication, or to censor or obscure part of a document",
+    "definitionZh": "编辑；删节；涂黑",
+    "examples": [
+      "The government redacted sensitive information from the report before releasing it.",
+      "Names of witnesses were redacted to protect their identities."
+    ],
+    "collocations": [
+      "heavily redacted",
+      "redact information",
+      "redact a document"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blacklist",
+    "word": "blacklist",
+    "phonetic": "/ˈblæklɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a list of people or things that are regarded as unacceptable and should be excluded or avoided",
+    "definitionZh": "黑名单",
+    "examples": [
+      "Several journalists were placed on a blacklist and denied access to government events.",
+      "The website was added to the blacklist for spreading false information."
+    ],
+    "collocations": [
+      "put on a blacklist",
+      "government blacklist",
+      "blacklist someone"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-moderation",
+    "word": "moderation",
+    "phonetic": "/ˌmɑːdəˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of monitoring and controlling content posted on an online platform",
+    "definitionZh": "内容审核；适度；节制",
+    "examples": [
+      "Content moderation on social media platforms is a complex and controversial task.",
+      "The website hired additional staff to handle the growing demand for comment moderation."
+    ],
+    "collocations": [
+      "content moderation",
+      "moderation policy",
+      "moderation team"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-regulation",
+    "word": "regulation",
+    "phonetic": "/ˌrɛɡjəˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a rule or directive made and maintained by an authority",
+    "definitionZh": "规章；法规；管理",
+    "examples": [
+      "New regulations require social media companies to remove harmful content promptly.",
+      "Media regulation varies greatly from one country to another."
+    ],
+    "collocations": [
+      "government regulation",
+      "media regulation",
+      "regulatory framework"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-defamatory",
+    "word": "defamatory",
+    "phonetic": "/dɪˈfæmətɔːri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "damaging the good reputation of someone; slanderous or libelous",
+    "definitionZh": "诽谤性的；中伤的",
+    "examples": [
+      "The court ruled that the article contained defamatory statements about the plaintiff.",
+      "Publishing defamatory content can lead to severe legal consequences."
+    ],
+    "collocations": [
+      "defamatory statement",
+      "defamatory content",
+      "defamatory remarks"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-piracy",
+    "word": "piracy",
+    "phonetic": "/ˈpaɪrəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the unauthorized use or reproduction of copyrighted material",
+    "definitionZh": "盗版；侵权行为",
+    "examples": [
+      "Digital piracy remains a major concern for the music and film industries.",
+      "The government launched a campaign to crack down on online piracy."
+    ],
+    "collocations": [
+      "digital piracy",
+      "software piracy",
+      "combat piracy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-counterfeit-b4",
+    "word": "counterfeit",
+    "phonetic": "/ˈkaʊntərfɪt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "made in exact imitation of something valuable with the intention to deceive or defraud",
+    "definitionZh": "伪造的；假冒的",
+    "examples": [
+      "The website was shut down for selling counterfeit merchandise.",
+      "Counterfeit news websites mimic the appearance of legitimate outlets to spread false stories."
+    ],
+    "collocations": [
+      "counterfeit goods",
+      "counterfeit product",
+      "counterfeit currency"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infringe",
+    "word": "infringe",
+    "phonetic": "/ɪnˈfrɪndʒ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to actively break the terms of a law, agreement, or right",
+    "definitionZh": "侵犯；违反",
+    "examples": [
+      "The broadcaster was accused of infringing the copyright of the original content creator.",
+      "New media regulations must not infringe upon the right to free speech."
+    ],
+    "collocations": [
+      "infringe copyright",
+      "infringe upon rights",
+      "infringe a patent"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-caricature",
+    "word": "caricature",
+    "phonetic": "/ˈkærɪkətʃʊr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a picture or description that exaggerates someone's characteristics for comic or satirical effect",
+    "definitionZh": "漫画像；夸张讽刺的描述",
+    "examples": [
+      "The editorial page featured a biting caricature of the prime minister.",
+      "Political caricatures have a long tradition in newspaper publishing."
+    ],
+    "collocations": [
+      "political caricature",
+      "draw a caricature",
+      "cruel caricature"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lampoon",
+    "word": "lampoon",
+    "phonetic": "/læmˈpuːn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to publicly criticize someone or something by using ridicule or sarcasm",
+    "definitionZh": "讽刺；嘲弄",
+    "examples": [
+      "The comedy show regularly lampoons politicians and public figures.",
+      "The satirical magazine lampooned the president's speech in its latest issue."
+    ],
+    "collocations": [
+      "lampoon a politician",
+      "lampoon a policy",
+      "mercilessly lampoon"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parody-b4",
+    "word": "parody",
+    "phonetic": "/ˈpærədi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an imitation of the style of a particular work or person for comic effect or ridicule",
+    "definitionZh": "戏仿；模仿讽刺作品",
+    "examples": [
+      "The website published a parody of the presidential address that went viral.",
+      "The comedian's parody of the news anchor had the audience in stitches."
+    ],
+    "collocations": [
+      "political parody",
+      "parody account",
+      "parody of a song"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spoof",
+    "word": "spoof",
+    "phonetic": "/spuːf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a humorous imitation of something, typically a film, book, or genre",
+    "definitionZh": "恶搞；滑稽模仿",
+    "examples": [
+      "The website posted a clever spoof of the government's official statement.",
+      "The late-night show aired a hilarious spoof of the popular reality series."
+    ],
+    "collocations": [
+      "comedy spoof",
+      "news spoof",
+      "spoof video"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hoax",
+    "word": "hoax",
+    "phonetic": "/hoʊks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a humorous or malicious deception; a deliberately fabricated falsehood",
+    "definitionZh": "骗局；恶作剧",
+    "examples": [
+      "The news report turned out to be an elaborate hoax designed to attract clicks.",
+      "Scientists exposed the fossil discovery as a hoax that had fooled researchers for years."
+    ],
+    "collocations": [
+      "internet hoax",
+      "elaborate hoax",
+      "expose a hoax"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rumor",
+    "word": "rumor",
+    "phonetic": "/ˈruːmər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a currently circulating story or report of uncertain or doubtful truth",
+    "definitionZh": "谣言；传闻",
+    "examples": [
+      "Rumors about the company's bankruptcy spread quickly through social media.",
+      "The spokesperson denied the rumors and called them completely unfounded."
+    ],
+    "collocations": [
+      "spread a rumor",
+      "deny rumors",
+      "unfounded rumor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gossip",
+    "word": "gossip",
+    "phonetic": "/ˈɡɑːsɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "casual or unconstrained conversation or reports about other people, typically involving unverified details",
+    "definitionZh": "流言蜚语；八卦",
+    "examples": [
+      "Celebrity gossip columns are among the most-read sections of tabloid newspapers.",
+      "The office gossip about the upcoming layoffs caused widespread anxiety."
+    ],
+    "collocations": [
+      "celebrity gossip",
+      "gossip column",
+      "idle gossip"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hearsay",
+    "word": "hearsay",
+    "phonetic": "/ˈhɪrseɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "information received from other people that one cannot adequately substantiate; rumor",
+    "definitionZh": "传闻；道听途说",
+    "examples": [
+      "The report was based on hearsay rather than verified facts.",
+      "In court, hearsay evidence is generally not admissible without corroboration."
+    ],
+    "collocations": [
+      "based on hearsay",
+      "hearsay evidence",
+      "mere hearsay"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-allegation-b4",
+    "word": "allegation",
+    "phonetic": "/ˌælɪˈɡeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a claim or assertion that someone has done something illegal or wrong, typically made without proof",
+    "definitionZh": "指控；指称",
+    "examples": [
+      "The newspaper published serious allegations of corruption against the mayor.",
+      "The company denied all allegations of environmental damage."
+    ],
+    "collocations": [
+      "serious allegation",
+      "make an allegation",
+      "deny allegations"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fabrication",
+    "word": "fabrication",
+    "phonetic": "/ˌfæbrɪˈkeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of inventing or manufacturing something false; a lie",
+    "definitionZh": "捏造；虚构",
+    "examples": [
+      "The story was a complete fabrication designed to discredit the opposition leader.",
+      "The journalist was fired after it was discovered that several of his articles were fabrications."
+    ],
+    "collocations": [
+      "complete fabrication",
+      "pure fabrication",
+      "deliberate fabrication"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spin",
+    "word": "spin",
+    "phonetic": "/spɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a particular interpretation or bias given to information, especially by a public relations department",
+    "definitionZh": "舆论导向；信息包装",
+    "examples": [
+      "The government's press office put a positive spin on the disappointing economic figures.",
+      "Media critics warned the public to look beyond the political spin."
+    ],
+    "collocations": [
+      "put a spin on",
+      "political spin",
+      "media spin"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-persuasion",
+    "word": "persuasion",
+    "phonetic": "/pərˈsweɪʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action or process of convincing someone to do or believe something",
+    "definitionZh": "说服；劝说",
+    "examples": [
+      "Advertising relies heavily on the art of persuasion to influence consumer behavior.",
+      "Her powers of persuasion convinced the editor to run the controversial story."
+    ],
+    "collocations": [
+      "powers of persuasion",
+      "gentle persuasion",
+      "art of persuasion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lobbying",
+    "word": "lobbying",
+    "phonetic": "/ˈlɑːbiɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the activity of trying to influence the decisions of government officials",
+    "definitionZh": "游说；院外活动",
+    "examples": [
+      "The media industry spent millions on lobbying against stricter regulations.",
+      "Corporate lobbying can have a significant impact on government policy decisions."
+    ],
+    "collocations": [
+      "political lobbying",
+      "lobbying campaign",
+      "lobbying efforts"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-flyer",
+    "word": "flyer",
+    "phonetic": "/ˈflaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small handbill advertising an event or product",
+    "definitionZh": "传单；宣传单页",
+    "examples": [
+      "Volunteers distributed flyers around the neighborhood to promote the charity event.",
+      "The concert flyer was designed with bold colors to catch people's attention."
+    ],
+    "collocations": [
+      "distribute flyers",
+      "promotional flyer",
+      "event flyer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-announcement",
+    "word": "announcement",
+    "phonetic": "/əˈnaʊnsmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal public statement about a fact, occurrence, or intention",
+    "definitionZh": "公告；声明；通知",
+    "examples": [
+      "The company made an announcement about the merger at a press conference.",
+      "The government's announcement was broadcast live on all major television channels."
+    ],
+    "collocations": [
+      "public announcement",
+      "make an announcement",
+      "official announcement"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-simulcast-b4",
+    "word": "simulcast",
+    "phonetic": "/ˈsɪməlkæst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a simultaneous transmission of the same program on radio and television or on multiple platforms",
+    "definitionZh": "同步联播；同步转播",
+    "examples": [
+      "The debate was available as a simulcast on both television and the internet.",
+      "The radio station arranged a simulcast with three other regional broadcasters."
+    ],
+    "collocations": [
+      "live simulcast",
+      "radio simulcast",
+      "online simulcast"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-relay",
+    "word": "relay",
+    "phonetic": "/ˈriːleɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to receive and pass on information or a message",
+    "definitionZh": "转播；转达；传递",
+    "examples": [
+      "Satellites relay television signals to receivers around the world.",
+      "The correspondent relayed the latest updates from the disaster zone to the newsroom."
+    ],
+    "collocations": [
+      "relay information",
+      "relay a message",
+      "relay a signal"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transmission",
+    "word": "transmission",
+    "phonetic": "/trænzˈmɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action or process of transmitting something, especially a broadcast signal",
+    "definitionZh": "传输；播送；发射",
+    "examples": [
+      "The live transmission was interrupted by technical difficulties at the studio.",
+      "Digital transmission provides clearer audio and video quality than analog signals."
+    ],
+    "collocations": [
+      "live transmission",
+      "signal transmission",
+      "data transmission"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reception",
+    "word": "reception",
+    "phonetic": "/rɪˈsɛpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of broadcast signals received by a radio or television",
+    "definitionZh": "接收；信号质量；反响",
+    "examples": [
+      "The television reception in rural areas is often poor due to distance from transmitters.",
+      "The new antenna improved the reception of local radio stations significantly."
+    ],
+    "collocations": [
+      "poor reception",
+      "signal reception",
+      "improve reception"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transmitter",
+    "word": "transmitter",
+    "phonetic": "/trænzˈmɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device used to generate and send electromagnetic signals, especially for radio or television",
+    "definitionZh": "发射器；发射台",
+    "examples": [
+      "The radio transmitter on top of the hill broadcasts to the entire valley.",
+      "Engineers repaired the damaged transmitter to restore television service to the area."
+    ],
+    "collocations": [
+      "radio transmitter",
+      "television transmitter",
+      "wireless transmitter"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-receiver",
+    "word": "receiver",
+    "phonetic": "/rɪˈsiːvər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device that receives broadcast signals and converts them into sound or images",
+    "definitionZh": "接收器；收音机",
+    "examples": [
+      "The satellite receiver picks up signals from hundreds of television channels.",
+      "Early radio receivers were bulky and expensive compared to modern devices."
+    ],
+    "collocations": [
+      "satellite receiver",
+      "radio receiver",
+      "television receiver"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tuner",
+    "word": "tuner",
+    "phonetic": "/ˈtuːnər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device for tuning a radio or television receiver to pick up a desired station",
+    "definitionZh": "调谐器；调频器",
+    "examples": [
+      "She adjusted the tuner on the radio to find a station with clearer reception.",
+      "Modern digital tuners can store hundreds of preset channels automatically."
+    ],
+    "collocations": [
+      "digital tuner",
+      "radio tuner",
+      "television tuner"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syndication-b4",
+    "word": "syndication",
+    "phonetic": "/ˌsɪndɪˈkeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sale or licensing of material for publication or broadcasting by multiple outlets",
+    "definitionZh": "联合发行；内容分销",
+    "examples": [
+      "The popular comic strip was available through syndication in newspapers worldwide.",
+      "Television syndication allows older shows to be rebroadcast on different networks."
+    ],
+    "collocations": [
+      "content syndication",
+      "television syndication",
+      "syndication rights"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outlet-b4",
+    "word": "outlet",
+    "phonetic": "/ˈaʊtlɛt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a means of expression or publication, especially a news or media organization",
+    "definitionZh": "媒体机构；发布渠道",
+    "examples": [
+      "The story was picked up by every major news outlet in the country.",
+      "Independent media outlets provide alternative perspectives to mainstream coverage."
+    ],
+    "collocations": [
+      "media outlet",
+      "news outlet",
+      "online outlet"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aggregator",
+    "word": "aggregator",
+    "phonetic": "/ˈæɡrɪɡeɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a website or application that collects content from multiple online sources",
+    "definitionZh": "聚合器；内容聚合平台",
+    "examples": [
+      "News aggregators compile headlines from dozens of different sources in one place.",
+      "The content aggregator allows users to customize their news feed by topic."
+    ],
+    "collocations": [
+      "news aggregator",
+      "content aggregator",
+      "online aggregator"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-curator-b4",
+    "word": "curator",
+    "phonetic": "/kjʊˈreɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who selects and organizes content, exhibitions, or collections",
+    "definitionZh": "策展人；内容管理者",
+    "examples": [
+      "The digital curator selects the most relevant stories for the platform's homepage.",
+      "As content curator, she decides which articles and videos are featured each week."
+    ],
+    "collocations": [
+      "content curator",
+      "museum curator",
+      "digital curator"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bookmark",
+    "word": "bookmark",
+    "phonetic": "/ˈbʊkmɑːrk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a saved shortcut to a specific web page or online resource for easy access",
+    "definitionZh": "书签；网页收藏",
+    "examples": [
+      "I added the news website to my bookmarks so I can check it every morning.",
+      "Organizing your bookmarks into folders makes it easier to find saved articles."
+    ],
+    "collocations": [
+      "save a bookmark",
+      "browser bookmark",
+      "bookmark a page"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-unsubscribe",
+    "word": "unsubscribe",
+    "phonetic": "/ˌʌnsəbˈskraɪb/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cancel a subscription or remove oneself from a mailing list",
+    "definitionZh": "取消订阅；退订",
+    "examples": [
+      "You can unsubscribe from the mailing list by clicking the link at the bottom of the email.",
+      "Thousands of readers unsubscribed after the newspaper changed its editorial direction."
+    ],
+    "collocations": [
+      "unsubscribe from a list",
+      "unsubscribe link",
+      "unsubscribe button"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-metadata",
+    "word": "metadata",
+    "phonetic": "/ˈmɛtəˌdeɪtə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "data that provides information about other data, such as the source, format, or creation date",
+    "definitionZh": "元数据",
+    "examples": [
+      "Journalists can analyze the metadata of a photograph to determine when and where it was taken.",
+      "Social media platforms collect metadata from user activity to improve targeted advertising."
+    ],
+    "collocations": [
+      "collect metadata",
+      "analyze metadata",
+      "metadata analysis"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-audience",
+    "word": "audience",
+    "phonetic": "/ˈɔːdiəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the assembled spectators or listeners at a public event, or the people who watch or listen to a broadcast",
+    "definitionZh": "观众；听众；受众",
+    "examples": [
+      "The evening news broadcast reached an audience of over ten million viewers.",
+      "Media companies must understand their target audience to create relevant content."
+    ],
+    "collocations": [
+      "target audience",
+      "wide audience",
+      "audience engagement"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-viewer",
+    "word": "viewer",
+    "phonetic": "/ˈvjuːər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person watching television or looking at something",
+    "definitionZh": "观众；观看者",
+    "examples": [
+      "The show averaged three million viewers per episode during its first season.",
+      "Viewers called in to complain about the graphic content of the documentary."
+    ],
+    "collocations": [
+      "television viewer",
+      "average viewer",
+      "viewer ratings"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-listener",
+    "word": "listener",
+    "phonetic": "/ˈlɪsənər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who listens, especially to a radio broadcast or podcast",
+    "definitionZh": "听众；收听者",
+    "examples": [
+      "The radio program encourages listeners to call in with their questions.",
+      "The podcast has attracted a loyal base of listeners from around the world."
+    ],
+    "collocations": [
+      "radio listener",
+      "loyal listener",
+      "listener feedback"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-viewership",
+    "word": "viewership",
+    "phonetic": "/ˈvjuːərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the number of people watching a television program or online content",
+    "definitionZh": "收视人数；观众群",
+    "examples": [
+      "The finale attracted record viewership for the network.",
+      "Declining viewership has forced many television channels to rethink their programming."
+    ],
+    "collocations": [
+      "record viewership",
+      "declining viewership",
+      "peak viewership"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-listenership",
+    "word": "listenership",
+    "phonetic": "/ˈlɪsənərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the number of people who listen to a particular radio station, program, or podcast",
+    "definitionZh": "听众人数；听众群",
+    "examples": [
+      "The morning show has a listenership of over half a million people.",
+      "Podcast listenership has grown dramatically over the past decade."
+    ],
+    "collocations": [
+      "growing listenership",
+      "loyal listenership",
+      "listenership figures"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-airtime",
+    "word": "airtime",
+    "phonetic": "/ˈɛrtaɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "time during which a broadcast is being transmitted; also, the time allotted to a particular topic on air",
+    "definitionZh": "播出时间；广播时间",
+    "examples": [
+      "The candidate bought thirty minutes of airtime to address voters directly.",
+      "Controversial topics often receive disproportionate airtime on cable news channels."
+    ],
+    "collocations": [
+      "buy airtime",
+      "allocate airtime",
+      "prime airtime"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ratings",
+    "word": "ratings",
+    "phonetic": "/ˈreɪtɪŋz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an estimate of the size of a television or radio audience, used to determine advertising rates",
+    "definitionZh": "收视率；收听率",
+    "examples": [
+      "The show was cancelled due to consistently low ratings over two seasons.",
+      "High ratings during the playoffs attracted premium advertisers to the network."
+    ],
+    "collocations": [
+      "television ratings",
+      "high ratings",
+      "ratings decline"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-livestream",
+    "word": "livestream",
+    "phonetic": "/ˈlaɪvstriːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a live transmission of an event over the internet",
+    "definitionZh": "直播；实时流媒体",
+    "examples": [
+      "Thousands of viewers tuned in to the livestream of the product launch event.",
+      "The press conference was available as a livestream on the government's official website."
+    ],
+    "collocations": [
+      "watch a livestream",
+      "host a livestream",
+      "livestream an event"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-narrowcast",
+    "word": "narrowcast",
+    "phonetic": "/ˈnæroʊkæst/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to transmit a program or information to a specific, targeted audience rather than the general public",
+    "definitionZh": "窄播；定向传播",
+    "examples": [
+      "The channel narrowcasts educational content specifically for medical professionals.",
+      "Narrowcasting allows advertisers to reach niche audiences more effectively."
+    ],
+    "collocations": [
+      "narrowcast content",
+      "narrowcast advertising",
+      "narrowcast to a niche"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disclaimer",
+    "word": "disclaimer",
+    "phonetic": "/dɪsˈkleɪmər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a statement that denies something, especially responsibility; a legal notice limiting liability",
+    "definitionZh": "免责声明；否认声明",
+    "examples": [
+      "The website includes a disclaimer stating that all opinions are those of the author.",
+      "A disclaimer at the beginning of the program warned viewers about graphic content."
+    ],
+    "collocations": [
+      "legal disclaimer",
+      "include a disclaimer",
+      "disclaimer notice"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

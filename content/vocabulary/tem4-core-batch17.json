@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-allegory",
+    "word": "allegory",
+    "phonetic": "/ˈæləɡɔːri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a story, poem, or picture that can be interpreted to reveal a hidden meaning, typically a moral or political one",
+    "definitionZh": "寓言；讽喻",
+    "examples": [
+      "George Orwell's Animal Farm is an allegory of the Russian Revolution.",
+      "The painting is an allegory of the triumph of virtue over vice."
+    ],
+    "collocations": [
+      "political allegory",
+      "religious allegory",
+      "allegory of"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-altruism",
+    "word": "altruism",
+    "phonetic": "/ˈæltruɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the selfless concern for the well-being of others",
+    "definitionZh": "利他主义；无私",
+    "examples": [
+      "Her altruism led her to donate her entire savings to the orphanage.",
+      "Philosophers debate whether true altruism exists or if all actions are self-interested."
+    ],
+    "collocations": [
+      "pure altruism",
+      "act of altruism",
+      "altruism and selfishness"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ambition",
+    "word": "ambition",
+    "phonetic": "/æmˈbɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong desire to achieve something, typically requiring determination and hard work",
+    "definitionZh": "雄心；抱负",
+    "examples": [
+      "His ambition to become a writer drove him to practice every day.",
+      "Ambition without direction can lead to frustration and burnout."
+    ],
+    "collocations": [
+      "personal ambition",
+      "political ambition",
+      "ambition to succeed"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anecdote",
+    "word": "anecdote",
+    "phonetic": "/ˈænɪkdoʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short and amusing or interesting story about a real incident or person",
+    "definitionZh": "轶事；趣闻",
+    "examples": [
+      "The professor began the lecture with an amusing anecdote about Einstein.",
+      "Personal anecdotes can make a speech more engaging and relatable."
+    ],
+    "collocations": [
+      "personal anecdote",
+      "amusing anecdote",
+      "share an anecdote"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-apostle",
+    "word": "apostle",
+    "phonetic": "/əˈpɒsl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "each of the twelve chief disciples of Jesus Christ; a vigorous supporter of an idea",
+    "definitionZh": "使徒；倡导者",
+    "examples": [
+      "The apostle Paul traveled widely to spread the message of Christianity.",
+      "She was an apostle of nonviolent resistance throughout her career."
+    ],
+    "collocations": [
+      "apostle of peace",
+      "twelve apostles",
+      "apostle of change"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-atheism",
+    "word": "atheism",
+    "phonetic": "/ˈeɪθiɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the absence of belief in the existence of deities",
+    "definitionZh": "无神论",
+    "examples": [
+      "Atheism has become more openly discussed in modern societies.",
+      "His atheism did not prevent him from appreciating religious art and architecture."
+    ],
+    "collocations": [
+      "advocate atheism",
+      "atheism and religion",
+      "rise of atheism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-autobiography",
+    "word": "autobiography",
+    "phonetic": "/ˌɔːtəbaɪˈɒɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an account of a person's life written by that person",
+    "definitionZh": "自传",
+    "examples": [
+      "Nelson Mandela's autobiography describes his long struggle against apartheid.",
+      "She spent five years writing her autobiography before it was published."
+    ],
+    "collocations": [
+      "publish an autobiography",
+      "write an autobiography",
+      "best-selling autobiography"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-benevolence",
+    "word": "benevolence",
+    "phonetic": "/bəˈnevələns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of being well-meaning and kind; charitable acts",
+    "definitionZh": "仁慈；善行",
+    "examples": [
+      "The king's benevolence toward the poor earned him the love of his people.",
+      "Acts of benevolence can have a profound impact on those in need."
+    ],
+    "collocations": [
+      "act of benevolence",
+      "show benevolence",
+      "benevolence toward"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biography",
+    "word": "biography",
+    "phonetic": "/baɪˈɒɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an account of someone's life written by another person",
+    "definitionZh": "传记",
+    "examples": [
+      "The biography of Marie Curie reveals her extraordinary dedication to science.",
+      "He is reading a biography of Abraham Lincoln for his history class."
+    ],
+    "collocations": [
+      "authorized biography",
+      "biography of",
+      "write a biography"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canon",
+    "word": "canon",
+    "phonetic": "/ˈkænən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a collection of works regarded as genuinely authoritative; a general principle",
+    "definitionZh": "经典；准则",
+    "examples": [
+      "Shakespeare's plays are firmly established in the Western literary canon.",
+      "The canon of English literature continues to expand to include diverse voices."
+    ],
+    "collocations": [
+      "literary canon",
+      "canon of",
+      "Western canon"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-caste",
+    "word": "caste",
+    "phonetic": "/kæst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "each of the hereditary classes of Hindu society; any rigid social distinction",
+    "definitionZh": "种姓；社会等级",
+    "examples": [
+      "The caste system in India has been officially abolished but still influences society.",
+      "Social reformers fought against the injustices of the caste hierarchy."
+    ],
+    "collocations": [
+      "caste system",
+      "caste discrimination",
+      "upper caste"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-catharsis",
+    "word": "catharsis",
+    "phonetic": "/kəˈθɑːrsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of releasing strong emotions through art, music, or other creative activity",
+    "definitionZh": "宣泄；净化",
+    "examples": [
+      "Writing in her journal provided a catharsis for her grief.",
+      "Aristotle believed that tragedy achieves catharsis by evoking pity and fear."
+    ],
+    "collocations": [
+      "emotional catharsis",
+      "achieve catharsis",
+      "catharsis through art"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chivalry",
+    "word": "chivalry",
+    "phonetic": "/ˈʃɪvəlri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the medieval knightly system with its religious and moral code; courteous behavior",
+    "definitionZh": "骑士精神；彬彬有礼",
+    "examples": [
+      "Tales of chivalry and knightly honor were popular in medieval literature.",
+      "He showed old-fashioned chivalry by holding the door open for her."
+    ],
+    "collocations": [
+      "code of chivalry",
+      "act of chivalry",
+      "age of chivalry"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chronicle",
+    "word": "chronicle",
+    "phonetic": "/ˈkrɒnɪkl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a factual written account of important historical events in the order of their occurrence",
+    "definitionZh": "编年史；年代记",
+    "examples": [
+      "The medieval chronicle records the reigns of twelve successive kings.",
+      "The journalist's chronicle of the revolution became a bestseller."
+    ],
+    "collocations": [
+      "historical chronicle",
+      "chronicle of events",
+      "chronicle the history"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clergy",
+    "word": "clergy",
+    "phonetic": "/ˈklɜːrdʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the body of people ordained for religious duties, especially in the Christian Church",
+    "definitionZh": "神职人员；牧师",
+    "examples": [
+      "The clergy played a significant role in the social life of medieval communities.",
+      "Members of the clergy spoke at the interfaith peace conference."
+    ],
+    "collocations": [
+      "local clergy",
+      "clergy members",
+      "clergy and laity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cliche",
+    "word": "cliché",
+    "phonetic": "/kliːˈʃeɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an overused phrase or opinion that betrays a lack of original thought",
+    "definitionZh": "陈词滥调；老套",
+    "examples": [
+      "The phrase 'time heals all wounds' has become a cliché.",
+      "Good writers avoid clichés and strive for fresh, original expressions."
+    ],
+    "collocations": [
+      "tired cliché",
+      "avoid clichés",
+      "become a cliché"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cognitive",
+    "word": "cognitive",
+    "phonetic": "/ˈkɒɡnɪtɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the mental processes of perception, memory, judgment, and reasoning",
+    "definitionZh": "认知的",
+    "examples": [
+      "Cognitive development in children is influenced by both genetics and environment.",
+      "The study explores the cognitive effects of bilingualism on the brain."
+    ],
+    "collocations": [
+      "cognitive ability",
+      "cognitive development",
+      "cognitive science"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-communion",
+    "word": "communion",
+    "phonetic": "/kəˈmjuːniən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sharing of intimate thoughts and feelings; a Christian sacrament",
+    "definitionZh": "圣餐；交流；共融",
+    "examples": [
+      "The family gathering provided a sense of communion and belonging.",
+      "The congregation received communion during the Sunday service."
+    ],
+    "collocations": [
+      "Holy Communion",
+      "sense of communion",
+      "communion with nature"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-confide",
+    "word": "confide",
+    "phonetic": "/kənˈfaɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to tell someone about a secret or private matter in trust",
+    "definitionZh": "倾诉；吐露",
+    "examples": [
+      "She confided her fears about the exam to her closest friend.",
+      "He confided in his mentor about his plans to change careers."
+    ],
+    "collocations": [
+      "confide in someone",
+      "confide a secret",
+      "confide one's feelings"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conform",
+    "word": "conform",
+    "phonetic": "/kənˈfɔːrm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to comply with rules, standards, or laws; to behave in accordance with social norms",
+    "definitionZh": "遵从；顺从；符合",
+    "examples": [
+      "Students are expected to conform to the school's dress code.",
+      "She refused to conform to society's expectations of women."
+    ],
+    "collocations": [
+      "conform to rules",
+      "conform to standards",
+      "pressure to conform"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contemplation",
+    "word": "contemplation",
+    "phonetic": "/ˌkɒntəmˈpleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "deep reflective thought; the action of looking thoughtfully at something",
+    "definitionZh": "沉思；冥想",
+    "examples": [
+      "After hours of quiet contemplation, he decided to pursue a career in teaching.",
+      "The garden provides a peaceful space for contemplation and meditation."
+    ],
+    "collocations": [
+      "quiet contemplation",
+      "deep contemplation",
+      "in contemplation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-context",
+    "word": "context",
+    "phonetic": "/ˈkɒntekst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the circumstances that form the setting for an event or idea, helping it to be understood",
+    "definitionZh": "语境；背景",
+    "examples": [
+      "The meaning of the word changes depending on the context in which it is used.",
+      "To understand the poem, you need to consider the historical context."
+    ],
+    "collocations": [
+      "historical context",
+      "in context",
+      "out of context"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conversion",
+    "word": "conversion",
+    "phonetic": "/kənˈvɜːrʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of changing from one form, state, or religion to another",
+    "definitionZh": "转变；改信；皈依",
+    "examples": [
+      "His conversion to Buddhism followed years of spiritual searching.",
+      "The conversion of the old factory into a museum preserved its industrial heritage."
+    ],
+    "collocations": [
+      "religious conversion",
+      "conversion process",
+      "conversion rate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cosmology",
+    "word": "cosmology",
+    "phonetic": "/kɒzˈmɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the science of the origin and development of the universe; a system of beliefs about the universe",
+    "definitionZh": "宇宙论；宇宙学",
+    "examples": [
+      "Ancient cosmology placed the Earth at the center of the universe.",
+      "Modern cosmology studies the origins and evolution of the cosmos."
+    ],
+    "collocations": [
+      "ancient cosmology",
+      "modern cosmology",
+      "cosmology and philosophy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-creed",
+    "word": "creed",
+    "phonetic": "/kriːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of religious belief; a set of beliefs or principles",
+    "definitionZh": "信条；教义",
+    "examples": [
+      "People of every creed and background are welcome in the community.",
+      "The organization's creed emphasizes honesty, respect, and service."
+    ],
+    "collocations": [
+      "religious creed",
+      "personal creed",
+      "creed and color"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-critique",
+    "word": "critique",
+    "phonetic": "/krɪˈtiːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a detailed analysis and assessment of something, especially a literary or artistic work",
+    "definitionZh": "评论；批评",
+    "examples": [
+      "The professor's critique of the novel highlighted its use of symbolism.",
+      "Constructive critique helps artists improve their work."
+    ],
+    "collocations": [
+      "literary critique",
+      "social critique",
+      "offer a critique"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cynical",
+    "word": "cynical",
+    "phonetic": "/ˈsɪnɪkl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "believing that people are motivated by self-interest; distrustful of human sincerity",
+    "definitionZh": "愤世嫉俗的；怀疑的",
+    "examples": [
+      "Years of broken promises made her cynical about politics.",
+      "His cynical attitude prevented him from trusting his colleagues."
+    ],
+    "collocations": [
+      "cynical view",
+      "cynical attitude",
+      "become cynical"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-devotion",
+    "word": "devotion",
+    "phonetic": "/dɪˈvoʊʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "love, loyalty, or enthusiasm for a person, activity, or cause",
+    "definitionZh": "奉献；虔诚；热爱",
+    "examples": [
+      "Her devotion to her family is evident in everything she does.",
+      "The monk's devotion to his spiritual practice inspired those around him."
+    ],
+    "collocations": [
+      "deep devotion",
+      "devotion to duty",
+      "religious devotion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dignity",
+    "word": "dignity",
+    "phonetic": "/ˈdɪɡnɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being worthy of honor or respect; a composed manner",
+    "definitionZh": "尊严；庄重",
+    "examples": [
+      "Every human being deserves to be treated with dignity and respect.",
+      "She faced the difficult situation with quiet dignity."
+    ],
+    "collocations": [
+      "human dignity",
+      "with dignity",
+      "sense of dignity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diligence",
+    "word": "diligence",
+    "phonetic": "/ˈdɪlɪdʒəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "careful and persistent work or effort",
+    "definitionZh": "勤奋；勤勉",
+    "examples": [
+      "Through diligence and hard work, she earned a scholarship to university.",
+      "The project's success was a result of the team's diligence and dedication."
+    ],
+    "collocations": [
+      "due diligence",
+      "with diligence",
+      "diligence and effort"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-discourse-b4",
+    "word": "discourse",
+    "phonetic": "/ˈdɪskɔːrs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "written or spoken communication or debate on a particular topic",
+    "definitionZh": "论述；话语；演讲",
+    "examples": [
+      "Public discourse on climate change has intensified in recent years.",
+      "The philosopher's discourse on ethics influenced generations of thinkers."
+    ],
+    "collocations": [
+      "public discourse",
+      "political discourse",
+      "academic discourse"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-divine",
+    "word": "divine",
+    "phonetic": "/dɪˈvaɪn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of, from, or like God or a god; supremely good or beautiful",
+    "definitionZh": "神圣的；神的；极好的",
+    "examples": [
+      "Many ancient cultures believed that kings ruled by divine right.",
+      "The sunset over the ocean was absolutely divine."
+    ],
+    "collocations": [
+      "divine right",
+      "divine intervention",
+      "divine power"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dogma",
+    "word": "dogma",
+    "phonetic": "/ˈdɒɡmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a principle or set of principles laid down by an authority as incontrovertibly true",
+    "definitionZh": "教条；信条",
+    "examples": [
+      "Scientific progress often challenges established religious dogma.",
+      "He rejected the dogma of his predecessors and pursued new theories."
+    ],
+    "collocations": [
+      "religious dogma",
+      "political dogma",
+      "challenge dogma"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-eloquent",
+    "word": "eloquent",
+    "phonetic": "/ˈeləkwənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "fluent or persuasive in speaking or writing",
+    "definitionZh": "雄辩的；有口才的",
+    "examples": [
+      "Martin Luther King Jr. was an eloquent speaker who inspired millions.",
+      "Her eloquent essay won first prize in the writing competition."
+    ],
+    "collocations": [
+      "eloquent speech",
+      "eloquent speaker",
+      "eloquent words"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-enlightenment",
+    "word": "enlightenment",
+    "phonetic": "/ɪnˈlaɪtənmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of gaining knowledge or spiritual insight; the 18th-century European intellectual movement",
+    "definitionZh": "启蒙；觉悟",
+    "examples": [
+      "The Age of Enlightenment emphasized reason, science, and individual rights.",
+      "Buddhist practitioners seek spiritual enlightenment through meditation."
+    ],
+    "collocations": [
+      "Age of Enlightenment",
+      "spiritual enlightenment",
+      "path to enlightenment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-epiphany",
+    "word": "epiphany",
+    "phonetic": "/ɪˈpɪfəni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a moment of sudden and great revelation or realization",
+    "definitionZh": "顿悟；主显节",
+    "examples": [
+      "She had an epiphany while reading the book and finally understood the concept.",
+      "The character's epiphany at the end of the story changes his entire worldview."
+    ],
+    "collocations": [
+      "sudden epiphany",
+      "have an epiphany",
+      "moment of epiphany"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-epistle",
+    "word": "epistle",
+    "phonetic": "/ɪˈpɪsl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a letter, especially a formal or literary one; a book of the New Testament in letter form",
+    "definitionZh": "书信；使徒书",
+    "examples": [
+      "The Epistles of Paul are an important part of the New Testament.",
+      "The writer's epistles to her friend were published as a collection."
+    ],
+    "collocations": [
+      "Pauline epistle",
+      "epistles of",
+      "literary epistle"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-eternal",
+    "word": "eternal",
+    "phonetic": "/ɪˈtɜːrnl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "lasting or existing forever; without end or beginning",
+    "definitionZh": "永恒的；不朽的",
+    "examples": [
+      "The poet wrote about the eternal struggle between good and evil.",
+      "Their love was described as eternal and unbreakable in the novel."
+    ],
+    "collocations": [
+      "eternal life",
+      "eternal love",
+      "eternal truth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ethical",
+    "word": "ethical",
+    "phonetic": "/ˈeθɪkl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to moral principles or the branch of knowledge dealing with them",
+    "definitionZh": "伦理的；道德的",
+    "examples": [
+      "The company follows strict ethical guidelines in its business practices.",
+      "Ethical questions about artificial intelligence are becoming increasingly important."
+    ],
+    "collocations": [
+      "ethical standards",
+      "ethical dilemma",
+      "ethical behavior"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-existential",
+    "word": "existential",
+    "phonetic": "/ˌeɡzɪˈstenʃəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to human existence; concerned with the nature and purpose of life",
+    "definitionZh": "存在主义的；关于存在的",
+    "examples": [
+      "The novel explores existential questions about meaning and identity.",
+      "Climate change poses an existential threat to many island nations."
+    ],
+    "collocations": [
+      "existential crisis",
+      "existential threat",
+      "existential philosophy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fable",
+    "word": "fable",
+    "phonetic": "/ˈfeɪbl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short story, typically with animals as characters, conveying a moral lesson",
+    "definitionZh": "寓言；童话",
+    "examples": [
+      "Aesop's fables have been told for thousands of years to teach moral lessons.",
+      "The fable of the tortoise and the hare teaches the value of perseverance."
+    ],
+    "collocations": [
+      "Aesop's fable",
+      "moral fable",
+      "fable and legend"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fatalism",
+    "word": "fatalism",
+    "phonetic": "/ˈfeɪtəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the belief that all events are predetermined and therefore inevitable",
+    "definitionZh": "宿命论",
+    "examples": [
+      "His fatalism prevented him from taking action to change his circumstances.",
+      "The character's fatalism reflects the philosophical themes of the novel."
+    ],
+    "collocations": [
+      "sense of fatalism",
+      "cultural fatalism",
+      "fatalism and free will"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-feminist",
+    "word": "feminist",
+    "phonetic": "/ˈfemɪnɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who supports the advocacy of equal rights for women",
+    "definitionZh": "女权主义者",
+    "examples": [
+      "The feminist movement has achieved significant progress in women's rights.",
+      "She identifies as a feminist and campaigns for gender equality in the workplace."
+    ],
+    "collocations": [
+      "feminist movement",
+      "feminist theory",
+      "feminist writer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fiction",
+    "word": "fiction",
+    "phonetic": "/ˈfɪkʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "literature created from the imagination, not presented as fact",
+    "definitionZh": "小说；虚构作品",
+    "examples": [
+      "She prefers reading fiction to non-fiction because she enjoys imaginative stories.",
+      "The boundary between fiction and reality is often blurred in modern literature."
+    ],
+    "collocations": [
+      "science fiction",
+      "historical fiction",
+      "fiction writer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gospel",
+    "word": "gospel",
+    "phonetic": "/ˈɡɒspl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the teaching of Jesus Christ; something absolutely true; a genre of music",
+    "definitionZh": "福音；真理；福音音乐",
+    "examples": [
+      "The four Gospels recount the life and teachings of Jesus.",
+      "Gospel music has its roots in African American church traditions."
+    ],
+    "collocations": [
+      "gospel truth",
+      "gospel music",
+      "spread the gospel"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-heresy",
+    "word": "heresy",
+    "phonetic": "/ˈherəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "belief or opinion contrary to orthodox religious doctrine",
+    "definitionZh": "异端邪说；异端",
+    "examples": [
+      "In medieval Europe, heresy could be punished by excommunication or death.",
+      "His scientific theories were considered heresy by the church."
+    ],
+    "collocations": [
+      "accused of heresy",
+      "commit heresy",
+      "charge of heresy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-heroic",
+    "word": "heroic",
+    "phonetic": "/hɪˈroʊɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having the qualities of a hero; admirably brave or determined",
+    "definitionZh": "英勇的；英雄的",
+    "examples": [
+      "The firefighter's heroic rescue saved the lives of three children.",
+      "The heroic deeds of ancient warriors are celebrated in epic literature."
+    ],
+    "collocations": [
+      "heroic act",
+      "heroic effort",
+      "heroic figure"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-humility",
+    "word": "humility",
+    "phonetic": "/hjuːˈmɪlɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of having a modest view of one's importance; humbleness",
+    "definitionZh": "谦逊；谦卑",
+    "examples": [
+      "Despite his achievements, he always showed great humility.",
+      "Humility is considered a virtue in many religious and philosophical traditions."
+    ],
+    "collocations": [
+      "show humility",
+      "with humility",
+      "intellectual humility"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-icon-b4",
+    "word": "icon",
+    "phonetic": "/ˈaɪkɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or thing regarded as a representative symbol; a religious painting",
+    "definitionZh": "偶像；图标；圣像",
+    "examples": [
+      "Marilyn Monroe remains a cultural icon decades after her death.",
+      "The Byzantine church is decorated with beautiful religious icons."
+    ],
+    "collocations": [
+      "cultural icon",
+      "fashion icon",
+      "religious icon"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-idealism",
+    "word": "idealism",
+    "phonetic": "/aɪˈdɪəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of forming or pursuing ideals, especially unrealistically; a philosophical system",
+    "definitionZh": "理想主义；唯心主义",
+    "examples": [
+      "The youthful idealism of the students drove them to campaign for change.",
+      "Philosophical idealism holds that reality is fundamentally mental or spiritual."
+    ],
+    "collocations": [
+      "youthful idealism",
+      "political idealism",
+      "idealism vs. realism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-identity",
+    "word": "identity",
+    "phonetic": "/aɪˈdentɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the characteristics determining who or what a person or thing is",
+    "definitionZh": "身份；认同",
+    "examples": [
+      "Cultural identity is shaped by language, traditions, and shared history.",
+      "Many young people struggle with questions of identity during adolescence."
+    ],
+    "collocations": [
+      "cultural identity",
+      "national identity",
+      "sense of identity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-immortal",
+    "word": "immortal",
+    "phonetic": "/ɪˈmɔːrtl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "living forever; never dying or decaying; deserving to be remembered forever",
+    "definitionZh": "不朽的；永生的",
+    "examples": [
+      "The ancient Greeks believed their gods were immortal beings.",
+      "Shakespeare's plays have made him an immortal figure in English literature."
+    ],
+    "collocations": [
+      "immortal soul",
+      "immortal words",
+      "become immortal"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-individuality",
+    "word": "individuality",
+    "phonetic": "/ˌɪndɪvɪdʒuˈælɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality or character of a person that distinguishes them from others",
+    "definitionZh": "个性；个人特征",
+    "examples": [
+      "The school encourages students to express their individuality.",
+      "In a conformist society, preserving one's individuality requires courage."
+    ],
+    "collocations": [
+      "express individuality",
+      "sense of individuality",
+      "respect individuality"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-integrity",
+    "word": "integrity",
+    "phonetic": "/ɪnˈteɡrɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of being honest and having strong moral principles; the state of being whole",
+    "definitionZh": "正直；诚信；完整性",
+    "examples": [
+      "A leader must demonstrate integrity in both words and actions.",
+      "The integrity of the historical building was preserved during restoration."
+    ],
+    "collocations": [
+      "personal integrity",
+      "integrity of",
+      "with integrity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intellectual",
+    "word": "intellectual",
+    "phonetic": "/ˌɪntəˈlektʃuəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who engages in critical thinking and study; relating to the intellect",
+    "definitionZh": "知识分子；智力的",
+    "examples": [
+      "The café was a gathering place for intellectuals and artists.",
+      "Intellectual curiosity drives scientific discovery and innovation."
+    ],
+    "collocations": [
+      "intellectual property",
+      "intellectual pursuit",
+      "public intellectual"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-karma",
+    "word": "karma",
+    "phonetic": "/ˈkɑːrmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sum of a person's actions in this and previous lives, affecting their future fate",
+    "definitionZh": "因果报应；业力",
+    "examples": [
+      "In Hinduism and Buddhism, karma determines the quality of one's future lives.",
+      "She believes in karma and tries to do good deeds every day."
+    ],
+    "collocations": [
+      "good karma",
+      "bad karma",
+      "karma and fate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-legacy",
+    "word": "legacy",
+    "phonetic": "/ˈleɡəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "something left or handed down by a predecessor; a lasting impact",
+    "definitionZh": "遗产；遗赠",
+    "examples": [
+      "The scientist left behind a legacy of groundbreaking research.",
+      "The cultural legacy of ancient Rome can still be seen across Europe."
+    ],
+    "collocations": [
+      "cultural legacy",
+      "lasting legacy",
+      "leave a legacy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-literary",
+    "word": "literary",
+    "phonetic": "/ˈlɪtərəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "concerning the writing, study, or content of literature",
+    "definitionZh": "文学的",
+    "examples": [
+      "The literary festival attracts authors and readers from around the world.",
+      "Her literary analysis of the poem revealed layers of hidden meaning."
+    ],
+    "collocations": [
+      "literary criticism",
+      "literary work",
+      "literary genre"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lyric",
+    "word": "lyric",
+    "phonetic": "/ˈlɪrɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the words of a song; a lyric poem expressing personal emotions",
+    "definitionZh": "歌词；抒情诗",
+    "examples": [
+      "The lyrics of the song capture the joy and sorrow of love.",
+      "Romantic lyric poetry reached its height during the 19th century."
+    ],
+    "collocations": [
+      "song lyrics",
+      "lyric poetry",
+      "write lyrics"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-maxim",
+    "word": "maxim",
+    "phonetic": "/ˈmæksɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short, pithy statement expressing a general truth or rule of conduct",
+    "definitionZh": "格言；箴言",
+    "examples": [
+      "The old maxim 'practice makes perfect' still holds true today.",
+      "He lived by the maxim that honesty is the best policy."
+    ],
+    "collocations": [
+      "old maxim",
+      "wise maxim",
+      "live by a maxim"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-meditation",
+    "word": "meditation",
+    "phonetic": "/ˌmedɪˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of focusing the mind for relaxation, spiritual purposes, or awareness",
+    "definitionZh": "冥想；沉思",
+    "examples": [
+      "Daily meditation helps reduce stress and improve concentration.",
+      "Buddhist meditation practices have been adopted worldwide for their health benefits."
+    ],
+    "collocations": [
+      "practice meditation",
+      "guided meditation",
+      "meditation technique"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-memoir",
+    "word": "memoir",
+    "phonetic": "/ˈmemwɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a historical account written from personal knowledge or experience",
+    "definitionZh": "回忆录",
+    "examples": [
+      "Her memoir about growing up in a war zone became an international bestseller.",
+      "He published a memoir reflecting on his thirty years in diplomacy."
+    ],
+    "collocations": [
+      "write a memoir",
+      "publish a memoir",
+      "personal memoir"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-metaphysical",
+    "word": "metaphysical",
+    "phonetic": "/ˌmetəˈfɪzɪkl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the branch of philosophy that deals with the nature of existence and reality",
+    "definitionZh": "形而上学的；超自然的",
+    "examples": [
+      "The metaphysical poets explored themes of love, death, and the divine.",
+      "His writings raise metaphysical questions about the nature of consciousness."
+    ],
+    "collocations": [
+      "metaphysical poetry",
+      "metaphysical question",
+      "metaphysical philosophy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-millennium",
+    "word": "millennium",
+    "phonetic": "/mɪˈleniəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a period of one thousand years",
+    "definitionZh": "千年；千禧年",
+    "examples": [
+      "The Great Wall of China has stood for over two millennia.",
+      "The turn of the millennium in the year 2000 was celebrated worldwide."
+    ],
+    "collocations": [
+      "new millennium",
+      "turn of the millennium",
+      "for millennia"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-morality",
+    "word": "morality",
+    "phonetic": "/məˈrælɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "principles concerning the distinction between right and wrong behavior",
+    "definitionZh": "道德；道德观",
+    "examples": [
+      "The novel raises complex questions about morality and justice.",
+      "Different cultures may have varying standards of morality."
+    ],
+    "collocations": [
+      "sense of morality",
+      "public morality",
+      "morality and ethics"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-narrative",
+    "word": "narrative",
+    "phonetic": "/ˈnærətɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a spoken or written account of connected events; a story",
+    "definitionZh": "叙事；叙述",
+    "examples": [
+      "The narrative of the novel shifts between past and present timelines.",
+      "Each culture has its own narratives that shape collective identity."
+    ],
+    "collocations": [
+      "personal narrative",
+      "narrative structure",
+      "narrative voice"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nihilism",
+    "word": "nihilism",
+    "phonetic": "/ˈnaɪɪlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the philosophical belief that life is meaningless and that moral principles have no validity",
+    "definitionZh": "虚无主义",
+    "examples": [
+      "Nietzsche's philosophy is often associated with nihilism, though he sought to overcome it.",
+      "The character's nihilism reflects the disillusionment of the postwar generation."
+    ],
+    "collocations": [
+      "philosophical nihilism",
+      "moral nihilism",
+      "descent into nihilism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-noble",
+    "word": "noble",
+    "phonetic": "/ˈnoʊbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having high moral qualities; belonging to the aristocracy",
+    "definitionZh": "高尚的；贵族的",
+    "examples": [
+      "His noble sacrifice inspired the entire community.",
+      "The noble family had lived in the castle for generations."
+    ],
+    "collocations": [
+      "noble cause",
+      "noble character",
+      "noble birth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obedience",
+    "word": "obedience",
+    "phonetic": "/əˈbiːdiəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "compliance with an order, request, or law; submission to authority",
+    "definitionZh": "服从；顺从",
+    "examples": [
+      "The experiment studied the extent to which people show obedience to authority figures.",
+      "In some cultures, obedience to elders is considered a core value."
+    ],
+    "collocations": [
+      "blind obedience",
+      "obedience to authority",
+      "obedience and discipline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ode",
+    "word": "ode",
+    "phonetic": "/oʊd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of lyric poem, usually addressing a particular subject, written in a formal style",
+    "definitionZh": "颂歌；颂诗",
+    "examples": [
+      "Keats wrote an ode to a Grecian urn that is still widely studied today.",
+      "The poet composed an ode celebrating the beauty of nature."
+    ],
+    "collocations": [
+      "ode to",
+      "write an ode",
+      "Pindaric ode"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oracle",
+    "word": "oracle",
+    "phonetic": "/ˈɒrəkl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a priest or priestess who served as a channel for divine advice; a source of wisdom",
+    "definitionZh": "神谕；预言者",
+    "examples": [
+      "In ancient Greece, people traveled to Delphi to consult the oracle.",
+      "She was considered the oracle of the community, sought out for her wise counsel."
+    ],
+    "collocations": [
+      "consult the oracle",
+      "oracle of Delphi",
+      "ancient oracle"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parable",
+    "word": "parable",
+    "phonetic": "/ˈpærəbl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a simple story used to illustrate a moral or spiritual lesson",
+    "definitionZh": "寓言；比喻故事",
+    "examples": [
+      "The parable of the Good Samaritan teaches the importance of compassion.",
+      "Jesus often taught through parables that his followers could easily understand."
+    ],
+    "collocations": [
+      "biblical parable",
+      "parable of",
+      "teach through parables"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pastoral",
+    "word": "pastoral",
+    "phonetic": "/ˈpæstərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the countryside; portraying an idealized rural life; relating to spiritual care",
+    "definitionZh": "田园的；牧歌式的",
+    "examples": [
+      "The pastoral landscape of rolling hills inspired many Romantic poets.",
+      "The painting depicts a pastoral scene with shepherds and their flocks."
+    ],
+    "collocations": [
+      "pastoral scene",
+      "pastoral life",
+      "pastoral poetry"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-piety",
+    "word": "piety",
+    "phonetic": "/ˈpaɪəti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of being religious or reverent; devoutness",
+    "definitionZh": "虔诚；虔敬",
+    "examples": [
+      "Her piety was evident in her daily prayers and charitable works.",
+      "Filial piety is a core value in Confucian philosophy."
+    ],
+    "collocations": [
+      "filial piety",
+      "religious piety",
+      "show piety"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-playwright",
+    "word": "playwright",
+    "phonetic": "/ˈpleɪraɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who writes plays for the theater",
+    "definitionZh": "剧作家",
+    "examples": [
+      "Shakespeare is the most famous playwright in the English language.",
+      "The young playwright's debut was met with critical acclaim."
+    ],
+    "collocations": [
+      "famous playwright",
+      "playwright and director",
+      "aspiring playwright"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-poetic",
+    "word": "poetic",
+    "phonetic": "/poʊˈetɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or used in poetry; having an imaginative or beautiful quality",
+    "definitionZh": "诗意的；富有诗情的",
+    "examples": [
+      "The writer's poetic style makes even ordinary events seem magical.",
+      "There was a poetic justice in the way the story ended."
+    ],
+    "collocations": [
+      "poetic language",
+      "poetic justice",
+      "poetic expression"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pragmatic",
+    "word": "pragmatic",
+    "phonetic": "/præɡˈmætɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "dealing with things sensibly and realistically; practical rather than theoretical",
+    "definitionZh": "务实的；实用主义的",
+    "examples": [
+      "She took a pragmatic approach to solving the budget crisis.",
+      "Pragmatic leaders focus on results rather than ideological debates."
+    ],
+    "collocations": [
+      "pragmatic approach",
+      "pragmatic solution",
+      "pragmatic decision"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-preach",
+    "word": "preach",
+    "phonetic": "/priːtʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to deliver a religious address; to advocate or recommend earnestly",
+    "definitionZh": "布道；宣扬",
+    "examples": [
+      "The minister preaches a sermon every Sunday morning.",
+      "She preaches tolerance and understanding in all her public speeches."
+    ],
+    "collocations": [
+      "preach a sermon",
+      "preach the gospel",
+      "preach tolerance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-precept",
+    "word": "precept",
+    "phonetic": "/ˈpriːsept/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a general rule intended to regulate behavior or thought",
+    "definitionZh": "准则；戒律",
+    "examples": [
+      "The moral precepts of the religion guide the behavior of its followers.",
+      "He was raised on the precept that hard work leads to success."
+    ],
+    "collocations": [
+      "moral precept",
+      "religious precept",
+      "follow a precept"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prophet",
+    "word": "prophet",
+    "phonetic": "/ˈprɒfɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person regarded as an inspired teacher or proclaimer of the will of God",
+    "definitionZh": "先知；预言家",
+    "examples": [
+      "Moses is regarded as a prophet in Judaism, Christianity, and Islam.",
+      "The prophet's teachings have influenced millions of believers across the world."
+    ],
+    "collocations": [
+      "biblical prophet",
+      "prophet of doom",
+      "false prophet"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prose",
+    "word": "prose",
+    "phonetic": "/proʊz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "written or spoken language in its ordinary form, without metrical structure",
+    "definitionZh": "散文；平淡的文字",
+    "examples": [
+      "The novel is written in elegant prose that flows effortlessly.",
+      "Students must learn to write clear, concise prose for academic essays."
+    ],
+    "collocations": [
+      "prose style",
+      "prose fiction",
+      "write in prose"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-protagonist",
+    "word": "protagonist",
+    "phonetic": "/prəˈtæɡənɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the leading character in a drama, novel, or other literary work",
+    "definitionZh": "主角；主人公",
+    "examples": [
+      "The protagonist of the novel overcomes numerous obstacles to achieve her goals.",
+      "A good story needs a compelling protagonist that the reader can relate to."
+    ],
+    "collocations": [
+      "main protagonist",
+      "female protagonist",
+      "protagonist of the story"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-psalm",
+    "word": "psalm",
+    "phonetic": "/sɑːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sacred song or hymn, especially one from the Book of Psalms in the Bible",
+    "definitionZh": "圣诗；赞美诗",
+    "examples": [
+      "The choir sang a psalm during the church service.",
+      "The Book of Psalms contains 150 poems of praise and supplication."
+    ],
+    "collocations": [
+      "sing a psalm",
+      "Book of Psalms",
+      "psalm of praise"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-redemption",
+    "word": "redemption",
+    "phonetic": "/rɪˈdempʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of saving or being saved from sin, error, or evil; atonement",
+    "definitionZh": "救赎；赎回",
+    "examples": [
+      "The theme of redemption runs throughout many of Dostoevsky's novels.",
+      "After years of mistakes, he sought redemption through community service."
+    ],
+    "collocations": [
+      "seek redemption",
+      "path to redemption",
+      "redemption story"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rhetoric",
+    "word": "rhetoric",
+    "phonetic": "/ˈretərɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art of effective or persuasive speaking or writing",
+    "definitionZh": "修辞学；花言巧语",
+    "examples": [
+      "Aristotle's treatise on rhetoric remains a foundational text for the study of persuasion.",
+      "The politician's rhetoric appealed to voters' emotions rather than reason."
+    ],
+    "collocations": [
+      "political rhetoric",
+      "empty rhetoric",
+      "art of rhetoric"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-righteous",
+    "word": "righteous",
+    "phonetic": "/ˈraɪtʃəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "morally right or justifiable; virtuous",
+    "definitionZh": "正义的；正直的",
+    "examples": [
+      "The righteous indignation of the community led to significant reforms.",
+      "He believed he was fighting a righteous cause for freedom and equality."
+    ],
+    "collocations": [
+      "righteous anger",
+      "righteous cause",
+      "self-righteous"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-saga",
+    "word": "saga",
+    "phonetic": "/ˈsɑːɡə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long story of heroic achievement; a long, involved series of events",
+    "definitionZh": "传奇故事；英雄史诗",
+    "examples": [
+      "The Icelandic sagas are among the greatest works of medieval literature.",
+      "The family saga spans five generations from the 1800s to the present."
+    ],
+    "collocations": [
+      "family saga",
+      "Norse saga",
+      "epic saga"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-satire",
+    "word": "satire",
+    "phonetic": "/ˈsætaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of humor, irony, or exaggeration to expose and criticize foolishness or corruption",
+    "definitionZh": "讽刺文学；讽刺",
+    "examples": [
+      "Jonathan Swift's Gulliver's Travels is a masterpiece of political satire.",
+      "The television show uses satire to comment on current social issues."
+    ],
+    "collocations": [
+      "political satire",
+      "social satire",
+      "sharp satire"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scripture",
+    "word": "scripture",
+    "phonetic": "/ˈskrɪptʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sacred writings of a religion",
+    "definitionZh": "经文；圣典",
+    "examples": [
+      "Scholars study ancient scriptures to understand the origins of religious thought.",
+      "The scriptures provide moral guidance for believers."
+    ],
+    "collocations": [
+      "holy scripture",
+      "sacred scripture",
+      "study scripture"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sermon",
+    "word": "sermon",
+    "phonetic": "/ˈsɜːrmən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a talk on a religious or moral subject, especially one given during a church service",
+    "definitionZh": "布道；讲道",
+    "examples": [
+      "The pastor delivered a moving sermon about forgiveness and compassion.",
+      "The Sermon on the Mount is one of the most famous passages in the Bible."
+    ],
+    "collocations": [
+      "deliver a sermon",
+      "Sunday sermon",
+      "sermon on"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sincerity",
+    "word": "sincerity",
+    "phonetic": "/sɪnˈserɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of being free from pretense, deceit, or hypocrisy",
+    "definitionZh": "真诚；诚意",
+    "examples": [
+      "The sincerity of her apology was evident in her voice and expression.",
+      "People appreciate sincerity more than empty flattery."
+    ],
+    "collocations": [
+      "with sincerity",
+      "show sincerity",
+      "question one's sincerity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-solitude",
+    "word": "solitude",
+    "phonetic": "/ˈsɒlɪtjuːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being alone, especially when this is peaceful and pleasant",
+    "definitionZh": "独处；孤独",
+    "examples": [
+      "The writer sought solitude in the countryside to finish her novel.",
+      "In solitude, one can reflect deeply on life's most important questions."
+    ],
+    "collocations": [
+      "seek solitude",
+      "in solitude",
+      "peaceful solitude"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sonnet",
+    "word": "sonnet",
+    "phonetic": "/ˈsɒnɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a poem of fourteen lines using a formal rhyme scheme",
+    "definitionZh": "十四行诗",
+    "examples": [
+      "Shakespeare's sonnets explore themes of love, beauty, and the passage of time.",
+      "The Petrarchan sonnet has a specific structure of octave and sestet."
+    ],
+    "collocations": [
+      "Shakespearean sonnet",
+      "sonnet form",
+      "write a sonnet"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spiritual",
+    "word": "spiritual",
+    "phonetic": "/ˈspɪrɪtʃuəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or affecting the human spirit or soul as opposed to material things",
+    "definitionZh": "精神的；灵性的",
+    "examples": [
+      "The retreat offered a chance for spiritual growth and inner peace.",
+      "Many people find spiritual fulfillment through meditation and prayer."
+    ],
+    "collocations": [
+      "spiritual growth",
+      "spiritual journey",
+      "spiritual leader"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stoic",
+    "word": "stoic",
+    "phonetic": "/ˈstoʊɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "enduring pain or hardship without showing feelings or complaining",
+    "definitionZh": "坚忍的；斯多葛派的",
+    "examples": [
+      "She remained stoic throughout the ordeal, never once showing her fear.",
+      "Stoic philosophy teaches that virtue is the highest good."
+    ],
+    "collocations": [
+      "stoic philosophy",
+      "stoic attitude",
+      "remain stoic"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sublime",
+    "word": "sublime",
+    "phonetic": "/səˈblaɪm/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of such excellence or grandeur as to inspire great admiration or awe",
+    "definitionZh": "崇高的；壮丽的",
+    "examples": [
+      "The sublime beauty of the mountain landscape left us speechless.",
+      "Romantic poets often wrote about the sublime power of nature."
+    ],
+    "collocations": [
+      "sublime beauty",
+      "sublime experience",
+      "from the sublime to the ridiculous"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-supernatural",
+    "word": "supernatural",
+    "phonetic": "/ˌsuːpərˈnætʃərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "attributed to some force beyond scientific understanding or the laws of nature",
+    "definitionZh": "超自然的；神奇的",
+    "examples": [
+      "Many folktales involve supernatural beings such as ghosts and fairies.",
+      "The villagers believed the old house was haunted by supernatural forces."
+    ],
+    "collocations": [
+      "supernatural powers",
+      "supernatural beings",
+      "supernatural events"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-theology",
+    "word": "theology",
+    "phonetic": "/θiˈɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the study of the nature of God and religious belief",
+    "definitionZh": "神学",
+    "examples": [
+      "She studied theology at university before becoming a church leader.",
+      "Medieval theology was deeply influenced by the writings of Thomas Aquinas."
+    ],
+    "collocations": [
+      "study theology",
+      "Christian theology",
+      "theology and philosophy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transcend",
+    "word": "transcend",
+    "phonetic": "/trænˈsend/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to go beyond the range or limits of something; to surpass",
+    "definitionZh": "超越；超出",
+    "examples": [
+      "Great art has the power to transcend cultural and linguistic barriers.",
+      "The message of love and peace transcends all religions."
+    ],
+    "collocations": [
+      "transcend boundaries",
+      "transcend limitations",
+      "transcend culture"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-utopia",
+    "word": "utopia",
+    "phonetic": "/juːˈtoʊpiə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an imagined place or state of things in which everything is perfect",
+    "definitionZh": "乌托邦；理想国",
+    "examples": [
+      "Thomas More coined the term utopia in his famous book of the same name.",
+      "The philosopher described a utopia where all citizens live in harmony."
+    ],
+    "collocations": [
+      "social utopia",
+      "utopia and dystopia",
+      "utopian vision"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "society",
+      "culture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-archaeology-b4",
+    "word": "archaeology",
+    "phonetic": "/ˌɑːrkiˈɑːlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the study of human history through the excavation and analysis of artifacts and physical remains",
+    "definitionZh": "考古学",
+    "examples": [
+      "She studied archaeology at university and participated in several digs across the Mediterranean.",
+      "Advances in archaeology have revealed new details about ancient civilizations."
+    ],
+    "collocations": [
+      "study archaeology",
+      "underwater archaeology",
+      "archaeological site"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-excavation",
+    "word": "excavation",
+    "phonetic": "/ˌɛkskəˈveɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of digging up and removing earth to uncover buried remains",
+    "definitionZh": "挖掘；发掘",
+    "examples": [
+      "The excavation of the ancient temple took over three years to complete.",
+      "Archaeological excavations revealed pottery dating back thousands of years."
+    ],
+    "collocations": [
+      "archaeological excavation",
+      "excavation site",
+      "conduct an excavation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-excavate",
+    "word": "excavate",
+    "phonetic": "/ˈɛkskəveɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to dig out material from the ground; to uncover by digging",
+    "definitionZh": "挖掘；发掘",
+    "examples": [
+      "Archaeologists excavated an ancient burial site near the river.",
+      "The team plans to excavate the ruins of a Roman villa next summer."
+    ],
+    "collocations": [
+      "excavate a site",
+      "excavate ruins",
+      "carefully excavate"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-antiquity",
+    "word": "antiquity",
+    "phonetic": "/ænˈtɪkwɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ancient past, especially the period of Greek and Roman civilization; an object from the ancient past",
+    "definitionZh": "古代；古物；古迹",
+    "examples": [
+      "The museum houses a remarkable collection of antiquities from classical antiquity.",
+      "In antiquity, the city served as a major trading hub connecting East and West."
+    ],
+    "collocations": [
+      "classical antiquity",
+      "ancient antiquity",
+      "antiquities collection"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-antiquarian",
+    "word": "antiquarian",
+    "phonetic": "/ˌæntɪˈkwɛriən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who studies or collects antiques or antiquities",
+    "definitionZh": "古物研究者；古董收藏家",
+    "examples": [
+      "The antiquarian spent decades assembling a collection of medieval manuscripts.",
+      "Antiquarian bookshops are treasure troves for lovers of rare and old volumes."
+    ],
+    "collocations": [
+      "antiquarian book",
+      "antiquarian collector",
+      "antiquarian society"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vestige",
+    "word": "vestige",
+    "phonetic": "/ˈvɛstɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a trace or remnant of something that is disappearing or no longer exists",
+    "definitionZh": "遗迹；残余；痕迹",
+    "examples": [
+      "Only a few vestiges of the ancient wall remain standing after centuries of erosion.",
+      "The old customs are the last vestige of a way of life that has long since vanished."
+    ],
+    "collocations": [
+      "last vestige",
+      "vestige of the past",
+      "remaining vestige"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dynastic",
+    "word": "dynastic",
+    "phonetic": "/daɪˈnæstɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a line of hereditary rulers of a country",
+    "definitionZh": "王朝的；朝代的",
+    "examples": [
+      "The dynastic struggles of the medieval period shaped the borders of modern Europe.",
+      "Dynastic marriages were used to forge alliances between powerful kingdoms."
+    ],
+    "collocations": [
+      "dynastic rule",
+      "dynastic succession",
+      "dynastic marriage"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pharaoh",
+    "word": "pharaoh",
+    "phonetic": "/ˈfɛroʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a ruler in ancient Egypt",
+    "definitionZh": "法老（古埃及国王）",
+    "examples": [
+      "The pharaoh ordered the construction of a great pyramid to serve as his tomb.",
+      "Ancient Egyptians believed that the pharaoh was a living god on earth."
+    ],
+    "collocations": [
+      "Egyptian pharaoh",
+      "reign of the pharaoh",
+      "pharaoh's tomb"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-emperor",
+    "word": "emperor",
+    "phonetic": "/ˈɛmpərər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sovereign ruler of an empire",
+    "definitionZh": "皇帝；帝王",
+    "examples": [
+      "The Roman emperor Augustus presided over a period of peace and prosperity.",
+      "The emperor's decree was enforced throughout the vast territories of the empire."
+    ],
+    "collocations": [
+      "Roman emperor",
+      "crowned emperor",
+      "emperor's decree"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-empress",
+    "word": "empress",
+    "phonetic": "/ˈɛmprɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a woman who is the ruler of an empire, or the wife of an emperor",
+    "definitionZh": "女皇；皇后",
+    "examples": [
+      "Empress Catherine the Great expanded Russia's borders and modernized the state.",
+      "The empress wielded enormous political influence during her husband's reign."
+    ],
+    "collocations": [
+      "reigning empress",
+      "empress consort",
+      "empress dowager"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monarch",
+    "word": "monarch",
+    "phonetic": "/ˈmɑːnərk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sovereign head of state, especially a king, queen, or emperor",
+    "definitionZh": "君主；国王",
+    "examples": [
+      "The monarch's authority was absolute and unchallenged for centuries.",
+      "Constitutional monarchs serve as ceremonial heads of state without political power."
+    ],
+    "collocations": [
+      "constitutional monarch",
+      "absolute monarch",
+      "reigning monarch"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monarchy-b4",
+    "word": "monarchy",
+    "phonetic": "/ˈmɑːnərki/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a form of government with a monarch at the head",
+    "definitionZh": "君主制；君主政体",
+    "examples": [
+      "The revolution abolished the monarchy and established a republic.",
+      "Several European countries still maintain constitutional monarchies today."
+    ],
+    "collocations": [
+      "constitutional monarchy",
+      "absolute monarchy",
+      "abolish the monarchy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-kingdom",
+    "word": "kingdom",
+    "phonetic": "/ˈkɪŋdəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a country, state, or territory ruled by a king or queen",
+    "definitionZh": "王国；国度",
+    "examples": [
+      "The kingdom prospered under the wise rule of its benevolent king.",
+      "The ancient kingdom stretched from the mountains to the coast."
+    ],
+    "collocations": [
+      "united kingdom",
+      "ancient kingdom",
+      "kingdom of heaven"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-realm",
+    "word": "realm",
+    "phonetic": "/rɛlm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a kingdom; a field or domain of activity or interest",
+    "definitionZh": "王国；领域",
+    "examples": [
+      "The knight swore to protect the realm against all enemies.",
+      "His discoveries opened up a new realm of scientific understanding."
+    ],
+    "collocations": [
+      "within the realm",
+      "defend the realm",
+      "realm of possibility"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-empire",
+    "word": "empire",
+    "phonetic": "/ˈɛmpaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an extensive group of states or countries under a single supreme authority",
+    "definitionZh": "帝国",
+    "examples": [
+      "The Roman Empire was one of the largest and most influential in history.",
+      "At its peak, the British Empire spanned territories on every continent."
+    ],
+    "collocations": [
+      "Roman Empire",
+      "build an empire",
+      "fall of an empire"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-throne",
+    "word": "throne",
+    "phonetic": "/θroʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a ceremonial chair for a sovereign; the power or rank of a monarch",
+    "definitionZh": "王座；王位",
+    "examples": [
+      "The prince ascended to the throne after his father's death.",
+      "The golden throne in the palace symbolized the monarch's supreme authority."
+    ],
+    "collocations": [
+      "ascend the throne",
+      "heir to the throne",
+      "claim the throne"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coronation",
+    "word": "coronation",
+    "phonetic": "/ˌkɔːrəˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ceremony of crowning a sovereign or a sovereign's consort",
+    "definitionZh": "加冕典礼",
+    "examples": [
+      "The coronation of the new king was attended by dignitaries from around the world.",
+      "Millions of people watched the coronation ceremony on live television."
+    ],
+    "collocations": [
+      "coronation ceremony",
+      "royal coronation",
+      "coronation day"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-regent",
+    "word": "regent",
+    "phonetic": "/ˈriːdʒənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person appointed to administer a state because the monarch is a minor or is absent",
+    "definitionZh": "摄政者；摄政王",
+    "examples": [
+      "The queen's brother served as regent while the young king was too young to rule.",
+      "The regent governed the kingdom wisely until the prince came of age."
+    ],
+    "collocations": [
+      "serve as regent",
+      "prince regent",
+      "appoint a regent"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-regency",
+    "word": "regency",
+    "phonetic": "/ˈriːdʒənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the office of or period of government by a regent",
+    "definitionZh": "摄政；摄政时期",
+    "examples": [
+      "The regency lasted for twelve years until the heir reached adulthood.",
+      "The Regency period in Britain is known for its distinctive architecture and fashion."
+    ],
+    "collocations": [
+      "regency period",
+      "during the regency",
+      "regency era"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lineage",
+    "word": "lineage",
+    "phonetic": "/ˈlɪniɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "lineal descent from an ancestor; ancestry or pedigree",
+    "definitionZh": "血统；世系；家系",
+    "examples": [
+      "The royal family traces its lineage back to the medieval period.",
+      "Historians discovered that his lineage included several prominent military leaders."
+    ],
+    "collocations": [
+      "royal lineage",
+      "trace one's lineage",
+      "noble lineage"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aristocracy-b4",
+    "word": "aristocracy",
+    "phonetic": "/ˌærɪˈstɑːkrəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the highest class in certain societies, typically comprising people of noble birth",
+    "definitionZh": "贵族阶层；贵族政治",
+    "examples": [
+      "The French Revolution sought to dismantle the power of the aristocracy.",
+      "Members of the aristocracy owned vast estates and wielded enormous political influence."
+    ],
+    "collocations": [
+      "landed aristocracy",
+      "European aristocracy",
+      "aristocracy of wealth"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aristocrat",
+    "word": "aristocrat",
+    "phonetic": "/əˈrɪstəkræt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a member of the aristocracy; a person of noble birth",
+    "definitionZh": "贵族",
+    "examples": [
+      "The aristocrat hosted lavish parties at his country estate.",
+      "Many aristocrats fled the country during the revolution to escape persecution."
+    ],
+    "collocations": [
+      "wealthy aristocrat",
+      "French aristocrat",
+      "landed aristocrat"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nobility",
+    "word": "nobility",
+    "phonetic": "/noʊˈbɪlɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the group of people belonging to the aristocratic social class; the quality of being noble",
+    "definitionZh": "贵族；高尚",
+    "examples": [
+      "The nobility held enormous power and privilege in feudal society.",
+      "He was admired for the nobility of his character and his selfless deeds."
+    ],
+    "collocations": [
+      "landed nobility",
+      "European nobility",
+      "nobility of character"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-feudal",
+    "word": "feudal",
+    "phonetic": "/ˈfjuːdəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the system of feudalism in which nobility held lands from the crown in exchange for military service",
+    "definitionZh": "封建的",
+    "examples": [
+      "The feudal system dominated European society throughout the Middle Ages.",
+      "Peasants in the feudal era worked the land in exchange for the lord's protection."
+    ],
+    "collocations": [
+      "feudal system",
+      "feudal lord",
+      "feudal society"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-feudalism",
+    "word": "feudalism",
+    "phonetic": "/ˈfjuːdəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the dominant social system in medieval Europe, in which nobility held lands in exchange for military service",
+    "definitionZh": "封建制度；封建主义",
+    "examples": [
+      "Feudalism structured medieval society into a strict hierarchy of lords and vassals.",
+      "The decline of feudalism paved the way for the rise of centralized nation-states."
+    ],
+    "collocations": [
+      "European feudalism",
+      "decline of feudalism",
+      "feudalism and serfdom"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vassal",
+    "word": "vassal",
+    "phonetic": "/ˈvæsəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a holder of land who owed allegiance and service to a feudal lord",
+    "definitionZh": "封臣；诸侯",
+    "examples": [
+      "The vassal pledged loyalty to the king in exchange for land and protection.",
+      "Vassals were expected to provide military support to their lord in times of war."
+    ],
+    "collocations": [
+      "feudal vassal",
+      "loyal vassal",
+      "vassal state"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-serf",
+    "word": "serf",
+    "phonetic": "/sɜːrf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an agricultural laborer bound to work on a lord's estate in the feudal system",
+    "definitionZh": "农奴",
+    "examples": [
+      "Serfs were bound to the land and could not leave without their lord's permission.",
+      "The emancipation of serfs was a major social reform in nineteenth-century Russia."
+    ],
+    "collocations": [
+      "feudal serf",
+      "emancipation of serfs",
+      "serf labor"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-serfdom",
+    "word": "serfdom",
+    "phonetic": "/ˈsɜːrfdəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state or condition of being a serf; the feudal system of bonded labor",
+    "definitionZh": "农奴制",
+    "examples": [
+      "Serfdom was abolished in Russia in 1861 under Tsar Alexander II.",
+      "The harsh conditions of serfdom often led to revolts by the oppressed peasantry."
+    ],
+    "collocations": [
+      "abolition of serfdom",
+      "under serfdom",
+      "end of serfdom"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peasant",
+    "word": "peasant",
+    "phonetic": "/ˈpɛzənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a poor farmer of low social status who owns or rents a small piece of land",
+    "definitionZh": "农民；农夫",
+    "examples": [
+      "Peasants made up the majority of the population in medieval Europe.",
+      "The peasant revolt was a response to years of heavy taxation and oppression."
+    ],
+    "collocations": [
+      "peasant farmer",
+      "peasant revolt",
+      "peasant class"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-knighthood",
+    "word": "knighthood",
+    "phonetic": "/ˈnaɪthʊd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the title, rank, or status of a knight; the order or fraternity of knights",
+    "definitionZh": "骑士身份；骑士制度",
+    "examples": [
+      "He was awarded a knighthood for his distinguished service to the crown.",
+      "In medieval times, knighthood was earned through years of training and acts of valor."
+    ],
+    "collocations": [
+      "receive a knighthood",
+      "award a knighthood",
+      "earn one's knighthood"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conquest",
+    "word": "conquest",
+    "phonetic": "/ˈkɑːŋkwɛst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the subjugation and assumption of control of a place or people by military force",
+    "definitionZh": "征服；攻占",
+    "examples": [
+      "The Norman Conquest of England in 1066 transformed the country's language and culture.",
+      "The Spanish conquest of the Aztec Empire brought an end to a centuries-old civilization."
+    ],
+    "collocations": [
+      "military conquest",
+      "Norman Conquest",
+      "conquest of territory"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conqueror",
+    "word": "conqueror",
+    "phonetic": "/ˈkɑːŋkərər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who conquers a place or people",
+    "definitionZh": "征服者",
+    "examples": [
+      "William the Conqueror invaded England and became its first Norman king.",
+      "The conquerors imposed their language and customs on the defeated population."
+    ],
+    "collocations": [
+      "great conqueror",
+      "foreign conqueror",
+      "conqueror of nations"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-invasion",
+    "word": "invasion",
+    "phonetic": "/ɪnˈveɪʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an instance of invading a country or region with an armed force",
+    "definitionZh": "入侵；侵略",
+    "examples": [
+      "The Allied invasion of Normandy in 1944 marked a turning point in World War II.",
+      "The Viking invasion of Britain left a lasting impact on the island's culture."
+    ],
+    "collocations": [
+      "military invasion",
+      "foreign invasion",
+      "invasion force"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-invader",
+    "word": "invader",
+    "phonetic": "/ɪnˈveɪdər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or group that invades a country or region",
+    "definitionZh": "入侵者；侵略者",
+    "examples": [
+      "The city walls were built to defend against invaders from the north.",
+      "The invaders plundered the countryside and burned villages as they advanced."
+    ],
+    "collocations": [
+      "foreign invader",
+      "repel invaders",
+      "invaders from abroad"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plunder",
+    "word": "plunder",
+    "phonetic": "/ˈplʌndər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to steal goods from a place or person, typically using force during war",
+    "definitionZh": "掠夺；抢劫",
+    "examples": [
+      "The invading army plundered the city and carried off its treasures.",
+      "Pirates plundered merchant ships along the trade routes of the Caribbean."
+    ],
+    "collocations": [
+      "plunder a city",
+      "plunder resources",
+      "plunder and pillage"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pillage",
+    "word": "pillage",
+    "phonetic": "/ˈpɪlɪdʒ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to rob a place using violence, especially in wartime",
+    "definitionZh": "劫掠；洗劫",
+    "examples": [
+      "Viking raiders would pillage coastal towns and monasteries across Europe.",
+      "The soldiers were punished for pillaging the homes of innocent civilians."
+    ],
+    "collocations": [
+      "pillage and plunder",
+      "pillage a town",
+      "pillage villages"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-siege",
+    "word": "siege",
+    "phonetic": "/siːdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a military operation in which enemy forces surround a town or building to compel surrender",
+    "definitionZh": "围攻；围困",
+    "examples": [
+      "The siege of the castle lasted for three months before the defenders surrendered.",
+      "During the siege, the city's inhabitants suffered from starvation and disease."
+    ],
+    "collocations": [
+      "lay siege to",
+      "under siege",
+      "siege warfare"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fortification",
+    "word": "fortification",
+    "phonetic": "/ˌfɔːrtɪfɪˈkeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a defensive wall or other reinforcement built to strengthen a place against attack",
+    "definitionZh": "防御工事；筑城",
+    "examples": [
+      "The ancient fortifications surrounding the city were remarkably well preserved.",
+      "Engineers designed elaborate fortifications to protect the harbor from naval assault."
+    ],
+    "collocations": [
+      "military fortification",
+      "defensive fortification",
+      "ancient fortification"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fortress-b4",
+    "word": "fortress",
+    "phonetic": "/ˈfɔːrtrɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a military stronghold, especially a heavily fortified town",
+    "definitionZh": "堡垒；要塞",
+    "examples": [
+      "The mountain fortress was virtually impregnable and never fell to enemy forces.",
+      "Tourists flock to the medieval fortress perched on the clifftop overlooking the sea."
+    ],
+    "collocations": [
+      "impregnable fortress",
+      "mountain fortress",
+      "medieval fortress"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-citadel",
+    "word": "citadel",
+    "phonetic": "/ˈsɪtədɛl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fortress, typically on high ground, protecting or dominating a city",
+    "definitionZh": "城堡；堡垒；要塞",
+    "examples": [
+      "The citadel on the hilltop provided the last line of defense for the city.",
+      "Visitors can explore the ruins of the ancient citadel and enjoy panoramic views."
+    ],
+    "collocations": [
+      "ancient citadel",
+      "hilltop citadel",
+      "citadel walls"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-moat",
+    "word": "moat",
+    "phonetic": "/moʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deep, wide ditch surrounding a castle or town, typically filled with water as a defense",
+    "definitionZh": "护城河",
+    "examples": [
+      "The castle was surrounded by a wide moat that made it nearly impossible to attack.",
+      "The drawbridge was the only way to cross the moat and enter the fortress."
+    ],
+    "collocations": [
+      "castle moat",
+      "cross the moat",
+      "deep moat"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rampart",
+    "word": "rampart",
+    "phonetic": "/ˈræmpɑːrt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a defensive wall of a castle or walled city, having a broad top with a walkway",
+    "definitionZh": "城墙；壁垒",
+    "examples": [
+      "Soldiers patrolled the ramparts day and night to watch for approaching enemies.",
+      "The old ramparts of the medieval city have been beautifully preserved."
+    ],
+    "collocations": [
+      "city ramparts",
+      "stone rampart",
+      "walk the ramparts"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-revolution",
+    "word": "revolution",
+    "phonetic": "/ˌrɛvəˈluːʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a forcible overthrow of a government or social order in favor of a new system",
+    "definitionZh": "革命",
+    "examples": [
+      "The French Revolution of 1789 profoundly changed the political landscape of Europe.",
+      "The Industrial Revolution transformed society from agrarian to industrial in less than a century."
+    ],
+    "collocations": [
+      "French Revolution",
+      "Industrial Revolution",
+      "political revolution"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-revolt",
+    "word": "revolt",
+    "phonetic": "/rɪˈvoʊlt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an attempt to end the authority of a person or body by rebelling",
+    "definitionZh": "起义；叛乱；反抗",
+    "examples": [
+      "The peasant revolt was brutally suppressed by the king's forces.",
+      "A popular revolt against the dictator swept through the country within days."
+    ],
+    "collocations": [
+      "peasant revolt",
+      "popular revolt",
+      "revolt against authority"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rebellion",
+    "word": "rebellion",
+    "phonetic": "/rɪˈbɛljən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an act of violent or open resistance to an established government or ruler",
+    "definitionZh": "叛乱；反叛；起义",
+    "examples": [
+      "The rebellion was crushed after several weeks of intense fighting.",
+      "The colonial government faced a growing rebellion in the southern provinces."
+    ],
+    "collocations": [
+      "armed rebellion",
+      "crush a rebellion",
+      "lead a rebellion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insurrection-b4",
+    "word": "insurrection",
+    "phonetic": "/ˌɪnsəˈrɛkʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a violent uprising against an authority or government",
+    "definitionZh": "暴动；起义；叛乱",
+    "examples": [
+      "The insurrection was sparked by widespread anger over economic inequality.",
+      "The government declared a state of emergency after the insurrection broke out."
+    ],
+    "collocations": [
+      "armed insurrection",
+      "popular insurrection",
+      "suppress an insurrection"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-uprising",
+    "word": "uprising",
+    "phonetic": "/ˈʌpraɪzɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an act of resistance or rebellion by a large group of people",
+    "definitionZh": "起义；暴动",
+    "examples": [
+      "The popular uprising overthrew the authoritarian regime in a matter of weeks.",
+      "Historical uprisings have often been driven by demands for greater freedom and equality."
+    ],
+    "collocations": [
+      "popular uprising",
+      "armed uprising",
+      "quell an uprising"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overthrow",
+    "word": "overthrow",
+    "phonetic": "/ˌoʊvərˈθroʊ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to remove forcibly from power; to put an end to a regime by force",
+    "definitionZh": "推翻；颠覆",
+    "examples": [
+      "The revolutionaries succeeded in overthrowing the monarch and establishing a republic.",
+      "Several attempts to overthrow the government were thwarted by the military."
+    ],
+    "collocations": [
+      "overthrow a government",
+      "overthrow a dictator",
+      "overthrow a regime"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coup",
+    "word": "coup",
+    "phonetic": "/kuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden, violent, and illegal seizure of power from a government",
+    "definitionZh": "政变",
+    "examples": [
+      "The military staged a coup and seized control of the government overnight.",
+      "The failed coup attempt resulted in the arrest of dozens of officers."
+    ],
+    "collocations": [
+      "military coup",
+      "stage a coup",
+      "coup attempt"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tyranny-b4",
+    "word": "tyranny",
+    "phonetic": "/ˈtɪrəni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "cruel and oppressive government or rule",
+    "definitionZh": "暴政；专制统治",
+    "examples": [
+      "The people rose up against the tyranny of the king and demanded freedom.",
+      "History teaches that tyranny ultimately leads to its own destruction."
+    ],
+    "collocations": [
+      "resist tyranny",
+      "overthrow tyranny",
+      "under tyranny"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tyrant",
+    "word": "tyrant",
+    "phonetic": "/ˈtaɪrənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cruel and oppressive ruler",
+    "definitionZh": "暴君",
+    "examples": [
+      "The tyrant ruled with an iron fist and tolerated no opposition.",
+      "History remembers him as a tyrant who brought suffering to millions of people."
+    ],
+    "collocations": [
+      "cruel tyrant",
+      "ruthless tyrant",
+      "overthrow a tyrant"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-despot",
+    "word": "despot",
+    "phonetic": "/ˈdɛspɑːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a ruler who holds absolute power, typically one who exercises it in a cruel way",
+    "definitionZh": "专制君主；暴君",
+    "examples": [
+      "The despot imprisoned anyone who dared to criticize his policies.",
+      "Enlightenment thinkers argued that even a benevolent despot undermines individual freedom."
+    ],
+    "collocations": [
+      "benevolent despot",
+      "cruel despot",
+      "enlightened despot"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-despotism-b4",
+    "word": "despotism",
+    "phonetic": "/ˈdɛspətɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the exercise of absolute power, especially in a cruel and oppressive way",
+    "definitionZh": "专制；独裁统治",
+    "examples": [
+      "The country suffered under despotism for decades before democracy was restored.",
+      "Enlightened despotism attempted to combine absolute power with progressive reforms."
+    ],
+    "collocations": [
+      "enlightened despotism",
+      "absolute despotism",
+      "rule of despotism"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-colonialism",
+    "word": "colonialism",
+    "phonetic": "/kəˈloʊniəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the policy or practice of acquiring control over another country, occupying it, and exploiting it economically",
+    "definitionZh": "殖民主义",
+    "examples": [
+      "The legacy of colonialism continues to shape the political boundaries of Africa.",
+      "Scholars debate the long-term economic effects of colonialism on developing nations."
+    ],
+    "collocations": [
+      "European colonialism",
+      "legacy of colonialism",
+      "end of colonialism"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-colonize-b4",
+    "word": "colonize",
+    "phonetic": "/ˈkɑːlənaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to send settlers to a place and establish political control over it",
+    "definitionZh": "殖民；开拓殖民地",
+    "examples": [
+      "European powers colonized vast territories across Africa and Asia.",
+      "The desire to colonize new lands was driven by the search for resources and trade routes."
+    ],
+    "collocations": [
+      "colonize a territory",
+      "colonize a region",
+      "colonize new lands"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-colony-b4",
+    "word": "colony",
+    "phonetic": "/ˈkɑːləni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a country or area under the political control of another country and occupied by settlers",
+    "definitionZh": "殖民地",
+    "examples": [
+      "The thirteen colonies declared their independence from Britain in 1776.",
+      "The colony was governed by a representative appointed by the imperial government."
+    ],
+    "collocations": [
+      "British colony",
+      "former colony",
+      "penal colony"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-colonial",
+    "word": "colonial",
+    "phonetic": "/kəˈloʊniəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or characteristic of a colony or colonialism",
+    "definitionZh": "殖民的；殖民地的",
+    "examples": [
+      "The colonial architecture of the old town reflects its European heritage.",
+      "Colonial rule lasted for over two centuries before the country gained independence."
+    ],
+    "collocations": [
+      "colonial era",
+      "colonial rule",
+      "colonial power"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-imperialism-b4",
+    "word": "imperialism",
+    "phonetic": "/ɪmˈpɪriəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a policy of extending a country's power and influence through colonization or military force",
+    "definitionZh": "帝国主义",
+    "examples": [
+      "European imperialism in the nineteenth century reshaped much of the developing world.",
+      "Anti-imperialism movements grew stronger as colonized peoples demanded self-determination."
+    ],
+    "collocations": [
+      "Western imperialism",
+      "cultural imperialism",
+      "age of imperialism"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-imperialist",
+    "word": "imperialist",
+    "phonetic": "/ɪmˈpɪriəlɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who supports or practices imperialism",
+    "definitionZh": "帝国主义者",
+    "examples": [
+      "The imperialist powers divided the continent among themselves at the Berlin Conference.",
+      "Critics labeled him an imperialist for advocating military expansion overseas."
+    ],
+    "collocations": [
+      "Western imperialist",
+      "imperialist power",
+      "imperialist ambition"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-annexation-b4",
+    "word": "annexation",
+    "phonetic": "/ˌænɛkˈseɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of annexing or incorporating territory into an existing political unit",
+    "definitionZh": "吞并；兼并",
+    "examples": [
+      "The annexation of the territory was condemned by the international community.",
+      "The forcible annexation of neighboring regions led to decades of conflict."
+    ],
+    "collocations": [
+      "territorial annexation",
+      "illegal annexation",
+      "annexation of land"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subjugate",
+    "word": "subjugate",
+    "phonetic": "/ˈsʌbdʒəɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to bring under domination or control, especially by conquest",
+    "definitionZh": "征服；使屈服",
+    "examples": [
+      "The invading army sought to subjugate the native population through force.",
+      "Colonial powers subjugated entire continents for economic exploitation."
+    ],
+    "collocations": [
+      "subjugate a people",
+      "subjugate a nation",
+      "completely subjugate"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subjugation",
+    "word": "subjugation",
+    "phonetic": "/ˌsʌbdʒəˈɡeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of bringing someone or something under domination or control",
+    "definitionZh": "征服；屈服",
+    "examples": [
+      "The subjugation of the indigenous peoples led to centuries of cultural loss.",
+      "Resistance movements fought against the subjugation of their homeland."
+    ],
+    "collocations": [
+      "cultural subjugation",
+      "colonial subjugation",
+      "resist subjugation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dominion",
+    "word": "dominion",
+    "phonetic": "/dəˈmɪnjən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "sovereignty or control; a territory of a sovereign or government",
+    "definitionZh": "统治；领地；自治领",
+    "examples": [
+      "The empire extended its dominion over vast stretches of the Asian continent.",
+      "Canada was a self-governing dominion within the British Empire."
+    ],
+    "collocations": [
+      "under dominion",
+      "British dominion",
+      "extend one's dominion"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-protectorate",
+    "word": "protectorate",
+    "phonetic": "/prəˈtɛktərɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a state that is controlled and protected by another",
+    "definitionZh": "保护国；被保护领地",
+    "examples": [
+      "The small nation became a protectorate of the more powerful neighboring empire.",
+      "Under the protectorate arrangement, the region maintained limited self-governance."
+    ],
+    "collocations": [
+      "British protectorate",
+      "establish a protectorate",
+      "former protectorate"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-treaty-b4",
+    "word": "treaty",
+    "phonetic": "/ˈtriːti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formally concluded and ratified agreement between countries",
+    "definitionZh": "条约；协议",
+    "examples": [
+      "The Treaty of Versailles ended World War I and imposed harsh terms on Germany.",
+      "Both nations signed a peace treaty to bring the decades-long conflict to an end."
+    ],
+    "collocations": [
+      "peace treaty",
+      "sign a treaty",
+      "treaty obligations"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-armistice-b4",
+    "word": "armistice",
+    "phonetic": "/ˈɑːrmɪstɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an agreement to stop fighting temporarily, especially as a prelude to peace negotiations",
+    "definitionZh": "停战；休战协定",
+    "examples": [
+      "The armistice was signed on November 11, 1918, ending World War I.",
+      "Both sides agreed to an armistice while peace terms were negotiated."
+    ],
+    "collocations": [
+      "sign an armistice",
+      "declare an armistice",
+      "armistice agreement"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-truce",
+    "word": "truce",
+    "phonetic": "/truːs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an agreement between enemies or opponents to stop fighting for a certain time",
+    "definitionZh": "停战；休战",
+    "examples": [
+      "The warring factions agreed to a temporary truce during the religious holiday.",
+      "The Christmas truce of 1914 saw soldiers from opposing sides share gifts."
+    ],
+    "collocations": [
+      "declare a truce",
+      "temporary truce",
+      "call a truce"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ceasefire",
+    "word": "ceasefire",
+    "phonetic": "/ˈsiːsfaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a temporary suspension of fighting; a truce",
+    "definitionZh": "停火；停战",
+    "examples": [
+      "The United Nations brokered a ceasefire between the two warring nations.",
+      "The ceasefire held for several weeks before fighting resumed."
+    ],
+    "collocations": [
+      "declare a ceasefire",
+      "ceasefire agreement",
+      "negotiate a ceasefire"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-alliance",
+    "word": "alliance",
+    "phonetic": "/əˈlaɪəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a union or association formed for mutual benefit, especially between countries",
+    "definitionZh": "联盟；同盟",
+    "examples": [
+      "The military alliance between the three nations provided collective security.",
+      "The alliance was formed to counter the growing threat from a common enemy."
+    ],
+    "collocations": [
+      "military alliance",
+      "form an alliance",
+      "strategic alliance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pact-b4",
+    "word": "pact",
+    "phonetic": "/pækt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal agreement between individuals or parties",
+    "definitionZh": "条约；协定；契约",
+    "examples": [
+      "The two countries signed a non-aggression pact that lasted until the outbreak of war.",
+      "The defense pact obligated each member to come to the aid of any ally under attack."
+    ],
+    "collocations": [
+      "non-aggression pact",
+      "sign a pact",
+      "defense pact"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-confederation",
+    "word": "confederation",
+    "phonetic": "/kənˌfɛdəˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an organization that consists of a number of parties or groups united in an alliance",
+    "definitionZh": "联邦；同盟；邦联",
+    "examples": [
+      "The Swiss Confederation has maintained its political structure for centuries.",
+      "The tribal confederation united several clans to resist the invading forces."
+    ],
+    "collocations": [
+      "political confederation",
+      "loose confederation",
+      "confederation of states"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-federation",
+    "word": "federation",
+    "phonetic": "/ˌfɛdəˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of states with a central government but independence in internal affairs",
+    "definitionZh": "联邦；联盟",
+    "examples": [
+      "Australia became a federation in 1901 when its six colonies united.",
+      "The federation grants significant autonomy to its member states."
+    ],
+    "collocations": [
+      "federal federation",
+      "form a federation",
+      "federation of states"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-republic-b4",
+    "word": "republic",
+    "phonetic": "/rɪˈpʌblɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a state in which supreme power is held by the people and their elected representatives",
+    "definitionZh": "共和国；共和政体",
+    "examples": [
+      "France became a republic after the revolution overthrew the monarchy.",
+      "The founders of the republic believed in the principles of democracy and individual rights."
+    ],
+    "collocations": [
+      "democratic republic",
+      "establish a republic",
+      "parliamentary republic"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-constitution",
+    "word": "constitution",
+    "phonetic": "/ˌkɑːnstɪˈtuːʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a body of fundamental principles according to which a state is governed",
+    "definitionZh": "宪法；章程",
+    "examples": [
+      "The constitution guarantees fundamental rights and freedoms to all citizens.",
+      "Amending the constitution requires a two-thirds majority vote in the legislature."
+    ],
+    "collocations": [
+      "written constitution",
+      "amend the constitution",
+      "constitutional rights"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abolitionist-b4",
+    "word": "abolitionist",
+    "phonetic": "/ˌæbəˈlɪʃənɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who favors the abolition of a practice or institution, especially slavery",
+    "definitionZh": "废奴主义者；废除论者",
+    "examples": [
+      "Frederick Douglass was one of the most influential abolitionists in American history.",
+      "The abolitionists campaigned tirelessly to end the institution of slavery."
+    ],
+    "collocations": [
+      "famous abolitionist",
+      "abolitionist movement",
+      "abolitionist leader"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-emancipate",
+    "word": "emancipate",
+    "phonetic": "/ɪˈmænsɪpeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to set free, especially from legal, social, or political restrictions",
+    "definitionZh": "解放；使自由",
+    "examples": [
+      "The proclamation emancipated millions of enslaved people across the nation.",
+      "The reform movement sought to emancipate women from oppressive social customs."
+    ],
+    "collocations": [
+      "emancipate slaves",
+      "emancipate workers",
+      "legally emancipate"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-liberation",
+    "word": "liberation",
+    "phonetic": "/ˌlɪbəˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of setting someone free from imprisonment, slavery, or oppression",
+    "definitionZh": "解放；释放",
+    "examples": [
+      "The liberation of the city was celebrated with parades and festivals.",
+      "National liberation movements emerged across Africa and Asia in the twentieth century."
+    ],
+    "collocations": [
+      "national liberation",
+      "liberation movement",
+      "war of liberation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-liberator",
+    "word": "liberator",
+    "phonetic": "/ˈlɪbəreɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who frees a country or people from oppression",
+    "definitionZh": "解放者",
+    "examples": [
+      "Simon Bolivar is celebrated as the liberator of several South American nations.",
+      "The soldiers who freed the concentration camps were hailed as liberators."
+    ],
+    "collocations": [
+      "great liberator",
+      "national liberator",
+      "hail as a liberator"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-martyr",
+    "word": "martyr",
+    "phonetic": "/ˈmɑːrtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who is killed because of their religious or other beliefs",
+    "definitionZh": "烈士；殉道者",
+    "examples": [
+      "Joan of Arc became a martyr after being burned at the stake for her beliefs.",
+      "The revolutionary leader is remembered as a martyr who died for the cause of freedom."
+    ],
+    "collocations": [
+      "political martyr",
+      "religious martyr",
+      "die a martyr"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-martyrdom",
+    "word": "martyrdom",
+    "phonetic": "/ˈmɑːrtərdəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the suffering or death of a martyr; great suffering",
+    "definitionZh": "殉难；殉道；牺牲",
+    "examples": [
+      "His martyrdom inspired generations of followers to continue the struggle.",
+      "The anniversary of the leader's martyrdom is observed as a national holiday."
+    ],
+    "collocations": [
+      "embrace martyrdom",
+      "path to martyrdom",
+      "political martyrdom"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-patriot",
+    "word": "patriot",
+    "phonetic": "/ˈpeɪtriət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who vigorously supports their country and is prepared to defend it",
+    "definitionZh": "爱国者",
+    "examples": [
+      "The patriots fought bravely for their country's independence from colonial rule.",
+      "She is regarded as a true patriot who dedicated her life to public service."
+    ],
+    "collocations": [
+      "true patriot",
+      "devoted patriot",
+      "patriot act"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nationalism",
+    "word": "nationalism",
+    "phonetic": "/ˈnæʃənəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "identification with one's own nation and support for its interests, especially to the exclusion of others",
+    "definitionZh": "民族主义；国家主义",
+    "examples": [
+      "Rising nationalism in the nineteenth century led to the unification of Germany and Italy.",
+      "Extreme nationalism can lead to conflict and intolerance toward other groups."
+    ],
+    "collocations": [
+      "rising nationalism",
+      "ethnic nationalism",
+      "wave of nationalism"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nationalist",
+    "word": "nationalist",
+    "phonetic": "/ˈnæʃənəlɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who advocates political independence or strong national identity",
+    "definitionZh": "民族主义者",
+    "examples": [
+      "The nationalist leader rallied supporters with calls for independence from the empire.",
+      "Nationalists demanded self-governance and the preservation of their cultural heritage."
+    ],
+    "collocations": [
+      "nationalist movement",
+      "nationalist leader",
+      "nationalist sentiment"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-independence",
+    "word": "independence",
+    "phonetic": "/ˌɪndɪˈpɛndəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the fact or state of being independent; freedom from outside control",
+    "definitionZh": "独立；自主",
+    "examples": [
+      "The country gained its independence from colonial rule in 1960.",
+      "The Declaration of Independence proclaimed the colonies' right to self-governance."
+    ],
+    "collocations": [
+      "gain independence",
+      "declare independence",
+      "struggle for independence"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-unification",
+    "word": "unification",
+    "phonetic": "/ˌjuːnɪfɪˈkeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of being united or made into a whole",
+    "definitionZh": "统一；合并",
+    "examples": [
+      "The unification of Germany in 1871 created a powerful new European state.",
+      "Italian unification was achieved through a series of wars and political negotiations."
+    ],
+    "collocations": [
+      "national unification",
+      "German unification",
+      "unification movement"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-secession-b4",
+    "word": "secession",
+    "phonetic": "/sɪˈsɛʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the withdrawal of a group from a larger entity, especially a political state",
+    "definitionZh": "脱离；分离",
+    "examples": [
+      "The secession of the southern states triggered the American Civil War.",
+      "The region's secession from the federation was declared illegal by the central government."
+    ],
+    "collocations": [
+      "right of secession",
+      "declare secession",
+      "war of secession"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exile-b4",
+    "word": "exile",
+    "phonetic": "/ˈɛɡzaɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being barred from one's native country; a person who lives in exile",
+    "definitionZh": "流放；放逐；流亡者",
+    "examples": [
+      "The deposed king spent the rest of his life in exile in a foreign country.",
+      "Political exiles often form opposition movements abroad."
+    ],
+    "collocations": [
+      "go into exile",
+      "live in exile",
+      "political exile"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-depose-b4",
+    "word": "depose",
+    "phonetic": "/dɪˈpoʊz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to remove from office suddenly and forcefully",
+    "definitionZh": "罢免；废黜",
+    "examples": [
+      "The military deposed the president in a bloodless coup and assumed power.",
+      "The rebellious nobles conspired to depose the king and crown his brother."
+    ],
+    "collocations": [
+      "depose a king",
+      "depose a ruler",
+      "depose a government"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abdicate",
+    "word": "abdicate",
+    "phonetic": "/ˈæbdɪkeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to renounce a throne, right, power, or responsibility formally",
+    "definitionZh": "退位；放弃（权力）",
+    "examples": [
+      "King Edward VIII abdicated the British throne in 1936 to marry the woman he loved.",
+      "The emperor was forced to abdicate after the revolution swept through the capital."
+    ],
+    "collocations": [
+      "abdicate the throne",
+      "forced to abdicate",
+      "abdicate responsibility"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abdication",
+    "word": "abdication",
+    "phonetic": "/ˌæbdɪˈkeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an act of abdicating or renouncing a throne",
+    "definitionZh": "退位；逊位",
+    "examples": [
+      "The abdication of the emperor marked the end of centuries of imperial rule.",
+      "His unexpected abdication threw the country into political turmoil."
+    ],
+    "collocations": [
+      "royal abdication",
+      "forced abdication",
+      "abdication crisis"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hieroglyph",
+    "word": "hieroglyph",
+    "phonetic": "/ˈhaɪəroʊɡlɪf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stylized picture of an object representing a word, syllable, or sound, used in ancient Egyptian writing",
+    "definitionZh": "象形文字",
+    "examples": [
+      "The Rosetta Stone was key to deciphering ancient Egyptian hieroglyphs.",
+      "The walls of the tomb were covered with beautifully painted hieroglyphs."
+    ],
+    "collocations": [
+      "Egyptian hieroglyph",
+      "decipher hieroglyphs",
+      "hieroglyph inscription"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cuneiform",
+    "word": "cuneiform",
+    "phonetic": "/kjuːˈniːɪfɔːrm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an ancient system of writing using wedge-shaped characters, used in Mesopotamia",
+    "definitionZh": "楔形文字",
+    "examples": [
+      "Cuneiform was one of the earliest systems of writing developed by the Sumerians.",
+      "Scholars have translated thousands of cuneiform tablets revealing details of ancient life."
+    ],
+    "collocations": [
+      "cuneiform script",
+      "cuneiform tablet",
+      "Sumerian cuneiform"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-papyrus",
+    "word": "papyrus",
+    "phonetic": "/pəˈpaɪrəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a material prepared from the pith of a water plant, used in ancient Egypt as a writing surface",
+    "definitionZh": "纸莎草；莎草纸",
+    "examples": [
+      "Ancient Egyptians wrote on scrolls made from papyrus.",
+      "The fragile papyrus documents were preserved in the dry desert climate for millennia."
+    ],
+    "collocations": [
+      "papyrus scroll",
+      "Egyptian papyrus",
+      "papyrus document"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sphinx",
+    "word": "sphinx",
+    "phonetic": "/sfɪŋks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an ancient Egyptian stone figure with a lion's body and a human or animal head",
+    "definitionZh": "狮身人面像",
+    "examples": [
+      "The Great Sphinx of Giza has guarded the pyramids for over four thousand years.",
+      "The sphinx remains one of the most iconic and mysterious monuments of the ancient world."
+    ],
+    "collocations": [
+      "Great Sphinx",
+      "ancient sphinx",
+      "sphinx of Giza"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pyramid",
+    "word": "pyramid",
+    "phonetic": "/ˈpɪrəmɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a monumental structure with a square base and triangular sides, built as a royal tomb in ancient Egypt",
+    "definitionZh": "金字塔",
+    "examples": [
+      "The pyramids of Egypt are among the Seven Wonders of the Ancient World.",
+      "It is believed that tens of thousands of workers labored for decades to build the Great Pyramid."
+    ],
+    "collocations": [
+      "Egyptian pyramid",
+      "Great Pyramid",
+      "build a pyramid"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obelisk",
+    "word": "obelisk",
+    "phonetic": "/ˈɑːbəlɪsk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stone pillar with a square or rectangular cross section, tapering toward a pyramidal top",
+    "definitionZh": "方尖碑",
+    "examples": [
+      "The ancient obelisk was transported from Egypt to stand in the center of the European capital.",
+      "Obelisks were originally erected at the entrances of ancient Egyptian temples."
+    ],
+    "collocations": [
+      "Egyptian obelisk",
+      "ancient obelisk",
+      "granite obelisk"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sarcophagus",
+    "word": "sarcophagus",
+    "phonetic": "/sɑːrˈkɑːfəɡəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stone coffin, typically adorned with sculpture or inscriptions, associated with ancient civilizations",
+    "definitionZh": "石棺",
+    "examples": [
+      "The pharaoh's sarcophagus was decorated with gold and precious stones.",
+      "Archaeologists discovered a remarkably well-preserved sarcophagus in the underground tomb."
+    ],
+    "collocations": [
+      "stone sarcophagus",
+      "Egyptian sarcophagus",
+      "ornate sarcophagus"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mausoleum",
+    "word": "mausoleum",
+    "phonetic": "/ˌmɔːsəˈliːəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a building, especially a large and stately one, housing a tomb or group of tombs",
+    "definitionZh": "陵墓；陵寝",
+    "examples": [
+      "The Taj Mahal is one of the most famous mausoleums in the world.",
+      "The emperor's mausoleum was surrounded by gardens and reflecting pools."
+    ],
+    "collocations": [
+      "grand mausoleum",
+      "imperial mausoleum",
+      "marble mausoleum"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gladiator",
+    "word": "gladiator",
+    "phonetic": "/ˈɡlædiˌeɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a man trained to fight with weapons against other men or animals in an arena in ancient Rome",
+    "definitionZh": "角斗士",
+    "examples": [
+      "Gladiators fought in the Colosseum to entertain the citizens of ancient Rome.",
+      "Some gladiators won their freedom through exceptional skill and bravery in the arena."
+    ],
+    "collocations": [
+      "Roman gladiator",
+      "gladiator combat",
+      "gladiator arena"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-colosseum",
+    "word": "colosseum",
+    "phonetic": "/ˌkɑːləˈsiːəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large amphitheater in Rome, built in the first century AD for gladiatorial contests and public spectacles",
+    "definitionZh": "古罗马斗兽场",
+    "examples": [
+      "The Colosseum could hold approximately fifty thousand spectators at its peak.",
+      "Tourists from around the world visit the Colosseum to marvel at its ancient engineering."
+    ],
+    "collocations": [
+      "Roman Colosseum",
+      "visit the Colosseum",
+      "ruins of the Colosseum"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

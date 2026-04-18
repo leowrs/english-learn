@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "vocab-agility",
+    "word": "agility",
+    "phonetic": "/əˈdʒɪləti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to move quickly and easily",
+    "definitionZh": "敏捷；灵活",
+    "examples": [
+      "Agility is essential for a successful basketball player.",
+      "The cat demonstrated remarkable agility as it leaped between rooftops."
+    ],
+    "collocations": [
+      "physical agility",
+      "agility training",
+      "mental agility"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-amateur",
+    "word": "amateur",
+    "phonetic": "/ˈæmətər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who engages in a pursuit on an unpaid rather than professional basis",
+    "definitionZh": "业余爱好者",
+    "examples": [
+      "He competed as an amateur before turning professional.",
+      "The amateur boxing championship attracted young talent from across the country."
+    ],
+    "collocations": [
+      "amateur athlete",
+      "amateur league",
+      "amateur competition"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-archer",
+    "word": "archer",
+    "phonetic": "/ˈɑːrtʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who shoots with a bow and arrows",
+    "definitionZh": "弓箭手",
+    "examples": [
+      "The archer aimed carefully at the target before releasing the arrow.",
+      "South Korea has produced many world-class archers."
+    ],
+    "collocations": [
+      "skilled archer",
+      "Olympic archer",
+      "master archer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-arena",
+    "word": "arena",
+    "phonetic": "/əˈriːnə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an enclosed area for public entertainment, sports, or other events",
+    "definitionZh": "竞技场；体育馆",
+    "examples": [
+      "The basketball arena was packed with enthusiastic fans.",
+      "The new arena can hold up to 20,000 spectators."
+    ],
+    "collocations": [
+      "sports arena",
+      "indoor arena",
+      "arena seating"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-athlete",
+    "word": "athlete",
+    "phonetic": "/ˈæθliːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who is proficient in sports and physical exercises",
+    "definitionZh": "运动员",
+    "examples": [
+      "The athlete trained for months to prepare for the Olympics.",
+      "Professional athletes must maintain strict diets and training schedules."
+    ],
+    "collocations": [
+      "professional athlete",
+      "elite athlete",
+      "student athlete"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-athletics",
+    "word": "athletics",
+    "phonetic": "/æθˈletɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sport of competing in track and field events",
+    "definitionZh": "田径运动",
+    "examples": [
+      "Athletics is one of the core events at the Olympic Games.",
+      "She excelled in athletics and won several regional championships."
+    ],
+    "collocations": [
+      "track and field athletics",
+      "athletics competition",
+      "athletics stadium"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-backstroke",
+    "word": "backstroke",
+    "phonetic": "/ˈbækstroʊk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a swimming stroke performed on the back with alternating arm movements",
+    "definitionZh": "仰泳",
+    "examples": [
+      "She won a gold medal in the 100-meter backstroke.",
+      "The backstroke is one of four competitive swimming styles."
+    ],
+    "collocations": [
+      "backstroke race",
+      "backstroke technique",
+      "swim backstroke"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-badminton",
+    "word": "badminton",
+    "phonetic": "/ˈbædmɪntən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a game played with rackets in which a shuttlecock is hit back and forth across a net",
+    "definitionZh": "羽毛球",
+    "examples": [
+      "Badminton is one of the most popular sports in Asia.",
+      "They played badminton in the backyard on a sunny afternoon."
+    ],
+    "collocations": [
+      "badminton court",
+      "badminton racket",
+      "play badminton"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-baton",
+    "word": "baton",
+    "phonetic": "/bəˈtɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short stick passed from runner to runner in a relay race",
+    "definitionZh": "接力棒",
+    "examples": [
+      "The runner dropped the baton during the handoff, costing them the race.",
+      "Passing the baton smoothly is critical in relay events."
+    ],
+    "collocations": [
+      "relay baton",
+      "pass the baton",
+      "baton exchange"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bout",
+    "word": "bout",
+    "phonetic": "/baʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short period of intense activity, especially a contest or fight",
+    "definitionZh": "一回合；一场比赛",
+    "examples": [
+      "The boxing bout lasted twelve rounds before a decision was made.",
+      "He won his first bout by technical knockout in the third round."
+    ],
+    "collocations": [
+      "boxing bout",
+      "title bout",
+      "championship bout"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boxing",
+    "word": "boxing",
+    "phonetic": "/ˈbɒksɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a combat sport in which two people fight with their fists wearing gloves",
+    "definitionZh": "拳击",
+    "examples": [
+      "Boxing requires both physical strength and strategic thinking.",
+      "She took up boxing as a way to stay fit and build confidence."
+    ],
+    "collocations": [
+      "boxing match",
+      "boxing ring",
+      "boxing gloves"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-captain",
+    "word": "captain",
+    "phonetic": "/ˈkæptɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the leader of a sports team",
+    "definitionZh": "队长",
+    "examples": [
+      "The team captain led by example on and off the field.",
+      "She was named captain of the volleyball team in her senior year."
+    ],
+    "collocations": [
+      "team captain",
+      "club captain",
+      "captain's armband"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-championship",
+    "word": "championship",
+    "phonetic": "/ˈtʃæmpiənʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a competition to determine the best player or team in a sport",
+    "definitionZh": "锦标赛；冠军赛",
+    "examples": [
+      "The team won the national championship for the third consecutive year.",
+      "The world championship attracts the best athletes from every continent."
+    ],
+    "collocations": [
+      "world championship",
+      "national championship",
+      "championship title"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coach",
+    "word": "coach",
+    "phonetic": "/koʊtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who trains and instructs a sports team or individual athlete",
+    "definitionZh": "教练",
+    "examples": [
+      "The coach devised a new strategy for the upcoming match.",
+      "A good coach motivates athletes to reach their full potential."
+    ],
+    "collocations": [
+      "head coach",
+      "assistant coach",
+      "coaching staff"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commentator-b4",
+    "word": "commentator",
+    "phonetic": "/ˈkɒmənteɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who provides a spoken description of events during a sports broadcast",
+    "definitionZh": "解说员；评论员",
+    "examples": [
+      "The commentator's excitement was contagious during the final moments.",
+      "She became a sports commentator after retiring from professional tennis."
+    ],
+    "collocations": [
+      "sports commentator",
+      "TV commentator",
+      "match commentator"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compete",
+    "word": "compete",
+    "phonetic": "/kəmˈpiːt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to take part in a contest or competition",
+    "definitionZh": "竞争；比赛",
+    "examples": [
+      "She will compete in the 200-meter sprint at the national championships.",
+      "Athletes from over 200 countries compete at the Olympic Games."
+    ],
+    "collocations": [
+      "compete against",
+      "compete for",
+      "compete in"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-competitor",
+    "word": "competitor",
+    "phonetic": "/kəmˈpetɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who takes part in a sporting contest",
+    "definitionZh": "参赛者；竞争者",
+    "examples": [
+      "The competitor crossed the finish line in record time.",
+      "All competitors must register before the race begins."
+    ],
+    "collocations": [
+      "fierce competitor",
+      "fellow competitor",
+      "top competitor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-court",
+    "word": "court",
+    "phonetic": "/kɔːrt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a marked-out area used for ball games such as tennis or basketball",
+    "definitionZh": "球场",
+    "examples": [
+      "The tennis court was freshly resurfaced for the tournament.",
+      "Players warmed up on the basketball court before the game."
+    ],
+    "collocations": [
+      "tennis court",
+      "basketball court",
+      "on the court"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cricket",
+    "word": "cricket",
+    "phonetic": "/ˈkrɪkɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a team game played with a bat and ball on a large field",
+    "definitionZh": "板球",
+    "examples": [
+      "Cricket is extremely popular in countries like India and England.",
+      "The cricket match lasted five days and ended in a draw."
+    ],
+    "collocations": [
+      "cricket match",
+      "cricket bat",
+      "cricket pitch"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cycling",
+    "word": "cycling",
+    "phonetic": "/ˈsaɪklɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sport or activity of riding a bicycle",
+    "definitionZh": "自行车运动；骑行",
+    "examples": [
+      "Cycling is both a popular sport and a means of transportation.",
+      "The Tour de France is the most famous cycling race in the world."
+    ],
+    "collocations": [
+      "road cycling",
+      "cycling race",
+      "cycling team"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-decathlon",
+    "word": "decathlon",
+    "phonetic": "/dɪˈkæθlɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an athletic contest consisting of ten track and field events",
+    "definitionZh": "十项全能",
+    "examples": [
+      "The decathlon is considered the ultimate test of athletic versatility.",
+      "He won the Olympic gold medal in the decathlon."
+    ],
+    "collocations": [
+      "Olympic decathlon",
+      "decathlon champion",
+      "decathlon event"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-defender",
+    "word": "defender",
+    "phonetic": "/dɪˈfendər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a player whose role is to protect the goal or prevent the opposing team from scoring",
+    "definitionZh": "防守队员；后卫",
+    "examples": [
+      "The defender blocked the shot just before it reached the goal.",
+      "A strong defender is essential to any successful team."
+    ],
+    "collocations": [
+      "central defender",
+      "defending champion",
+      "tough defender"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disqualify",
+    "word": "disqualify",
+    "phonetic": "/dɪsˈkwɒlɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to declare ineligible for a competition because of a rule violation",
+    "definitionZh": "取消资格",
+    "examples": [
+      "The athlete was disqualified for a false start.",
+      "Using performance-enhancing drugs will disqualify a competitor from any event."
+    ],
+    "collocations": [
+      "disqualify from",
+      "be disqualified",
+      "disqualify a player"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-doping",
+    "word": "doping",
+    "phonetic": "/ˈdoʊpɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of banned substances to enhance athletic performance",
+    "definitionZh": "使用兴奋剂；禁药",
+    "examples": [
+      "The doping scandal shook the entire sports world.",
+      "Anti-doping agencies conduct regular tests on professional athletes."
+    ],
+    "collocations": [
+      "anti-doping",
+      "doping scandal",
+      "doping test"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dribble",
+    "word": "dribble",
+    "phonetic": "/ˈdrɪbəl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to bounce a ball repeatedly while running, or to move a ball with short kicks",
+    "definitionZh": "运球；带球",
+    "examples": [
+      "The point guard dribbled past two defenders before making a layup.",
+      "He dribbled the soccer ball skillfully down the wing."
+    ],
+    "collocations": [
+      "dribble the ball",
+      "dribble past",
+      "crossover dribble"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endurance",
+    "word": "endurance",
+    "phonetic": "/ɪnˈdjʊərəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to withstand prolonged physical effort",
+    "definitionZh": "耐力；持久力",
+    "examples": [
+      "Marathon running requires exceptional endurance.",
+      "The training program is designed to build cardiovascular endurance."
+    ],
+    "collocations": [
+      "physical endurance",
+      "endurance training",
+      "test of endurance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fencing",
+    "word": "fencing",
+    "phonetic": "/ˈfensɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sport of fighting with swords according to set rules",
+    "definitionZh": "击剑",
+    "examples": [
+      "Fencing has been an Olympic sport since the first modern Games in 1896.",
+      "She took up fencing as a child and became a national champion."
+    ],
+    "collocations": [
+      "Olympic fencing",
+      "fencing match",
+      "fencing sword"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-foul",
+    "word": "foul",
+    "phonetic": "/faʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an unfair or invalid action in a sport, punished according to the rules",
+    "definitionZh": "犯规",
+    "examples": [
+      "The referee called a foul on the defender for pushing the striker.",
+      "He fouled out of the basketball game after committing five fouls."
+    ],
+    "collocations": [
+      "commit a foul",
+      "personal foul",
+      "flagrant foul"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-freestyle",
+    "word": "freestyle",
+    "phonetic": "/ˈfriːstaɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a contest or form of a sport with few restrictions on technique",
+    "definitionZh": "自由式；自由泳",
+    "examples": [
+      "She set a new record in the 400-meter freestyle event.",
+      "Freestyle wrestling allows a wider range of techniques than Greco-Roman."
+    ],
+    "collocations": [
+      "freestyle swimming",
+      "freestyle wrestling",
+      "freestyle event"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-goalkeeper",
+    "word": "goalkeeper",
+    "phonetic": "/ˈɡoʊlkiːpər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a player in a sport whose role is to guard the goal",
+    "definitionZh": "守门员",
+    "examples": [
+      "The goalkeeper made a spectacular save in the final minute.",
+      "A good goalkeeper needs quick reflexes and excellent positioning."
+    ],
+    "collocations": [
+      "team goalkeeper",
+      "goalkeeper gloves",
+      "reserve goalkeeper"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gymnast",
+    "word": "gymnast",
+    "phonetic": "/ˈdʒɪmnæst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person trained in gymnastics",
+    "definitionZh": "体操运动员",
+    "examples": [
+      "The young gymnast performed a flawless routine on the balance beam.",
+      "Olympic gymnasts train for many hours every day."
+    ],
+    "collocations": [
+      "Olympic gymnast",
+      "artistic gymnast",
+      "rhythmic gymnast"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gymnastics",
+    "word": "gymnastics",
+    "phonetic": "/dʒɪmˈnæstɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sport involving physical exercises and movements that require balance and coordination",
+    "definitionZh": "体操",
+    "examples": [
+      "Gymnastics events include the floor exercise, vault, and balance beam.",
+      "She has been practicing gymnastics since she was five years old."
+    ],
+    "collocations": [
+      "artistic gymnastics",
+      "rhythmic gymnastics",
+      "gymnastics competition"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-halftime",
+    "word": "halftime",
+    "phonetic": "/ˈhæftaɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the interval between the two halves of a sports game",
+    "definitionZh": "中场休息",
+    "examples": [
+      "The coach gave an inspiring speech at halftime.",
+      "The halftime show featured a live musical performance."
+    ],
+    "collocations": [
+      "halftime show",
+      "halftime break",
+      "at halftime"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-handball",
+    "word": "handball",
+    "phonetic": "/ˈhændbɔːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a team sport in which players pass and throw a ball to score goals",
+    "definitionZh": "手球",
+    "examples": [
+      "Handball is very popular in European countries like Germany and Denmark.",
+      "The handball match ended with a dramatic last-second goal."
+    ],
+    "collocations": [
+      "handball team",
+      "handball court",
+      "handball championship"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hurdle",
+    "word": "hurdle",
+    "phonetic": "/ˈhɜːrdəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a frame that athletes must jump over during a race",
+    "definitionZh": "跨栏；障碍",
+    "examples": [
+      "She cleared every hurdle with ease and won the 100-meter race.",
+      "The 400-meter hurdles is one of the most demanding track events."
+    ],
+    "collocations": [
+      "hurdle race",
+      "clear a hurdle",
+      "high hurdle"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-javelin",
+    "word": "javelin",
+    "phonetic": "/ˈdʒævlɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a light spear thrown in a competitive track and field event",
+    "definitionZh": "标枪",
+    "examples": [
+      "The javelin throw is a classic Olympic field event.",
+      "She launched the javelin over 60 meters in her best throw."
+    ],
+    "collocations": [
+      "javelin throw",
+      "javelin event",
+      "throw the javelin"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jockey",
+    "word": "jockey",
+    "phonetic": "/ˈdʒɒki/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who rides horses in races, especially as a profession",
+    "definitionZh": "骑师",
+    "examples": [
+      "The jockey guided his horse to victory in the final stretch.",
+      "Professional jockeys must maintain a very low body weight."
+    ],
+    "collocations": [
+      "horse jockey",
+      "professional jockey",
+      "jockey club"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-knockout",
+    "word": "knockout",
+    "phonetic": "/ˈnɒkaʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a victory in boxing when an opponent is unable to rise within a specified time",
+    "definitionZh": "击倒；淘汰赛",
+    "examples": [
+      "The fighter won by knockout in the seventh round.",
+      "The tournament uses a knockout format where losers are eliminated."
+    ],
+    "collocations": [
+      "technical knockout",
+      "knockout punch",
+      "knockout round"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lacrosse",
+    "word": "lacrosse",
+    "phonetic": "/ləˈkrɒs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a team game played with a ball and long-handled sticks with a net at one end",
+    "definitionZh": "长曲棍球",
+    "examples": [
+      "Lacrosse originated as a game played by Native Americans.",
+      "She joined the lacrosse team in her first year of college."
+    ],
+    "collocations": [
+      "lacrosse stick",
+      "lacrosse team",
+      "lacrosse match"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-league",
+    "word": "league",
+    "phonetic": "/liːɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of sports teams that play against each other in competitions",
+    "definitionZh": "联赛；联盟",
+    "examples": [
+      "The Premier League is one of the most-watched football leagues in the world.",
+      "Their team was promoted to the top league this season."
+    ],
+    "collocations": [
+      "major league",
+      "premier league",
+      "league table"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marathon",
+    "word": "marathon",
+    "phonetic": "/ˈmærəθɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long-distance running race of 42.195 kilometers",
+    "definitionZh": "马拉松",
+    "examples": [
+      "She completed her first marathon in under four hours.",
+      "The Boston Marathon is one of the oldest annual marathons in the world."
+    ],
+    "collocations": [
+      "run a marathon",
+      "marathon runner",
+      "marathon training"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-martial-b4",
+    "word": "martial",
+    "phonetic": "/ˈmɑːrʃəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to fighting or war; used especially in martial arts",
+    "definitionZh": "武术的；军事的",
+    "examples": [
+      "He has practiced martial arts since he was a teenager.",
+      "Taekwondo and judo are popular forms of martial arts in the Olympics."
+    ],
+    "collocations": [
+      "martial arts",
+      "martial artist",
+      "mixed martial arts"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-match",
+    "word": "match",
+    "phonetic": "/mætʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a contest in which people or teams compete against each other in a sport",
+    "definitionZh": "比赛；赛事",
+    "examples": [
+      "The tennis match went to five sets before a winner was decided.",
+      "Thousands of fans attended the football match at the national stadium."
+    ],
+    "collocations": [
+      "football match",
+      "tennis match",
+      "championship match"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-medal",
+    "word": "medal",
+    "phonetic": "/ˈmedəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a metal disc awarded as a prize for winning a competition",
+    "definitionZh": "奖牌；勋章",
+    "examples": [
+      "She won a silver medal in the 100-meter backstroke.",
+      "The country celebrated its record number of gold medals at the Olympics."
+    ],
+    "collocations": [
+      "gold medal",
+      "silver medal",
+      "bronze medal"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-midfielder",
+    "word": "midfielder",
+    "phonetic": "/ˈmɪdfiːldər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a player in a central position on the field in soccer or similar sports",
+    "definitionZh": "中场球员",
+    "examples": [
+      "The midfielder controlled the tempo of the game with precise passing.",
+      "She plays as an attacking midfielder for the national team."
+    ],
+    "collocations": [
+      "attacking midfielder",
+      "defensive midfielder",
+      "central midfielder"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-offense",
+    "word": "offense",
+    "phonetic": "/əˈfens/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of attacking in a sport; the team or players responsible for scoring",
+    "definitionZh": "进攻",
+    "examples": [
+      "The team's offense scored three touchdowns in the first half.",
+      "A good offense can put pressure on the opposing defense."
+    ],
+    "collocations": [
+      "strong offense",
+      "offensive play",
+      "offense strategy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-opponent",
+    "word": "opponent",
+    "phonetic": "/əˈpoʊnənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or team competing against another in a contest",
+    "definitionZh": "对手",
+    "examples": [
+      "She studied her opponent's weaknesses before the match.",
+      "His opponent was ranked number one in the world."
+    ],
+    "collocations": [
+      "tough opponent",
+      "worthy opponent",
+      "face an opponent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overtime",
+    "word": "overtime",
+    "phonetic": "/ˈoʊvərtaɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an additional period of play added when scores are tied at the end of regulation time",
+    "definitionZh": "加时赛",
+    "examples": [
+      "The game went into overtime after the score was tied at full time.",
+      "They won the match with a dramatic goal in overtime."
+    ],
+    "collocations": [
+      "go into overtime",
+      "overtime period",
+      "sudden-death overtime"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paddle",
+    "word": "paddle",
+    "phonetic": "/ˈpædəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short-handled bat used in various racket sports; also an oar for a canoe",
+    "definitionZh": "球拍；桨",
+    "examples": [
+      "Table tennis players use a rubber-covered paddle to hit the ball.",
+      "She picked up a paddle and joined the kayakers on the river."
+    ],
+    "collocations": [
+      "table tennis paddle",
+      "paddle sport",
+      "canoe paddle"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-penalty-b4",
+    "word": "penalty",
+    "phonetic": "/ˈpenəlti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a punishment imposed for breaking a rule in a sport",
+    "definitionZh": "罚球；处罚",
+    "examples": [
+      "The referee awarded a penalty kick after the foul in the box.",
+      "The penalty shootout decided the winner of the cup final."
+    ],
+    "collocations": [
+      "penalty kick",
+      "penalty shootout",
+      "penalty area"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pitch-b4",
+    "word": "pitch",
+    "phonetic": "/pɪtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a playing field for outdoor team games, especially football or cricket",
+    "definitionZh": "球场；运动场",
+    "examples": [
+      "The soccer pitch was in perfect condition for the championship game.",
+      "Players ran onto the pitch to warm up before kickoff."
+    ],
+    "collocations": [
+      "football pitch",
+      "cricket pitch",
+      "on the pitch"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-playoff",
+    "word": "playoff",
+    "phonetic": "/ˈpleɪɒf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an additional game or period of play to decide a winner",
+    "definitionZh": "季后赛；附加赛",
+    "examples": [
+      "The team qualified for the playoffs after winning their division.",
+      "Playoff games are often more intense than regular season matches."
+    ],
+    "collocations": [
+      "playoff game",
+      "make the playoffs",
+      "playoff series"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-podium",
+    "word": "podium",
+    "phonetic": "/ˈpoʊdiəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a raised platform on which a person stands to receive a prize or award",
+    "definitionZh": "领奖台；讲台",
+    "examples": [
+      "The gold medalist stood on the top step of the podium.",
+      "She has been on the podium at every major competition this year."
+    ],
+    "collocations": [
+      "stand on the podium",
+      "podium finish",
+      "winners' podium"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-qualifier",
+    "word": "qualifier",
+    "phonetic": "/ˈkwɒlɪfaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a match or round of a competition that determines who advances",
+    "definitionZh": "预选赛；资格赛",
+    "examples": [
+      "The team must win the qualifier to advance to the World Cup.",
+      "She barely made it through the qualifier with the last qualifying time."
+    ],
+    "collocations": [
+      "World Cup qualifier",
+      "qualifying round",
+      "automatic qualifier"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-racket",
+    "word": "racket",
+    "phonetic": "/ˈrækɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a bat with a round or oval frame strung with nylon, used in tennis and similar sports",
+    "definitionZh": "球拍",
+    "examples": [
+      "She bought a new tennis racket for the tournament.",
+      "The badminton racket is lighter than a tennis racket."
+    ],
+    "collocations": [
+      "tennis racket",
+      "badminton racket",
+      "squash racket"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-referee",
+    "word": "referee",
+    "phonetic": "/ˌrefəˈriː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official who watches a game and ensures the rules are followed",
+    "definitionZh": "裁判",
+    "examples": [
+      "The referee blew the whistle to signal the end of the match.",
+      "A good referee makes fair decisions under pressure."
+    ],
+    "collocations": [
+      "match referee",
+      "referee decision",
+      "referee whistle"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-regatta",
+    "word": "regatta",
+    "phonetic": "/rɪˈɡætə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a series of boat or yacht races",
+    "definitionZh": "赛船会；划船比赛",
+    "examples": [
+      "The annual regatta attracts sailing teams from around the world.",
+      "The Henley Royal Regatta is one of the most prestigious rowing events."
+    ],
+    "collocations": [
+      "sailing regatta",
+      "annual regatta",
+      "rowing regatta"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-relay-b4",
+    "word": "relay",
+    "phonetic": "/rɪˈleɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a race between teams in which each member covers part of the total distance",
+    "definitionZh": "接力赛",
+    "examples": [
+      "The 4x100-meter relay is one of the most exciting events at the Olympics.",
+      "The team practiced baton handoffs for the relay race."
+    ],
+    "collocations": [
+      "relay race",
+      "relay team",
+      "relay event"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rematch",
+    "word": "rematch",
+    "phonetic": "/ˈriːmætʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a second contest between the same opponents",
+    "definitionZh": "复赛；重赛",
+    "examples": [
+      "The boxer demanded a rematch after losing the controversial decision.",
+      "The highly anticipated rematch drew even more viewers than the first fight."
+    ],
+    "collocations": [
+      "title rematch",
+      "demand a rematch",
+      "championship rematch"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rookie",
+    "word": "rookie",
+    "phonetic": "/ˈrʊki/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a new member of a team, especially in professional sports",
+    "definitionZh": "新手；新秀",
+    "examples": [
+      "The rookie impressed everyone with his performance in the first game.",
+      "She was named Rookie of the Year after an outstanding debut season."
+    ],
+    "collocations": [
+      "rookie season",
+      "rookie player",
+      "rookie of the year"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-roster",
+    "word": "roster",
+    "phonetic": "/ˈrɒstər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a list of members of a team or organization",
+    "definitionZh": "花名册；阵容",
+    "examples": [
+      "The coach announced the final roster for the national team.",
+      "Several new players were added to the roster during the offseason."
+    ],
+    "collocations": [
+      "team roster",
+      "final roster",
+      "roster spot"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rowing",
+    "word": "rowing",
+    "phonetic": "/ˈroʊɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sport of propelling a boat using oars",
+    "definitionZh": "赛艇；划船运动",
+    "examples": [
+      "Rowing is a popular sport at many universities.",
+      "The rowing team practiced on the river every morning at dawn."
+    ],
+    "collocations": [
+      "rowing team",
+      "rowing boat",
+      "rowing competition"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rugby",
+    "word": "rugby",
+    "phonetic": "/ˈrʌɡbi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a team sport played with an oval ball that may be kicked, carried, or passed",
+    "definitionZh": "橄榄球",
+    "examples": [
+      "Rugby is the national sport of New Zealand.",
+      "The rugby World Cup is held every four years."
+    ],
+    "collocations": [
+      "rugby match",
+      "rugby team",
+      "rugby league"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scoreboard",
+    "word": "scoreboard",
+    "phonetic": "/ˈskɔːrbɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a board that displays the score during a game or competition",
+    "definitionZh": "记分牌",
+    "examples": [
+      "The scoreboard showed the home team was leading by two points.",
+      "Everyone looked at the scoreboard as the final seconds ticked away."
+    ],
+    "collocations": [
+      "electronic scoreboard",
+      "check the scoreboard",
+      "scoreboard display"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-semifinal",
+    "word": "semifinal",
+    "phonetic": "/ˌsemiˈfaɪnəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a match or round immediately preceding the final in a competition",
+    "definitionZh": "半决赛",
+    "examples": [
+      "The team advanced to the semifinal after a thrilling quarterfinal victory.",
+      "Both semifinals will be played on the same day."
+    ],
+    "collocations": [
+      "semifinal match",
+      "reach the semifinal",
+      "semifinal round"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-soccer",
+    "word": "soccer",
+    "phonetic": "/ˈsɒkər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a game played by two teams of eleven players with a round ball that may not be handled",
+    "definitionZh": "足球",
+    "examples": [
+      "Soccer is the most popular sport in the world.",
+      "She has been playing soccer since she was six years old."
+    ],
+    "collocations": [
+      "soccer match",
+      "soccer ball",
+      "soccer player"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spectator",
+    "word": "spectator",
+    "phonetic": "/spekˈteɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who watches a show, game, or event",
+    "definitionZh": "观众；旁观者",
+    "examples": [
+      "Over 80,000 spectators filled the stadium for the championship game.",
+      "Spectators cheered loudly as the runners crossed the finish line."
+    ],
+    "collocations": [
+      "spectator sport",
+      "crowd of spectators",
+      "spectator seating"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sprint",
+    "word": "sprint",
+    "phonetic": "/sprɪnt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to run at full speed over a short distance",
+    "definitionZh": "冲刺；短跑",
+    "examples": [
+      "He sprinted the last 100 meters to overtake the leader.",
+      "The 100-meter sprint is one of the most watched events at the Olympics."
+    ],
+    "collocations": [
+      "sprint race",
+      "sprint finish",
+      "100-meter sprint"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-squad",
+    "word": "squad",
+    "phonetic": "/skwɒd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of players forming a sports team",
+    "definitionZh": "队伍；小队",
+    "examples": [
+      "The squad was announced a week before the tournament.",
+      "She was selected for the national squad at the age of seventeen."
+    ],
+    "collocations": [
+      "first-team squad",
+      "national squad",
+      "squad member"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stadium",
+    "word": "stadium",
+    "phonetic": "/ˈsteɪdiəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large structure for open-air sports events with tiers of seats for spectators",
+    "definitionZh": "体育场；运动场",
+    "examples": [
+      "The new stadium can seat over 60,000 fans.",
+      "They built a modern stadium for the upcoming World Cup."
+    ],
+    "collocations": [
+      "football stadium",
+      "Olympic stadium",
+      "packed stadium"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stamina-b4",
+    "word": "stamina",
+    "phonetic": "/ˈstæmɪnə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to sustain prolonged physical or mental effort",
+    "definitionZh": "耐力；精力",
+    "examples": [
+      "Long-distance runners need exceptional stamina.",
+      "Building stamina requires consistent training over time."
+    ],
+    "collocations": [
+      "physical stamina",
+      "build stamina",
+      "stamina training"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stance",
+    "word": "stance",
+    "phonetic": "/stæns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the way in which someone stands, especially in sports",
+    "definitionZh": "站姿；姿态",
+    "examples": [
+      "The coach corrected the batter's stance at the plate.",
+      "A proper boxing stance is the foundation of good defense."
+    ],
+    "collocations": [
+      "batting stance",
+      "fighting stance",
+      "defensive stance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-striker",
+    "word": "striker",
+    "phonetic": "/ˈstraɪkər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a forward player in soccer whose main role is to score goals",
+    "definitionZh": "前锋",
+    "examples": [
+      "The striker scored a hat trick in the championship final.",
+      "A good striker needs speed, accuracy, and composure."
+    ],
+    "collocations": [
+      "goal striker",
+      "star striker",
+      "clinical striker"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-substitute",
+    "word": "substitute",
+    "phonetic": "/ˈsʌbstɪtjuːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a player who replaces another during a game",
+    "definitionZh": "替补球员",
+    "examples": [
+      "The coach sent on a substitute in the 70th minute.",
+      "The substitute scored the winning goal within minutes of coming on."
+    ],
+    "collocations": [
+      "substitute player",
+      "bring on a substitute",
+      "substitute bench"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-swimming",
+    "word": "swimming",
+    "phonetic": "/ˈswɪmɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sport or activity of propelling oneself through water using the limbs",
+    "definitionZh": "游泳",
+    "examples": [
+      "Swimming is an excellent full-body workout.",
+      "She trains at the pool every day because swimming is her passion."
+    ],
+    "collocations": [
+      "swimming pool",
+      "swimming competition",
+      "swimming stroke"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-teammate",
+    "word": "teammate",
+    "phonetic": "/ˈtiːmmeɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fellow member of a team",
+    "definitionZh": "队友",
+    "examples": [
+      "She passed the ball to her teammate who scored the winning goal.",
+      "Good communication between teammates is essential for success."
+    ],
+    "collocations": [
+      "fellow teammate",
+      "support a teammate",
+      "former teammate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tennis",
+    "word": "tennis",
+    "phonetic": "/ˈtenɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a game in which players use rackets to hit a ball over a net on a court",
+    "definitionZh": "网球",
+    "examples": [
+      "Tennis is played on grass, clay, and hard court surfaces.",
+      "She has been ranked among the top ten tennis players in the world."
+    ],
+    "collocations": [
+      "tennis court",
+      "tennis match",
+      "tennis racket"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tournament",
+    "word": "tournament",
+    "phonetic": "/ˈtʊərnəmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a series of contests between a number of competitors, who compete for a prize",
+    "definitionZh": "锦标赛；联赛",
+    "examples": [
+      "The basketball tournament will be held in March.",
+      "She won the tennis tournament without dropping a single set."
+    ],
+    "collocations": [
+      "knockout tournament",
+      "tournament bracket",
+      "international tournament"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-track",
+    "word": "track",
+    "phonetic": "/træk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a prepared course or circuit for athletes or vehicles to race on",
+    "definitionZh": "跑道；赛道",
+    "examples": [
+      "The runners lined up at the start of the track.",
+      "The track was resurfaced before the national championships."
+    ],
+    "collocations": [
+      "running track",
+      "race track",
+      "track and field"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trainer",
+    "word": "trainer",
+    "phonetic": "/ˈtreɪnər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who trains athletes or teams; also a type of sports shoe",
+    "definitionZh": "教练员；训练师",
+    "examples": [
+      "The personal trainer designed a workout plan tailored to her goals.",
+      "A certified trainer can help prevent injuries during exercise."
+    ],
+    "collocations": [
+      "personal trainer",
+      "fitness trainer",
+      "athletic trainer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trophy",
+    "word": "trophy",
+    "phonetic": "/ˈtroʊfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cup or other decorative object awarded as a prize for a victory",
+    "definitionZh": "奖杯；战利品",
+    "examples": [
+      "The captain lifted the trophy in front of the cheering crowd.",
+      "The trophy cabinet displays the team's achievements over the years."
+    ],
+    "collocations": [
+      "championship trophy",
+      "lift the trophy",
+      "trophy cabinet"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-umpire",
+    "word": "umpire",
+    "phonetic": "/ˈʌmpaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official who watches a game or match closely to enforce the rules",
+    "definitionZh": "裁判",
+    "examples": [
+      "The umpire called the runner out at home plate.",
+      "In cricket, the umpire makes decisions on batting and bowling."
+    ],
+    "collocations": [
+      "match umpire",
+      "umpire's decision",
+      "line umpire"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-varsity",
+    "word": "varsity",
+    "phonetic": "/ˈvɑːrsəti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the principal team representing a university or school in a sport",
+    "definitionZh": "大学校队；主力队",
+    "examples": [
+      "She made the varsity basketball team as a freshman.",
+      "The annual varsity match between the two universities draws huge crowds."
+    ],
+    "collocations": [
+      "varsity team",
+      "varsity athlete",
+      "varsity letter"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-volleyball",
+    "word": "volleyball",
+    "phonetic": "/ˈvɒlibɔːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a game in which two teams hit a ball over a high net using their hands",
+    "definitionZh": "排球",
+    "examples": [
+      "Beach volleyball has become one of the most exciting Olympic events.",
+      "They played volleyball on the sand during their vacation."
+    ],
+    "collocations": [
+      "beach volleyball",
+      "volleyball match",
+      "volleyball court"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-warm-up",
+    "word": "warm-up",
+    "phonetic": "/ˈwɔːrmʌp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a period of gentle exercise to prepare the body for more intense activity",
+    "definitionZh": "热身运动",
+    "examples": [
+      "A proper warm-up reduces the risk of muscle injuries.",
+      "The team did a fifteen-minute warm-up before the match started."
+    ],
+    "collocations": [
+      "warm-up exercise",
+      "warm-up routine",
+      "pre-game warm-up"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-weightlifting",
+    "word": "weightlifting",
+    "phonetic": "/ˈweɪtlɪftɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sport or activity of lifting heavy weights",
+    "definitionZh": "举重",
+    "examples": [
+      "Weightlifting requires both strength and precise technique.",
+      "Olympic weightlifting includes the snatch and the clean and jerk."
+    ],
+    "collocations": [
+      "Olympic weightlifting",
+      "weightlifting competition",
+      "weightlifting belt"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-whistle",
+    "word": "whistle",
+    "phonetic": "/ˈwɪsəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small device that produces a shrill sound when blown, used by referees",
+    "definitionZh": "哨子",
+    "examples": [
+      "The referee blew the whistle to start the game.",
+      "The final whistle signaled the end of an exciting match."
+    ],
+    "collocations": [
+      "blow the whistle",
+      "referee's whistle",
+      "final whistle"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wrestling",
+    "word": "wrestling",
+    "phonetic": "/ˈreslɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sport in which two contestants grapple and try to throw each other to the ground",
+    "definitionZh": "摔跤",
+    "examples": [
+      "Wrestling is one of the oldest sports in the world.",
+      "He won a bronze medal in freestyle wrestling at the Olympics."
+    ],
+    "collocations": [
+      "freestyle wrestling",
+      "wrestling match",
+      "professional wrestling"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sportsmanship",
+    "word": "sportsmanship",
+    "phonetic": "/ˈspɔːrtsmənʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "fair and generous behavior or treatment in a sporting contest",
+    "definitionZh": "体育精神；运动员风范",
+    "examples": [
+      "He showed great sportsmanship by congratulating his opponent after the loss.",
+      "Good sportsmanship is valued as much as winning in youth athletics."
+    ],
+    "collocations": [
+      "good sportsmanship",
+      "display sportsmanship",
+      "sportsmanship award"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-triathlon",
+    "word": "triathlon",
+    "phonetic": "/traɪˈæθlɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an athletic contest consisting of swimming, cycling, and running",
+    "definitionZh": "铁人三项",
+    "examples": [
+      "She completed her first triathlon after months of intense training.",
+      "The Ironman triathlon is one of the most grueling endurance events."
+    ],
+    "collocations": [
+      "Ironman triathlon",
+      "sprint triathlon",
+      "triathlon training"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scrimmage",
+    "word": "scrimmage",
+    "phonetic": "/ˈskrɪmɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a practice game or informal match between members of the same team",
+    "definitionZh": "练习赛；对抗训练",
+    "examples": [
+      "The team held a scrimmage to prepare for the upcoming tournament.",
+      "The coach observed the scrimmage to evaluate player performance."
+    ],
+    "collocations": [
+      "practice scrimmage",
+      "line of scrimmage",
+      "team scrimmage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outfield",
+    "word": "outfield",
+    "phonetic": "/ˈaʊtfiːld/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the outer part of the playing field in baseball or cricket",
+    "definitionZh": "外场；外野",
+    "examples": [
+      "The ball was hit deep into the outfield.",
+      "She plays in the outfield and has a strong throwing arm."
+    ],
+    "collocations": [
+      "outfield player",
+      "deep outfield",
+      "outfield catch"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fielder",
+    "word": "fielder",
+    "phonetic": "/ˈfiːldər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a player who fields the ball in baseball, cricket, or similar games",
+    "definitionZh": "外野手；守场员",
+    "examples": [
+      "The fielder made a diving catch to save a run.",
+      "A quick fielder can turn a potential hit into an out."
+    ],
+    "collocations": [
+      "outfielder",
+      "center fielder",
+      "fielder's choice"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-goaltender",
+    "word": "goaltender",
+    "phonetic": "/ˈɡoʊltendər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a player who guards the goal in ice hockey or lacrosse",
+    "definitionZh": "守门员（冰球等）",
+    "examples": [
+      "The goaltender made 35 saves in a shutout victory.",
+      "A strong goaltender is crucial for a successful hockey team."
+    ],
+    "collocations": [
+      "starting goaltender",
+      "backup goaltender",
+      "goaltender equipment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dunk",
+    "word": "dunk",
+    "phonetic": "/dʌŋk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to score in basketball by jumping and pushing the ball down through the hoop",
+    "definitionZh": "扣篮",
+    "examples": [
+      "He dunked the ball with tremendous force during the fast break.",
+      "The slam dunk contest is a highlight of the All-Star weekend."
+    ],
+    "collocations": [
+      "slam dunk",
+      "dunk contest",
+      "alley-oop dunk"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rebound",
+    "word": "rebound",
+    "phonetic": "/rɪˈbaʊnd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the recovery of a ball that bounces back after an unsuccessful shot at the basket",
+    "definitionZh": "篮板球；反弹",
+    "examples": [
+      "He grabbed the offensive rebound and scored with a put-back.",
+      "The team averaged forty rebounds per game this season."
+    ],
+    "collocations": [
+      "offensive rebound",
+      "defensive rebound",
+      "rebound leader"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intercept",
+    "word": "intercept",
+    "phonetic": "/ˌɪntərˈsept/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to catch or seize a ball or pass intended for an opponent",
+    "definitionZh": "拦截；截断",
+    "examples": [
+      "The defender intercepted the pass and started a counterattack.",
+      "He intercepted two passes in the championship game."
+    ],
+    "collocations": [
+      "intercept a pass",
+      "interception play",
+      "intercepted ball"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lunge",
+    "word": "lunge",
+    "phonetic": "/lʌndʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden forward movement of the body, especially in fencing or exercise",
+    "definitionZh": "弓步；突刺",
+    "examples": [
+      "The fencer executed a perfect lunge to score the winning point.",
+      "Lunges are an effective exercise for strengthening the legs."
+    ],
+    "collocations": [
+      "forward lunge",
+      "walking lunge",
+      "fencing lunge"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parry",
+    "word": "parry",
+    "phonetic": "/ˈpæri/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to ward off or deflect a weapon or attack in combat sports",
+    "definitionZh": "挡开；格挡",
+    "examples": [
+      "The boxer parried the jab and countered with a right hook.",
+      "She parried her opponent's attack with a quick defensive move."
+    ],
+    "collocations": [
+      "parry an attack",
+      "parry a blow",
+      "parry and riposte"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clinch",
+    "word": "clinch",
+    "phonetic": "/klɪntʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to secure a victory or championship; in boxing, to hold an opponent at close range",
+    "definitionZh": "锁定（胜利）；紧抱",
+    "examples": [
+      "The team clinched the league title with two games to spare.",
+      "The boxers clinched repeatedly in the later rounds as fatigue set in."
+    ],
+    "collocations": [
+      "clinch the title",
+      "clinch a victory",
+      "clinch a playoff spot"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

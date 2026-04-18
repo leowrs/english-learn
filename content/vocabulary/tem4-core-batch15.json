@@ -1,0 +1,1719 @@
+[
+  {
+    "id": "vocab-activism",
+    "word": "activism",
+    "phonetic": "/ˈæktɪvɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of vigorous campaigning to bring about political or social change",
+    "definitionZh": "行动主义；激进主义",
+    "examples": [
+      "Student activism played a key role in the civil rights movement.",
+      "Environmental activism has increased awareness of climate change issues."
+    ],
+    "collocations": ["political activism", "social activism", "grassroots activism"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-advocacy",
+    "word": "advocacy",
+    "phonetic": "/ˈædvəkəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "public support or recommendation of a particular cause or policy",
+    "definitionZh": "倡导；拥护",
+    "examples": [
+      "Her advocacy for children's rights earned her international recognition.",
+      "The organization focuses on advocacy for affordable healthcare."
+    ],
+    "collocations": ["advocacy group", "patient advocacy", "advocacy campaign"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-affordable",
+    "word": "affordable",
+    "phonetic": "/əˈfɔːrdəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "inexpensive enough for most people to be able to buy",
+    "definitionZh": "负担得起的；经济实惠的",
+    "examples": [
+      "The city needs more affordable housing for low-income families.",
+      "Making education affordable is essential for social mobility."
+    ],
+    "collocations": ["affordable housing", "affordable price", "affordable care"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-alienation",
+    "word": "alienation",
+    "phonetic": "/ˌeɪliəˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being isolated or estranged from a group or community",
+    "definitionZh": "疏远；异化",
+    "examples": [
+      "Many young people experience a sense of alienation in modern society.",
+      "The policy led to the alienation of minority communities from mainstream politics."
+    ],
+    "collocations": ["social alienation", "sense of alienation", "cultural alienation"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-allegiance",
+    "word": "allegiance",
+    "phonetic": "/əˈliːdʒəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "loyalty or commitment to a person, group, or cause",
+    "definitionZh": "忠诚；效忠",
+    "examples": [
+      "Citizens pledged allegiance to the flag during the ceremony.",
+      "His allegiance to the political party never wavered despite criticism."
+    ],
+    "collocations": ["pledge allegiance", "political allegiance", "sworn allegiance"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-assimilation",
+    "word": "assimilation",
+    "phonetic": "/əˌsɪmɪˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of absorbing into a wider culture or group",
+    "definitionZh": "同化；融合",
+    "examples": [
+      "Cultural assimilation can be both beneficial and challenging for immigrants.",
+      "The assimilation of new ideas into traditional practices takes time."
+    ],
+    "collocations": ["cultural assimilation", "assimilation process", "social assimilation"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-asylum",
+    "word": "asylum",
+    "phonetic": "/əˈsaɪləm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "protection granted by a state to a political refugee from another country",
+    "definitionZh": "庇护；避难",
+    "examples": [
+      "Thousands of refugees applied for asylum in neighboring countries.",
+      "The government granted asylum to the dissident writer fleeing persecution."
+    ],
+    "collocations": ["seek asylum", "grant asylum", "political asylum"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ballot",
+    "word": "ballot",
+    "phonetic": "/ˈbælət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system or process of voting, or the paper used to record a vote",
+    "definitionZh": "选票；投票",
+    "examples": [
+      "Voters cast their ballots at designated polling stations.",
+      "The ballot included candidates from five different political parties."
+    ],
+    "collocations": ["cast a ballot", "secret ballot", "ballot box"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-beneficiary",
+    "word": "beneficiary",
+    "phonetic": "/ˌbenɪˈfɪʃəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who receives benefit from something, especially a trust or will",
+    "definitionZh": "受益人",
+    "examples": [
+      "She named her daughter as the beneficiary of her life insurance policy.",
+      "The scholarship program has over 200 beneficiaries each year."
+    ],
+    "collocations": ["primary beneficiary", "beneficiary of", "insurance beneficiary"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bureaucracy",
+    "word": "bureaucracy",
+    "phonetic": "/bjʊˈrɒkrəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of government with many complicated rules and processes",
+    "definitionZh": "官僚体制；官僚主义",
+    "examples": [
+      "Excessive bureaucracy can slow down important government decisions.",
+      "The company streamlined its bureaucracy to become more efficient."
+    ],
+    "collocations": ["government bureaucracy", "reduce bureaucracy", "bureaucratic red tape"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-campaign",
+    "word": "campaign",
+    "phonetic": "/kæmˈpeɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an organized effort to achieve a particular goal, especially in politics",
+    "definitionZh": "运动；活动；竞选",
+    "examples": [
+      "The charity launched a campaign to raise funds for disaster relief.",
+      "Her election campaign focused on healthcare reform and education."
+    ],
+    "collocations": ["election campaign", "awareness campaign", "campaign strategy"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-census",
+    "word": "census",
+    "phonetic": "/ˈsensəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official count or survey of a population",
+    "definitionZh": "人口普查",
+    "examples": [
+      "The national census is conducted every ten years to track population changes.",
+      "Census data is used to allocate government resources to different regions."
+    ],
+    "collocations": ["national census", "census data", "population census"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-charity",
+    "word": "charity",
+    "phonetic": "/ˈtʃærɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an organization set up to help those in need; the giving of help to those in need",
+    "definitionZh": "慈善机构；慈善",
+    "examples": [
+      "The charity provides food and shelter for homeless families.",
+      "All proceeds from the event will be donated to charity."
+    ],
+    "collocations": ["charity organization", "charity work", "donate to charity"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-citizen",
+    "word": "citizen",
+    "phonetic": "/ˈsɪtɪzən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who is a legal member of a particular country",
+    "definitionZh": "公民；市民",
+    "examples": [
+      "Every citizen has the right to vote in national elections.",
+      "She became a citizen of Canada after living there for five years."
+    ],
+    "collocations": ["senior citizen", "citizen rights", "citizen participation"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-civil",
+    "word": "civil",
+    "phonetic": "/ˈsɪvl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to ordinary citizens and their concerns, or polite and courteous",
+    "definitionZh": "公民的；民事的；文明的",
+    "examples": [
+      "The civil rights movement fought for equality regardless of race.",
+      "Despite their disagreement, they managed to keep the discussion civil."
+    ],
+    "collocations": ["civil rights", "civil war", "civil society"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coalition",
+    "word": "coalition",
+    "phonetic": "/ˌkoʊəˈlɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a temporary alliance of distinct parties or groups for joint action",
+    "definitionZh": "联盟；联合",
+    "examples": [
+      "The political parties formed a coalition to win the majority in parliament.",
+      "A coalition of environmental groups organized the protest march."
+    ],
+    "collocations": ["coalition government", "form a coalition", "coalition partner"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coexistence",
+    "word": "coexistence",
+    "phonetic": "/ˌkoʊɪɡˈzɪstəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of living or existing at the same time or in the same place",
+    "definitionZh": "共存；共处",
+    "examples": [
+      "Peaceful coexistence between different ethnic groups requires mutual respect.",
+      "The coexistence of traditional and modern values defines this community."
+    ],
+    "collocations": ["peaceful coexistence", "cultural coexistence", "coexistence of"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-collective",
+    "word": "collective",
+    "phonetic": "/kəˈlektɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "done by or shared among a group of people acting together",
+    "definitionZh": "集体的；共同的",
+    "examples": [
+      "The decision was made through a collective effort of all team members.",
+      "Collective bargaining helps workers negotiate fair wages and conditions."
+    ],
+    "collocations": ["collective action", "collective bargaining", "collective responsibility"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-communal",
+    "word": "communal",
+    "phonetic": "/kəˈmjuːnl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "shared by all members of a community; relating to a commune",
+    "definitionZh": "公共的；社区的",
+    "examples": [
+      "The apartment building has a communal garden for all residents to enjoy.",
+      "Communal meals bring neighbors together and strengthen community bonds."
+    ],
+    "collocations": ["communal living", "communal space", "communal facilities"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compassion",
+    "word": "compassion",
+    "phonetic": "/kəmˈpæʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "sympathetic concern for the sufferings or misfortunes of others",
+    "definitionZh": "同情；怜悯",
+    "examples": [
+      "The nurse showed great compassion toward her patients.",
+      "Compassion for others is a fundamental value in many cultures."
+    ],
+    "collocations": ["show compassion", "compassion fatigue", "act of compassion"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-congregation",
+    "word": "congregation",
+    "phonetic": "/ˌkɒŋɡrɪˈɡeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of people gathered together, especially for worship or a meeting",
+    "definitionZh": "集会；会众",
+    "examples": [
+      "The congregation gathered in the church for the Sunday service.",
+      "A large congregation of supporters attended the rally in the park."
+    ],
+    "collocations": ["church congregation", "entire congregation", "congregation member"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conscience",
+    "word": "conscience",
+    "phonetic": "/ˈkɒnʃəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an inner sense of what is right or wrong in one's conduct",
+    "definitionZh": "良心；良知",
+    "examples": [
+      "His conscience would not allow him to ignore the injustice.",
+      "She acted according to her conscience, even when it was unpopular."
+    ],
+    "collocations": ["guilty conscience", "clear conscience", "social conscience"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-constituency",
+    "word": "constituency",
+    "phonetic": "/kənˈstɪtʃuːənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a body of voters in a specified area who elect a representative",
+    "definitionZh": "选区；选民",
+    "examples": [
+      "The politician visited every town in his constituency before the election.",
+      "She worked hard to address the concerns of her constituency."
+    ],
+    "collocations": ["parliamentary constituency", "constituency service", "local constituency"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-corruption",
+    "word": "corruption",
+    "phonetic": "/kəˈrʌpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "dishonest or illegal behavior, especially by powerful people",
+    "definitionZh": "腐败；贪污",
+    "examples": [
+      "Government corruption undermines public trust in democratic institutions.",
+      "The anti-corruption agency investigated several high-ranking officials."
+    ],
+    "collocations": ["political corruption", "fight corruption", "corruption scandal"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-custody",
+    "word": "custody",
+    "phonetic": "/ˈkʌstədi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the protective care of something or someone; legal guardianship",
+    "definitionZh": "监护权；拘留",
+    "examples": [
+      "The court awarded custody of the children to their mother.",
+      "The suspect was taken into police custody after the arrest."
+    ],
+    "collocations": ["child custody", "in custody", "custody battle"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-delinquency",
+    "word": "delinquency",
+    "phonetic": "/dɪˈlɪŋkwənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "minor crime, especially that committed by young people",
+    "definitionZh": "违法行为；青少年犯罪",
+    "examples": [
+      "Juvenile delinquency rates have declined in the past decade.",
+      "Community programs can help prevent delinquency among at-risk youth."
+    ],
+    "collocations": ["juvenile delinquency", "delinquency rate", "prevent delinquency"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-democracy",
+    "word": "democracy",
+    "phonetic": "/dɪˈmɒkrəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of government in which power is held by the people through elected representatives",
+    "definitionZh": "民主；民主制度",
+    "examples": [
+      "Democracy requires active participation from informed citizens.",
+      "The country transitioned from authoritarian rule to democracy in the 1990s."
+    ],
+    "collocations": ["liberal democracy", "democratic process", "promote democracy"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deprivation",
+    "word": "deprivation",
+    "phonetic": "/ˌdeprɪˈveɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the lack or denial of something considered a necessity",
+    "definitionZh": "匮乏；剥夺",
+    "examples": [
+      "Sleep deprivation can have serious effects on mental and physical health.",
+      "Children growing up in areas of social deprivation face many challenges."
+    ],
+    "collocations": ["sleep deprivation", "social deprivation", "economic deprivation"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-discrimination",
+    "word": "discrimination",
+    "phonetic": "/dɪˌskrɪmɪˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "unjust treatment of different categories of people, especially on grounds of race, age, or sex",
+    "definitionZh": "歧视；区别对待",
+    "examples": [
+      "Laws against discrimination protect employees from unfair treatment.",
+      "Racial discrimination remains a serious issue in many countries."
+    ],
+    "collocations": ["racial discrimination", "gender discrimination", "discrimination against"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-displacement",
+    "word": "displacement",
+    "phonetic": "/dɪsˈpleɪsmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the forced movement of people from their homes or country",
+    "definitionZh": "流离失所；迁移",
+    "examples": [
+      "The war caused the displacement of millions of civilians.",
+      "Climate change is expected to lead to mass displacement in coastal regions."
+    ],
+    "collocations": ["forced displacement", "population displacement", "displacement crisis"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-donate",
+    "word": "donate",
+    "phonetic": "/doʊˈneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give money, goods, or time to help a person or organization",
+    "definitionZh": "捐赠；捐献",
+    "examples": [
+      "Many people donate blood regularly to help those in need.",
+      "The billionaire donated millions of dollars to educational charities."
+    ],
+    "collocations": ["donate money", "donate blood", "donate to charity"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-eligible",
+    "word": "eligible",
+    "phonetic": "/ˈelɪdʒəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having the right to do or obtain something; satisfying the conditions",
+    "definitionZh": "有资格的；合格的",
+    "examples": [
+      "Citizens over eighteen years of age are eligible to vote.",
+      "Only students with a GPA above 3.5 are eligible for the scholarship."
+    ],
+    "collocations": ["eligible for", "eligible voter", "eligible candidate"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-emancipation",
+    "word": "emancipation",
+    "phonetic": "/ɪˌmænsɪˈpeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of being set free from legal, social, or political restrictions",
+    "definitionZh": "解放；解除束缚",
+    "examples": [
+      "The emancipation of slaves was a turning point in American history.",
+      "Women's emancipation has led to greater equality in the workplace."
+    ],
+    "collocations": ["emancipation movement", "political emancipation", "emancipation proclamation"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-equality",
+    "word": "equality",
+    "phonetic": "/ɪˈkwɒlɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being equal in rights, status, or opportunities",
+    "definitionZh": "平等",
+    "examples": [
+      "The movement advocates for equality regardless of gender or ethnicity.",
+      "Achieving true equality requires changes in both laws and attitudes."
+    ],
+    "collocations": ["gender equality", "social equality", "equality of opportunity"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-equity",
+    "word": "equity",
+    "phonetic": "/ˈekwɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "fairness and justice in the way people are treated; the value of shares in a company",
+    "definitionZh": "公平；公正；股权",
+    "examples": [
+      "The policy aims to promote equity in access to education and healthcare.",
+      "Social equity means ensuring that all people have fair opportunities."
+    ],
+    "collocations": ["social equity", "equity and inclusion", "equity investment"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ethnicity",
+    "word": "ethnicity",
+    "phonetic": "/eθˈnɪsɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the fact or state of belonging to a social group with a common cultural tradition",
+    "definitionZh": "民族；种族",
+    "examples": [
+      "The city is known for its diversity of ethnicity and culture.",
+      "Ethnicity should not be a factor in hiring decisions."
+    ],
+    "collocations": ["ethnic background", "ethnicity and race", "diverse ethnicity"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-eviction",
+    "word": "eviction",
+    "phonetic": "/ɪˈvɪkʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the legal process of forcing someone to leave a property",
+    "definitionZh": "驱逐；逐出",
+    "examples": [
+      "The family faced eviction after failing to pay rent for three months.",
+      "New laws were introduced to protect tenants from unfair eviction."
+    ],
+    "collocations": ["eviction notice", "face eviction", "forced eviction"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-faction",
+    "word": "faction",
+    "phonetic": "/ˈfækʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small organized dissenting group within a larger one",
+    "definitionZh": "派系；小集团",
+    "examples": [
+      "Rival factions within the party disagreed on the new economic policy.",
+      "The political faction broke away to form its own independent movement."
+    ],
+    "collocations": ["political faction", "rival faction", "faction leader"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fundraise",
+    "word": "fundraise",
+    "phonetic": "/ˈfʌndreɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to collect money for a particular purpose, especially a charity or political campaign",
+    "definitionZh": "筹款；募捐",
+    "examples": [
+      "The school organized a bake sale to fundraise for new library books.",
+      "They managed to fundraise over ten thousand dollars for the relief effort."
+    ],
+    "collocations": ["fundraise for", "fundraise online", "fundraise money"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-genocide",
+    "word": "genocide",
+    "phonetic": "/ˈdʒenəsaɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the deliberate killing of a large group of people, especially of a particular ethnic group",
+    "definitionZh": "种族灭绝",
+    "examples": [
+      "The international community vowed to prevent future acts of genocide.",
+      "The genocide left a deep scar on the nation's collective memory."
+    ],
+    "collocations": ["commit genocide", "prevent genocide", "genocide memorial"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-governance",
+    "word": "governance",
+    "phonetic": "/ˈɡʌvərnəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action or manner of governing a state, organization, or institution",
+    "definitionZh": "治理；管理",
+    "examples": [
+      "Good governance requires transparency and accountability.",
+      "The report examined governance practices in developing countries."
+    ],
+    "collocations": ["good governance", "corporate governance", "governance structure"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grassroots",
+    "word": "grassroots",
+    "phonetic": "/ˈɡræsruːts/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to ordinary people rather than political leaders or organizations",
+    "definitionZh": "基层的；草根的",
+    "examples": [
+      "The grassroots campaign mobilized thousands of volunteers across the state.",
+      "Change often begins at the grassroots level within local communities."
+    ],
+    "collocations": ["grassroots movement", "grassroots campaign", "grassroots organization"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grievance",
+    "word": "grievance",
+    "phonetic": "/ˈɡriːvəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a real or imagined cause for complaint, especially unfair treatment",
+    "definitionZh": "不满；申诉；委屈",
+    "examples": [
+      "Workers filed a grievance against the company for unsafe working conditions.",
+      "The council set up a committee to address citizens' grievances."
+    ],
+    "collocations": ["file a grievance", "air grievances", "legitimate grievance"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-guardian",
+    "word": "guardian",
+    "phonetic": "/ˈɡɑːrdiən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who is legally responsible for the care of someone unable to manage their own affairs",
+    "definitionZh": "监护人；守护者",
+    "examples": [
+      "After her parents passed away, her uncle became her legal guardian.",
+      "The organization serves as a guardian of human rights in the region."
+    ],
+    "collocations": ["legal guardian", "guardian angel", "guardian of"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hardship",
+    "word": "hardship",
+    "phonetic": "/ˈhɑːrdʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "severe suffering or privation, especially from lack of money",
+    "definitionZh": "困苦；艰难",
+    "examples": [
+      "Many families endured great hardship during the economic recession.",
+      "Despite personal hardship, she continued to support her community."
+    ],
+    "collocations": ["economic hardship", "endure hardship", "financial hardship"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-homelessness",
+    "word": "homelessness",
+    "phonetic": "/ˈhoʊmləsnəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of having no permanent place to live",
+    "definitionZh": "无家可归",
+    "examples": [
+      "The city launched a program to combat homelessness through affordable housing.",
+      "Homelessness is a complex issue linked to poverty, mental health, and addiction."
+    ],
+    "collocations": ["tackle homelessness", "youth homelessness", "homelessness crisis"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-humanitarian",
+    "word": "humanitarian",
+    "phonetic": "/hjuːˌmænɪˈteriən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "concerned with or seeking to promote human welfare",
+    "definitionZh": "人道主义的",
+    "examples": [
+      "The organization provides humanitarian aid to victims of natural disasters.",
+      "Her humanitarian efforts earned her the Nobel Peace Prize."
+    ],
+    "collocations": ["humanitarian aid", "humanitarian crisis", "humanitarian organization"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-immigrant",
+    "word": "immigrant",
+    "phonetic": "/ˈɪmɪɡrənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who comes to live permanently in a foreign country",
+    "definitionZh": "移民",
+    "examples": [
+      "Many immigrants contribute significantly to the economy of their new country.",
+      "The government introduced policies to help immigrants integrate into society."
+    ],
+    "collocations": ["illegal immigrant", "immigrant community", "immigrant worker"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impoverish",
+    "word": "impoverish",
+    "phonetic": "/ɪmˈpɒvərɪʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a person or area poor; to deplete quality or resources",
+    "definitionZh": "使贫困；使枯竭",
+    "examples": [
+      "Years of conflict have impoverished the once-prosperous region.",
+      "Poor farming practices can impoverish the soil over time."
+    ],
+    "collocations": ["impoverished communities", "impoverish the land", "economically impoverished"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-incarcerate",
+    "word": "incarcerate",
+    "phonetic": "/ɪnˈkɑːrsəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to imprison or confine someone in a jail or penitentiary",
+    "definitionZh": "监禁；关押",
+    "examples": [
+      "The country incarcerates a higher percentage of its population than any other nation.",
+      "He was incarcerated for five years before being released on parole."
+    ],
+    "collocations": ["incarcerate prisoners", "mass incarceration", "incarcerated individuals"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inclusion",
+    "word": "inclusion",
+    "phonetic": "/ɪnˈkluːʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of providing equal access and opportunities to all people",
+    "definitionZh": "包容；纳入",
+    "examples": [
+      "The school promotes inclusion by ensuring all students can participate equally.",
+      "Diversity and inclusion are key priorities for the organization."
+    ],
+    "collocations": ["social inclusion", "diversity and inclusion", "inclusion policy"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inequality",
+    "word": "inequality",
+    "phonetic": "/ˌɪnɪˈkwɒlɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the condition of being unequal in status, rights, or opportunities",
+    "definitionZh": "不平等；不公",
+    "examples": [
+      "Income inequality has widened significantly in many developed countries.",
+      "The report highlighted growing inequality in access to healthcare."
+    ],
+    "collocations": ["income inequality", "social inequality", "gender inequality"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-injustice",
+    "word": "injustice",
+    "phonetic": "/ɪnˈdʒʌstɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "lack of fairness or justice; an unjust act or occurrence",
+    "definitionZh": "不公正；不公平",
+    "examples": [
+      "The activists fought against social injustice in their community.",
+      "She dedicated her career to exposing injustice in the legal system."
+    ],
+    "collocations": ["social injustice", "fight injustice", "sense of injustice"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-integration",
+    "word": "integration",
+    "phonetic": "/ˌɪntɪˈɡreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of combining or incorporating parts into a unified whole",
+    "definitionZh": "融合；一体化",
+    "examples": [
+      "The integration of immigrants into society requires support from both sides.",
+      "European integration has created a common market among member states."
+    ],
+    "collocations": ["social integration", "economic integration", "integration process"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-juvenile",
+    "word": "juvenile",
+    "phonetic": "/ˈdʒuːvənaɪl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to young people; immature in behavior",
+    "definitionZh": "青少年的；幼稚的",
+    "examples": [
+      "The juvenile court handles cases involving offenders under eighteen.",
+      "His juvenile behavior embarrassed everyone at the formal dinner."
+    ],
+    "collocations": ["juvenile offender", "juvenile court", "juvenile delinquent"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-kinship",
+    "word": "kinship",
+    "phonetic": "/ˈkɪnʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a feeling of being close or connected to other people; blood relationship",
+    "definitionZh": "亲属关系；亲切感",
+    "examples": [
+      "She felt a strong kinship with the other volunteers at the shelter.",
+      "In many cultures, kinship networks provide essential social support."
+    ],
+    "collocations": ["sense of kinship", "kinship ties", "kinship network"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-labor",
+    "word": "labor",
+    "phonetic": "/ˈleɪbər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "physical or mental work; the workforce of a country or industry",
+    "definitionZh": "劳动；劳动力",
+    "examples": [
+      "The factory relies on cheap labor to keep production costs low.",
+      "Labor unions negotiate better working conditions for their members."
+    ],
+    "collocations": ["labor force", "child labor", "labor market"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-livelihood",
+    "word": "livelihood",
+    "phonetic": "/ˈlaɪvlihʊd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a means of securing the necessities of life",
+    "definitionZh": "生计；谋生手段",
+    "examples": [
+      "Fishing is the main livelihood for families in the coastal village.",
+      "Climate change threatens the livelihoods of millions of farmers worldwide."
+    ],
+    "collocations": ["earn a livelihood", "livelihood security", "sustainable livelihood"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lobby",
+    "word": "lobby",
+    "phonetic": "/ˈlɒbi/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to seek to influence a politician or official on an issue",
+    "definitionZh": "游说；施加压力",
+    "examples": [
+      "Environmental groups lobbied the government to ban single-use plastics.",
+      "The industry spent millions to lobby against stricter regulations."
+    ],
+    "collocations": ["lobby for", "lobby against", "lobby group"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marginalize",
+    "word": "marginalize",
+    "phonetic": "/ˈmɑːrdʒɪnəlaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to treat a person or group as insignificant or of lesser importance",
+    "definitionZh": "边缘化；排斥",
+    "examples": [
+      "Policies that marginalize minority groups create social division.",
+      "Women in rural areas are often marginalized in political decision-making."
+    ],
+    "collocations": ["marginalized communities", "marginalize groups", "socially marginalized"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-militia",
+    "word": "militia",
+    "phonetic": "/mɪˈlɪʃə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an armed force composed of ordinary citizens rather than professional soldiers",
+    "definitionZh": "民兵；民间武装",
+    "examples": [
+      "The local militia was formed to defend the village during the conflict.",
+      "Armed militias posed a threat to peace and stability in the region."
+    ],
+    "collocations": ["armed militia", "militia group", "local militia"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-minority",
+    "word": "minority",
+    "phonetic": "/maɪˈnɒrɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a smaller group differing from the majority in race, religion, or political persuasion",
+    "definitionZh": "少数；少数民族",
+    "examples": [
+      "Minority rights are protected under the constitution.",
+      "Ethnic minorities often face barriers to equal opportunity."
+    ],
+    "collocations": ["ethnic minority", "minority rights", "minority group"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mobility",
+    "word": "mobility",
+    "phonetic": "/moʊˈbɪlɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to move or be moved freely; movement between social classes",
+    "definitionZh": "流动性；社会流动",
+    "examples": [
+      "Social mobility allows individuals to improve their economic status.",
+      "The new public transport system improved mobility for elderly residents."
+    ],
+    "collocations": ["social mobility", "upward mobility", "labor mobility"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-multicultural",
+    "word": "multicultural",
+    "phonetic": "/ˌmʌltiˈkʌltʃərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or containing several cultural or ethnic groups",
+    "definitionZh": "多元文化的",
+    "examples": [
+      "Canada is known as a multicultural society that welcomes people from all backgrounds.",
+      "The multicultural festival celebrated traditions from over thirty different countries."
+    ],
+    "collocations": ["multicultural society", "multicultural education", "multicultural community"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nonprofit",
+    "word": "nonprofit",
+    "phonetic": "/nɒnˈprɒfɪt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not making or conducted primarily to make a profit",
+    "definitionZh": "非营利的",
+    "examples": [
+      "The nonprofit organization provides free legal aid to low-income families.",
+      "She left her corporate job to work for a nonprofit focused on education."
+    ],
+    "collocations": ["nonprofit organization", "nonprofit sector", "nonprofit work"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-orphan",
+    "word": "orphan",
+    "phonetic": "/ˈɔːrfən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a child whose parents are dead",
+    "definitionZh": "孤儿",
+    "examples": [
+      "The orphan was adopted by a loving family in the neighboring town.",
+      "The charity runs an orphanage that houses over fifty orphans."
+    ],
+    "collocations": ["war orphan", "orphan child", "orphan care"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outreach",
+    "word": "outreach",
+    "phonetic": "/ˈaʊtriːtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an effort to bring services or information to people where they live or spend time",
+    "definitionZh": "外展服务；社区推广",
+    "examples": [
+      "The hospital's outreach program provides healthcare to underserved communities.",
+      "Community outreach is essential for raising awareness about public health issues."
+    ],
+    "collocations": ["community outreach", "outreach program", "outreach worker"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-patriotism",
+    "word": "patriotism",
+    "phonetic": "/ˈpeɪtriətɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "love of and devotion to one's country",
+    "definitionZh": "爱国主义",
+    "examples": [
+      "Patriotism is often expressed through national celebrations and ceremonies.",
+      "True patriotism involves working to improve one's country, not just praising it."
+    ],
+    "collocations": ["national patriotism", "sense of patriotism", "patriotism and nationalism"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pension",
+    "word": "pension",
+    "phonetic": "/ˈpenʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a regular payment made to a person who has retired from work",
+    "definitionZh": "养老金；退休金",
+    "examples": [
+      "He receives a monthly pension from the government after thirty years of service.",
+      "Many workers are concerned about whether their pension will be sufficient."
+    ],
+    "collocations": ["pension fund", "retirement pension", "pension scheme"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-persecution",
+    "word": "persecution",
+    "phonetic": "/ˌpɜːrsɪˈkjuːʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "hostile and ill-treatment, especially because of race, politics, or religion",
+    "definitionZh": "迫害；残害",
+    "examples": [
+      "Religious persecution forced many families to flee their homeland.",
+      "The refugees escaped persecution by crossing the border at night."
+    ],
+    "collocations": ["religious persecution", "political persecution", "flee persecution"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-philanthropy",
+    "word": "philanthropy",
+    "phonetic": "/fɪˈlænθrəpi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the desire to promote the welfare of others, typically through generous donations",
+    "definitionZh": "慈善事业；博爱",
+    "examples": [
+      "The billionaire is known for his philanthropy in the field of education.",
+      "Corporate philanthropy can make a meaningful difference in local communities."
+    ],
+    "collocations": ["corporate philanthropy", "philanthropy efforts", "act of philanthropy"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plea",
+    "word": "plea",
+    "phonetic": "/pliː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an urgent and emotional request; a statement made by a defendant in court",
+    "definitionZh": "恳求；抗辩",
+    "examples": [
+      "The mother made an emotional plea for the safe return of her child.",
+      "The defendant entered a plea of not guilty in the courtroom."
+    ],
+    "collocations": ["make a plea", "guilty plea", "plea bargain"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plight",
+    "word": "plight",
+    "phonetic": "/plaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dangerous, difficult, or unfortunate situation",
+    "definitionZh": "困境；苦境",
+    "examples": [
+      "The documentary highlighted the plight of refugees in the region.",
+      "International aid organizations are working to address the plight of the homeless."
+    ],
+    "collocations": ["plight of refugees", "economic plight", "desperate plight"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-polarization",
+    "word": "polarization",
+    "phonetic": "/ˌpoʊlərɪˈzeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "division into two sharply opposing groups or sets of opinions",
+    "definitionZh": "两极分化；对立",
+    "examples": [
+      "Political polarization has made it harder for parties to find common ground.",
+      "Social media may contribute to polarization by creating echo chambers."
+    ],
+    "collocations": ["political polarization", "social polarization", "growing polarization"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-populace",
+    "word": "populace",
+    "phonetic": "/ˈpɒpjʊləs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the people living in a particular country or area",
+    "definitionZh": "民众；人口",
+    "examples": [
+      "The government must consider the needs of the entire populace.",
+      "The new tax policy was unpopular with the general populace."
+    ],
+    "collocations": ["general populace", "local populace", "entire populace"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-poverty",
+    "word": "poverty",
+    "phonetic": "/ˈpɒvərti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being extremely poor; a lack of something",
+    "definitionZh": "贫穷；贫困",
+    "examples": [
+      "Nearly a billion people worldwide live in extreme poverty.",
+      "Poverty is a root cause of many social problems including crime and poor health."
+    ],
+    "collocations": ["extreme poverty", "poverty line", "poverty reduction"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prohibition",
+    "word": "prohibition",
+    "phonetic": "/ˌproʊɪˈbɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of officially forbidding something by law",
+    "definitionZh": "禁止；禁令",
+    "examples": [
+      "The prohibition of alcohol in the 1920s led to widespread illegal trade.",
+      "There is a strict prohibition on smoking in all public buildings."
+    ],
+    "collocations": ["prohibition on", "alcohol prohibition", "prohibition era"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-protest",
+    "word": "protest",
+    "phonetic": "/ˈproʊtest/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a statement or action expressing disapproval of or objection to something",
+    "definitionZh": "抗议；反对",
+    "examples": [
+      "Thousands of people joined the protest against government corruption.",
+      "The peaceful protest drew attention to environmental concerns."
+    ],
+    "collocations": ["peaceful protest", "protest march", "protest movement"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-provision",
+    "word": "provision",
+    "phonetic": "/prəˈvɪʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of supplying something; a clause in a law or agreement",
+    "definitionZh": "供应；规定；条款",
+    "examples": [
+      "The provision of clean water is essential for public health.",
+      "The contract includes a provision for early termination."
+    ],
+    "collocations": ["make provision", "provision of services", "legal provision"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-racism",
+    "word": "racism",
+    "phonetic": "/ˈreɪsɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "prejudice or discrimination directed against a person or people based on their race",
+    "definitionZh": "种族主义；种族歧视",
+    "examples": [
+      "The organization works tirelessly to combat racism in all its forms.",
+      "Systemic racism affects opportunities in education and employment."
+    ],
+    "collocations": ["fight racism", "systemic racism", "institutional racism"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rally",
+    "word": "rally",
+    "phonetic": "/ˈræli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large public meeting held in support of a cause or political candidate",
+    "definitionZh": "集会；大会",
+    "examples": [
+      "Over ten thousand people attended the rally in the city square.",
+      "The political rally attracted supporters from across the state."
+    ],
+    "collocations": ["political rally", "campaign rally", "rally support"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-recession",
+    "word": "recession",
+    "phonetic": "/rɪˈseʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a period of temporary economic decline with reduced trade and industrial activity",
+    "definitionZh": "经济衰退",
+    "examples": [
+      "The global recession led to widespread unemployment and business closures.",
+      "Government spending increased to stimulate the economy during the recession."
+    ],
+    "collocations": ["economic recession", "global recession", "recession period"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-redress",
+    "word": "redress",
+    "phonetic": "/rɪˈdres/",
+    "partOfSpeech": "noun",
+    "definitionEn": "remedy or compensation for a wrong or grievance",
+    "definitionZh": "补偿；纠正",
+    "examples": [
+      "The victims sought legal redress for the damage caused by the company.",
+      "There must be a mechanism for citizens to seek redress against unfair treatment."
+    ],
+    "collocations": ["seek redress", "legal redress", "redress grievances"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-referendum",
+    "word": "referendum",
+    "phonetic": "/ˌrefəˈrendəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a direct vote by the electorate on a particular political question",
+    "definitionZh": "全民公投；公民投票",
+    "examples": [
+      "The government held a referendum on whether to join the trade agreement.",
+      "The referendum result was a surprise to many political analysts."
+    ],
+    "collocations": ["hold a referendum", "national referendum", "referendum vote"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-refugee",
+    "word": "refugee",
+    "phonetic": "/ˌrefjʊˈdʒiː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who has been forced to leave their country to escape war, persecution, or disaster",
+    "definitionZh": "难民",
+    "examples": [
+      "Millions of refugees have fled the conflict zone in search of safety.",
+      "The refugee camp provides basic necessities to displaced families."
+    ],
+    "collocations": ["refugee camp", "refugee crisis", "political refugee"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rehabilitation",
+    "word": "rehabilitation",
+    "phonetic": "/ˌriːəˌbɪlɪˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of restoring someone to health or normal life through training and therapy",
+    "definitionZh": "康复；改造",
+    "examples": [
+      "The rehabilitation center helps patients recover from serious injuries.",
+      "Criminal rehabilitation programs aim to reduce the rate of reoffending."
+    ],
+    "collocations": ["rehabilitation center", "drug rehabilitation", "rehabilitation program"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-repatriate",
+    "word": "repatriate",
+    "phonetic": "/riːˈpætriˌeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to send someone back to their own country",
+    "definitionZh": "遣返；遣送回国",
+    "examples": [
+      "The government agreed to repatriate the refugees once the conflict ended.",
+      "Stolen artifacts were repatriated to their country of origin."
+    ],
+    "collocations": ["repatriate refugees", "repatriate citizens", "repatriate funds"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-representation",
+    "word": "representation",
+    "phonetic": "/ˌreprɪzenˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of speaking or acting on behalf of someone; the depiction of something",
+    "definitionZh": "代表；代理；描述",
+    "examples": [
+      "Women are calling for greater representation in government and business.",
+      "The media's representation of minorities has improved in recent years."
+    ],
+    "collocations": ["political representation", "media representation", "proportional representation"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-segregation",
+    "word": "segregation",
+    "phonetic": "/ˌseɡrɪˈɡeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the enforced separation of different racial or social groups",
+    "definitionZh": "种族隔离；隔离",
+    "examples": [
+      "Racial segregation was officially abolished in the United States in the 1960s.",
+      "Social segregation can lead to misunderstanding between different communities."
+    ],
+    "collocations": ["racial segregation", "social segregation", "end segregation"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-settlement",
+    "word": "settlement",
+    "phonetic": "/ˈsetlmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place where people establish a community; a resolution of a dispute",
+    "definitionZh": "定居点；和解",
+    "examples": [
+      "The earliest settlements were built along rivers for easy access to water.",
+      "The two parties reached a settlement without going to trial."
+    ],
+    "collocations": ["reach a settlement", "human settlement", "out-of-court settlement"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-solidarity",
+    "word": "solidarity",
+    "phonetic": "/ˌsɒlɪˈdærɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "unity or agreement of feeling or action among a group",
+    "definitionZh": "团结；团结一致",
+    "examples": [
+      "Workers showed solidarity by joining the strike in support of their colleagues.",
+      "International solidarity is essential for addressing global challenges."
+    ],
+    "collocations": ["show solidarity", "in solidarity with", "social solidarity"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sovereignty",
+    "word": "sovereignty",
+    "phonetic": "/ˈsɒvrɪnti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "supreme power or authority, especially of a state to govern itself",
+    "definitionZh": "主权；统治权",
+    "examples": [
+      "The nation fought for its sovereignty and independence for decades.",
+      "Some argue that international agreements may limit national sovereignty."
+    ],
+    "collocations": ["national sovereignty", "state sovereignty", "sovereignty rights"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subsistence",
+    "word": "subsistence",
+    "phonetic": "/səbˈsɪstəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action or fact of maintaining or supporting oneself at a minimum level",
+    "definitionZh": "生存；维持生计",
+    "examples": [
+      "Many rural families depend on subsistence farming to feed themselves.",
+      "The workers earned barely enough for subsistence."
+    ],
+    "collocations": ["subsistence farming", "subsistence level", "bare subsistence"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-suffrage",
+    "word": "suffrage",
+    "phonetic": "/ˈsʌfrɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the right to vote in political elections",
+    "definitionZh": "选举权；投票权",
+    "examples": [
+      "Universal suffrage was achieved after years of struggle by activists.",
+      "The women's suffrage movement fought for the right of women to vote."
+    ],
+    "collocations": ["universal suffrage", "women's suffrage", "suffrage movement"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-surveillance",
+    "word": "surveillance",
+    "phonetic": "/sɜːrˈveɪləns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "close observation, especially of a suspected person or place",
+    "definitionZh": "监视；监控",
+    "examples": [
+      "The police placed the suspect under twenty-four-hour surveillance.",
+      "Privacy advocates have raised concerns about mass surveillance programs."
+    ],
+    "collocations": ["surveillance camera", "under surveillance", "surveillance system"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tribunal",
+    "word": "tribunal",
+    "phonetic": "/traɪˈbjuːnl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a court of justice or a body appointed to settle disputes",
+    "definitionZh": "法庭；裁判所",
+    "examples": [
+      "The international tribunal was established to prosecute war crimes.",
+      "She filed her complaint with the employment tribunal."
+    ],
+    "collocations": ["international tribunal", "employment tribunal", "tribunal hearing"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-unemployment",
+    "word": "unemployment",
+    "phonetic": "/ˌʌnɪmˈplɔɪmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being without a paid job; the number of people without work",
+    "definitionZh": "失业；失业率",
+    "examples": [
+      "Unemployment rose sharply during the economic downturn.",
+      "The government introduced job training programs to reduce unemployment."
+    ],
+    "collocations": ["unemployment rate", "high unemployment", "youth unemployment"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-urbanization",
+    "word": "urbanization",
+    "phonetic": "/ˌɜːrbənɪˈzeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of making an area more urban; the increase of people living in cities",
+    "definitionZh": "城市化",
+    "examples": [
+      "Rapid urbanization has led to overcrowding in many developing cities.",
+      "Urbanization creates both opportunities and challenges for infrastructure."
+    ],
+    "collocations": ["rapid urbanization", "urbanization rate", "urbanization process"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-veteran",
+    "word": "veteran",
+    "phonetic": "/ˈvetərən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who has had long experience in a particular field, especially military service",
+    "definitionZh": "老兵；资深人士",
+    "examples": [
+      "The country honors its veterans with a national holiday each November.",
+      "She is a veteran journalist with over twenty years of experience."
+    ],
+    "collocations": ["war veteran", "veteran affairs", "industry veteran"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-volunteer",
+    "word": "volunteer",
+    "phonetic": "/ˌvɒlənˈtɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who freely offers to do something without being paid",
+    "definitionZh": "志愿者",
+    "examples": [
+      "Volunteers help distribute food at the community center every weekend.",
+      "She decided to volunteer at the local animal shelter during the summer."
+    ],
+    "collocations": ["volunteer work", "volunteer organization", "volunteer opportunity"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-welfare",
+    "word": "welfare",
+    "phonetic": "/ˈwelfer/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the health, happiness, and prosperity of a person or group; government aid",
+    "definitionZh": "福利；福祉",
+    "examples": [
+      "The welfare of children should be the top priority for any society.",
+      "Many low-income families rely on welfare programs for basic needs."
+    ],
+    "collocations": ["social welfare", "welfare state", "welfare system"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

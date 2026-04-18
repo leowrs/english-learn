@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-ecosystem-b4",
+    "word": "ecosystem",
+    "phonetic": "/ˈiːkəʊsɪstəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a biological community of interacting organisms and their physical environment",
+    "definitionZh": "生态系统",
+    "examples": [
+      "Coral reefs are one of the most diverse ecosystems on the planet.",
+      "Human activities have severely disrupted many natural ecosystems."
+    ],
+    "collocations": [
+      "marine ecosystem",
+      "fragile ecosystem",
+      "ecosystem balance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biodiversity",
+    "word": "biodiversity",
+    "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the variety of plant and animal life in a particular habitat",
+    "definitionZh": "生物多样性",
+    "examples": [
+      "The Amazon rainforest is renowned for its extraordinary biodiversity.",
+      "Loss of biodiversity threatens the stability of global ecosystems."
+    ],
+    "collocations": [
+      "biodiversity loss",
+      "rich biodiversity",
+      "protect biodiversity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-habitat-b4",
+    "word": "habitat",
+    "phonetic": "/ˈhæbɪtæt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the natural home or environment of an animal, plant, or organism",
+    "definitionZh": "栖息地；生境",
+    "examples": [
+      "Deforestation has destroyed the natural habitat of many species.",
+      "Wetlands provide a vital habitat for migratory birds."
+    ],
+    "collocations": [
+      "natural habitat",
+      "habitat destruction",
+      "wildlife habitat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conservation",
+    "word": "conservation",
+    "phonetic": "/ˌkɒnsəˈveɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the protection of plants, animals, and natural resources",
+    "definitionZh": "保护；保存",
+    "examples": [
+      "Wildlife conservation efforts have helped increase the panda population.",
+      "Water conservation is essential in regions affected by drought."
+    ],
+    "collocations": [
+      "wildlife conservation",
+      "conservation efforts",
+      "energy conservation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endangered",
+    "word": "endangered",
+    "phonetic": "/ɪnˈdeɪndʒəd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "seriously at risk of extinction",
+    "definitionZh": "濒危的；受到威胁的",
+    "examples": [
+      "The snow leopard is an endangered species found in Central Asia.",
+      "Protecting endangered animals requires international cooperation."
+    ],
+    "collocations": [
+      "endangered species",
+      "critically endangered",
+      "endangered wildlife"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-extinction",
+    "word": "extinction",
+    "phonetic": "/ɪkˈstɪŋkʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of a species no longer having any living members",
+    "definitionZh": "灭绝；消亡",
+    "examples": [
+      "The dodo bird was driven to extinction by human hunters.",
+      "Scientists warn that we are facing a mass extinction event."
+    ],
+    "collocations": [
+      "mass extinction",
+      "face extinction",
+      "risk of extinction"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deforestation",
+    "word": "deforestation",
+    "phonetic": "/diːˌfɒrɪˈsteɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the clearing of trees on a large scale, converting forests to non-forest use",
+    "definitionZh": "砍伐森林；毁林",
+    "examples": [
+      "Deforestation in the Amazon has accelerated in recent years.",
+      "Deforestation contributes significantly to climate change by releasing stored carbon."
+    ],
+    "collocations": [
+      "tropical deforestation",
+      "illegal deforestation",
+      "deforestation rate"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reforestation",
+    "word": "reforestation",
+    "phonetic": "/riːˌfɒrɪˈsteɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of replanting trees in an area where forests have been cleared",
+    "definitionZh": "重新造林",
+    "examples": [
+      "Reforestation projects aim to restore degraded landscapes.",
+      "The government launched a reforestation campaign to plant ten million trees."
+    ],
+    "collocations": [
+      "reforestation project",
+      "reforestation efforts",
+      "natural reforestation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-emission-b4-b4",
+    "word": "emission",
+    "phonetic": "/ɪˈmɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the production and discharge of something, especially gas or radiation",
+    "definitionZh": "排放；排放物",
+    "examples": [
+      "Carbon emissions from burning fossil fuels are a major cause of global warming.",
+      "The factory was fined for exceeding its permitted emission levels."
+    ],
+    "collocations": [
+      "carbon emission",
+      "emission reduction",
+      "greenhouse gas emission"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-greenhouse",
+    "word": "greenhouse",
+    "phonetic": "/ˈɡriːnhaʊs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a glass building for growing plants; relating to the trapping of heat in atmosphere",
+    "definitionZh": "温室；温室效应的",
+    "examples": [
+      "The greenhouse effect causes the Earth's surface temperature to rise.",
+      "Methane is a potent greenhouse gas that traps heat in the atmosphere."
+    ],
+    "collocations": [
+      "greenhouse gas",
+      "greenhouse effect",
+      "greenhouse emissions"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fossil-fuel",
+    "word": "fossil-fuel",
+    "phonetic": "/ˈfɒsl fjuːəl/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a natural fuel such as coal, oil, or gas formed from ancient organisms",
+    "definitionZh": "化石燃料",
+    "examples": [
+      "Burning fossil fuels releases large amounts of carbon dioxide.",
+      "The world needs to transition away from fossil fuels to combat climate change."
+    ],
+    "collocations": [
+      "fossil fuel industry",
+      "burn fossil fuels",
+      "fossil fuel dependence"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-renewable-b4-b4",
+    "word": "renewable",
+    "phonetic": "/rɪˈnjuːəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "capable of being replenished naturally; not depleted when used",
+    "definitionZh": "可再生的；可更新的",
+    "examples": [
+      "Solar and wind energy are important renewable resources.",
+      "The country aims to generate eighty percent of its power from renewable sources."
+    ],
+    "collocations": [
+      "renewable energy",
+      "renewable resources",
+      "renewable power"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sustainable",
+    "word": "sustainable",
+    "phonetic": "/səˈsteɪnəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "able to be maintained without depleting natural resources",
+    "definitionZh": "可持续的",
+    "examples": [
+      "Sustainable farming practices protect the soil for future generations.",
+      "The company adopted sustainable packaging to reduce plastic waste."
+    ],
+    "collocations": [
+      "sustainable development",
+      "sustainable energy",
+      "environmentally sustainable"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contaminate",
+    "word": "contaminate",
+    "phonetic": "/kənˈtæmɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something impure by exposure to a harmful substance",
+    "definitionZh": "污染；弄脏",
+    "examples": [
+      "Industrial waste contaminated the river and killed hundreds of fish.",
+      "Pesticides can contaminate groundwater used for drinking."
+    ],
+    "collocations": [
+      "contaminate water",
+      "contaminate soil",
+      "chemically contaminated"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pollutant",
+    "word": "pollutant",
+    "phonetic": "/pəˈluːtənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance that contaminates the natural environment",
+    "definitionZh": "污染物",
+    "examples": [
+      "Vehicle exhaust is a major source of air pollutants in cities.",
+      "The factory released harmful pollutants into the nearby river."
+    ],
+    "collocations": [
+      "air pollutant",
+      "water pollutant",
+      "toxic pollutant"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-erosion",
+    "word": "erosion",
+    "phonetic": "/ɪˈrəʊʒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the gradual wearing away of soil or rock by natural forces",
+    "definitionZh": "侵蚀；腐蚀",
+    "examples": [
+      "Coastal erosion has caused cliffs to collapse into the sea.",
+      "Planting trees helps prevent soil erosion on hillsides."
+    ],
+    "collocations": [
+      "soil erosion",
+      "coastal erosion",
+      "erosion control"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-drought",
+    "word": "drought",
+    "phonetic": "/draʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a prolonged period of abnormally low rainfall leading to water shortage",
+    "definitionZh": "干旱",
+    "examples": [
+      "The severe drought destroyed crops across the entire region.",
+      "Climate change is expected to increase the frequency and duration of droughts."
+    ],
+    "collocations": [
+      "severe drought",
+      "prolonged drought",
+      "drought conditions"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-flood",
+    "word": "flood",
+    "phonetic": "/flʌd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an overflow of a large amount of water beyond its normal limits",
+    "definitionZh": "洪水；泛滥",
+    "examples": [
+      "Heavy rainfall caused devastating floods across the southern provinces.",
+      "Flood defenses were strengthened after the record-breaking storms."
+    ],
+    "collocations": [
+      "flash flood",
+      "flood damage",
+      "flood warning"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-glacier",
+    "word": "glacier",
+    "phonetic": "/ˈɡlæsiə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a slowly moving mass of ice formed by accumulation of snow",
+    "definitionZh": "冰川",
+    "examples": [
+      "Glaciers are retreating at an alarming rate due to global warming.",
+      "The glacier carved a deep valley through the mountain range over thousands of years."
+    ],
+    "collocations": [
+      "melting glacier",
+      "glacier retreat",
+      "alpine glacier"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ozone",
+    "word": "ozone",
+    "phonetic": "/ˈəʊzəʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a form of oxygen that forms a protective layer in the Earth's atmosphere",
+    "definitionZh": "臭氧",
+    "examples": [
+      "The ozone layer protects life on Earth from harmful ultraviolet radiation.",
+      "Chemical pollutants have caused a hole in the ozone layer over Antarctica."
+    ],
+    "collocations": [
+      "ozone layer",
+      "ozone depletion",
+      "ozone hole"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carbon-footprint",
+    "word": "carbon-footprint",
+    "phonetic": "/ˈkɑːbən ˈfʊtprɪnt/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "the total amount of greenhouse gases produced by human activities",
+    "definitionZh": "碳足迹",
+    "examples": [
+      "Flying internationally significantly increases your carbon footprint.",
+      "The company is working to reduce its carbon footprint by fifty percent."
+    ],
+    "collocations": [
+      "reduce carbon footprint",
+      "carbon footprint calculator",
+      "low carbon footprint"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-recycle",
+    "word": "recycle",
+    "phonetic": "/riːˈsaɪkl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to convert waste into reusable material",
+    "definitionZh": "回收利用；再循环",
+    "examples": [
+      "Households are encouraged to recycle paper, glass, and plastic.",
+      "Recycling aluminum uses far less energy than producing it from raw materials."
+    ],
+    "collocations": [
+      "recycle waste",
+      "recycle materials",
+      "recycling program"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compost",
+    "word": "compost",
+    "phonetic": "/ˈkɒmpɒst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "decayed organic material used as a fertilizer for growing plants",
+    "definitionZh": "堆肥；混合肥料",
+    "examples": [
+      "Kitchen scraps can be turned into compost for the garden.",
+      "Composting reduces the amount of waste sent to landfills."
+    ],
+    "collocations": [
+      "make compost",
+      "compost bin",
+      "compost heap"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-landfill",
+    "word": "landfill",
+    "phonetic": "/ˈlændfɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a site for the disposal of waste materials by burial",
+    "definitionZh": "垃圾填埋场",
+    "examples": [
+      "Millions of tons of plastic end up in landfills every year.",
+      "The city is running out of landfill space and must find alternative solutions."
+    ],
+    "collocations": [
+      "landfill site",
+      "landfill waste",
+      "landfill gas"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-toxic",
+    "word": "toxic",
+    "phonetic": "/ˈtɒksɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "containing or being a poisonous substance",
+    "definitionZh": "有毒的；有害的",
+    "examples": [
+      "Toxic chemicals from the factory leaked into the drinking water supply.",
+      "The disposal of toxic waste must follow strict environmental regulations."
+    ],
+    "collocations": [
+      "toxic waste",
+      "toxic chemicals",
+      "toxic substance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sewage",
+    "word": "sewage",
+    "phonetic": "/ˈsuːɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "waste water and excrement carried away in drains",
+    "definitionZh": "污水；下水道污物",
+    "examples": [
+      "Untreated sewage was dumped into the ocean, contaminating the beach.",
+      "The city invested in a new sewage treatment plant to improve water quality."
+    ],
+    "collocations": [
+      "sewage treatment",
+      "raw sewage",
+      "sewage system"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pesticide",
+    "word": "pesticide",
+    "phonetic": "/ˈpestɪsaɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance used to destroy insects or pests harmful to plants",
+    "definitionZh": "杀虫剂；农药",
+    "examples": [
+      "Excessive use of pesticides has harmed bee populations worldwide.",
+      "Organic farming avoids the use of synthetic pesticides."
+    ],
+    "collocations": [
+      "chemical pesticide",
+      "pesticide use",
+      "pesticide residue"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-herbicide",
+    "word": "herbicide",
+    "phonetic": "/ˈhɜːbɪsaɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance used to destroy unwanted vegetation or weeds",
+    "definitionZh": "除草剂",
+    "examples": [
+      "Herbicides are widely used in agriculture to control weeds.",
+      "The herbicide contaminated the stream running through the farmland."
+    ],
+    "collocations": [
+      "chemical herbicide",
+      "apply herbicide",
+      "herbicide resistance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-photosynthesis",
+    "word": "photosynthesis",
+    "phonetic": "/ˌfəʊtəʊˈsɪnθəsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process by which green plants use sunlight to make food from carbon dioxide and water",
+    "definitionZh": "光合作用",
+    "examples": [
+      "Photosynthesis is the foundation of most food chains on Earth.",
+      "Without photosynthesis, there would be far less oxygen in the atmosphere."
+    ],
+    "collocations": [
+      "process of photosynthesis",
+      "photosynthesis rate",
+      "artificial photosynthesis"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-predator",
+    "word": "predator",
+    "phonetic": "/ˈpredətə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an animal that naturally hunts others for food",
+    "definitionZh": "捕食者；食肉动物",
+    "examples": [
+      "Lions are apex predators in the African savanna.",
+      "The removal of predators disrupts the natural balance of an ecosystem."
+    ],
+    "collocations": [
+      "apex predator",
+      "natural predator",
+      "predator and prey"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prey",
+    "word": "prey",
+    "phonetic": "/preɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an animal that is hunted and killed by another for food",
+    "definitionZh": "猎物；被捕食的动物",
+    "examples": [
+      "Rabbits are common prey for foxes and hawks.",
+      "The owl silently swooped down on its unsuspecting prey."
+    ],
+    "collocations": [
+      "prey species",
+      "prey on",
+      "easy prey"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-migrate",
+    "word": "migrate",
+    "phonetic": "/maɪˈɡreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to move from one region to another, especially seasonally",
+    "definitionZh": "迁徙；迁移",
+    "examples": [
+      "Millions of birds migrate south during the winter months.",
+      "Climate change is altering traditional migration routes for many species."
+    ],
+    "collocations": [
+      "migrate south",
+      "migrate seasonally",
+      "animal migration"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hibernate",
+    "word": "hibernate",
+    "phonetic": "/ˈhaɪbəneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to spend the winter in a dormant state with reduced body temperature",
+    "definitionZh": "冬眠",
+    "examples": [
+      "Bears hibernate during the cold winter months to conserve energy.",
+      "Some species of frogs hibernate buried in mud at the bottom of ponds."
+    ],
+    "collocations": [
+      "hibernate during winter",
+      "hibernation period",
+      "go into hibernation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wetland",
+    "word": "wetland",
+    "phonetic": "/ˈwetlənd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "land consisting of marshes or swamps; saturated land",
+    "definitionZh": "湿地",
+    "examples": [
+      "Wetlands are among the most biologically productive ecosystems.",
+      "The destruction of wetlands increases the risk of flooding in nearby areas."
+    ],
+    "collocations": [
+      "coastal wetland",
+      "wetland conservation",
+      "wetland habitat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coral-reef",
+    "word": "coral-reef",
+    "phonetic": "/ˈkɒrəl riːf/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a ridge of rock in the sea formed by the growth of coral organisms",
+    "definitionZh": "珊瑚礁",
+    "examples": [
+      "Coral reefs support a quarter of all marine species.",
+      "Rising ocean temperatures are causing widespread coral reef bleaching."
+    ],
+    "collocations": [
+      "coral reef ecosystem",
+      "coral reef bleaching",
+      "protect coral reefs"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-photovoltaic-b4",
+    "word": "photovoltaic",
+    "phonetic": "/ˌfəʊtəʊvɒlˈteɪɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the production of electric current at the junction of two substances exposed to light",
+    "definitionZh": "光伏的；光电的",
+    "examples": [
+      "Photovoltaic panels convert sunlight directly into electricity.",
+      "The cost of photovoltaic technology has decreased dramatically over the past decade."
+    ],
+    "collocations": [
+      "photovoltaic cell",
+      "photovoltaic panel",
+      "photovoltaic system"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-turbine-b4-b4",
+    "word": "turbine",
+    "phonetic": "/ˈtɜːbaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a machine for producing power in which a wheel is driven by water, steam, or gas",
+    "definitionZh": "涡轮机；透平",
+    "examples": [
+      "Wind turbines generate clean electricity from natural wind currents.",
+      "The hydroelectric dam uses turbines to convert water flow into power."
+    ],
+    "collocations": [
+      "wind turbine",
+      "gas turbine",
+      "turbine blade"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-geothermal-b4",
+    "word": "geothermal",
+    "phonetic": "/ˌdʒiːəʊˈθɜːml/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or produced by the internal heat of the earth",
+    "definitionZh": "地热的",
+    "examples": [
+      "Iceland generates much of its electricity from geothermal energy.",
+      "Geothermal power plants tap into underground heat sources."
+    ],
+    "collocations": [
+      "geothermal energy",
+      "geothermal power",
+      "geothermal heating"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aquifer",
+    "word": "aquifer",
+    "phonetic": "/ˈækwɪfə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an underground layer of rock that holds and transmits water",
+    "definitionZh": "含水层；蓄水层",
+    "examples": [
+      "The aquifer supplies drinking water to millions of people in the region.",
+      "Over-extraction from the aquifer has caused the water table to drop significantly."
+    ],
+    "collocations": [
+      "underground aquifer",
+      "aquifer depletion",
+      "aquifer recharge"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-watershed",
+    "word": "watershed",
+    "phonetic": "/ˈwɔːtəʃed/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of land that drains all streams and rainfall to a common outlet",
+    "definitionZh": "流域；分水岭",
+    "examples": [
+      "The Amazon watershed covers an area of seven million square kilometers.",
+      "Protecting the watershed is essential for maintaining clean drinking water."
+    ],
+    "collocations": [
+      "river watershed",
+      "watershed management",
+      "watershed area"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canopy",
+    "word": "canopy",
+    "phonetic": "/ˈkænəpi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the uppermost layer of branches in a forest",
+    "definitionZh": "树冠层；林冠",
+    "examples": [
+      "The dense forest canopy blocks most sunlight from reaching the ground.",
+      "Many species of birds and monkeys live in the rainforest canopy."
+    ],
+    "collocations": [
+      "forest canopy",
+      "tree canopy",
+      "canopy cover"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tundra",
+    "word": "tundra",
+    "phonetic": "/ˈtʌndrə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a vast, flat, treeless Arctic region where the subsoil is permanently frozen",
+    "definitionZh": "冻原；苔原",
+    "examples": [
+      "The Arctic tundra is home to caribou, polar bears, and Arctic foxes.",
+      "Permafrost beneath the tundra is melting due to rising temperatures."
+    ],
+    "collocations": [
+      "Arctic tundra",
+      "tundra biome",
+      "tundra ecosystem"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-permafrost",
+    "word": "permafrost",
+    "phonetic": "/ˈpɜːməfrɒst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "ground that remains frozen for two or more consecutive years",
+    "definitionZh": "永久冻土",
+    "examples": [
+      "Thawing permafrost releases methane, a powerful greenhouse gas.",
+      "Buildings in Arctic regions must be specially designed for permafrost conditions."
+    ],
+    "collocations": [
+      "melting permafrost",
+      "permafrost thaw",
+      "permafrost layer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biodegradable-b4",
+    "word": "biodegradable",
+    "phonetic": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "capable of being decomposed by bacteria or other living organisms",
+    "definitionZh": "可生物降解的",
+    "examples": [
+      "Biodegradable packaging is a more environmentally friendly alternative to plastic.",
+      "Not all materials labeled as biodegradable break down quickly in landfills."
+    ],
+    "collocations": [
+      "biodegradable materials",
+      "biodegradable packaging",
+      "biodegradable waste"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pollinate",
+    "word": "pollinate",
+    "phonetic": "/ˈpɒlɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to transfer pollen to a plant to enable fertilization",
+    "definitionZh": "给…授粉",
+    "examples": [
+      "Bees pollinate about seventy-five percent of the world's flowering plants.",
+      "Without insects to pollinate crops, food production would decline dramatically."
+    ],
+    "collocations": [
+      "pollinate flowers",
+      "pollinate crops",
+      "cross-pollinate"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-symbiosis",
+    "word": "symbiosis",
+    "phonetic": "/ˌsɪmbaɪˈəʊsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "interaction between two different organisms living in close association",
+    "definitionZh": "共生",
+    "examples": [
+      "The relationship between clownfish and sea anemones is a classic example of symbiosis.",
+      "Symbiosis can benefit both organisms or only one of them."
+    ],
+    "collocations": [
+      "mutualistic symbiosis",
+      "symbiotic relationship",
+      "symbiosis between"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-indigenous-b4",
+    "word": "indigenous",
+    "phonetic": "/ɪnˈdɪdʒɪnəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "originating or occurring naturally in a particular place; native",
+    "definitionZh": "本土的；土著的",
+    "examples": [
+      "Indigenous plant species are better adapted to the local climate.",
+      "The kangaroo is indigenous to Australia."
+    ],
+    "collocations": [
+      "indigenous species",
+      "indigenous people",
+      "indigenous plants"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-invasive",
+    "word": "invasive",
+    "phonetic": "/ɪnˈveɪsɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "tending to spread prolifically in a new environment, often harmfully",
+    "definitionZh": "入侵的；外来的",
+    "examples": [
+      "Invasive species can outcompete native wildlife and damage ecosystems.",
+      "The invasive plant spread rapidly and choked out native vegetation."
+    ],
+    "collocations": [
+      "invasive species",
+      "invasive plant",
+      "invasive organism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-poach",
+    "word": "poach",
+    "phonetic": "/pəʊtʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to illegally hunt or catch wildlife on someone else's land",
+    "definitionZh": "偷猎；非法捕猎",
+    "examples": [
+      "Poachers kill thousands of elephants each year for their ivory.",
+      "Strict laws were introduced to prevent poaching in national parks."
+    ],
+    "collocations": [
+      "poach wildlife",
+      "poach elephants",
+      "anti-poaching efforts"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sanctuary-b4",
+    "word": "sanctuary",
+    "phonetic": "/ˈsæŋktʃuəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place of safety for wildlife; a nature reserve",
+    "definitionZh": "保护区；避难所",
+    "examples": [
+      "The wildlife sanctuary provides a safe haven for injured animals.",
+      "The government established a bird sanctuary along the coast."
+    ],
+    "collocations": [
+      "wildlife sanctuary",
+      "bird sanctuary",
+      "animal sanctuary"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-preservation",
+    "word": "preservation",
+    "phonetic": "/ˌprezəˈveɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of preserving something; maintaining in its original state",
+    "definitionZh": "保存；保护",
+    "examples": [
+      "The preservation of ancient forests is critical for maintaining biodiversity.",
+      "Historic preservation laws protect buildings of cultural significance."
+    ],
+    "collocations": [
+      "environmental preservation",
+      "wildlife preservation",
+      "preservation efforts"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-desertification",
+    "word": "desertification",
+    "phonetic": "/dɪˌzɜːtɪfɪˈkeɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process by which fertile land becomes desert due to drought or deforestation",
+    "definitionZh": "荒漠化",
+    "examples": [
+      "Desertification threatens the livelihoods of millions in sub-Saharan Africa.",
+      "Overgrazing and poor farming practices accelerate desertification."
+    ],
+    "collocations": [
+      "combat desertification",
+      "desertification process",
+      "land desertification"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-degrade",
+    "word": "degrade",
+    "phonetic": "/dɪˈɡreɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause something to deteriorate in quality, especially the environment",
+    "definitionZh": "使退化；使恶化",
+    "examples": [
+      "Industrial pollution has degraded the water quality of many rivers.",
+      "Plastic takes hundreds of years to fully degrade in the environment."
+    ],
+    "collocations": [
+      "degrade the environment",
+      "degrade soil quality",
+      "environmentally degraded"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-famine-b4",
+    "word": "famine",
+    "phonetic": "/ˈfæmɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "extreme scarcity of food affecting a large number of people",
+    "definitionZh": "饥荒",
+    "examples": [
+      "The drought led to a devastating famine that affected millions.",
+      "International aid organizations responded quickly to the famine crisis."
+    ],
+    "collocations": [
+      "widespread famine",
+      "famine relief",
+      "risk of famine"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vegetation",
+    "word": "vegetation",
+    "phonetic": "/ˌvedʒɪˈteɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "plants considered collectively, especially in a particular area",
+    "definitionZh": "植被；草木",
+    "examples": [
+      "Dense vegetation covers most of the tropical rainforest floor.",
+      "The area's vegetation includes grasses, shrubs, and scattered trees."
+    ],
+    "collocations": [
+      "dense vegetation",
+      "native vegetation",
+      "tropical vegetation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fauna",
+    "word": "fauna",
+    "phonetic": "/ˈfɔːnə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the animals of a particular region, habitat, or geological period",
+    "definitionZh": "动物群；动物区系",
+    "examples": [
+      "Australia's unique fauna includes kangaroos, koalas, and platypuses.",
+      "The island's fauna has evolved in isolation for millions of years."
+    ],
+    "collocations": [
+      "native fauna",
+      "marine fauna",
+      "flora and fauna"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-flora",
+    "word": "flora",
+    "phonetic": "/ˈflɔːrə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the plants of a particular region, habitat, or geological period",
+    "definitionZh": "植物群；植物区系",
+    "examples": [
+      "The Mediterranean region has a rich and diverse flora.",
+      "Botanists documented the local flora as part of the conservation project."
+    ],
+    "collocations": [
+      "native flora",
+      "tropical flora",
+      "flora and fauna"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fertilizer",
+    "word": "fertilizer",
+    "phonetic": "/ˈfɜːtɪlaɪzə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical or natural substance added to soil to increase its fertility",
+    "definitionZh": "肥料；化肥",
+    "examples": [
+      "Excessive use of chemical fertilizers can pollute rivers and lakes.",
+      "Organic fertilizers improve soil health without harmful side effects."
+    ],
+    "collocations": [
+      "chemical fertilizer",
+      "organic fertilizer",
+      "fertilizer use"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-irrigation",
+    "word": "irrigation",
+    "phonetic": "/ˌɪrɪˈɡeɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the supply of water to land or crops by artificial means",
+    "definitionZh": "灌溉",
+    "examples": [
+      "Irrigation has transformed arid land into productive farmland.",
+      "Efficient irrigation systems reduce water waste in agriculture."
+    ],
+    "collocations": [
+      "irrigation system",
+      "drip irrigation",
+      "irrigation canal"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-arid",
+    "word": "arid",
+    "phonetic": "/ˈærɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "extremely dry; having little or no rain",
+    "definitionZh": "干旱的；贫瘠的",
+    "examples": [
+      "Arid regions receive less than 250 millimeters of rainfall per year.",
+      "Farming in arid climates requires advanced irrigation techniques."
+    ],
+    "collocations": [
+      "arid climate",
+      "arid region",
+      "arid landscape"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-temperate",
+    "word": "temperate",
+    "phonetic": "/ˈtempərət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a region with mild temperatures, neither very hot nor very cold",
+    "definitionZh": "温带的；温和的",
+    "examples": [
+      "Temperate forests experience four distinct seasons throughout the year.",
+      "Most of Europe lies within the temperate climate zone."
+    ],
+    "collocations": [
+      "temperate climate",
+      "temperate zone",
+      "temperate forest"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tropical",
+    "word": "tropical",
+    "phonetic": "/ˈtrɒpɪkl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the region between the tropics; very hot and humid",
+    "definitionZh": "热带的",
+    "examples": [
+      "Tropical rainforests are the most biodiverse ecosystems on Earth.",
+      "The island enjoys a tropical climate with warm temperatures year-round."
+    ],
+    "collocations": [
+      "tropical forest",
+      "tropical climate",
+      "tropical species"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-atmosphere",
+    "word": "atmosphere",
+    "phonetic": "/ˈætməsfɪə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the envelope of gases surrounding the Earth",
+    "definitionZh": "大气层；气氛",
+    "examples": [
+      "Greenhouse gases accumulate in the atmosphere and trap heat.",
+      "The atmosphere consists primarily of nitrogen and oxygen."
+    ],
+    "collocations": [
+      "Earth's atmosphere",
+      "upper atmosphere",
+      "atmospheric pressure"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-smog",
+    "word": "smog",
+    "phonetic": "/smɒɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "fog or haze combined with smoke and chemical fumes",
+    "definitionZh": "雾霾；烟雾",
+    "examples": [
+      "Heavy smog in the city forced schools to close for the day.",
+      "Vehicle emissions are the primary cause of urban smog."
+    ],
+    "collocations": [
+      "thick smog",
+      "urban smog",
+      "smog alert"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-acid-rain",
+    "word": "acid-rain",
+    "phonetic": "/ˈæsɪd reɪn/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "rainfall made acidic by atmospheric pollution from industrial emissions",
+    "definitionZh": "酸雨",
+    "examples": [
+      "Acid rain damages forests, lakes, and stone buildings.",
+      "Reducing sulfur dioxide emissions has significantly decreased acid rain levels."
+    ],
+    "collocations": [
+      "acid rain damage",
+      "acid rain pollution",
+      "effects of acid rain"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carbon-dioxide",
+    "word": "carbon-dioxide",
+    "phonetic": "/ˈkɑːbən daɪˈɒksaɪd/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a colorless gas produced by burning carbon and organic compounds",
+    "definitionZh": "二氧化碳",
+    "examples": [
+      "Trees absorb carbon dioxide from the atmosphere during photosynthesis.",
+      "Carbon dioxide levels in the atmosphere have reached record highs."
+    ],
+    "collocations": [
+      "carbon dioxide emissions",
+      "carbon dioxide levels",
+      "carbon dioxide absorption"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-methane",
+    "word": "methane",
+    "phonetic": "/ˈmiːθeɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a colorless, odorless gas that is a potent greenhouse gas",
+    "definitionZh": "甲烷",
+    "examples": [
+      "Methane is released from landfills, agriculture, and fossil fuel production.",
+      "Methane is over eighty times more potent than carbon dioxide as a greenhouse gas."
+    ],
+    "collocations": [
+      "methane emissions",
+      "methane gas",
+      "methane leak"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biome",
+    "word": "biome",
+    "phonetic": "/ˈbaɪəʊm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large naturally occurring community of flora and fauna occupying a major habitat",
+    "definitionZh": "生物群落",
+    "examples": [
+      "The world's major biomes include forests, deserts, grasslands, and tundra.",
+      "Each biome has its own characteristic plants and animals."
+    ],
+    "collocations": [
+      "terrestrial biome",
+      "aquatic biome",
+      "biome type"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ecology",
+    "word": "ecology",
+    "phonetic": "/ɪˈkɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of biology dealing with the relations of organisms to their environment",
+    "definitionZh": "生态学",
+    "examples": [
+      "She studied ecology at university and now works in conservation.",
+      "Understanding ecology helps us predict how species will respond to climate change."
+    ],
+    "collocations": [
+      "marine ecology",
+      "ecology of",
+      "ecological balance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-organic",
+    "word": "organic",
+    "phonetic": "/ɔːˈɡænɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "produced without the use of chemical fertilizers, pesticides, or artificial substances",
+    "definitionZh": "有机的；天然的",
+    "examples": [
+      "Organic food sales have grown rapidly as consumers seek healthier options.",
+      "Organic farming methods rely on natural processes to maintain soil fertility."
+    ],
+    "collocations": [
+      "organic farming",
+      "organic food",
+      "organic produce"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endangered-species",
+    "word": "species",
+    "phonetic": "/ˈspiːʃiːz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of living organisms consisting of similar individuals capable of breeding",
+    "definitionZh": "物种",
+    "examples": [
+      "Scientists have identified over eight million species living on Earth.",
+      "Protecting endangered species requires preserving their natural habitats."
+    ],
+    "collocations": [
+      "endangered species",
+      "native species",
+      "species diversity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-depletion",
+    "word": "depletion",
+    "phonetic": "/dɪˈpliːʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "reduction in the number or quantity of something",
+    "definitionZh": "耗尽；损耗",
+    "examples": [
+      "Ozone depletion allows more harmful ultraviolet radiation to reach the Earth.",
+      "The depletion of fish stocks has led to stricter fishing regulations."
+    ],
+    "collocations": [
+      "ozone depletion",
+      "resource depletion",
+      "depletion of"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contamination",
+    "word": "contamination",
+    "phonetic": "/kənˌtæmɪˈneɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of making something impure by polluting or poisoning",
+    "definitionZh": "污染；感染",
+    "examples": [
+      "Water contamination from industrial waste poses serious health risks.",
+      "Soil contamination made the land unsafe for farming."
+    ],
+    "collocations": [
+      "water contamination",
+      "soil contamination",
+      "contamination level"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-habitat-fragmentation",
+    "word": "fragmentation",
+    "phonetic": "/ˌfræɡmenˈteɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of breaking something into smaller disconnected parts",
+    "definitionZh": "碎片化；破碎化",
+    "examples": [
+      "Habitat fragmentation isolates animal populations and reduces genetic diversity.",
+      "Road construction has caused significant fragmentation of the forest."
+    ],
+    "collocations": [
+      "habitat fragmentation",
+      "forest fragmentation",
+      "land fragmentation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sustainability",
+    "word": "sustainability",
+    "phonetic": "/səˌsteɪnəˈbɪləti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to maintain ecological balance without depleting natural resources",
+    "definitionZh": "可持续性",
+    "examples": [
+      "Sustainability is now a core principle in urban planning and design.",
+      "The company publishes an annual sustainability report."
+    ],
+    "collocations": [
+      "environmental sustainability",
+      "sustainability goals",
+      "sustainability report"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conserve-b4",
+    "word": "conserve",
+    "phonetic": "/kənˈsɜːv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to protect something from harm or destruction; to use carefully",
+    "definitionZh": "保护；节约",
+    "examples": [
+      "We must conserve water resources for future generations.",
+      "National parks were established to conserve wildlife and natural landscapes."
+    ],
+    "collocations": [
+      "conserve energy",
+      "conserve water",
+      "conserve wildlife"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-renewable-energy",
+    "word": "solar-energy",
+    "phonetic": "/ˈsəʊlər ˈenədʒi/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "energy from the sun converted into thermal or electrical power",
+    "definitionZh": "太阳能",
+    "examples": [
+      "Solar energy is the fastest-growing source of renewable power.",
+      "Many households now install solar energy panels to reduce electricity bills."
+    ],
+    "collocations": [
+      "solar energy panel",
+      "solar energy system",
+      "harness solar energy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wind-power",
+    "word": "wind-power",
+    "phonetic": "/wɪnd ˈpaʊə/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "power obtained by harnessing the energy of the wind",
+    "definitionZh": "风力发电；风能",
+    "examples": [
+      "Wind power now provides a significant share of the country's electricity.",
+      "Offshore wind power projects are expanding rapidly along coastal areas."
+    ],
+    "collocations": [
+      "wind power generation",
+      "offshore wind power",
+      "wind power capacity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hydroelectric",
+    "word": "hydroelectric",
+    "phonetic": "/ˌhaɪdrəʊɪˈlektrɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the generation of electricity using flowing water",
+    "definitionZh": "水力发电的",
+    "examples": [
+      "The hydroelectric dam generates enough power for two million homes.",
+      "Hydroelectric power is one of the oldest forms of renewable energy."
+    ],
+    "collocations": [
+      "hydroelectric power",
+      "hydroelectric dam",
+      "hydroelectric plant"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-offshore",
+    "word": "offshore",
+    "phonetic": "/ˌɒfˈʃɔː/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "situated at sea some distance from the shore",
+    "definitionZh": "近海的；离岸的",
+    "examples": [
+      "Offshore wind farms are becoming increasingly common in Northern Europe.",
+      "The offshore oil platform was damaged during the severe storm."
+    ],
+    "collocations": [
+      "offshore wind",
+      "offshore drilling",
+      "offshore platform"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biomass-b4",
+    "word": "biomass",
+    "phonetic": "/ˈbaɪəʊmæs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "organic matter used as a fuel, especially for generating electricity",
+    "definitionZh": "生物质；生物量",
+    "examples": [
+      "Biomass energy is produced from plant materials and agricultural waste.",
+      "The power plant burns biomass as an alternative to coal."
+    ],
+    "collocations": [
+      "biomass energy",
+      "biomass fuel",
+      "biomass power"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ecosystem-marine",
+    "word": "marine",
+    "phonetic": "/məˈriːn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or found in the sea",
+    "definitionZh": "海洋的；海生的",
+    "examples": [
+      "Marine pollution poses a serious threat to ocean ecosystems.",
+      "The marine biologist spent years studying whale migration patterns."
+    ],
+    "collocations": [
+      "marine life",
+      "marine ecosystem",
+      "marine pollution"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-terrestrial",
+    "word": "terrestrial",
+    "phonetic": "/təˈrestriəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the earth or its inhabitants; living on land",
+    "definitionZh": "陆地的；地球的",
+    "examples": [
+      "Terrestrial animals depend on land-based ecosystems for survival.",
+      "Forests are the most important terrestrial carbon sinks on the planet."
+    ],
+    "collocations": [
+      "terrestrial ecosystem",
+      "terrestrial habitat",
+      "terrestrial species"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-iceberg",
+    "word": "iceberg",
+    "phonetic": "/ˈaɪsbɜːɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large floating mass of ice detached from a glacier",
+    "definitionZh": "冰山",
+    "examples": [
+      "Global warming is causing more icebergs to break off from polar ice sheets.",
+      "Only about ten percent of an iceberg is visible above the water's surface."
+    ],
+    "collocations": [
+      "melting iceberg",
+      "tip of the iceberg",
+      "iceberg calving"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tsunami",
+    "word": "tsunami",
+    "phonetic": "/tsuːˈnɑːmi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, high sea wave caused by an earthquake or other disturbance",
+    "definitionZh": "海啸",
+    "examples": [
+      "The tsunami devastated coastal communities across the Indian Ocean.",
+      "Early warning systems can give people time to evacuate before a tsunami strikes."
+    ],
+    "collocations": [
+      "tsunami warning",
+      "tsunami damage",
+      "tsunami wave"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hurricane",
+    "word": "hurricane",
+    "phonetic": "/ˈhʌrɪkən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a storm with violent wind, in particular a tropical cyclone",
+    "definitionZh": "飓风",
+    "examples": [
+      "The hurricane caused billions of dollars in damage to the coastal city.",
+      "Climate scientists predict that hurricanes will become more intense."
+    ],
+    "collocations": [
+      "hurricane season",
+      "hurricane damage",
+      "hurricane warning"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-volcano",
+    "word": "volcano",
+    "phonetic": "/vɒlˈkeɪnəʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mountain with an opening through which lava, ash, and gases erupt",
+    "definitionZh": "火山",
+    "examples": [
+      "The volcano erupted violently, sending ash clouds into the stratosphere.",
+      "Active volcanoes are monitored constantly for signs of imminent eruption."
+    ],
+    "collocations": [
+      "active volcano",
+      "volcanic eruption",
+      "dormant volcano"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-seismic",
+    "word": "seismic",
+    "phonetic": "/ˈsaɪzmɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to earthquakes or other vibrations of the earth",
+    "definitionZh": "地震的",
+    "examples": [
+      "Seismic activity in the region has increased over the past year.",
+      "Seismic sensors detected the earthquake before the tremors were felt."
+    ],
+    "collocations": [
+      "seismic activity",
+      "seismic wave",
+      "seismic zone"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-avalanche",
+    "word": "avalanche",
+    "phonetic": "/ˈævəlɑːnʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mass of snow, ice, and rocks falling rapidly down a mountainside",
+    "definitionZh": "雪崩",
+    "examples": [
+      "The avalanche buried several hikers under tons of snow.",
+      "Heavy snowfall increased the risk of avalanches in the mountain region."
+    ],
+    "collocations": [
+      "avalanche warning",
+      "trigger an avalanche",
+      "avalanche risk"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rehabilitation-b4",
+    "word": "rehabilitation",
+    "phonetic": "/ˌriːəˌbɪlɪˈteɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the restoration of something to a good condition; environmental restoration",
+    "definitionZh": "修复；恢复",
+    "examples": [
+      "The rehabilitation of the polluted river took over a decade.",
+      "Wildlife rehabilitation centers care for injured animals before releasing them."
+    ],
+    "collocations": [
+      "environmental rehabilitation",
+      "habitat rehabilitation",
+      "rehabilitation program"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-purify",
+    "word": "purify",
+    "phonetic": "/ˈpjʊərɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to remove contaminants from something; to make pure",
+    "definitionZh": "净化；提纯",
+    "examples": [
+      "The treatment plant purifies water before it enters the public supply.",
+      "Forests help purify the air by absorbing carbon dioxide."
+    ],
+    "collocations": [
+      "purify water",
+      "purify air",
+      "water purification"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carbon-neutral",
+    "word": "carbon-neutral",
+    "phonetic": "/ˈkɑːbən ˈnjuːtrəl/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "making no net release of carbon dioxide to the atmosphere",
+    "definitionZh": "碳中和的",
+    "examples": [
+      "The company pledged to become carbon neutral by 2030.",
+      "Carbon-neutral buildings use renewable energy and offset remaining emissions."
+    ],
+    "collocations": [
+      "carbon-neutral target",
+      "become carbon neutral",
+      "carbon-neutral policy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-microplastic",
+    "word": "microplastic",
+    "phonetic": "/ˈmaɪkrəʊplæstɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "extremely small pieces of plastic debris in the environment",
+    "definitionZh": "微塑料",
+    "examples": [
+      "Microplastics have been found in drinking water, seafood, and even human blood.",
+      "Ocean currents spread microplastics to every corner of the planet."
+    ],
+    "collocations": [
+      "microplastic pollution",
+      "microplastic contamination",
+      "microplastic particles"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endangered-mammal",
+    "word": "mammal",
+    "phonetic": "/ˈmæml/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a warm-blooded animal that feeds its young with milk",
+    "definitionZh": "哺乳动物",
+    "examples": [
+      "Whales are the largest mammals on Earth.",
+      "Many marine mammals are threatened by ocean pollution and overfishing."
+    ],
+    "collocations": [
+      "marine mammal",
+      "endangered mammal",
+      "mammal species"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-amphibian",
+    "word": "amphibian",
+    "phonetic": "/æmˈfɪbiən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cold-blooded animal that lives both on land and in water",
+    "definitionZh": "两栖动物",
+    "examples": [
+      "Frogs and salamanders are common amphibians found in wetland habitats.",
+      "Amphibians are highly sensitive to environmental changes and pollution."
+    ],
+    "collocations": [
+      "amphibian species",
+      "amphibian decline",
+      "amphibian habitat"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-primate",
+    "word": "primate",
+    "phonetic": "/ˈpraɪmeɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mammal of the order that includes monkeys, apes, and humans",
+    "definitionZh": "灵长类动物",
+    "examples": [
+      "Gorillas and chimpanzees are our closest living primate relatives.",
+      "Many primate species are threatened by habitat loss and hunting."
+    ],
+    "collocations": [
+      "primate species",
+      "primate conservation",
+      "primate habitat"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endangered-reptile",
+    "word": "reptile",
+    "phonetic": "/ˈreptaɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cold-blooded animal with scales, such as a snake, lizard, or turtle",
+    "definitionZh": "爬行动物",
+    "examples": [
+      "Crocodiles are among the oldest surviving reptile species on Earth.",
+      "Many reptile species are endangered due to habitat destruction."
+    ],
+    "collocations": [
+      "reptile species",
+      "endangered reptile",
+      "reptile habitat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marshland",
+    "word": "marshland",
+    "phonetic": "/ˈmɑːʃlænd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of low-lying land that is flooded in wet seasons and typically remains waterlogged at all times",
+    "definitionZh": "沼泽地；湿地",
+    "examples": [
+      "The marshland provides a vital breeding ground for migratory birds.",
+      "Urban expansion has led to the draining of large areas of marshland."
+    ],
+    "collocations": [
+      "coastal marshland",
+      "marshland habitat",
+      "protect marshland"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overgrazing",
+    "word": "overgrazing",
+    "phonetic": "/ˌəʊvəˈɡreɪzɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the excessive grazing of livestock on land, leading to damage of vegetation and soil",
+    "definitionZh": "过度放牧",
+    "examples": [
+      "Overgrazing has turned once fertile grasslands into barren deserts.",
+      "Farmers must manage their herds carefully to prevent overgrazing."
+    ],
+    "collocations": [
+      "prevent overgrazing",
+      "overgrazing damage",
+      "overgrazing and erosion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reintroduce",
+    "word": "reintroduce",
+    "phonetic": "/ˌriːɪntrəˈdjuːs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to bring back a species of animal or plant to an area where it once lived",
+    "definitionZh": "重新引入（物种）",
+    "examples": [
+      "Conservationists plan to reintroduce wolves into the national park.",
+      "The programme successfully reintroduced beavers to the river valley."
+    ],
+    "collocations": [
+      "reintroduce species",
+      "reintroduce wildlife",
+      "reintroduce into the wild"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

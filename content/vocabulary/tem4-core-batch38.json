@@ -1,0 +1,2426 @@
+[
+  {
+    "id": "vocab-accessory",
+    "word": "accessory",
+    "phonetic": "/əkˈsesəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing that can be added to something else to make it more useful or attractive",
+    "definitionZh": "配饰；配件",
+    "examples": [
+      "She chose a handbag and matching accessories for the outfit.",
+      "Fashion accessories like scarves and belts can transform a simple look."
+    ],
+    "collocations": [
+      "fashion accessory",
+      "hair accessory",
+      "matching accessories"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aerobics",
+    "word": "aerobics",
+    "phonetic": "/eˈroʊbɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "vigorous physical exercises designed to strengthen the heart and lungs",
+    "definitionZh": "有氧运动",
+    "examples": [
+      "She attends an aerobics class at the gym three times a week.",
+      "Water aerobics is a low-impact exercise suitable for all ages."
+    ],
+    "collocations": [
+      "aerobics class",
+      "water aerobics",
+      "do aerobics"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ankle",
+    "word": "ankle",
+    "phonetic": "/ˈæŋkəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the joint connecting the foot to the leg",
+    "definitionZh": "脚踝",
+    "examples": [
+      "She twisted her ankle while jogging in the park.",
+      "Ankle boots are a versatile choice for autumn fashion."
+    ],
+    "collocations": [
+      "sprained ankle",
+      "ankle boot",
+      "ankle bracelet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aromatherapy",
+    "word": "aromatherapy",
+    "phonetic": "/əˌroʊməˈθerəpi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of aromatic plant extracts and essential oils for healing and well-being",
+    "definitionZh": "芳香疗法",
+    "examples": [
+      "Aromatherapy uses lavender oil to promote relaxation.",
+      "She booked an aromatherapy massage at the wellness center."
+    ],
+    "collocations": [
+      "aromatherapy massage",
+      "aromatherapy oil",
+      "aromatherapy session"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-attire",
+    "word": "attire",
+    "phonetic": "/əˈtaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "clothes, especially fine or formal ones",
+    "definitionZh": "服装；着装",
+    "examples": [
+      "Business attire is required for the corporate event.",
+      "She wore elegant evening attire to the gala dinner."
+    ],
+    "collocations": [
+      "formal attire",
+      "business attire",
+      "casual attire"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bandana",
+    "word": "bandana",
+    "phonetic": "/bænˈdænə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large colored handkerchief, typically worn on the head or around the neck",
+    "definitionZh": "大手帕；头巾",
+    "examples": [
+      "He wore a red bandana to keep the sweat off his face.",
+      "Bandanas have become a trendy fashion accessory in recent years."
+    ],
+    "collocations": [
+      "silk bandana",
+      "tie a bandana",
+      "bandana print"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bead",
+    "word": "bead",
+    "phonetic": "/biːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, rounded piece of glass, stone, or similar material with a hole for threading",
+    "definitionZh": "珠子",
+    "examples": [
+      "She strung colorful beads to make a handmade necklace.",
+      "Glass beads were used to decorate the evening gown."
+    ],
+    "collocations": [
+      "glass bead",
+      "string of beads",
+      "wooden bead"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blazer",
+    "word": "blazer",
+    "phonetic": "/ˈbleɪzər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of jacket resembling a suit jacket, worn as casual or semi-formal wear",
+    "definitionZh": "休闲西装外套",
+    "examples": [
+      "He paired a navy blazer with jeans for a smart-casual look.",
+      "A well-fitted blazer can elevate any outfit."
+    ],
+    "collocations": [
+      "navy blazer",
+      "fitted blazer",
+      "blazer jacket"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-braid",
+    "word": "braid",
+    "phonetic": "/breɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hairstyle formed by interweaving three or more strands of hair",
+    "definitionZh": "辫子；编织",
+    "examples": [
+      "She wore her hair in a long braid for the outdoor wedding.",
+      "Her mother taught her how to braid hair when she was young."
+    ],
+    "collocations": [
+      "French braid",
+      "braid hair",
+      "side braid"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brooch",
+    "word": "brooch",
+    "phonetic": "/broʊtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an ornament fastened to clothing with a hinged pin and catch",
+    "definitionZh": "胸针",
+    "examples": [
+      "She pinned a vintage brooch to her coat lapel.",
+      "The diamond brooch was a family heirloom passed down for generations."
+    ],
+    "collocations": [
+      "vintage brooch",
+      "diamond brooch",
+      "pin a brooch"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-camouflage",
+    "word": "camouflage",
+    "phonetic": "/ˈkæməflɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a pattern of colors and shapes that makes something hard to see against its background",
+    "definitionZh": "伪装；迷彩",
+    "examples": [
+      "The jacket featured a camouflage print popular in streetwear.",
+      "Soldiers wear camouflage to blend in with their surroundings."
+    ],
+    "collocations": [
+      "camouflage print",
+      "camouflage pattern",
+      "military camouflage"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cashmere",
+    "word": "cashmere",
+    "phonetic": "/ˈkæʃmɪr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "fine soft wool originally from the Kashmir goat",
+    "definitionZh": "羊绒；开司米",
+    "examples": [
+      "A cashmere sweater is a luxurious wardrobe staple.",
+      "The scarf was made from the finest cashmere available."
+    ],
+    "collocations": [
+      "cashmere sweater",
+      "pure cashmere",
+      "cashmere scarf"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chiffon",
+    "word": "chiffon",
+    "phonetic": "/ʃɪˈfɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a light, sheer fabric typically made of silk or nylon",
+    "definitionZh": "雪纺；薄绸",
+    "examples": [
+      "Her dress was made of flowing chiffon in a pale pink shade.",
+      "Chiffon scarves are popular accessories in summer."
+    ],
+    "collocations": [
+      "chiffon dress",
+      "silk chiffon",
+      "chiffon scarf"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clasp",
+    "word": "clasp",
+    "phonetic": "/klæsp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device with interlocking parts used for fastening things together",
+    "definitionZh": "扣子；搭扣",
+    "examples": [
+      "The necklace has a silver clasp that is easy to fasten.",
+      "She struggled to open the clasp on her bracelet."
+    ],
+    "collocations": [
+      "silver clasp",
+      "fasten the clasp",
+      "bracelet clasp"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cologne",
+    "word": "cologne",
+    "phonetic": "/kəˈloʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of mild perfume, especially for men",
+    "definitionZh": "古龙水；科隆香水",
+    "examples": [
+      "He applied a little cologne before going out for the evening.",
+      "The cologne had a fresh, citrus scent."
+    ],
+    "collocations": [
+      "men's cologne",
+      "splash of cologne",
+      "cologne bottle"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-complexion",
+    "word": "complexion",
+    "phonetic": "/kəmˈplekʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the natural color, texture, and appearance of a person's skin, especially of the face",
+    "definitionZh": "肤色；面色",
+    "examples": [
+      "She has a fair complexion that burns easily in the sun.",
+      "A healthy diet contributes to a clear complexion."
+    ],
+    "collocations": [
+      "fair complexion",
+      "clear complexion",
+      "glowing complexion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cosmetic",
+    "word": "cosmetic",
+    "phonetic": "/kɒzˈmetɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to treatment intended to improve a person's appearance",
+    "definitionZh": "美容的；化妆品的",
+    "examples": [
+      "The cosmetic industry generates billions of dollars in revenue each year.",
+      "She studied cosmetic science at university."
+    ],
+    "collocations": [
+      "cosmetic surgery",
+      "cosmetic product",
+      "cosmetic industry"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-couture",
+    "word": "couture",
+    "phonetic": "/kuːˈtjʊr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the design and manufacture of fashionable clothes to a client's specific requirements",
+    "definitionZh": "高级定制时装",
+    "examples": [
+      "Paris is the world capital of haute couture.",
+      "The designer showcased her latest couture collection at Fashion Week."
+    ],
+    "collocations": [
+      "haute couture",
+      "couture collection",
+      "couture designer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crochet",
+    "word": "crochet",
+    "phonetic": "/kroʊˈʃeɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a handicraft in which yarn is made into fabric using a hooked needle",
+    "definitionZh": "钩编；钩针编织",
+    "examples": [
+      "She learned crochet from her grandmother.",
+      "The baby blanket was made using a simple crochet pattern."
+    ],
+    "collocations": [
+      "crochet hook",
+      "crochet pattern",
+      "learn to crochet"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-drape",
+    "word": "drape",
+    "phonetic": "/dreɪp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to arrange cloth or clothing loosely over something",
+    "definitionZh": "悬挂；覆盖；披挂",
+    "examples": [
+      "She draped a shawl over her shoulders to keep warm.",
+      "The fabric was draped elegantly across the mannequin."
+    ],
+    "collocations": [
+      "drape over",
+      "drape fabric",
+      "loosely draped"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-embellish",
+    "word": "embellish",
+    "phonetic": "/ɪmˈbelɪʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something more attractive by adding decorative details",
+    "definitionZh": "装饰；点缀",
+    "examples": [
+      "The dress was embellished with tiny sequins and beads.",
+      "She embellished the gift wrapping with a silk ribbon."
+    ],
+    "collocations": [
+      "embellish with",
+      "richly embellished",
+      "embellish a design"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ensemble-b4",
+    "word": "ensemble",
+    "phonetic": "/ɒnˈsɒmbəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of items viewed as a whole, especially a set of clothes worn together",
+    "definitionZh": "全套服装；整体搭配",
+    "examples": [
+      "Her ensemble of a blazer, silk blouse, and trousers was very professional.",
+      "The designer presented a stunning winter ensemble at the show."
+    ],
+    "collocations": [
+      "fashion ensemble",
+      "elegant ensemble",
+      "complete ensemble"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exfoliate",
+    "word": "exfoliate",
+    "phonetic": "/eksˈfoʊlieɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to remove dead skin cells from the surface of the skin",
+    "definitionZh": "去角质",
+    "examples": [
+      "She exfoliates her face twice a week with a gentle scrub.",
+      "Exfoliating regularly helps to keep the skin smooth and glowing."
+    ],
+    "collocations": [
+      "exfoliate the skin",
+      "gently exfoliate",
+      "exfoliating scrub"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-facial",
+    "word": "facial",
+    "phonetic": "/ˈfeɪʃəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of or relating to the face; also a beauty treatment for the face",
+    "definitionZh": "面部的；面部护理",
+    "examples": [
+      "She booked a facial treatment at the spa for the weekend.",
+      "Facial expressions communicate emotions without words."
+    ],
+    "collocations": [
+      "facial expression",
+      "facial treatment",
+      "facial mask"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fashion",
+    "word": "fashion",
+    "phonetic": "/ˈfæʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a popular or current style of clothing, hair, or behavior",
+    "definitionZh": "时尚；时装",
+    "examples": [
+      "Paris and Milan are regarded as the fashion capitals of the world.",
+      "Fashion trends change from season to season."
+    ],
+    "collocations": [
+      "fashion industry",
+      "fashion designer",
+      "fashion trend"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-flair",
+    "word": "flair",
+    "phonetic": "/fler/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a natural talent or instinctive ability, especially in style or design",
+    "definitionZh": "天赋；才华；时尚感",
+    "examples": [
+      "She has a flair for combining colors in unexpected ways.",
+      "His natural flair for design led him to a career in architecture."
+    ],
+    "collocations": [
+      "natural flair",
+      "artistic flair",
+      "flair for style"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-flannel",
+    "word": "flannel",
+    "phonetic": "/ˈflænəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft woven fabric, typically made of wool or cotton",
+    "definitionZh": "法兰绒",
+    "examples": [
+      "He wore a flannel shirt on the camping trip.",
+      "Flannel sheets are cozy and warm during winter months."
+    ],
+    "collocations": [
+      "flannel shirt",
+      "cotton flannel",
+      "flannel pajamas"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fleece",
+    "word": "fleece",
+    "phonetic": "/fliːs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft warm fabric with a texture similar to sheep's wool, or the wool of a sheep",
+    "definitionZh": "羊毛；抓绒面料",
+    "examples": [
+      "She zipped up her fleece jacket before heading into the cold.",
+      "Polar fleece is a popular material for outdoor clothing."
+    ],
+    "collocations": [
+      "fleece jacket",
+      "polar fleece",
+      "fleece lining"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fragrance",
+    "word": "fragrance",
+    "phonetic": "/ˈfreɪɡrəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a pleasant, sweet smell; a perfume or cologne",
+    "definitionZh": "芳香；香味",
+    "examples": [
+      "The fragrance of fresh flowers filled the room.",
+      "She launched her own line of fragrances last year."
+    ],
+    "collocations": [
+      "floral fragrance",
+      "fragrance-free",
+      "subtle fragrance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-glamour",
+    "word": "glamour",
+    "phonetic": "/ˈɡlæmər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an attractive or exciting quality that makes things seem appealing",
+    "definitionZh": "魅力；光彩",
+    "examples": [
+      "Old Hollywood glamour inspires many modern fashion designers.",
+      "The glamour of the red carpet event attracted celebrities from around the world."
+    ],
+    "collocations": [
+      "Hollywood glamour",
+      "add glamour",
+      "glamour and style"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-groom",
+    "word": "groom",
+    "phonetic": "/ɡruːm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to brush and clean the coat of an animal; to make oneself neat and tidy",
+    "definitionZh": "打扮；梳理；使整洁",
+    "examples": [
+      "He groomed himself carefully before the job interview.",
+      "She grooms her dog every weekend to keep its coat shiny."
+    ],
+    "collocations": [
+      "well-groomed",
+      "groom oneself",
+      "personal grooming"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gym",
+    "word": "gym",
+    "phonetic": "/dʒɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a room or building equipped for physical exercise and training",
+    "definitionZh": "健身房；体育馆",
+    "examples": [
+      "She goes to the gym every morning before work.",
+      "The gym has a wide range of equipment for strength training."
+    ],
+    "collocations": [
+      "go to the gym",
+      "gym membership",
+      "gym equipment"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hairstyle",
+    "word": "hairstyle",
+    "phonetic": "/ˈherstaɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a particular way in which a person's hair is cut or arranged",
+    "definitionZh": "发型",
+    "examples": [
+      "She tried a new hairstyle for the summer.",
+      "His hairstyle was inspired by a popular celebrity look."
+    ],
+    "collocations": [
+      "trendy hairstyle",
+      "new hairstyle",
+      "hairstyle change"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-heel",
+    "word": "heel",
+    "phonetic": "/hiːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the back part of the foot below the ankle; the raised part of a shoe",
+    "definitionZh": "脚后跟；鞋跟",
+    "examples": [
+      "She wore high heels to the formal dinner.",
+      "The heel of her boot broke while she was walking down the street."
+    ],
+    "collocations": [
+      "high heel",
+      "heel height",
+      "stiletto heel"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hemline",
+    "word": "hemline",
+    "phonetic": "/ˈhemlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the level of the lower edge of a garment such as a skirt or dress",
+    "definitionZh": "裙摆；下摆线",
+    "examples": [
+      "The hemline of her dress fell just above the knee.",
+      "Fashion historians often track hemline trends over the decades."
+    ],
+    "collocations": [
+      "raise the hemline",
+      "hemline length",
+      "uneven hemline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hike-b4",
+    "word": "hike",
+    "phonetic": "/haɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long walk in the countryside or wilderness",
+    "definitionZh": "远足；徒步旅行",
+    "examples": [
+      "We went on a hike through the mountain trails last weekend.",
+      "A morning hike is a great way to start the day."
+    ],
+    "collocations": [
+      "go on a hike",
+      "nature hike",
+      "hiking trail"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hobby",
+    "word": "hobby",
+    "phonetic": "/ˈhɒbi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an activity done regularly in one's leisure time for pleasure",
+    "definitionZh": "爱好；业余爱好",
+    "examples": [
+      "Photography has been her hobby since childhood.",
+      "Having a hobby helps reduce stress and improve mental health."
+    ],
+    "collocations": [
+      "favorite hobby",
+      "take up a hobby",
+      "hobby shop"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hydrate",
+    "word": "hydrate",
+    "phonetic": "/ˈhaɪdreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to supply water to the body or skin to maintain moisture",
+    "definitionZh": "补水；保湿",
+    "examples": [
+      "It is important to hydrate well during exercise.",
+      "This cream hydrates the skin and prevents dryness."
+    ],
+    "collocations": [
+      "stay hydrated",
+      "hydrate the skin",
+      "properly hydrate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hygiene-b4",
+    "word": "hygiene",
+    "phonetic": "/ˈhaɪdʒiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "practices and conditions that help maintain health and prevent disease",
+    "definitionZh": "卫生；保健",
+    "examples": [
+      "Good personal hygiene is essential for preventing illness.",
+      "The restaurant was praised for its high standards of hygiene."
+    ],
+    "collocations": [
+      "personal hygiene",
+      "dental hygiene",
+      "hygiene standards"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jogging",
+    "word": "jogging",
+    "phonetic": "/ˈdʒɒɡɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the activity of running at a steady, gentle pace as a form of exercise",
+    "definitionZh": "慢跑",
+    "examples": [
+      "She goes jogging in the park every morning.",
+      "Jogging is one of the simplest forms of cardiovascular exercise."
+    ],
+    "collocations": [
+      "go jogging",
+      "jogging path",
+      "morning jogging"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-knit",
+    "word": "knit",
+    "phonetic": "/nɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make fabric by interlocking loops of yarn with knitting needles",
+    "definitionZh": "编织；针织",
+    "examples": [
+      "She knit a warm scarf for her son during the winter.",
+      "Learning to knit can be a relaxing and productive hobby."
+    ],
+    "collocations": [
+      "knit a sweater",
+      "hand-knit",
+      "knit fabric"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lace",
+    "word": "lace",
+    "phonetic": "/leɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a delicate fabric made of yarn or thread in an open web-like pattern",
+    "definitionZh": "蕾丝；花边",
+    "examples": [
+      "The wedding dress was trimmed with beautiful white lace.",
+      "Lace curtains let in soft light while maintaining privacy."
+    ],
+    "collocations": [
+      "lace curtain",
+      "lace trim",
+      "lace dress"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lather",
+    "word": "lather",
+    "phonetic": "/ˈlæðər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a frothy white mass of bubbles produced by soap or detergent when mixed with water",
+    "definitionZh": "泡沫",
+    "examples": [
+      "He worked the soap into a rich lather before shaving.",
+      "The shampoo produces a luxurious lather that cleanses thoroughly."
+    ],
+    "collocations": [
+      "rich lather",
+      "work up a lather",
+      "soap lather"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-leather",
+    "word": "leather",
+    "phonetic": "/ˈleðər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "material made from the skin of an animal by tanning",
+    "definitionZh": "皮革",
+    "examples": [
+      "She bought a leather handbag at the Italian market.",
+      "Genuine leather ages beautifully with proper care."
+    ],
+    "collocations": [
+      "leather jacket",
+      "genuine leather",
+      "leather goods"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-legging",
+    "word": "legging",
+    "phonetic": "/ˈleɡɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "tight-fitting stretch pants, typically worn for exercise or casual wear",
+    "definitionZh": "紧身裤；打底裤",
+    "examples": [
+      "She wore black leggings and a long sweater for a casual day out.",
+      "Yoga leggings are designed for maximum comfort and flexibility."
+    ],
+    "collocations": [
+      "yoga legging",
+      "black leggings",
+      "stretch legging"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-leisure",
+    "word": "leisure",
+    "phonetic": "/ˈleʒər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "free time when one is not working or occupied; relaxation",
+    "definitionZh": "休闲；闲暇",
+    "examples": [
+      "She spends her leisure time reading novels and painting.",
+      "The resort offers many leisure activities for guests."
+    ],
+    "collocations": [
+      "leisure time",
+      "leisure activity",
+      "at leisure"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lipstick",
+    "word": "lipstick",
+    "phonetic": "/ˈlɪpstɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cosmetic product applied to the lips for color",
+    "definitionZh": "口红；唇膏",
+    "examples": [
+      "She chose a bold red lipstick for the evening event.",
+      "Matte lipstick has become increasingly popular in recent years."
+    ],
+    "collocations": [
+      "red lipstick",
+      "matte lipstick",
+      "apply lipstick"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lotion",
+    "word": "lotion",
+    "phonetic": "/ˈloʊʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a liquid preparation applied to the skin for moisturizing or medicinal purposes",
+    "definitionZh": "乳液；护肤液",
+    "examples": [
+      "She applied hand lotion after washing the dishes.",
+      "Sunscreen lotion should be reapplied every two hours."
+    ],
+    "collocations": [
+      "body lotion",
+      "hand lotion",
+      "moisturizing lotion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manicure",
+    "word": "manicure",
+    "phonetic": "/ˈmænɪkjʊr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cosmetic treatment of the hands and fingernails",
+    "definitionZh": "美甲；修指甲",
+    "examples": [
+      "She treats herself to a manicure every two weeks.",
+      "A French manicure gives a clean, elegant look."
+    ],
+    "collocations": [
+      "French manicure",
+      "gel manicure",
+      "manicure set"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mascara",
+    "word": "mascara",
+    "phonetic": "/mæˈskærə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cosmetic applied to the eyelashes to make them look thicker and longer",
+    "definitionZh": "睫毛膏",
+    "examples": [
+      "Waterproof mascara stays on even during rainy weather.",
+      "She carefully applied mascara to her upper lashes."
+    ],
+    "collocations": [
+      "waterproof mascara",
+      "apply mascara",
+      "mascara wand"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-massage",
+    "word": "massage",
+    "phonetic": "/məˈsɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the rubbing and kneading of muscles and joints of the body to relieve tension",
+    "definitionZh": "按摩；推拿",
+    "examples": [
+      "A hot stone massage can relieve deep muscle tension.",
+      "She booked a massage at the spa to unwind after a stressful week."
+    ],
+    "collocations": [
+      "deep tissue massage",
+      "massage therapist",
+      "relaxing massage"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-moisturize",
+    "word": "moisturize",
+    "phonetic": "/ˈmɔɪstʃəraɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to apply a cream or lotion to the skin to keep it soft and hydrated",
+    "definitionZh": "保湿；润肤",
+    "examples": [
+      "She moisturizes her face every morning and night.",
+      "It is important to moisturize after exfoliating to restore hydration."
+    ],
+    "collocations": [
+      "moisturize the skin",
+      "moisturizing cream",
+      "deeply moisturize"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-necklace",
+    "word": "necklace",
+    "phonetic": "/ˈnekləs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of jewelry worn around the neck",
+    "definitionZh": "项链",
+    "examples": [
+      "She received a pearl necklace as a graduation gift.",
+      "The gold necklace complemented her evening dress perfectly."
+    ],
+    "collocations": [
+      "pearl necklace",
+      "gold necklace",
+      "pendant necklace"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-needlework",
+    "word": "needlework",
+    "phonetic": "/ˈniːdəlwɜːrk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art or practice of sewing or embroidery",
+    "definitionZh": "针线活；刺绣",
+    "examples": [
+      "Her grandmother was known for her exquisite needlework.",
+      "Needlework was once considered an essential skill for young women."
+    ],
+    "collocations": [
+      "fine needlework",
+      "needlework pattern",
+      "traditional needlework"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ornament-b4",
+    "word": "ornament",
+    "phonetic": "/ˈɔːrnəmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an object designed to add beauty or decoration",
+    "definitionZh": "装饰品；摆设",
+    "examples": [
+      "She hung glass ornaments on the Christmas tree.",
+      "The shelf was filled with colorful ornaments from her travels."
+    ],
+    "collocations": [
+      "decorative ornament",
+      "Christmas ornament",
+      "ornament collection"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-palette-b4",
+    "word": "palette",
+    "phonetic": "/ˈpælɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a range of colors used in a particular design; a board for mixing paints",
+    "definitionZh": "调色板；色彩范围",
+    "examples": [
+      "The makeup palette included twelve different eyeshadow shades.",
+      "She chose a warm color palette for the autumn collection."
+    ],
+    "collocations": [
+      "color palette",
+      "makeup palette",
+      "neutral palette"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pamper",
+    "word": "pamper",
+    "phonetic": "/ˈpæmpər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to treat with excessive care and attention; to indulge",
+    "definitionZh": "呵护；纵容",
+    "examples": [
+      "She pampered herself with a spa day after a tough week.",
+      "The luxury hotel pampers its guests with world-class amenities."
+    ],
+    "collocations": [
+      "pamper yourself",
+      "pamper session",
+      "pampered guest"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pastime",
+    "word": "pastime",
+    "phonetic": "/ˈpæstaɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an activity done for enjoyment when one is not working",
+    "definitionZh": "消遣；娱乐活动",
+    "examples": [
+      "Reading is her favorite pastime on rainy afternoons.",
+      "Baseball is often called America's national pastime."
+    ],
+    "collocations": [
+      "favorite pastime",
+      "popular pastime",
+      "national pastime"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pedicure",
+    "word": "pedicure",
+    "phonetic": "/ˈpedɪkjʊr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cosmetic treatment of the feet and toenails",
+    "definitionZh": "足部护理；修脚",
+    "examples": [
+      "She got a pedicure before her beach vacation.",
+      "The salon offers manicures and pedicures at a discount on Tuesdays."
+    ],
+    "collocations": [
+      "spa pedicure",
+      "gel pedicure",
+      "pedicure treatment"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-perfume",
+    "word": "perfume",
+    "phonetic": "/pərˈfjuːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fragrant liquid applied to the body to give a pleasant scent",
+    "definitionZh": "香水",
+    "examples": [
+      "She sprayed a little perfume on her wrists before leaving.",
+      "The perfume was a blend of jasmine and sandalwood."
+    ],
+    "collocations": [
+      "wear perfume",
+      "perfume bottle",
+      "floral perfume"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pilates",
+    "word": "pilates",
+    "phonetic": "/pɪˈlɑːtɪz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of exercises using controlled movements to improve flexibility and strength",
+    "definitionZh": "普拉提",
+    "examples": [
+      "She practices pilates three times a week to improve her core strength.",
+      "Pilates is an excellent low-impact workout for people of all ages."
+    ],
+    "collocations": [
+      "pilates class",
+      "mat pilates",
+      "pilates instructor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plaid",
+    "word": "plaid",
+    "phonetic": "/plæd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a pattern of crisscrossed horizontal and vertical lines in multiple colors",
+    "definitionZh": "格子呢；格子花纹",
+    "examples": [
+      "He wore a plaid flannel shirt for the autumn outing.",
+      "Plaid patterns are a timeless classic in fashion."
+    ],
+    "collocations": [
+      "plaid shirt",
+      "plaid pattern",
+      "plaid skirt"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ponytail",
+    "word": "ponytail",
+    "phonetic": "/ˈpoʊniteɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hairstyle in which the hair is drawn back and tied at the back of the head",
+    "definitionZh": "马尾辫",
+    "examples": [
+      "She pulled her hair into a quick ponytail before the workout.",
+      "A sleek ponytail is a simple yet elegant hairstyle for formal events."
+    ],
+    "collocations": [
+      "high ponytail",
+      "low ponytail",
+      "sleek ponytail"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-posture-b4",
+    "word": "posture",
+    "phonetic": "/ˈpɒstʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the position in which someone holds their body when standing or sitting",
+    "definitionZh": "姿势；体态",
+    "examples": [
+      "Good posture is important for preventing back pain.",
+      "Yoga helps improve posture and body alignment."
+    ],
+    "collocations": [
+      "good posture",
+      "improve posture",
+      "poor posture"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-quilting",
+    "word": "quilting",
+    "phonetic": "/ˈkwɪltɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the craft of sewing layers of fabric together to make a quilt",
+    "definitionZh": "绗缝；拼布工艺",
+    "examples": [
+      "Quilting has been a beloved craft in rural communities for centuries.",
+      "She joined a quilting circle to learn traditional patchwork techniques."
+    ],
+    "collocations": [
+      "quilting pattern",
+      "quilting bee",
+      "quilting fabric"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-recreation",
+    "word": "recreation",
+    "phonetic": "/ˌrekrɪˈeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "activity done for enjoyment when one is not working",
+    "definitionZh": "娱乐；消遣",
+    "examples": [
+      "The community center offers many recreation programs for families.",
+      "Outdoor recreation activities include hiking, fishing, and camping."
+    ],
+    "collocations": [
+      "outdoor recreation",
+      "recreation center",
+      "recreation area"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-relaxation",
+    "word": "relaxation",
+    "phonetic": "/ˌriːlækˈseɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being free from tension and anxiety",
+    "definitionZh": "放松；休息",
+    "examples": [
+      "A warm bath is a great way to promote relaxation.",
+      "Relaxation techniques such as deep breathing can reduce stress."
+    ],
+    "collocations": [
+      "deep relaxation",
+      "relaxation technique",
+      "muscle relaxation"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ribbon",
+    "word": "ribbon",
+    "phonetic": "/ˈrɪbən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, narrow strip of fabric used for tying or decoration",
+    "definitionZh": "丝带；缎带",
+    "examples": [
+      "She tied a red ribbon around the gift box.",
+      "The little girl wore a pink ribbon in her hair."
+    ],
+    "collocations": [
+      "silk ribbon",
+      "tie a ribbon",
+      "ribbon bow"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rinse",
+    "word": "rinse",
+    "phonetic": "/rɪns/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to wash lightly with clean water to remove soap or impurities",
+    "definitionZh": "冲洗；漂洗",
+    "examples": [
+      "Rinse the vegetables thoroughly under running water.",
+      "She rinsed the shampoo out of her hair in the shower."
+    ],
+    "collocations": [
+      "rinse thoroughly",
+      "rinse off",
+      "quick rinse"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-robe",
+    "word": "robe",
+    "phonetic": "/roʊb/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, loose outer garment reaching to the ankles",
+    "definitionZh": "长袍；浴袍",
+    "examples": [
+      "She wrapped herself in a fluffy bathrobe after the shower.",
+      "The hotel provided guests with comfortable cotton robes."
+    ],
+    "collocations": [
+      "bathrobe",
+      "silk robe",
+      "dressing robe"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-routine",
+    "word": "routine",
+    "phonetic": "/ruːˈtiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sequence of actions regularly followed; a fixed program",
+    "definitionZh": "日常；常规",
+    "examples": [
+      "Her morning skincare routine takes about twenty minutes.",
+      "Establishing a daily exercise routine can improve overall health."
+    ],
+    "collocations": [
+      "daily routine",
+      "skincare routine",
+      "workout routine"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-satin",
+    "word": "satin",
+    "phonetic": "/ˈsætɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a smooth, glossy fabric, typically made of silk",
+    "definitionZh": "缎子；绸缎",
+    "examples": [
+      "The bride's dress was made from ivory satin.",
+      "Satin pillowcases are said to be gentler on the hair and skin."
+    ],
+    "collocations": [
+      "satin dress",
+      "satin pillowcase",
+      "satin finish"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-seamstress",
+    "word": "seamstress",
+    "phonetic": "/ˈsiːmstrəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a woman who sews, especially one who makes her living by sewing",
+    "definitionZh": "女裁缝",
+    "examples": [
+      "The seamstress altered the dress to fit her perfectly.",
+      "She worked as a seamstress in a small tailor shop downtown."
+    ],
+    "collocations": [
+      "skilled seamstress",
+      "professional seamstress",
+      "local seamstress"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shampoo",
+    "word": "shampoo",
+    "phonetic": "/ʃæmˈpuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a liquid preparation for washing the hair",
+    "definitionZh": "洗发水",
+    "examples": [
+      "She switched to a sulfate-free shampoo for healthier hair.",
+      "The shampoo has a pleasant lavender scent."
+    ],
+    "collocations": [
+      "hair shampoo",
+      "shampoo bottle",
+      "anti-dandruff shampoo"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shawl",
+    "word": "shawl",
+    "phonetic": "/ʃɔːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large piece of fabric worn over the shoulders or head for warmth",
+    "definitionZh": "披肩；围巾",
+    "examples": [
+      "She wrapped a wool shawl around her shoulders on the chilly evening.",
+      "The cashmere shawl was a gift from her trip to India."
+    ],
+    "collocations": [
+      "wool shawl",
+      "knitted shawl",
+      "wrap a shawl"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shimmer",
+    "word": "shimmer",
+    "phonetic": "/ˈʃɪmər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to shine with a soft, slightly wavering light",
+    "definitionZh": "闪烁；微光",
+    "examples": [
+      "The sequins on her dress shimmered under the stage lights.",
+      "The lake shimmered in the golden afternoon sunlight."
+    ],
+    "collocations": [
+      "shimmer and shine",
+      "soft shimmer",
+      "golden shimmer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-skincare",
+    "word": "skincare",
+    "phonetic": "/ˈskɪnker/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of caring for the skin, especially through cosmetic products",
+    "definitionZh": "护肤",
+    "examples": [
+      "A consistent skincare routine can prevent premature aging.",
+      "The skincare brand uses only natural ingredients in its products."
+    ],
+    "collocations": [
+      "skincare routine",
+      "skincare product",
+      "natural skincare"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slender",
+    "word": "slender",
+    "phonetic": "/ˈslendər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "gracefully thin; slim in figure",
+    "definitionZh": "苗条的；纤细的",
+    "examples": [
+      "She has a slender figure that suits almost any style of clothing.",
+      "The model walked down the runway with slender grace."
+    ],
+    "collocations": [
+      "slender figure",
+      "slender build",
+      "slender waist"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-soothe",
+    "word": "soothe",
+    "phonetic": "/suːð/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to gently calm or relieve pain or discomfort",
+    "definitionZh": "舒缓；抚慰",
+    "examples": [
+      "Aloe vera gel can soothe sunburned skin.",
+      "The gentle music was designed to soothe and relax the listener."
+    ],
+    "collocations": [
+      "soothe the skin",
+      "soothe pain",
+      "soothing effect"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spa",
+    "word": "spa",
+    "phonetic": "/spɑː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place providing health and beauty treatments through mineral springs or baths",
+    "definitionZh": "水疗中心；温泉",
+    "examples": [
+      "She spent the afternoon at the spa enjoying a facial and massage.",
+      "The resort has a world-class spa with thermal pools."
+    ],
+    "collocations": [
+      "day spa",
+      "spa treatment",
+      "luxury spa"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spandex",
+    "word": "spandex",
+    "phonetic": "/ˈspændeks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a synthetic elastic fabric used for tight-fitting garments",
+    "definitionZh": "氨纶；弹力纤维",
+    "examples": [
+      "Athletic wear is often made with spandex for flexibility.",
+      "The swimsuit contained spandex to ensure a comfortable fit."
+    ],
+    "collocations": [
+      "spandex blend",
+      "spandex fabric",
+      "stretch spandex"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stitch",
+    "word": "stitch",
+    "phonetic": "/stɪtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a loop of thread or yarn resulting from a single pass of a needle in sewing or knitting",
+    "definitionZh": "针脚；缝线",
+    "examples": [
+      "She used tiny stitches to repair the torn fabric.",
+      "Cross-stitch is a popular form of counted-thread embroidery."
+    ],
+    "collocations": [
+      "cross-stitch",
+      "stitch pattern",
+      "drop a stitch"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stretch",
+    "word": "stretch",
+    "phonetic": "/stretʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to extend or lengthen the body or muscles to full length",
+    "definitionZh": "拉伸；伸展",
+    "examples": [
+      "She always stretches before and after her workout.",
+      "Stretching regularly improves flexibility and reduces injury risk."
+    ],
+    "collocations": [
+      "stretch muscles",
+      "stretching exercise",
+      "stretch out"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-suede",
+    "word": "suede",
+    "phonetic": "/sweɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "leather with the flesh side rubbed to make a soft nap",
+    "definitionZh": "绒面革；麂皮",
+    "examples": [
+      "She bought a pair of suede boots for the autumn season.",
+      "Suede requires special care to prevent water damage."
+    ],
+    "collocations": [
+      "suede jacket",
+      "suede boots",
+      "faux suede"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sunscreen-b4",
+    "word": "sunscreen",
+    "phonetic": "/ˈsʌnskriːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cream or lotion applied to the skin to protect it from the sun's ultraviolet rays",
+    "definitionZh": "防晒霜",
+    "examples": [
+      "Apply sunscreen before going outdoors to prevent sunburn.",
+      "Dermatologists recommend using sunscreen with at least SPF 30."
+    ],
+    "collocations": [
+      "apply sunscreen",
+      "sunscreen lotion",
+      "SPF sunscreen"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sweatshirt",
+    "word": "sweatshirt",
+    "phonetic": "/ˈswetʃɜːrt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a loose, warm garment typically made of cotton, worn for casual wear or exercise",
+    "definitionZh": "运动衫；卫衣",
+    "examples": [
+      "He wore a gray sweatshirt and joggers to the supermarket.",
+      "Oversized sweatshirts have become a popular streetwear trend."
+    ],
+    "collocations": [
+      "hooded sweatshirt",
+      "oversized sweatshirt",
+      "crew-neck sweatshirt"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tailor",
+    "word": "tailor",
+    "phonetic": "/ˈteɪlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person whose occupation is making fitted clothes for individual customers",
+    "definitionZh": "裁缝",
+    "examples": [
+      "The tailor adjusted the suit to fit him perfectly.",
+      "She took the dress to a tailor for alterations before the event."
+    ],
+    "collocations": [
+      "master tailor",
+      "tailor-made",
+      "visit the tailor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tan",
+    "word": "tan",
+    "phonetic": "/tæn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a golden-brown color of skin developed after exposure to the sun",
+    "definitionZh": "晒黑；棕褐色",
+    "examples": [
+      "She got a nice tan during her beach holiday.",
+      "Spray tan offers a sunless alternative for a bronze glow."
+    ],
+    "collocations": [
+      "golden tan",
+      "sun tan",
+      "spray tan"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tint",
+    "word": "tint",
+    "phonetic": "/tɪnt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a shade or variety of a color; a slight coloring",
+    "definitionZh": "色调；淡色",
+    "examples": [
+      "The sky had a pinkish tint during the sunset.",
+      "She chose a lip tint for a more natural makeup look."
+    ],
+    "collocations": [
+      "light tint",
+      "lip tint",
+      "rosy tint"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tone",
+    "word": "tone",
+    "phonetic": "/toʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the general character or feel; also the firmness of muscles or skin",
+    "definitionZh": "色调；肌肉紧实度",
+    "examples": [
+      "She exercises regularly to improve her muscle tone.",
+      "The warm tones in the painting create a cozy atmosphere."
+    ],
+    "collocations": [
+      "skin tone",
+      "muscle tone",
+      "warm tone"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trend",
+    "word": "trend",
+    "phonetic": "/trend/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a general direction in which something is developing or changing",
+    "definitionZh": "趋势；潮流",
+    "examples": [
+      "Sustainability is a growing trend in the fashion industry.",
+      "She always keeps up with the latest beauty trends."
+    ],
+    "collocations": [
+      "fashion trend",
+      "follow a trend",
+      "trending style"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trim",
+    "word": "trim",
+    "phonetic": "/trɪm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make neat or of the required size by cutting away excess",
+    "definitionZh": "修剪；修整",
+    "examples": [
+      "She went to the salon to trim the ends of her hair.",
+      "He trimmed his beard neatly before the interview."
+    ],
+    "collocations": [
+      "trim hair",
+      "neatly trimmed",
+      "trim the edges"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tuck",
+    "word": "tuck",
+    "phonetic": "/tʌk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to push or fold into a small space; to make a fold in a garment",
+    "definitionZh": "塞入；折叠",
+    "examples": [
+      "She tucked her blouse into her skirt for a polished look.",
+      "The tailor made a tuck in the waistband to improve the fit."
+    ],
+    "collocations": [
+      "tuck in",
+      "tuck away",
+      "nip and tuck"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tunic",
+    "word": "tunic",
+    "phonetic": "/ˈtjuːnɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a loose-fitting garment reaching to the thighs or knees",
+    "definitionZh": "束腰外衣；长上衣",
+    "examples": [
+      "She wore a flowing tunic over leggings for a comfortable outfit.",
+      "Tunics were a common garment in ancient Rome."
+    ],
+    "collocations": [
+      "cotton tunic",
+      "tunic dress",
+      "flowing tunic"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tweed",
+    "word": "tweed",
+    "phonetic": "/twiːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a rough-surfaced woolen cloth, typically of mixed colors, originally from Scotland",
+    "definitionZh": "粗花呢",
+    "examples": [
+      "He wore a classic tweed jacket to the countryside event.",
+      "Harris tweed is a famous fabric produced in the Scottish islands."
+    ],
+    "collocations": [
+      "tweed jacket",
+      "Harris tweed",
+      "tweed coat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-unwind",
+    "word": "unwind",
+    "phonetic": "/ˌʌnˈwaɪnd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to relax after a period of work or tension",
+    "definitionZh": "放松；解除紧张",
+    "examples": [
+      "She likes to unwind by taking a long bath in the evening.",
+      "Reading a book is a great way to unwind after a busy day."
+    ],
+    "collocations": [
+      "unwind after work",
+      "time to unwind",
+      "unwind and relax"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-velvet",
+    "word": "velvet",
+    "phonetic": "/ˈvelvɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a closely woven fabric with a thick short pile on one side",
+    "definitionZh": "天鹅绒",
+    "examples": [
+      "The curtains were made of deep red velvet.",
+      "Velvet dresses are a popular choice for winter events."
+    ],
+    "collocations": [
+      "velvet dress",
+      "crushed velvet",
+      "velvet cushion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wig",
+    "word": "wig",
+    "phonetic": "/wɪɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a covering of synthetic or natural hair worn on the head",
+    "definitionZh": "假发",
+    "examples": [
+      "She wore a wig while undergoing chemotherapy treatment.",
+      "Wigs are commonly used in theater and film productions."
+    ],
+    "collocations": [
+      "wear a wig",
+      "synthetic wig",
+      "lace-front wig"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-workout",
+    "word": "workout",
+    "phonetic": "/ˈwɜːrkaʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a session of vigorous physical exercise",
+    "definitionZh": "锻炼；健身",
+    "examples": [
+      "Her daily workout includes running and strength training.",
+      "A good workout can boost your mood and energy levels."
+    ],
+    "collocations": [
+      "daily workout",
+      "intense workout",
+      "workout routine"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wrinkle",
+    "word": "wrinkle",
+    "phonetic": "/ˈrɪŋkəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a slight line or fold in the skin, especially as caused by aging",
+    "definitionZh": "皱纹",
+    "examples": [
+      "Anti-aging creams claim to reduce fine wrinkles.",
+      "She smiled, and the wrinkles around her eyes deepened."
+    ],
+    "collocations": [
+      "fine wrinkle",
+      "wrinkle cream",
+      "wrinkle-free"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-yoga-b4",
+    "word": "yoga",
+    "phonetic": "/ˈjoʊɡə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a practice of physical, mental, and spiritual disciplines originating from India",
+    "definitionZh": "瑜伽",
+    "examples": [
+      "She practices yoga every morning to start her day with mindfulness.",
+      "Yoga improves flexibility, balance, and mental clarity."
+    ],
+    "collocations": [
+      "yoga class",
+      "yoga mat",
+      "practice yoga"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

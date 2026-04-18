@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-acupuncture",
+    "word": "acupuncture",
+    "phonetic": "/ˈækjʊpʌŋktʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of complementary medicine involving the insertion of thin needles into the skin at specific points",
+    "definitionZh": "针灸",
+    "examples": [
+      "Many patients report that acupuncture helped relieve their chronic pain.",
+      "Acupuncture has been practiced in China for thousands of years."
+    ],
+    "collocations": [
+      "acupuncture treatment",
+      "acupuncture therapy",
+      "acupuncture point"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-addiction",
+    "word": "addiction",
+    "phonetic": "/əˈdɪkʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the fact or condition of being dependent on a particular substance or activity",
+    "definitionZh": "上瘾；成瘾",
+    "examples": [
+      "Drug addiction is a serious public health issue that requires long-term treatment.",
+      "Social media addiction is increasingly recognized as a mental health concern."
+    ],
+    "collocations": [
+      "drug addiction",
+      "addiction treatment",
+      "addiction recovery"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aerobic",
+    "word": "aerobic",
+    "phonetic": "/eəˈroʊbɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or requiring free oxygen; relating to exercise that improves cardiovascular fitness",
+    "definitionZh": "有氧的；需氧的",
+    "examples": [
+      "Aerobic exercise such as running and swimming improves heart health.",
+      "Doctors recommend at least 150 minutes of aerobic activity per week."
+    ],
+    "collocations": [
+      "aerobic exercise",
+      "aerobic fitness",
+      "aerobic activity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-balanced",
+    "word": "balanced",
+    "phonetic": "/ˈbælənst/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having different parts or elements properly proportioned",
+    "definitionZh": "均衡的；平衡的",
+    "examples": [
+      "A balanced diet includes fruits, vegetables, proteins, and whole grains.",
+      "Maintaining a balanced lifestyle is essential for mental well-being."
+    ],
+    "collocations": [
+      "balanced diet",
+      "balanced lifestyle",
+      "balanced nutrition"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bipolar",
+    "word": "bipolar",
+    "phonetic": "/baɪˈpoʊlər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a mental health condition characterized by extreme mood swings between mania and depression",
+    "definitionZh": "双极的；躁郁症的",
+    "examples": [
+      "Bipolar disorder requires careful management with medication and therapy.",
+      "People with bipolar disorder experience periods of extreme highs and lows."
+    ],
+    "collocations": [
+      "bipolar disorder",
+      "bipolar symptoms",
+      "bipolar treatment"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-burnout",
+    "word": "burnout",
+    "phonetic": "/ˈbɜːrnaʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "physical or mental collapse caused by overwork or stress",
+    "definitionZh": "职业倦怠；精疲力竭",
+    "examples": [
+      "Many healthcare workers experienced burnout during the pandemic.",
+      "Taking regular breaks helps prevent workplace burnout."
+    ],
+    "collocations": [
+      "job burnout",
+      "burnout syndrome",
+      "prevent burnout"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-caffeine",
+    "word": "caffeine",
+    "phonetic": "/ˈkæfiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stimulant compound found in tea, coffee, and other plants",
+    "definitionZh": "咖啡因",
+    "examples": [
+      "Too much caffeine can cause insomnia and increased heart rate.",
+      "Many energy drinks contain high levels of caffeine."
+    ],
+    "collocations": [
+      "caffeine intake",
+      "caffeine content",
+      "caffeine withdrawal"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cardiovascular",
+    "word": "cardiovascular",
+    "phonetic": "/ˌkɑːrdioʊˈvæskjʊlər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the heart and blood vessels",
+    "definitionZh": "心血管的",
+    "examples": [
+      "Regular exercise reduces the risk of cardiovascular disease.",
+      "Cardiovascular health is closely linked to diet and physical activity."
+    ],
+    "collocations": [
+      "cardiovascular disease",
+      "cardiovascular health",
+      "cardiovascular exercise"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cholesterol",
+    "word": "cholesterol",
+    "phonetic": "/kəˈlestərɒl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fatty substance found in the blood that can contribute to heart disease when elevated",
+    "definitionZh": "胆固醇",
+    "examples": [
+      "High cholesterol increases the risk of heart attack and stroke.",
+      "A diet low in saturated fat helps keep cholesterol levels in check."
+    ],
+    "collocations": [
+      "high cholesterol",
+      "cholesterol level",
+      "lower cholesterol"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-counseling",
+    "word": "counseling",
+    "phonetic": "/ˈkaʊnsəlɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "professional assistance and guidance in resolving personal, social, or psychological problems",
+    "definitionZh": "心理咨询；辅导",
+    "examples": [
+      "Grief counseling helped him cope with the loss of his father.",
+      "The school provides free counseling services for students."
+    ],
+    "collocations": [
+      "grief counseling",
+      "counseling session",
+      "career counseling"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dementia",
+    "word": "dementia",
+    "phonetic": "/dɪˈmenʃə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chronic condition characterized by memory loss, personality changes, and impaired reasoning",
+    "definitionZh": "痴呆症；失智症",
+    "examples": [
+      "Dementia affects millions of elderly people worldwide.",
+      "Early diagnosis of dementia allows for better care planning."
+    ],
+    "collocations": [
+      "dementia care",
+      "dementia symptoms",
+      "dementia patient"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-depression-b4",
+    "word": "depression",
+    "phonetic": "/dɪˈpreʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mental health disorder characterized by persistently depressed mood and loss of interest",
+    "definitionZh": "抑郁症；忧郁",
+    "examples": [
+      "Clinical depression is more than just feeling sad — it is a medical condition.",
+      "Antidepressant medication combined with therapy is effective for treating depression."
+    ],
+    "collocations": [
+      "clinical depression",
+      "suffer from depression",
+      "depression treatment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diabetes",
+    "word": "diabetes",
+    "phonetic": "/ˌdaɪəˈbiːtiːz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chronic disease in which the body cannot properly regulate blood sugar levels",
+    "definitionZh": "糖尿病",
+    "examples": [
+      "Type 2 diabetes can often be managed through diet and exercise.",
+      "The number of people living with diabetes has quadrupled in the past 40 years."
+    ],
+    "collocations": [
+      "type 2 diabetes",
+      "diabetes management",
+      "diabetes prevention"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dietary",
+    "word": "dietary",
+    "phonetic": "/ˈdaɪətəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or provided by diet",
+    "definitionZh": "饮食的；膳食的",
+    "examples": [
+      "Dietary fiber is important for maintaining digestive health.",
+      "The nutritionist created a personalized dietary plan for the patient."
+    ],
+    "collocations": [
+      "dietary fiber",
+      "dietary supplement",
+      "dietary guidelines"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endorphin",
+    "word": "endorphin",
+    "phonetic": "/enˈdɔːrfɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical produced by the body that relieves stress and pain, often released during exercise",
+    "definitionZh": "内啡肽",
+    "examples": [
+      "Exercise triggers the release of endorphins, which improve mood.",
+      "The runner's high is caused by a surge of endorphins during intense exercise."
+    ],
+    "collocations": [
+      "endorphin release",
+      "endorphin rush",
+      "natural endorphins"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-estrogen",
+    "word": "estrogen",
+    "phonetic": "/ˈestrədʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of hormones important for female reproductive development and regulation",
+    "definitionZh": "雌激素",
+    "examples": [
+      "Estrogen levels fluctuate during the menstrual cycle.",
+      "Hormone replacement therapy provides estrogen to relieve menopausal symptoms."
+    ],
+    "collocations": [
+      "estrogen levels",
+      "estrogen therapy",
+      "estrogen production"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fiber",
+    "word": "fiber",
+    "phonetic": "/ˈfaɪbər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance in food that passes through the body undigested, aiding digestion",
+    "definitionZh": "纤维；膳食纤维",
+    "examples": [
+      "A diet rich in fiber helps prevent constipation and promotes digestive health.",
+      "Whole grains, fruits, and vegetables are excellent sources of dietary fiber."
+    ],
+    "collocations": [
+      "dietary fiber",
+      "high-fiber",
+      "fiber intake"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fitness",
+    "word": "fitness",
+    "phonetic": "/ˈfɪtnəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the condition of being physically healthy and strong",
+    "definitionZh": "健康；体能",
+    "examples": [
+      "Regular exercise is the key to maintaining physical fitness.",
+      "The fitness program includes both cardio and strength training."
+    ],
+    "collocations": [
+      "physical fitness",
+      "fitness level",
+      "fitness program"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-glucose",
+    "word": "glucose",
+    "phonetic": "/ˈɡluːkoʊs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a simple sugar that is an important energy source in living organisms",
+    "definitionZh": "葡萄糖",
+    "examples": [
+      "The body converts carbohydrates into glucose for energy.",
+      "Diabetic patients must carefully monitor their blood glucose levels."
+    ],
+    "collocations": [
+      "blood glucose",
+      "glucose level",
+      "glucose tolerance"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hallucination",
+    "word": "hallucination",
+    "phonetic": "/həˌluːsɪˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an experience involving the perception of something not present, usually under mental disturbance",
+    "definitionZh": "幻觉",
+    "examples": [
+      "Hallucinations can be a symptom of severe mental illness.",
+      "High fever in children can sometimes cause visual hallucinations."
+    ],
+    "collocations": [
+      "visual hallucination",
+      "auditory hallucination",
+      "cause hallucinations"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hormone",
+    "word": "hormone",
+    "phonetic": "/ˈhɔːrmoʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical substance produced by the body that controls and regulates certain cells or organs",
+    "definitionZh": "激素；荷尔蒙",
+    "examples": [
+      "Growth hormone is released during sleep and stimulates body growth.",
+      "Hormonal imbalances can cause a wide range of health problems."
+    ],
+    "collocations": [
+      "growth hormone",
+      "hormone levels",
+      "hormone therapy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hydration",
+    "word": "hydration",
+    "phonetic": "/haɪˈdreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of providing adequate fluid to bodily tissues",
+    "definitionZh": "补水；水合作用",
+    "examples": [
+      "Proper hydration is essential for athletic performance.",
+      "Doctors emphasize the importance of hydration for recovering patients."
+    ],
+    "collocations": [
+      "proper hydration",
+      "hydration levels",
+      "stay hydrated"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hypertension",
+    "word": "hypertension",
+    "phonetic": "/ˌhaɪpərˈtenʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "abnormally high blood pressure",
+    "definitionZh": "高血压",
+    "examples": [
+      "Hypertension is often called the silent killer because it shows no obvious symptoms.",
+      "Reducing salt intake can help manage hypertension."
+    ],
+    "collocations": [
+      "arterial hypertension",
+      "treat hypertension",
+      "hypertension medication"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-immunization",
+    "word": "immunization",
+    "phonetic": "/ˌɪmjʊnaɪˈzeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of making a person immune to an infectious disease, typically by vaccination",
+    "definitionZh": "免疫接种；预防接种",
+    "examples": [
+      "Childhood immunization programs have nearly eliminated diseases like polio.",
+      "The government launched a mass immunization campaign against measles."
+    ],
+    "collocations": [
+      "immunization program",
+      "childhood immunization",
+      "immunization schedule"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insomnia",
+    "word": "insomnia",
+    "phonetic": "/ɪnˈsɒmniə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "habitual sleeplessness; inability to sleep",
+    "definitionZh": "失眠；失眠症",
+    "examples": [
+      "Chronic insomnia can lead to serious health problems over time.",
+      "Stress and anxiety are common causes of insomnia."
+    ],
+    "collocations": [
+      "chronic insomnia",
+      "suffer from insomnia",
+      "insomnia treatment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insulin",
+    "word": "insulin",
+    "phonetic": "/ˈɪnsəlɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hormone produced by the pancreas that regulates blood sugar levels",
+    "definitionZh": "胰岛素",
+    "examples": [
+      "People with type 1 diabetes must inject insulin daily.",
+      "The pancreas produces insulin to help cells absorb glucose from the blood."
+    ],
+    "collocations": [
+      "insulin injection",
+      "insulin resistance",
+      "insulin level"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intolerance",
+    "word": "intolerance",
+    "phonetic": "/ɪnˈtɒlərəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "inability to eat a food or take a drug without adverse effects",
+    "definitionZh": "不耐受；不耐症",
+    "examples": [
+      "Lactose intolerance causes bloating and discomfort after consuming dairy products.",
+      "Food intolerance is different from a food allergy."
+    ],
+    "collocations": [
+      "lactose intolerance",
+      "food intolerance",
+      "gluten intolerance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inoculate",
+    "word": "inoculate",
+    "phonetic": "/ɪˈnɒkjʊleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to treat with a vaccine to produce immunity against a disease",
+    "definitionZh": "接种；预防注射",
+    "examples": [
+      "Millions of children have been inoculated against measles.",
+      "The campaign aims to inoculate the entire population within six months."
+    ],
+    "collocations": [
+      "inoculate against",
+      "inoculate children",
+      "mass inoculation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mineral-health",
+    "word": "mineral",
+    "phonetic": "/ˈmɪnərəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an essential inorganic nutrient required by the body in small amounts for various functions",
+    "definitionZh": "矿物质（营养素）",
+    "examples": [
+      "Calcium and iron are essential minerals for the human body.",
+      "A varied diet ensures you get all the vitamins and minerals you need."
+    ],
+    "collocations": [
+      "essential minerals",
+      "mineral supplement",
+      "mineral intake"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neurological",
+    "word": "neurological",
+    "phonetic": "/ˌnjʊərəˈlɒdʒɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the anatomy, functions, and organic disorders of nerves and the nervous system",
+    "definitionZh": "神经学的；神经系统的",
+    "examples": [
+      "Parkinson's disease is a neurological disorder that affects movement.",
+      "The patient was referred for neurological testing after experiencing numbness."
+    ],
+    "collocations": [
+      "neurological disorder",
+      "neurological condition",
+      "neurological damage"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nutrient",
+    "word": "nutrient",
+    "phonetic": "/ˈnjuːtriənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance that provides nourishment essential for growth and maintenance of life",
+    "definitionZh": "营养素；营养物质",
+    "examples": [
+      "Fruits and vegetables are rich in essential nutrients.",
+      "Plants absorb nutrients from the soil through their roots."
+    ],
+    "collocations": [
+      "essential nutrient",
+      "nutrient-rich",
+      "nutrient absorption"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paralyze",
+    "word": "paralyze",
+    "phonetic": "/ˈpærəlaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause a person or body part to become partly or wholly incapable of movement",
+    "definitionZh": "使瘫痪；使麻痹",
+    "examples": [
+      "The spinal cord injury paralyzed him from the waist down.",
+      "Fear can paralyze a person and prevent them from making decisions."
+    ],
+    "collocations": [
+      "paralyzed from the waist down",
+      "paralyzed with fear",
+      "partially paralyzed"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-physiology",
+    "word": "physiology",
+    "phonetic": "/ˌfɪziˈɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of biology dealing with the normal functions of living organisms and their parts",
+    "definitionZh": "生理学",
+    "examples": [
+      "Understanding human physiology is fundamental to medical education.",
+      "Exercise physiology studies how the body responds to physical activity."
+    ],
+    "collocations": [
+      "human physiology",
+      "exercise physiology",
+      "physiology research"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-placebo",
+    "word": "placebo",
+    "phonetic": "/pləˈsiːboʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance with no therapeutic effect used as a control in testing new drugs",
+    "definitionZh": "安慰剂",
+    "examples": [
+      "Half the participants received the drug while the other half received a placebo.",
+      "The placebo effect shows that belief in treatment can influence outcomes."
+    ],
+    "collocations": [
+      "placebo effect",
+      "placebo group",
+      "placebo-controlled"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-posture",
+    "word": "posture",
+    "phonetic": "/ˈpɒstʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the position in which someone holds their body when standing or sitting",
+    "definitionZh": "姿势；体态",
+    "examples": [
+      "Poor posture can lead to chronic back and neck pain.",
+      "The physiotherapist recommended exercises to improve her posture."
+    ],
+    "collocations": [
+      "good posture",
+      "poor posture",
+      "improve posture"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prenatal",
+    "word": "prenatal",
+    "phonetic": "/priːˈneɪtəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "before birth; during or relating to pregnancy",
+    "definitionZh": "产前的；出生前的",
+    "examples": [
+      "Prenatal care is essential for the health of both mother and baby.",
+      "Prenatal vitamins help ensure the developing baby receives adequate nutrition."
+    ],
+    "collocations": [
+      "prenatal care",
+      "prenatal vitamins",
+      "prenatal screening"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-preventive",
+    "word": "preventive",
+    "phonetic": "/prɪˈventɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "designed to keep something undesirable such as illness from occurring",
+    "definitionZh": "预防的；防止的",
+    "examples": [
+      "Preventive medicine focuses on avoiding disease rather than treating it.",
+      "Regular check-ups are an important part of preventive healthcare."
+    ],
+    "collocations": [
+      "preventive care",
+      "preventive medicine",
+      "preventive measures"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-probiotic",
+    "word": "probiotic",
+    "phonetic": "/ˌproʊbaɪˈɒtɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a live microorganism that provides health benefits when consumed, especially for digestive health",
+    "definitionZh": "益生菌",
+    "examples": [
+      "Yogurt contains probiotics that support gut health.",
+      "Probiotic supplements are used to restore healthy bacteria after antibiotic treatment."
+    ],
+    "collocations": [
+      "probiotic supplement",
+      "probiotic food",
+      "probiotic bacteria"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-psychiatry",
+    "word": "psychiatry",
+    "phonetic": "/saɪˈkaɪətri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of medicine concerned with the diagnosis and treatment of mental illness",
+    "definitionZh": "精神病学；精神科",
+    "examples": [
+      "He studied psychiatry and now specializes in treating anxiety disorders.",
+      "Modern psychiatry combines medication with psychotherapy."
+    ],
+    "collocations": [
+      "forensic psychiatry",
+      "child psychiatry",
+      "psychiatry department"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-psychotherapy",
+    "word": "psychotherapy",
+    "phonetic": "/ˌsaɪkoʊˈθerəpi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the treatment of mental disorder by psychological rather than medical means",
+    "definitionZh": "心理治疗",
+    "examples": [
+      "Psychotherapy has proven effective for treating depression and anxiety.",
+      "The patient attended weekly psychotherapy sessions for six months."
+    ],
+    "collocations": [
+      "psychotherapy session",
+      "psychotherapy treatment",
+      "individual psychotherapy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sanitation",
+    "word": "sanitation",
+    "phonetic": "/ˌsænɪˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "conditions relating to public health, especially the provision of clean drinking water and sewage disposal",
+    "definitionZh": "卫生设施；环境卫生",
+    "examples": [
+      "Poor sanitation in developing countries leads to the spread of waterborne diseases.",
+      "Improving sanitation infrastructure is key to reducing cholera outbreaks."
+    ],
+    "collocations": [
+      "sanitation system",
+      "poor sanitation",
+      "sanitation facilities"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sedentary",
+    "word": "sedentary",
+    "phonetic": "/ˈsedəntəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "tending to spend much time seated; characterized by much sitting and little physical exercise",
+    "definitionZh": "久坐的；缺乏运动的",
+    "examples": [
+      "A sedentary lifestyle increases the risk of obesity and heart disease.",
+      "Office workers should take regular breaks to avoid sedentary behavior."
+    ],
+    "collocations": [
+      "sedentary lifestyle",
+      "sedentary behavior",
+      "sedentary work"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-serotonin",
+    "word": "serotonin",
+    "phonetic": "/ˌserəˈtoʊnɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical substance in the brain that contributes to feelings of well-being and happiness",
+    "definitionZh": "血清素；5-羟色胺",
+    "examples": [
+      "Low serotonin levels are associated with depression.",
+      "Exercise and sunlight exposure can naturally boost serotonin production."
+    ],
+    "collocations": [
+      "serotonin levels",
+      "serotonin production",
+      "serotonin reuptake"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stamina",
+    "word": "stamina",
+    "phonetic": "/ˈstæmɪnə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to sustain prolonged physical or mental effort",
+    "definitionZh": "耐力；毅力",
+    "examples": [
+      "Long-distance runners need exceptional stamina.",
+      "Regular training builds stamina and endurance over time."
+    ],
+    "collocations": [
+      "build stamina",
+      "physical stamina",
+      "mental stamina"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stigma",
+    "word": "stigma",
+    "phonetic": "/ˈstɪɡmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mark of disgrace associated with a particular circumstance, quality, or person",
+    "definitionZh": "耻辱；污名",
+    "examples": [
+      "The stigma surrounding mental illness prevents many people from seeking help.",
+      "Public education campaigns aim to reduce the stigma of addiction."
+    ],
+    "collocations": [
+      "social stigma",
+      "stigma of mental illness",
+      "reduce stigma"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stimulant",
+    "word": "stimulant",
+    "phonetic": "/ˈstɪmjʊlənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance that raises levels of physiological or nervous activity in the body",
+    "definitionZh": "兴奋剂；刺激物",
+    "examples": [
+      "Caffeine is the most widely consumed stimulant in the world.",
+      "Some stimulants are prescribed to treat attention deficit disorders."
+    ],
+    "collocations": [
+      "mild stimulant",
+      "stimulant drug",
+      "stimulant effect"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-strain",
+    "word": "strain",
+    "phonetic": "/streɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an injury to a muscle or tendon caused by overexertion; mental or emotional pressure",
+    "definitionZh": "拉伤；紧张；压力",
+    "examples": [
+      "The runner suffered a muscle strain in her right calf.",
+      "Long hours at work put a strain on his mental health."
+    ],
+    "collocations": [
+      "muscle strain",
+      "eye strain",
+      "emotional strain"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syndrome",
+    "word": "syndrome",
+    "phonetic": "/ˈsɪndroʊm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of symptoms which consistently occur together, indicating a particular disease or condition",
+    "definitionZh": "综合征",
+    "examples": [
+      "Chronic fatigue syndrome affects the patient's ability to perform daily tasks.",
+      "The doctor identified the collection of symptoms as a well-known syndrome."
+    ],
+    "collocations": [
+      "chronic fatigue syndrome",
+      "metabolic syndrome",
+      "syndrome diagnosis"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-therapeutic",
+    "word": "therapeutic",
+    "phonetic": "/ˌθerəˈpjuːtɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the healing of disease; having a beneficial effect on the body or mind",
+    "definitionZh": "治疗的；有疗效的",
+    "examples": [
+      "Gardening is often described as having therapeutic benefits for mental health.",
+      "The therapeutic effects of the new drug were demonstrated in clinical trials."
+    ],
+    "collocations": [
+      "therapeutic effect",
+      "therapeutic value",
+      "therapeutic approach"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thyroid",
+    "word": "thyroid",
+    "phonetic": "/ˈθaɪrɔɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large gland in the neck that produces hormones regulating growth and metabolism",
+    "definitionZh": "甲状腺",
+    "examples": [
+      "An underactive thyroid can cause weight gain and fatigue.",
+      "The doctor ordered blood tests to check thyroid function."
+    ],
+    "collocations": [
+      "thyroid gland",
+      "thyroid function",
+      "thyroid hormone"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-toxin",
+    "word": "toxin",
+    "phonetic": "/ˈtɒksɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a poisonous substance produced by living organisms",
+    "definitionZh": "毒素",
+    "examples": [
+      "The liver helps remove toxins from the body.",
+      "Bacterial toxins can cause food poisoning and other illnesses."
+    ],
+    "collocations": [
+      "environmental toxin",
+      "remove toxins",
+      "bacterial toxin"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-treadmill",
+    "word": "treadmill",
+    "phonetic": "/ˈtredmɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an exercise machine with a moving belt on which you walk or run in place",
+    "definitionZh": "跑步机",
+    "examples": [
+      "She runs on the treadmill for thirty minutes every morning.",
+      "The doctor used a treadmill test to evaluate the patient's cardiac fitness."
+    ],
+    "collocations": [
+      "treadmill test",
+      "run on a treadmill",
+      "treadmill exercise"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vitamin",
+    "word": "vitamin",
+    "phonetic": "/ˈvɪtəmɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an organic compound required by the body in small amounts for proper functioning",
+    "definitionZh": "维生素",
+    "examples": [
+      "Vitamin C is found in citrus fruits and helps boost the immune system.",
+      "A lack of certain vitamins can lead to serious health problems."
+    ],
+    "collocations": [
+      "vitamin supplement",
+      "vitamin deficiency",
+      "vitamin C"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wellness",
+    "word": "wellness",
+    "phonetic": "/ˈwelnəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being in good health, especially as an actively pursued goal",
+    "definitionZh": "健康；养生",
+    "examples": [
+      "The company offers wellness programs to support employee health.",
+      "Mental wellness is just as important as physical health."
+    ],
+    "collocations": [
+      "wellness program",
+      "wellness center",
+      "mental wellness"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-yoga",
+    "word": "yoga",
+    "phonetic": "/ˈjoʊɡə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a practice of physical, mental, and spiritual exercises originating in ancient India",
+    "definitionZh": "瑜伽",
+    "examples": [
+      "Yoga improves flexibility, balance, and mental clarity.",
+      "Many hospitals now offer yoga classes as part of their rehabilitation programs."
+    ],
+    "collocations": [
+      "yoga class",
+      "practice yoga",
+      "yoga exercises"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-zinc-health",
+    "word": "zinc",
+    "phonetic": "/zɪŋk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an essential trace mineral that supports immune function and wound healing",
+    "definitionZh": "锌（营养素）",
+    "examples": [
+      "Zinc supplements can help shorten the duration of the common cold.",
+      "Oysters, nuts, and seeds are rich sources of dietary zinc."
+    ],
+    "collocations": [
+      "zinc supplement",
+      "zinc deficiency",
+      "zinc intake"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abstinence",
+    "word": "abstinence",
+    "phonetic": "/ˈæbstɪnəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of restraining oneself from indulging in something, especially alcohol or drugs",
+    "definitionZh": "节制；戒绝",
+    "examples": [
+      "Complete abstinence from alcohol is recommended during pregnancy.",
+      "The rehabilitation program emphasizes abstinence from all addictive substances."
+    ],
+    "collocations": [
+      "alcohol abstinence",
+      "total abstinence",
+      "abstinence program"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-acupressure",
+    "word": "acupressure",
+    "phonetic": "/ˈækjʊpreʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a therapy involving the application of pressure to specific points on the body",
+    "definitionZh": "穴位按压疗法；指压",
+    "examples": [
+      "Acupressure on the wrist can help relieve nausea.",
+      "She uses acupressure techniques to manage her chronic headaches."
+    ],
+    "collocations": [
+      "acupressure point",
+      "acupressure therapy",
+      "acupressure technique"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-adrenal",
+    "word": "adrenal",
+    "phonetic": "/əˈdriːnəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the adrenal glands located above the kidneys that produce hormones",
+    "definitionZh": "肾上腺的",
+    "examples": [
+      "The adrenal glands release cortisol in response to stress.",
+      "Adrenal fatigue can result from prolonged periods of intense stress."
+    ],
+    "collocations": [
+      "adrenal gland",
+      "adrenal fatigue",
+      "adrenal function"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-adrenaline",
+    "word": "adrenaline",
+    "phonetic": "/əˈdrenəlɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hormone produced by the adrenal glands that increases heart rate and energy in stressful situations",
+    "definitionZh": "肾上腺素",
+    "examples": [
+      "The body releases adrenaline during the fight-or-flight response.",
+      "The sudden noise triggered a rush of adrenaline through his body."
+    ],
+    "collocations": [
+      "adrenaline rush",
+      "adrenaline surge",
+      "release adrenaline"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-antioxidant",
+    "word": "antioxidant",
+    "phonetic": "/ˌæntiˈɒksɪdənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance that inhibits oxidation and protects cells from damage by free radicals",
+    "definitionZh": "抗氧化剂",
+    "examples": [
+      "Berries are rich in antioxidants that help protect against disease.",
+      "Antioxidant supplements are widely promoted for their health benefits."
+    ],
+    "collocations": [
+      "antioxidant properties",
+      "antioxidant-rich",
+      "natural antioxidant"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-benzodiazepine",
+    "word": "benzodiazepine",
+    "phonetic": "/ˌbenzoʊdaɪˈæzɪpiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a class of drugs used to treat anxiety, insomnia, and seizures by depressing the central nervous system",
+    "definitionZh": "苯二氮卓类药物",
+    "examples": [
+      "Benzodiazepines are commonly prescribed for short-term anxiety relief.",
+      "Long-term use of benzodiazepines can lead to physical dependence."
+    ],
+    "collocations": [
+      "prescribe benzodiazepines",
+      "benzodiazepine withdrawal",
+      "benzodiazepine use"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blood-pressure",
+    "word": "blood pressure",
+    "phonetic": "/blʌd ˈpreʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the pressure of the blood in the circulatory system, related to the force of heartbeats",
+    "definitionZh": "血压",
+    "examples": [
+      "High blood pressure is a leading risk factor for heart disease.",
+      "The nurse measured the patient's blood pressure during the routine check-up."
+    ],
+    "collocations": [
+      "high blood pressure",
+      "blood pressure monitor",
+      "blood pressure reading"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-calcium",
+    "word": "calcium",
+    "phonetic": "/ˈkælsiəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mineral essential for building and maintaining strong bones and teeth",
+    "definitionZh": "钙",
+    "examples": [
+      "Dairy products are a primary source of calcium in the diet.",
+      "Calcium deficiency can lead to weakened bones and osteoporosis."
+    ],
+    "collocations": [
+      "calcium intake",
+      "calcium supplement",
+      "calcium-rich"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-convalescence",
+    "word": "convalescence",
+    "phonetic": "/ˌkɒnvəˈlesəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the gradual recovery of health and strength after illness or injury",
+    "definitionZh": "康复期；恢复期",
+    "examples": [
+      "Her convalescence after the operation took several weeks.",
+      "The seaside resort was popular as a place for convalescence."
+    ],
+    "collocations": [
+      "period of convalescence",
+      "convalescence home",
+      "slow convalescence"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cortisol",
+    "word": "cortisol",
+    "phonetic": "/ˈkɔːrtɪsɒl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hormone released by the adrenal glands in response to stress that regulates metabolism",
+    "definitionZh": "皮质醇",
+    "examples": [
+      "Chronic stress can lead to elevated cortisol levels in the body.",
+      "Cortisol plays an important role in regulating blood sugar and immune function."
+    ],
+    "collocations": [
+      "cortisol levels",
+      "cortisol production",
+      "high cortisol"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-detox",
+    "word": "detox",
+    "phonetic": "/ˈdiːtɒks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a process of removing toxic substances from the body",
+    "definitionZh": "排毒；解毒",
+    "examples": [
+      "The clinic offers a supervised detox program for alcohol dependency.",
+      "Detox diets claim to remove toxins from the body, though scientific evidence is limited."
+    ],
+    "collocations": [
+      "detox program",
+      "detox diet",
+      "alcohol detox"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dopamine",
+    "word": "dopamine",
+    "phonetic": "/ˈdoʊpəmiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a neurotransmitter in the brain associated with pleasure, motivation, and reward",
+    "definitionZh": "多巴胺",
+    "examples": [
+      "Dopamine is released when we experience something pleasurable.",
+      "Low dopamine levels are linked to conditions such as depression and Parkinson's disease."
+    ],
+    "collocations": [
+      "dopamine levels",
+      "dopamine release",
+      "dopamine receptor"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-electrolyte",
+    "word": "electrolyte",
+    "phonetic": "/ɪˈlektrəlaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mineral in the body that carries an electric charge and is essential for nerve and muscle function",
+    "definitionZh": "电解质",
+    "examples": [
+      "Sports drinks contain electrolytes to replenish what is lost through sweat.",
+      "An imbalance of electrolytes can cause muscle cramps and irregular heartbeat."
+    ],
+    "collocations": [
+      "electrolyte balance",
+      "electrolyte drink",
+      "electrolyte imbalance"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-geriatric",
+    "word": "geriatric",
+    "phonetic": "/ˌdʒeriˈætrɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the health care of elderly people",
+    "definitionZh": "老年医学的；老年的",
+    "examples": [
+      "The hospital has a specialized geriatric ward for elderly patients.",
+      "Geriatric medicine focuses on the unique health needs of aging populations."
+    ],
+    "collocations": [
+      "geriatric care",
+      "geriatric medicine",
+      "geriatric ward"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gluten",
+    "word": "gluten",
+    "phonetic": "/ˈɡluːtən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a protein found in wheat and other grains that can cause adverse reactions in some people",
+    "definitionZh": "谷蛋白；面筋",
+    "examples": [
+      "People with celiac disease must follow a strict gluten-free diet.",
+      "Gluten gives bread dough its elastic texture."
+    ],
+    "collocations": [
+      "gluten-free",
+      "gluten intolerance",
+      "gluten sensitivity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-immunity",
+    "word": "immunity",
+    "phonetic": "/ɪˈmjuːnəti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability of an organism to resist a particular infection or toxin",
+    "definitionZh": "免疫力",
+    "examples": [
+      "Vaccination helps build immunity against infectious diseases.",
+      "Natural immunity develops after recovering from certain infections."
+    ],
+    "collocations": [
+      "natural immunity",
+      "herd immunity",
+      "build immunity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intravenous",
+    "word": "intravenous",
+    "phonetic": "/ˌɪntrəˈviːnəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "administered into or occurring within a vein",
+    "definitionZh": "静脉内的；静脉注射的",
+    "examples": [
+      "The patient received intravenous fluids to treat dehydration.",
+      "Intravenous antibiotics are used for severe infections."
+    ],
+    "collocations": [
+      "intravenous drip",
+      "intravenous injection",
+      "intravenous therapy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lactose",
+    "word": "lactose",
+    "phonetic": "/ˈlæktoʊs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sugar present in milk that some people cannot digest",
+    "definitionZh": "乳糖",
+    "examples": [
+      "Lactose intolerance causes discomfort after consuming dairy products.",
+      "Many adults worldwide are unable to properly digest lactose."
+    ],
+    "collocations": [
+      "lactose intolerance",
+      "lactose-free",
+      "lactose content"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-malnutrition",
+    "word": "malnutrition",
+    "phonetic": "/ˌmælnjuːˈtrɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "lack of proper nutrition caused by not having enough food or not eating enough of the right things",
+    "definitionZh": "营养不良",
+    "examples": [
+      "Malnutrition remains a leading cause of death in developing countries.",
+      "Chronic malnutrition in children can lead to stunted growth and development."
+    ],
+    "collocations": [
+      "child malnutrition",
+      "severe malnutrition",
+      "malnutrition risk"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-melatonin",
+    "word": "melatonin",
+    "phonetic": "/ˌmeləˈtoʊnɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hormone that regulates the sleep-wake cycle, produced by the pineal gland",
+    "definitionZh": "褪黑素",
+    "examples": [
+      "Melatonin supplements are used to help people with insomnia fall asleep.",
+      "The body naturally produces melatonin in response to darkness."
+    ],
+    "collocations": [
+      "melatonin supplement",
+      "melatonin production",
+      "melatonin levels"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-migraine",
+    "word": "migraine",
+    "phonetic": "/ˈmaɪɡreɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a recurrent severe headache often accompanied by nausea and sensitivity to light",
+    "definitionZh": "偏头痛",
+    "examples": [
+      "She suffers from migraines that can last for several hours.",
+      "Stress and lack of sleep are common triggers for migraines."
+    ],
+    "collocations": [
+      "migraine attack",
+      "chronic migraine",
+      "migraine trigger"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neurotransmitter",
+    "word": "neurotransmitter",
+    "phonetic": "/ˌnjʊəroʊtrænzˈmɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical substance released by nerve cells to transmit signals to other cells",
+    "definitionZh": "神经递质",
+    "examples": [
+      "Serotonin is a neurotransmitter that helps regulate mood.",
+      "Imbalances in neurotransmitters can contribute to mental health disorders."
+    ],
+    "collocations": [
+      "neurotransmitter levels",
+      "neurotransmitter release",
+      "neurotransmitter imbalance"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-osteoporosis",
+    "word": "osteoporosis",
+    "phonetic": "/ˌɒstioʊpəˈroʊsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a condition causing bones to become weak and brittle due to loss of density",
+    "definitionZh": "骨质疏松症",
+    "examples": [
+      "Osteoporosis increases the risk of fractures, especially in the hip and spine.",
+      "Regular weight-bearing exercise helps prevent osteoporosis."
+    ],
+    "collocations": [
+      "osteoporosis risk",
+      "osteoporosis treatment",
+      "develop osteoporosis"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overdose",
+    "word": "overdose",
+    "phonetic": "/ˈoʊvərdoʊs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an excessive and dangerous dose of a drug",
+    "definitionZh": "用药过量；过量服药",
+    "examples": [
+      "An overdose of painkillers can be life-threatening.",
+      "Emergency services responded to several drug overdose cases over the weekend."
+    ],
+    "collocations": [
+      "drug overdose",
+      "overdose death",
+      "accidental overdose"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-palliative",
+    "word": "palliative",
+    "phonetic": "/ˈpæliətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relieving pain or symptoms without addressing the underlying cause of a disease",
+    "definitionZh": "姑息的；缓和的",
+    "examples": [
+      "Palliative care aims to improve quality of life for terminally ill patients.",
+      "The treatment was palliative rather than curative."
+    ],
+    "collocations": [
+      "palliative care",
+      "palliative treatment",
+      "palliative medicine"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pandemic-response",
+    "word": "pandemic-response",
+    "phonetic": "/pænˈdemɪk rɪˈspɒns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "organized actions and measures taken to address and contain a widespread disease outbreak",
+    "definitionZh": "大流行病应对",
+    "examples": [
+      "The government's pandemic response included lockdowns and mass testing.",
+      "Effective pandemic response requires coordination between healthcare systems worldwide."
+    ],
+    "collocations": [
+      "pandemic response plan",
+      "global pandemic response",
+      "pandemic response team"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-potassium",
+    "word": "potassium",
+    "phonetic": "/pəˈtæsiəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mineral essential for proper muscle and nerve function",
+    "definitionZh": "钾",
+    "examples": [
+      "Bananas are well known as a good source of potassium.",
+      "Low potassium levels can cause muscle weakness and irregular heartbeat."
+    ],
+    "collocations": [
+      "potassium levels",
+      "potassium-rich",
+      "potassium deficiency"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prognosis",
+    "word": "prognosis",
+    "phonetic": "/prɒɡˈnoʊsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the likely course and outcome of a disease or ailment",
+    "definitionZh": "预后；预测",
+    "examples": [
+      "The doctor gave a positive prognosis for the patient's recovery.",
+      "Early detection of the disease significantly improves the prognosis."
+    ],
+    "collocations": [
+      "good prognosis",
+      "poor prognosis",
+      "prognosis for recovery"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prostate",
+    "word": "prostate",
+    "phonetic": "/ˈprɒsteɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a gland in the male reproductive system that produces fluid for semen",
+    "definitionZh": "前列腺",
+    "examples": [
+      "Prostate cancer is one of the most common cancers in older men.",
+      "Regular screening for prostate health is recommended for men over 50."
+    ],
+    "collocations": [
+      "prostate cancer",
+      "prostate exam",
+      "prostate gland"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-psychiatrist",
+    "word": "psychiatrist",
+    "phonetic": "/saɪˈkaɪətrɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a medical doctor who specializes in the diagnosis and treatment of mental illness",
+    "definitionZh": "精神科医生",
+    "examples": [
+      "The psychiatrist prescribed medication for the patient's severe depression.",
+      "Unlike psychologists, psychiatrists can prescribe medication."
+    ],
+    "collocations": [
+      "consult a psychiatrist",
+      "forensic psychiatrist",
+      "child psychiatrist"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resuscitate",
+    "word": "resuscitate",
+    "phonetic": "/rɪˈsʌsɪteɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to revive someone from unconsciousness or apparent death",
+    "definitionZh": "使复苏；使苏醒",
+    "examples": [
+      "Paramedics were able to resuscitate the drowning victim.",
+      "CPR is a critical skill used to resuscitate patients in cardiac arrest."
+    ],
+    "collocations": [
+      "resuscitate a patient",
+      "cardiopulmonary resuscitation",
+      "attempt to resuscitate"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-saturated-fat",
+    "word": "saturated fat",
+    "phonetic": "/ˈsætʃəreɪtɪd fæt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of fat found in animal products and some oils that can raise cholesterol levels",
+    "definitionZh": "饱和脂肪",
+    "examples": [
+      "A diet high in saturated fat increases the risk of heart disease.",
+      "Butter, cheese, and red meat are high in saturated fat."
+    ],
+    "collocations": [
+      "saturated fat intake",
+      "high in saturated fat",
+      "reduce saturated fat"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-schizophrenia",
+    "word": "schizophrenia",
+    "phonetic": "/ˌskɪtsəˈfriːniə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a severe mental disorder involving distortions in thinking, perception, and behavior",
+    "definitionZh": "精神分裂症",
+    "examples": [
+      "Schizophrenia typically appears in late adolescence or early adulthood.",
+      "Modern treatments help many people with schizophrenia live independent lives."
+    ],
+    "collocations": [
+      "paranoid schizophrenia",
+      "schizophrenia treatment",
+      "schizophrenia symptoms"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sedative",
+    "word": "sedative",
+    "phonetic": "/ˈsedətɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a drug used to calm a person or induce sleep",
+    "definitionZh": "镇静剂",
+    "examples": [
+      "The patient was given a mild sedative before the procedure.",
+      "Sedatives should only be taken under medical supervision."
+    ],
+    "collocations": [
+      "mild sedative",
+      "prescribe a sedative",
+      "sedative effect"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sodium",
+    "word": "sodium",
+    "phonetic": "/ˈsoʊdiəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical element found in salt, essential for body function but harmful in excess",
+    "definitionZh": "钠",
+    "examples": [
+      "Excessive sodium intake is linked to high blood pressure.",
+      "Processed foods often contain high levels of sodium."
+    ],
+    "collocations": [
+      "sodium intake",
+      "sodium content",
+      "low-sodium"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-steroid",
+    "word": "steroid",
+    "phonetic": "/ˈsterɔɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a synthetic hormone used to reduce inflammation or build muscle",
+    "definitionZh": "类固醇",
+    "examples": [
+      "The doctor prescribed steroids to treat the patient's severe asthma.",
+      "Anabolic steroids are banned in most professional sports."
+    ],
+    "collocations": [
+      "anabolic steroid",
+      "steroid treatment",
+      "steroid use"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-susceptible",
+    "word": "susceptible",
+    "phonetic": "/səˈseptɪbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "likely to be affected by a particular condition or influence",
+    "definitionZh": "易受影响的；易感的",
+    "examples": [
+      "Elderly people are more susceptible to respiratory infections.",
+      "Poor nutrition makes the body more susceptible to disease."
+    ],
+    "collocations": [
+      "susceptible to infection",
+      "highly susceptible",
+      "susceptible population"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tourniquet",
+    "word": "tourniquet",
+    "phonetic": "/ˈtɜːrnɪkɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device tied tightly around a limb to stop severe bleeding",
+    "definitionZh": "止血带",
+    "examples": [
+      "The paramedic applied a tourniquet to stop the bleeding from the wound.",
+      "Knowing how to use a tourniquet can save lives in emergency situations."
+    ],
+    "collocations": [
+      "apply a tourniquet",
+      "tourniquet application",
+      "emergency tourniquet"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-triage",
+    "word": "triage",
+    "phonetic": "/ˈtriːɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of determining the priority of patients' treatments based on the severity of their condition",
+    "definitionZh": "分诊；伤检分类",
+    "examples": [
+      "In the emergency room, triage nurses assess patients as they arrive.",
+      "The battlefield medic performed triage to identify the most critically wounded."
+    ],
+    "collocations": [
+      "triage nurse",
+      "triage system",
+      "triage assessment"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vaccination",
+    "word": "vaccination",
+    "phonetic": "/ˌvæksɪˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the administration of a vaccine to stimulate immunity against a specific disease",
+    "definitionZh": "疫苗接种",
+    "examples": [
+      "Childhood vaccination programs have drastically reduced the incidence of many diseases.",
+      "The country achieved a 90% vaccination rate within six months."
+    ],
+    "collocations": [
+      "vaccination program",
+      "vaccination rate",
+      "mass vaccination"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vegan",
+    "word": "vegan",
+    "phonetic": "/ˈviːɡən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who does not eat or use animal products",
+    "definitionZh": "纯素食者；纯素主义者",
+    "examples": [
+      "A well-balanced vegan diet can provide all necessary nutrients.",
+      "The number of vegans has increased dramatically in recent years."
+    ],
+    "collocations": [
+      "vegan diet",
+      "vegan food",
+      "go vegan"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-analgesic",
+    "word": "analgesic",
+    "phonetic": "/ˌænəlˈdʒiːzɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a drug used to relieve pain without causing loss of consciousness",
+    "definitionZh": "止痛药",
+    "examples": [
+      "Aspirin is one of the most commonly used analgesics worldwide.",
+      "The doctor prescribed a stronger analgesic for the patient's chronic pain."
+    ],
+    "collocations": [
+      "mild analgesic",
+      "analgesic drug",
+      "analgesic effect"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endocrine",
+    "word": "endocrine",
+    "phonetic": "/ˈendəkrɪn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to glands which secrete hormones directly into the bloodstream",
+    "definitionZh": "内分泌的",
+    "examples": [
+      "The endocrine system regulates growth, metabolism, and reproduction.",
+      "Endocrine disruptors in the environment can interfere with hormone function."
+    ],
+    "collocations": [
+      "endocrine system",
+      "endocrine gland",
+      "endocrine disorder"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hemoglobin",
+    "word": "hemoglobin",
+    "phonetic": "/ˈhiːməɡloʊbɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a protein in red blood cells that carries oxygen throughout the body",
+    "definitionZh": "血红蛋白",
+    "examples": [
+      "Low hemoglobin levels can indicate anemia or iron deficiency.",
+      "Hemoglobin binds to oxygen in the lungs and releases it in body tissues."
+    ],
+    "collocations": [
+      "hemoglobin level",
+      "hemoglobin count",
+      "low hemoglobin"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

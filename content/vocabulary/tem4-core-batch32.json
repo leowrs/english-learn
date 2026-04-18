@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "vocab-continent",
+    "word": "continent",
+    "phonetic": "/ˈkɒntɪnənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "any of the world's main continuous expanses of land",
+    "definitionZh": "大陆；洲",
+    "examples": [
+      "Africa is the second-largest continent in the world.",
+      "She has traveled to every continent except Antarctica."
+    ],
+    "collocations": [
+      "African continent",
+      "across the continent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-equator-b4",
+    "word": "equator",
+    "phonetic": "/ɪˈkweɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an imaginary line drawn around the earth equally distant from both poles",
+    "definitionZh": "赤道",
+    "examples": [
+      "Countries near the equator tend to have a tropical climate.",
+      "The equator divides the earth into the Northern and Southern Hemispheres."
+    ],
+    "collocations": [
+      "near the equator",
+      "cross the equator"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tropics",
+    "word": "tropics",
+    "phonetic": "/ˈtrɒpɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the region between the Tropic of Cancer and the Tropic of Capricorn",
+    "definitionZh": "热带地区",
+    "examples": [
+      "Many exotic fruits are grown in the tropics.",
+      "Rainfall is abundant throughout the year in the tropics."
+    ],
+    "collocations": [
+      "in the tropics",
+      "tropical region"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-arctic",
+    "word": "arctic",
+    "phonetic": "/ˈɑːrktɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the regions around the North Pole; extremely cold",
+    "definitionZh": "北极的；极寒的",
+    "examples": [
+      "Arctic temperatures can drop below minus fifty degrees.",
+      "Polar bears are native to the Arctic region."
+    ],
+    "collocations": [
+      "Arctic Circle",
+      "arctic conditions"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-antarctic",
+    "word": "antarctic",
+    "phonetic": "/ænˈtɑːrktɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the regions around the South Pole",
+    "definitionZh": "南极的",
+    "examples": [
+      "Antarctic ice sheets contain about seventy percent of the world's fresh water.",
+      "Scientists conduct research at Antarctic stations year-round."
+    ],
+    "collocations": [
+      "Antarctic Peninsula",
+      "Antarctic expedition"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subtropical-b4",
+    "word": "subtropical",
+    "phonetic": "/ˌsʌbˈtrɒpɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the regions adjacent to or bordering on the tropics",
+    "definitionZh": "亚热带的",
+    "examples": [
+      "The subtropical climate supports a variety of crops.",
+      "Southern China has a subtropical climate with hot, humid summers."
+    ],
+    "collocations": [
+      "subtropical climate",
+      "subtropical region"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-maritime",
+    "word": "maritime",
+    "phonetic": "/ˈmærɪtaɪm/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "connected with the sea, especially in relation to seafaring or shipping",
+    "definitionZh": "海洋的；航海的",
+    "examples": [
+      "The country has a long maritime tradition.",
+      "Maritime trade routes connected Asia and Europe for centuries."
+    ],
+    "collocations": [
+      "maritime climate",
+      "maritime trade"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-continental-b4",
+    "word": "continental",
+    "phonetic": "/ˌkɒntɪˈnentəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "forming or belonging to a continent; relating to a continental climate with hot summers and cold winters",
+    "definitionZh": "大陆的；大陆性的",
+    "examples": [
+      "The continental climate features extreme temperature variations.",
+      "Continental breakfast typically includes bread, cheese, and coffee."
+    ],
+    "collocations": [
+      "continental climate",
+      "continental shelf"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-alpine-b4",
+    "word": "alpine",
+    "phonetic": "/ˈælpaɪn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to high mountains; growing or found in high mountain areas",
+    "definitionZh": "高山的；阿尔卑斯山的",
+    "examples": [
+      "Alpine meadows are covered with wildflowers in summer.",
+      "The alpine village is a popular ski destination."
+    ],
+    "collocations": [
+      "alpine region",
+      "alpine skiing"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-steppe-b4",
+    "word": "steppe",
+    "phonetic": "/step/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large area of flat, unforested grassland in southeastern Europe or Siberia",
+    "definitionZh": "草原；大草原",
+    "examples": [
+      "The Eurasian steppe stretches from Hungary to Mongolia.",
+      "Nomadic herders have lived on the steppe for thousands of years."
+    ],
+    "collocations": [
+      "Eurasian steppe",
+      "vast steppe"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marsh-b4",
+    "word": "marsh",
+    "phonetic": "/mɑːrʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of low-lying land that is flooded in wet seasons and typically remains waterlogged at all times",
+    "definitionZh": "沼泽；湿地",
+    "examples": [
+      "The marsh is home to many species of waterfowl.",
+      "Heavy rain turned the fields into a marsh."
+    ],
+    "collocations": [
+      "salt marsh",
+      "marshland"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-swamp-b4",
+    "word": "swamp",
+    "phonetic": "/swɒmp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of waterlogged ground; a bog or marsh",
+    "definitionZh": "沼泽地",
+    "examples": [
+      "Alligators inhabit the swamps of the southern United States.",
+      "The dense swamp was nearly impossible to cross on foot."
+    ],
+    "collocations": [
+      "mangrove swamp",
+      "swamp land"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-topography-b4",
+    "word": "topography",
+    "phonetic": "/təˈpɒɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the arrangement of the natural and artificial physical features of an area",
+    "definitionZh": "地形；地势",
+    "examples": [
+      "The topography of the region includes mountains, valleys, and rivers.",
+      "A detailed map shows the topography of the land."
+    ],
+    "collocations": [
+      "local topography",
+      "rugged topography"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cartography",
+    "word": "cartography",
+    "phonetic": "/kɑːrˈtɒɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the science or practice of drawing maps",
+    "definitionZh": "制图学；地图绘制",
+    "examples": [
+      "Cartography has been revolutionized by satellite technology.",
+      "Ancient cartography relied on the observations of explorers."
+    ],
+    "collocations": [
+      "digital cartography",
+      "history of cartography"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-atlas",
+    "word": "atlas",
+    "phonetic": "/ˈætləs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a book of maps or charts",
+    "definitionZh": "地图集",
+    "examples": [
+      "The teacher asked the students to open their atlases to page twelve.",
+      "A world atlas shows countries, cities, and geographical features."
+    ],
+    "collocations": [
+      "world atlas",
+      "road atlas"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-globe",
+    "word": "globe",
+    "phonetic": "/ɡloʊb/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a spherical model of the earth; the world",
+    "definitionZh": "地球仪；地球；世界",
+    "examples": [
+      "She spun the globe and pointed to where she wanted to travel.",
+      "People from across the globe attended the conference."
+    ],
+    "collocations": [
+      "around the globe",
+      "globe-trotter"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-meridian",
+    "word": "meridian",
+    "phonetic": "/məˈrɪdiən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a circle of constant longitude passing through a given place on the earth's surface and the terrestrial poles",
+    "definitionZh": "子午线；经线",
+    "examples": [
+      "The Prime Meridian passes through Greenwich, England.",
+      "Each meridian runs from the North Pole to the South Pole."
+    ],
+    "collocations": [
+      "Prime Meridian",
+      "meridian line"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coordinate",
+    "word": "coordinate",
+    "phonetic": "/koʊˈɔːrdɪnət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "each of a group of numbers used to indicate the position of a point, line, or plane",
+    "definitionZh": "坐标",
+    "examples": [
+      "Enter the GPS coordinates to find the exact location.",
+      "The map shows coordinates for each major landmark."
+    ],
+    "collocations": [
+      "GPS coordinate",
+      "map coordinates"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contour",
+    "word": "contour",
+    "phonetic": "/ˈkɒntʊər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an outline representing the shape or form of something; a line on a map joining points of equal height",
+    "definitionZh": "等高线；轮廓",
+    "examples": [
+      "Contour lines on the map indicate changes in elevation.",
+      "The contour of the mountain was visible against the sky."
+    ],
+    "collocations": [
+      "contour line",
+      "contour map"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-elevation",
+    "word": "elevation",
+    "phonetic": "/ˌelɪˈveɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the height above a given level, especially sea level",
+    "definitionZh": "海拔；高度",
+    "examples": [
+      "The elevation of the town is approximately 1,500 meters above sea level.",
+      "At higher elevations, the air becomes thinner."
+    ],
+    "collocations": [
+      "high elevation",
+      "elevation gain"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boundary",
+    "word": "boundary",
+    "phonetic": "/ˈbaʊndəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a line that marks the limits of an area; a dividing line",
+    "definitionZh": "边界；分界线",
+    "examples": [
+      "The river forms a natural boundary between the two countries.",
+      "Park rangers marked the boundary of the protected area."
+    ],
+    "collocations": [
+      "national boundary",
+      "boundary line"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-frontier",
+    "word": "frontier",
+    "phonetic": "/frʌnˈtɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a line or border separating two countries; the extreme limit of understanding or achievement",
+    "definitionZh": "边境；边界；前沿",
+    "examples": [
+      "Travelers crossed the frontier into the neighboring country.",
+      "Space exploration represents the final frontier of human endeavor."
+    ],
+    "collocations": [
+      "national frontier",
+      "frontier town"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outskirts",
+    "word": "outskirts",
+    "phonetic": "/ˈaʊtskɜːrts/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the outer parts of a town or city",
+    "definitionZh": "郊区；市郊",
+    "examples": [
+      "They live on the outskirts of the city.",
+      "New shopping centers have been built on the outskirts."
+    ],
+    "collocations": [
+      "on the outskirts",
+      "city outskirts"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-province",
+    "word": "province",
+    "phonetic": "/ˈprɒvɪns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a principal administrative division of certain countries or empires",
+    "definitionZh": "省；省份",
+    "examples": [
+      "China has many provinces, each with its own culture.",
+      "The province is known for its wine production."
+    ],
+    "collocations": [
+      "coastal province",
+      "remote province"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-territory",
+    "word": "territory",
+    "phonetic": "/ˈterɪtəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of land under the jurisdiction of a ruler or state",
+    "definitionZh": "领土；领地",
+    "examples": [
+      "The treaty defined the territory of each nation.",
+      "Animals often defend their territory from intruders."
+    ],
+    "collocations": [
+      "disputed territory",
+      "uncharted territory"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-colony",
+    "word": "colony",
+    "phonetic": "/ˈkɒləni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a country or area under the full or partial political control of another country",
+    "definitionZh": "殖民地",
+    "examples": [
+      "India was once a British colony.",
+      "The former colony gained independence in 1960."
+    ],
+    "collocations": [
+      "former colony",
+      "colonial rule"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-homeland",
+    "word": "homeland",
+    "phonetic": "/ˈhoʊmlænd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person's or a people's native land",
+    "definitionZh": "祖国；故乡",
+    "examples": [
+      "Many refugees dream of returning to their homeland.",
+      "She felt a deep connection to her homeland."
+    ],
+    "collocations": [
+      "ancestral homeland",
+      "return to homeland"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diaspora",
+    "word": "diaspora",
+    "phonetic": "/daɪˈæspərə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the dispersion or spread of a people from their original homeland",
+    "definitionZh": "散居；流散",
+    "examples": [
+      "The Chinese diaspora has communities on every continent.",
+      "The diaspora maintained cultural ties to the homeland."
+    ],
+    "collocations": [
+      "global diaspora",
+      "diaspora community"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-emigrant",
+    "word": "emigrant",
+    "phonetic": "/ˈemɪɡrənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who leaves their own country in order to settle permanently in another",
+    "definitionZh": "移民（移出国外的人）",
+    "examples": [
+      "Many emigrants left Ireland during the famine.",
+      "The emigrant community established cultural centers abroad."
+    ],
+    "collocations": [
+      "political emigrant",
+      "emigrant community"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exile",
+    "word": "exile",
+    "phonetic": "/ˈeksaɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being barred from one's native country; a person who lives away from their native country",
+    "definitionZh": "流放；流亡；流亡者",
+    "examples": [
+      "The poet lived in exile for twenty years.",
+      "Political exiles gathered in the neighboring country."
+    ],
+    "collocations": [
+      "go into exile",
+      "political exile"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-expatriate",
+    "word": "expatriate",
+    "phonetic": "/eksˈpætrɪət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who lives outside their native country",
+    "definitionZh": "侨民；旅居国外者",
+    "examples": [
+      "Many expatriates work in international companies.",
+      "The expatriate community often gathers for cultural events."
+    ],
+    "collocations": [
+      "expatriate community",
+      "expatriate worker"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-naturalize",
+    "word": "naturalize",
+    "phonetic": "/ˈnætʃərəlaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to admit a foreigner to the citizenship of a country",
+    "definitionZh": "归化；入籍",
+    "examples": [
+      "She was naturalized as a citizen after living in the country for five years.",
+      "The process to naturalize can take several years."
+    ],
+    "collocations": [
+      "naturalized citizen",
+      "naturalize a foreigner"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anthropology",
+    "word": "anthropology",
+    "phonetic": "/ˌænθrəˈpɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the study of human societies and cultures and their development",
+    "definitionZh": "人类学",
+    "examples": [
+      "She studied anthropology at university.",
+      "Anthropology helps us understand different cultural practices."
+    ],
+    "collocations": [
+      "cultural anthropology",
+      "study anthropology"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-archaeology",
+    "word": "archaeology",
+    "phonetic": "/ˌɑːrkiˈɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the study of human history through the excavation of sites and the analysis of artifacts",
+    "definitionZh": "考古学",
+    "examples": [
+      "Archaeology has revealed much about ancient civilizations.",
+      "The archaeology of the site dates back to the Bronze Age."
+    ],
+    "collocations": [
+      "underwater archaeology",
+      "archaeological dig"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aboriginal",
+    "word": "aboriginal",
+    "phonetic": "/ˌæbəˈrɪdʒɪnəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "inhabiting or existing in a land from the earliest times; indigenous",
+    "definitionZh": "土著的；原住民的",
+    "examples": [
+      "Aboriginal art is an important cultural tradition in Australia.",
+      "The region has a rich aboriginal heritage."
+    ],
+    "collocations": [
+      "aboriginal people",
+      "aboriginal culture"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-polyglot",
+    "word": "polyglot",
+    "phonetic": "/ˈpɒliɡlɒt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who knows and is able to use several languages",
+    "definitionZh": "通晓多种语言的人",
+    "examples": [
+      "As a polyglot, she could communicate in six different languages.",
+      "The conference was filled with polyglots from around the world."
+    ],
+    "collocations": [
+      "skilled polyglot",
+      "natural polyglot"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-acclimatize",
+    "word": "acclimatize",
+    "phonetic": "/əˈklaɪmətaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to become accustomed to a new climate or to new conditions",
+    "definitionZh": "适应（新环境或气候）",
+    "examples": [
+      "It takes a few days to acclimatize to the high altitude.",
+      "The travelers needed time to acclimatize to the tropical heat."
+    ],
+    "collocations": [
+      "acclimatize to altitude",
+      "acclimatize to climate"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ashore",
+    "word": "ashore",
+    "phonetic": "/əˈʃɔːr/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "to or on the shore or land from the direction of the sea",
+    "definitionZh": "在岸上；向岸",
+    "examples": [
+      "The sailors went ashore for supplies.",
+      "Waves washed the debris ashore."
+    ],
+    "collocations": [
+      "go ashore",
+      "come ashore"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inland",
+    "word": "inland",
+    "phonetic": "/ˈɪnlænd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "situated in the interior of a country rather than on the coast",
+    "definitionZh": "内陆的；内地的",
+    "examples": [
+      "The inland areas receive less rainfall than the coast.",
+      "They traveled inland to explore the countryside."
+    ],
+    "collocations": [
+      "inland region",
+      "travel inland"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coastal",
+    "word": "coastal",
+    "phonetic": "/ˈkoʊstəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of or near a coast",
+    "definitionZh": "沿海的；海岸的",
+    "examples": [
+      "Coastal cities are more vulnerable to rising sea levels.",
+      "The coastal path offers stunning ocean views."
+    ],
+    "collocations": [
+      "coastal area",
+      "coastal erosion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lowland",
+    "word": "lowland",
+    "phonetic": "/ˈloʊlənd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "low-lying country or land",
+    "definitionZh": "低地；低洼地区",
+    "examples": [
+      "The lowlands are prone to flooding during heavy rains.",
+      "Rice is typically grown in fertile lowland areas."
+    ],
+    "collocations": [
+      "lowland area",
+      "lowland plain"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-highland-b4",
+    "word": "highland",
+    "phonetic": "/ˈhaɪlənd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of high or mountainous land",
+    "definitionZh": "高地；高原地区",
+    "examples": [
+      "The Scottish Highlands are famous for their rugged beauty.",
+      "Coffee grows well in tropical highlands."
+    ],
+    "collocations": [
+      "Scottish Highland",
+      "highland region"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-isthmus-b4",
+    "word": "isthmus",
+    "phonetic": "/ˈɪsθməs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a narrow strip of land with sea on either side, forming a link between two larger areas of land",
+    "definitionZh": "地峡",
+    "examples": [
+      "The Isthmus of Panama connects North and South America.",
+      "A canal was built across the isthmus to shorten shipping routes."
+    ],
+    "collocations": [
+      "narrow isthmus",
+      "Isthmus of Panama"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tributary-b4",
+    "word": "tributary",
+    "phonetic": "/ˈtrɪbjʊtəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a river or stream flowing into a larger river or lake",
+    "definitionZh": "支流",
+    "examples": [
+      "The Amazon has hundreds of tributaries.",
+      "The tributary joins the main river just south of the city."
+    ],
+    "collocations": [
+      "major tributary",
+      "river tributary"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-basin-b4",
+    "word": "basin",
+    "phonetic": "/ˈbeɪsən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of land drained by a river and its tributaries; a natural depression in the earth's surface",
+    "definitionZh": "盆地；流域",
+    "examples": [
+      "The Amazon Basin contains the world's largest tropical rainforest.",
+      "The basin was formed by ancient geological forces."
+    ],
+    "collocations": [
+      "river basin",
+      "drainage basin"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reservoir-b4",
+    "word": "reservoir",
+    "phonetic": "/ˈrezərvwɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large natural or artificial lake used as a source of water supply",
+    "definitionZh": "水库；蓄水池",
+    "examples": [
+      "The reservoir supplies drinking water to the entire city.",
+      "Water levels in the reservoir dropped during the dry season."
+    ],
+    "collocations": [
+      "water reservoir",
+      "reservoir capacity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-creek-b4",
+    "word": "creek",
+    "phonetic": "/kriːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stream or minor tributary of a river",
+    "definitionZh": "小溪；小河",
+    "examples": [
+      "Children played by the creek on hot summer days.",
+      "The creek winds through the forest before joining the river."
+    ],
+    "collocations": [
+      "babbling creek",
+      "mountain creek"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stream",
+    "word": "stream",
+    "phonetic": "/striːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, narrow river",
+    "definitionZh": "小河；溪流",
+    "examples": [
+      "A clear stream ran through the valley.",
+      "They crossed the stream by stepping on rocks."
+    ],
+    "collocations": [
+      "mountain stream",
+      "stream of water"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-waterway",
+    "word": "waterway",
+    "phonetic": "/ˈwɔːtərweɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a river, canal, or other route for travel by water",
+    "definitionZh": "水道；航道",
+    "examples": [
+      "The city's waterways are used for both transport and recreation.",
+      "The inland waterway connects several major cities."
+    ],
+    "collocations": [
+      "inland waterway",
+      "navigable waterway"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canal",
+    "word": "canal",
+    "phonetic": "/kəˈnæl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an artificial waterway constructed to allow the passage of boats or ships or to convey water for irrigation",
+    "definitionZh": "运河；水渠",
+    "examples": [
+      "The Suez Canal connects the Mediterranean Sea to the Red Sea.",
+      "Venice is famous for its network of canals."
+    ],
+    "collocations": [
+      "Panama Canal",
+      "canal network"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dam-b4",
+    "word": "dam",
+    "phonetic": "/dæm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a barrier constructed to hold back water and raise its level",
+    "definitionZh": "水坝；大坝",
+    "examples": [
+      "The dam generates hydroelectric power for the region.",
+      "Building the dam created a large artificial lake."
+    ],
+    "collocations": [
+      "hydroelectric dam",
+      "build a dam"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-levee",
+    "word": "levee",
+    "phonetic": "/ˈlevi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an embankment built to prevent the overflow of a river",
+    "definitionZh": "堤坝；防洪堤",
+    "examples": [
+      "The levee protected the town from the rising floodwaters.",
+      "Engineers reinforced the levee before the rainy season."
+    ],
+    "collocations": [
+      "flood levee",
+      "reinforce a levee"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wilderness-b4",
+    "word": "wilderness",
+    "phonetic": "/ˈwɪldərnɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an uncultivated, uninhabited, and inhospitable region",
+    "definitionZh": "荒野；荒原",
+    "examples": [
+      "They spent a week camping in the wilderness.",
+      "The national park preserves thousands of acres of wilderness."
+    ],
+    "collocations": [
+      "vast wilderness",
+      "wilderness area"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-forest",
+    "word": "forest",
+    "phonetic": "/ˈfɒrɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large area covered chiefly with trees and undergrowth",
+    "definitionZh": "森林",
+    "examples": [
+      "The ancient forest is home to rare species of birds.",
+      "Logging threatens the survival of tropical forests."
+    ],
+    "collocations": [
+      "dense forest",
+      "tropical forest"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jungle",
+    "word": "jungle",
+    "phonetic": "/ˈdʒʌŋɡəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of land overgrown with dense forest and tangled vegetation, typically in the tropics",
+    "definitionZh": "丛林；热带雨林",
+    "examples": [
+      "They hacked their way through the thick jungle.",
+      "The jungle teemed with exotic wildlife."
+    ],
+    "collocations": [
+      "tropical jungle",
+      "dense jungle"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shrub-b4",
+    "word": "shrub",
+    "phonetic": "/ʃrʌb/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a woody plant that is smaller than a tree, typically having multiple stems",
+    "definitionZh": "灌木",
+    "examples": [
+      "Flowering shrubs lined the garden path.",
+      "Desert shrubs are adapted to survive with very little water."
+    ],
+    "collocations": [
+      "flowering shrub",
+      "ornamental shrub"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grove-b4",
+    "word": "grove",
+    "phonetic": "/ɡroʊv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small wood or group of trees",
+    "definitionZh": "小树林；树丛",
+    "examples": [
+      "An olive grove stretched across the hillside.",
+      "We rested in the shade of a grove of oak trees."
+    ],
+    "collocations": [
+      "olive grove",
+      "palm grove"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-orchard",
+    "word": "orchard",
+    "phonetic": "/ˈɔːrtʃərd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of land planted with fruit trees",
+    "definitionZh": "果园",
+    "examples": [
+      "Apple orchards covered the rolling hills.",
+      "The orchard produces thousands of kilograms of cherries each year."
+    ],
+    "collocations": [
+      "apple orchard",
+      "cherry orchard"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vineyard-b4",
+    "word": "vineyard",
+    "phonetic": "/ˈvɪnjərd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a plantation of grapevines, typically producing grapes used in winemaking",
+    "definitionZh": "葡萄园",
+    "examples": [
+      "The vineyard produces award-winning wines.",
+      "We toured a vineyard in the French countryside."
+    ],
+    "collocations": [
+      "wine vineyard",
+      "vineyard tour"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pasture-b4",
+    "word": "pasture",
+    "phonetic": "/ˈpæstʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "land covered with grass and other low plants suitable for grazing animals",
+    "definitionZh": "牧场；草地",
+    "examples": [
+      "Cattle grazed in the green pasture.",
+      "The farmer moved the sheep to a new pasture."
+    ],
+    "collocations": [
+      "green pasture",
+      "grazing pasture"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ranch",
+    "word": "ranch",
+    "phonetic": "/ræntʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large farm, especially in the western US and Canada, where cattle or other animals are bred",
+    "definitionZh": "大牧场；农场",
+    "examples": [
+      "The ranch covers thousands of acres of open land.",
+      "Tourists can stay at a guest ranch and experience cowboy life."
+    ],
+    "collocations": [
+      "cattle ranch",
+      "guest ranch"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-farmland",
+    "word": "farmland",
+    "phonetic": "/ˈfɑːrmlænd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "land used for farming",
+    "definitionZh": "农田；农地",
+    "examples": [
+      "Rich farmland surrounds the small town.",
+      "Urban sprawl is reducing the amount of available farmland."
+    ],
+    "collocations": [
+      "fertile farmland",
+      "agricultural farmland"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-landscape-b4",
+    "word": "landscape",
+    "phonetic": "/ˈlændskeɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "all the visible features of an area of land, often considered in terms of their aesthetic appeal",
+    "definitionZh": "风景；景色；地形",
+    "examples": [
+      "The landscape of Tuscany is famous for its rolling hills.",
+      "The volcanic landscape was both harsh and beautiful."
+    ],
+    "collocations": [
+      "natural landscape",
+      "urban landscape"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scenery",
+    "word": "scenery",
+    "phonetic": "/ˈsiːnəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the natural features of a landscape considered in terms of their appearance",
+    "definitionZh": "风景；景色",
+    "examples": [
+      "The mountain scenery was absolutely breathtaking.",
+      "We stopped several times to admire the scenery along the road."
+    ],
+    "collocations": [
+      "beautiful scenery",
+      "mountain scenery"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-horizon",
+    "word": "horizon",
+    "phonetic": "/həˈraɪzən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the line at which the earth's surface and the sky appear to meet",
+    "definitionZh": "地平线；视野",
+    "examples": [
+      "The sun dipped below the horizon.",
+      "A ship appeared on the distant horizon."
+    ],
+    "collocations": [
+      "on the horizon",
+      "beyond the horizon"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-summit-b4",
+    "word": "summit",
+    "phonetic": "/ˈsʌmɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the highest point of a hill or mountain",
+    "definitionZh": "山顶；顶峰",
+    "examples": [
+      "They reached the summit after eight hours of climbing.",
+      "The summit offers a spectacular view of the surrounding peaks."
+    ],
+    "collocations": [
+      "mountain summit",
+      "reach the summit"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ridge-b4",
+    "word": "ridge",
+    "phonetic": "/rɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, narrow hilltop or mountain range; a narrow raised band on a surface",
+    "definitionZh": "山脊；山脉",
+    "examples": [
+      "The trail followed the ridge for several kilometers.",
+      "From the ridge, we could see valleys on both sides."
+    ],
+    "collocations": [
+      "mountain ridge",
+      "ridge line"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slope-b4",
+    "word": "slope",
+    "phonetic": "/sloʊp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a surface of which one end or side is at a higher level than another; a rising or falling surface",
+    "definitionZh": "斜坡；山坡",
+    "examples": [
+      "Skiers raced down the steep slope.",
+      "Houses were built along the slope of the hill."
+    ],
+    "collocations": [
+      "steep slope",
+      "mountain slope"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crater-b4",
+    "word": "crater",
+    "phonetic": "/ˈkreɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large, bowl-shaped cavity in the ground or on the surface of a planet, typically caused by an explosion or impact",
+    "definitionZh": "火山口；弹坑",
+    "examples": [
+      "The volcanic crater has filled with water to form a lake.",
+      "The meteorite left a massive crater in the desert."
+    ],
+    "collocations": [
+      "volcanic crater",
+      "impact crater"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-valley-b4",
+    "word": "valley",
+    "phonetic": "/ˈvæli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a low area of land between hills or mountains, typically with a river or stream flowing through it",
+    "definitionZh": "山谷；峡谷",
+    "examples": [
+      "The valley was covered in a blanket of morning mist.",
+      "Vineyards thrived in the fertile valley."
+    ],
+    "collocations": [
+      "river valley",
+      "valley floor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plain",
+    "word": "plain",
+    "phonetic": "/pleɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large area of flat land with few trees",
+    "definitionZh": "平原",
+    "examples": [
+      "The Great Plains stretch across central North America.",
+      "Buffalo once roamed the vast plains in huge herds."
+    ],
+    "collocations": [
+      "Great Plains",
+      "flat plain"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-earthquake-b4",
+    "word": "earthquake",
+    "phonetic": "/ˈɜːrθkweɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden violent shaking of the ground, typically caused by movements within the earth's crust",
+    "definitionZh": "地震",
+    "examples": [
+      "The earthquake measured 7.2 on the Richter scale.",
+      "Buildings collapsed during the devastating earthquake."
+    ],
+    "collocations": [
+      "major earthquake",
+      "earthquake damage"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cyclone-b4",
+    "word": "cyclone",
+    "phonetic": "/ˈsaɪkloʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of winds rotating inward to an area of low atmospheric pressure; a violent tropical storm",
+    "definitionZh": "气旋；旋风",
+    "examples": [
+      "The cyclone caused widespread destruction along the coast.",
+      "Forecasters tracked the cyclone as it moved toward land."
+    ],
+    "collocations": [
+      "tropical cyclone",
+      "cyclone warning"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hailstorm",
+    "word": "hailstorm",
+    "phonetic": "/ˈheɪlstɔːrm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a storm of heavy hail",
+    "definitionZh": "冰雹暴",
+    "examples": [
+      "The hailstorm damaged crops across the region.",
+      "Cars were dented by the severe hailstorm."
+    ],
+    "collocations": [
+      "severe hailstorm",
+      "sudden hailstorm"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-typhoon",
+    "word": "typhoon",
+    "phonetic": "/taɪˈfuːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tropical storm in the region of the Indian or western Pacific oceans",
+    "definitionZh": "台风",
+    "examples": [
+      "The typhoon brought destructive winds and heavy rainfall.",
+      "Schools were closed as the typhoon approached the coast."
+    ],
+    "collocations": [
+      "typhoon season",
+      "typhoon warning"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-precipitation-b4",
+    "word": "precipitation",
+    "phonetic": "/prɪˌsɪpɪˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "rain, snow, sleet, or hail that falls to the ground",
+    "definitionZh": "降水（量）",
+    "examples": [
+      "Annual precipitation in the desert is less than 250 millimeters.",
+      "The region experiences heavy precipitation during the monsoon season."
+    ],
+    "collocations": [
+      "annual precipitation",
+      "heavy precipitation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-humidity-b4",
+    "word": "humidity",
+    "phonetic": "/hjuːˈmɪdɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the amount of water vapor in the air",
+    "definitionZh": "湿度；潮湿",
+    "examples": [
+      "The high humidity made the heat feel even worse.",
+      "Tropical regions are characterized by high humidity."
+    ],
+    "collocations": [
+      "high humidity",
+      "relative humidity"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-barometer",
+    "word": "barometer",
+    "phonetic": "/bəˈrɒmɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an instrument measuring atmospheric pressure, used in forecasting the weather",
+    "definitionZh": "气压计；晴雨表",
+    "examples": [
+      "A falling barometer usually indicates an approaching storm.",
+      "The barometer showed a rapid drop in pressure."
+    ],
+    "collocations": [
+      "weather barometer",
+      "barometer reading"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-climate",
+    "word": "climate",
+    "phonetic": "/ˈklaɪmɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the weather conditions prevailing in an area in general or over a long period",
+    "definitionZh": "气候",
+    "examples": [
+      "The Mediterranean climate is characterized by warm, dry summers.",
+      "Climate change is affecting weather patterns around the world."
+    ],
+    "collocations": [
+      "climate change",
+      "tropical climate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-migration",
+    "word": "migration",
+    "phonetic": "/maɪˈɡreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "movement of people or animals from one region to another",
+    "definitionZh": "迁移；迁徙",
+    "examples": [
+      "The great wildebeest migration is one of nature's most spectacular events.",
+      "Human migration has shaped civilizations throughout history."
+    ],
+    "collocations": [
+      "mass migration",
+      "seasonal migration"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nomad",
+    "word": "nomad",
+    "phonetic": "/ˈnoʊmæd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who does not stay long in the same place; a wanderer",
+    "definitionZh": "游牧民；流浪者",
+    "examples": [
+      "Desert nomads travel with their herds in search of water.",
+      "Digital nomads work remotely while traveling the world."
+    ],
+    "collocations": [
+      "desert nomad",
+      "digital nomad"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wanderer",
+    "word": "wanderer",
+    "phonetic": "/ˈwɒndərər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who travels aimlessly; a person who does not settle in one place",
+    "definitionZh": "流浪者；漫游者",
+    "examples": [
+      "The wanderer had visited dozens of countries over the years.",
+      "She was a restless wanderer, never content to stay in one place."
+    ],
+    "collocations": [
+      "lonely wanderer",
+      "eternal wanderer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trailblazer",
+    "word": "trailblazer",
+    "phonetic": "/ˈtreɪlbleɪzər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who makes a new track through wild country; a pioneer or innovator",
+    "definitionZh": "开拓者；先驱",
+    "examples": [
+      "She was a trailblazer in the field of marine exploration.",
+      "Trailblazers marked the path for those who would follow."
+    ],
+    "collocations": [
+      "industry trailblazer",
+      "pioneer and trailblazer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-navigator",
+    "word": "navigator",
+    "phonetic": "/ˈnævɪɡeɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who directs the route or course of a ship, aircraft, or other form of transport",
+    "definitionZh": "导航员；领航员",
+    "examples": [
+      "The navigator plotted a course across the Pacific Ocean.",
+      "Early navigators relied on the stars to find their way."
+    ],
+    "collocations": [
+      "skilled navigator",
+      "satellite navigator"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-settler",
+    "word": "settler",
+    "phonetic": "/ˈsetlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who settles in an area, typically one with no or few previous inhabitants",
+    "definitionZh": "定居者；移民者",
+    "examples": [
+      "The first settlers arrived on the coast in the 17th century.",
+      "Settlers built farms and towns across the frontier."
+    ],
+    "collocations": [
+      "early settler",
+      "colonial settler"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-colonize",
+    "word": "colonize",
+    "phonetic": "/ˈkɒlənaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to send a group of settlers to a place and establish political control over it",
+    "definitionZh": "殖民；开拓",
+    "examples": [
+      "European powers colonized much of Africa and Asia.",
+      "Scientists debate whether humans will one day colonize Mars."
+    ],
+    "collocations": [
+      "colonize a territory",
+      "colonize a planet"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-metropolis",
+    "word": "metropolis",
+    "phonetic": "/mɪˈtrɒpəlɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the capital or chief city of a country or region; a very large and densely populated city",
+    "definitionZh": "大都市；首府",
+    "examples": [
+      "Tokyo is a bustling metropolis of over thirteen million people.",
+      "The small village eventually grew into a thriving metropolis."
+    ],
+    "collocations": [
+      "bustling metropolis",
+      "modern metropolis"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hamlet",
+    "word": "hamlet",
+    "phonetic": "/ˈhæmlɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small settlement, generally one smaller than a village",
+    "definitionZh": "小村庄",
+    "examples": [
+      "The tiny hamlet had only a dozen houses.",
+      "We passed through a quiet hamlet nestled in the hills."
+    ],
+    "collocations": [
+      "small hamlet",
+      "remote hamlet"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-township",
+    "word": "township",
+    "phonetic": "/ˈtaʊnʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a division of a county with some corporate powers",
+    "definitionZh": "乡镇；镇区",
+    "examples": [
+      "The township held elections for a new council.",
+      "Several small communities make up the township."
+    ],
+    "collocations": [
+      "local township",
+      "township government"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-borough",
+    "word": "borough",
+    "phonetic": "/ˈbʌrə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a town or district that is an administrative unit; a division of a large city",
+    "definitionZh": "自治区；行政区",
+    "examples": [
+      "Manhattan is one of the five boroughs of New York City.",
+      "The borough council approved the new development plan."
+    ],
+    "collocations": [
+      "city borough",
+      "borough council"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rendezvous",
+    "word": "rendezvous",
+    "phonetic": "/ˈrɒndɪvuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a meeting at an agreed time and place; a popular gathering spot",
+    "definitionZh": "约定地点；集合点",
+    "examples": [
+      "The cafe was their usual rendezvous.",
+      "The climbers set a rendezvous point at the base camp."
+    ],
+    "collocations": [
+      "rendezvous point",
+      "secret rendezvous"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-locale",
+    "word": "locale",
+    "phonetic": "/loʊˈkæl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place where something happens or is set, or that has particular events associated with it",
+    "definitionZh": "地点；场所",
+    "examples": [
+      "The film was shot in an exotic locale.",
+      "The restaurant is set in a charming locale by the river."
+    ],
+    "collocations": [
+      "exotic locale",
+      "picturesque locale"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-circumnavigate",
+    "word": "circumnavigate",
+    "phonetic": "/ˌsɜːrkəmˈnævɪɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to sail or travel all the way around something, especially the world",
+    "definitionZh": "环球航行；绕行",
+    "examples": [
+      "Magellan's expedition was the first to circumnavigate the globe.",
+      "It took them two years to circumnavigate the world by sailboat."
+    ],
+    "collocations": [
+      "circumnavigate the globe",
+      "circumnavigate the world"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-traverse",
+    "word": "traverse",
+    "phonetic": "/trəˈvɜːrs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to travel across or through",
+    "definitionZh": "横穿；穿越",
+    "examples": [
+      "They traversed the desert in three days.",
+      "The bridge traverses a deep gorge."
+    ],
+    "collocations": [
+      "traverse the terrain",
+      "traverse a distance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-waypoint",
+    "word": "waypoint",
+    "phonetic": "/ˈweɪpɔɪnt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stopping place on a journey; a point on a route defined by GPS coordinates",
+    "definitionZh": "航路点；途径点",
+    "examples": [
+      "The GPS showed the next waypoint on our route.",
+      "We set several waypoints to mark our progress on the map."
+    ],
+    "collocations": [
+      "GPS waypoint",
+      "navigation waypoint"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bearing",
+    "word": "bearing",
+    "phonetic": "/ˈbeərɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the direction or position of something relative to a fixed point; a compass direction",
+    "definitionZh": "方位；方向",
+    "examples": [
+      "The captain checked the bearing on the compass.",
+      "We lost our bearings in the dense fog."
+    ],
+    "collocations": [
+      "compass bearing",
+      "lose one's bearings"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-navigation",
+    "word": "navigation",
+    "phonetic": "/ˌnævɪˈɡeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process or activity of accurately determining one's position and planning a route",
+    "definitionZh": "导航；航行",
+    "examples": [
+      "Modern navigation relies heavily on satellite technology.",
+      "Celestial navigation was used by sailors for centuries."
+    ],
+    "collocations": [
+      "satellite navigation",
+      "celestial navigation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hinterland",
+    "word": "hinterland",
+    "phonetic": "/ˈhɪntərlænd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the remote areas of a country away from the coast or the banks of major rivers",
+    "definitionZh": "内陆地区；腹地",
+    "examples": [
+      "The port city served as a gateway to the vast hinterland.",
+      "Few tourists venture into the hinterland beyond the resort areas."
+    ],
+    "collocations": [
+      "rural hinterland",
+      "vast hinterland"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mesa-b4",
+    "word": "mesa",
+    "phonetic": "/ˈmeɪsə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an isolated flat-topped hill with steep sides, found in arid regions",
+    "definitionZh": "平顶山；方山",
+    "examples": [
+      "The mesa rose dramatically from the desert floor.",
+      "Ancient peoples once built settlements on top of the mesa."
+    ],
+    "collocations": [
+      "desert mesa",
+      "flat-topped mesa"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-geographer",
+    "word": "geographer",
+    "phonetic": "/dʒiˈɒɡrəfər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an expert in or student of geography",
+    "definitionZh": "地理学家",
+    "examples": [
+      "The geographer published a detailed study of the region's rivers.",
+      "Ancient geographers mapped the known world as best they could."
+    ],
+    "collocations": [
+      "physical geographer",
+      "human geographer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

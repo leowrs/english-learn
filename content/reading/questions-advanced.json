@@ -1,0 +1,347 @@
+[
+  {
+    "id": "rq-reading-006-01",
+    "passageId": "reading-006",
+    "stem": "What is the main argument of the passage?",
+    "options": [
+      "Environmental protection requires coordinated effort from individuals, corporations, and governments alike.",
+      "Individuals bear the primary responsibility for protecting the environment.",
+      "Government regulation is the only effective way to address environmental issues.",
+      "Corporate pollution is the sole cause of environmental degradation."
+    ],
+    "correctIndex": 0,
+    "explanationEn": "The passage presents multiple perspectives and concludes that environmental protection is 'a shared endeavor that requires coordinated effort across all sectors of society.'",
+    "explanationZh": "文章呈现了多个观点，最终得出结论：环境保护是'一项需要社会各界协调努力的共同事业'。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-006-02",
+    "passageId": "reading-006",
+    "stem": "According to critics of individual responsibility, why are personal efforts insufficient?",
+    "options": [
+      "People are too lazy to change their habits.",
+      "A few multinational corporations produce the majority of global carbon emissions.",
+      "Individual actions are more expensive than corporate solutions.",
+      "Environmental problems are too complex for anyone to understand."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage states that 'a handful of multinational corporations are responsible for the majority of global carbon emissions,' which is why critics argue individual efforts alone are insufficient.",
+    "explanationZh": "文章指出'少数跨国公司产生了全球大部分碳排放'，这就是批评者认为个人努力不够的原因。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-006-03",
+    "passageId": "reading-006",
+    "stem": "What does the phrase 'symbolic gesture' most likely mean in the passage?",
+    "options": [
+      "A meaningful and effective action",
+      "An action that looks important but has little real impact",
+      "A religious or cultural ritual",
+      "A political campaign strategy"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "In context, 'symbolic gesture' contrasts with structural reforms that achieve real reductions, implying that individual efforts without systemic change are well-intentioned but ultimately ineffective.",
+    "explanationZh": "在上下文中，'象征性姿态'与能实现真正减排的结构性改革形成对比，暗示没有系统性变革的个人努力虽然出发点好但效果有限。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-006-04",
+    "passageId": "reading-006",
+    "stem": "It can be inferred from the passage that the author would most likely support which of the following policies?",
+    "options": [
+      "Eliminating all government environmental regulations",
+      "A carbon tax combined with public education campaigns on sustainable living",
+      "Banning all products made by multinational corporations",
+      "Making environmental protection entirely voluntary for businesses"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The author advocates a balanced approach combining government regulation (like carbon taxes) with individual action and awareness, making a carbon tax plus public education the best fit.",
+    "explanationZh": "作者主张将政府监管（如碳税）与个人行动和意识相结合的平衡方法，因此碳税加公众教育最符合其观点。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-007-01",
+    "passageId": "reading-007",
+    "stem": "What is the primary purpose of this passage?",
+    "options": [
+      "To argue that low-context communication is superior to high-context communication",
+      "To explain how communication styles differ across cultures and why understanding them matters",
+      "To teach readers how to communicate in Chinese and Japanese cultures",
+      "To criticize Western cultures for being too direct in conversation"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage compares different communication styles across cultures and emphasizes the importance of cultural awareness for effective cross-cultural interaction.",
+    "explanationZh": "文章比较了不同文化中的沟通方式，并强调了文化意识对有效跨文化交流的重要性。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-007-02",
+    "passageId": "reading-007",
+    "stem": "In high-context cultures, stating things too directly may be perceived as:",
+    "options": [
+      "Intelligent and efficient",
+      "Rude or insensitive",
+      "Humorous and entertaining",
+      "A sign of strong leadership"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage explicitly states that in high-context cultures, 'stating things too directly can be perceived as rude or insensitive.'",
+    "explanationZh": "文章明确指出，在高语境文化中，'过于直接地表达可能被认为是粗鲁或不敏感的'。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-007-03",
+    "passageId": "reading-007",
+    "stem": "What does the phrase 'lose face' most likely mean in the context of the passage?",
+    "options": [
+      "To suffer a physical injury",
+      "To forget important information",
+      "To be publicly embarrassed or humiliated",
+      "To change one's facial expression"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "In the context of disagreements being communicated privately to avoid causing anyone to 'lose face in public,' the phrase means to be publicly embarrassed or to have one's reputation damaged.",
+    "explanationZh": "'丢面子'在文中指的是在公开场合让人尴尬或损害其声誉，因此分歧更多是私下或间接地表达。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-007-04",
+    "passageId": "reading-007",
+    "stem": "The author warns against reducing entire nations to stereotypes. What can be inferred about the author's view?",
+    "options": [
+      "Cultural patterns exist but individuals within a culture vary greatly.",
+      "Cultural differences are imaginary and should be ignored.",
+      "People from the same culture always communicate in the same way.",
+      "Stereotypes are the most reliable way to understand other cultures."
+    ],
+    "correctIndex": 0,
+    "explanationEn": "The author acknowledges cultural patterns while cautioning that 'within any culture there is enormous individual variation,' suggesting awareness of trends without rigid stereotyping.",
+    "explanationZh": "作者承认文化模式的存在，同时提醒'任何文化中都存在巨大的个体差异'，建议了解趋势但不要僵化地套用刻板印象。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-007-05",
+    "passageId": "reading-007",
+    "stem": "According to the passage, which of the following is NOT mentioned as a nonverbal cue that varies across cultures?",
+    "options": [
+      "Eye contact",
+      "Personal space",
+      "Clothing style",
+      "Gestures"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The passage mentions eye contact, personal space, gestures, and volume of speech as culturally determined nonverbal cues, but does not mention clothing style.",
+    "explanationZh": "文章提到了眼神交流、个人空间、手势和说话音量作为文化决定的非语言线索，但没有提到服装风格。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-008-01",
+    "passageId": "reading-008",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "AI technology should be banned because of its ethical risks.",
+      "The rapid advancement of AI raises urgent ethical questions that require interdisciplinary collaboration to address.",
+      "Algorithmic bias is the only ethical concern related to artificial intelligence.",
+      "AI will eventually replace all human workers in every industry."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage discusses multiple ethical concerns (bias, privacy, accountability, employment) and concludes that addressing them requires 'ongoing dialogue among engineers, philosophers, legislators, and the public.'",
+    "explanationZh": "文章讨论了多个伦理问题（偏见、隐私、问责、就业），并得出结论：解决这些问题需要'工程师、哲学家、立法者和公众之间的持续对话'。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-008-02",
+    "passageId": "reading-008",
+    "stem": "According to the passage, why does facial recognition software sometimes perform poorly on people with darker skin tones?",
+    "options": [
+      "The software is intentionally designed to discriminate.",
+      "Darker skin tones are inherently more difficult for cameras to detect.",
+      "AI models learn from historical data that may reflect existing social inequalities.",
+      "The technology has not been tested on any human subjects."
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The passage explains that 'AI models learn from historical data, and if that data reflects existing social inequalities, the resulting systems can perpetuate or even amplify discrimination.'",
+    "explanationZh": "文章解释说'AI模型从历史数据中学习，如果这些数据反映了现有的社会不平等，那么由此产生的系统可能会延续甚至加剧歧视'。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-008-03",
+    "passageId": "reading-008",
+    "stem": "What does the word 'chills' most likely mean in the phrase 'chills free expression'?",
+    "options": [
+      "Encourages and promotes",
+      "Makes physically cold",
+      "Discourages and suppresses",
+      "Carefully monitors"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "In the context of surveillance eroding civil liberties, 'chills free expression' means that mass surveillance discourages or suppresses people from freely expressing their views.",
+    "explanationZh": "在监控侵蚀公民自由的语境中，'chills free expression'意味着大规模监控会抑制或压制人们自由表达观点。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-008-04",
+    "passageId": "reading-008",
+    "stem": "Which of the following can be inferred about the author's attitude toward AI?",
+    "options": [
+      "The author is entirely opposed to the development of AI technology.",
+      "The author believes AI's benefits can be realized if ethical concerns are properly addressed.",
+      "The author thinks ethical concerns about AI are exaggerated.",
+      "The author is indifferent to the impact of AI on society."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The author concludes by calling for 'inclusive deliberation' so that 'society can harness the benefits of AI while safeguarding the values that define a just and humane world,' indicating a cautiously optimistic stance.",
+    "explanationZh": "作者最后呼吁'包容性讨论'，以便'社会能够利用AI的好处，同时维护定义公正和人道世界的价值观'，表明了一种审慎乐观的立场。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-008-05",
+    "passageId": "reading-008",
+    "stem": "The passage mentions all of the following as ethical concerns of AI EXCEPT:",
+    "options": [
+      "Algorithmic bias in decision-making",
+      "The high cost of developing AI systems",
+      "Privacy and mass surveillance",
+      "Accountability when AI causes harm"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage discusses bias, privacy, accountability, and employment as ethical concerns, but does not mention the cost of developing AI systems as an ethical issue.",
+    "explanationZh": "文章讨论了偏见、隐私、问责和就业作为伦理问题，但没有将开发AI系统的成本作为伦理问题提及。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-009-01",
+    "passageId": "reading-009",
+    "stem": "What is the central concern discussed in the passage?",
+    "options": [
+      "The declining quality of university education worldwide",
+      "The rising rates of mental health issues among university students",
+      "The increasing cost of university tuition fees",
+      "The shortage of qualified professors at universities"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage focuses on the 'sharp rise in student mental health issues' on university campuses and explores causes, consequences, and responses.",
+    "explanationZh": "文章关注的是大学校园中'学生心理健康问题的急剧上升'，并探讨了原因、后果和应对措施。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-009-02",
+    "passageId": "reading-009",
+    "stem": "According to the passage, which of the following is a factor contributing to student mental health problems?",
+    "options": [
+      "Excessive physical exercise requirements",
+      "Lack of interesting courses",
+      "Financial stress from rising tuition fees and living costs",
+      "Strict campus curfew policies"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The passage explicitly mentions 'rising tuition fees and the cost of living' as factors that 'force students to juggle part-time employment with demanding coursework,' contributing to mental health issues.",
+    "explanationZh": "文章明确提到'不断上涨的学费和生活成本'迫使学生'在兼职工作和繁重课业之间疲于应付'，这是导致心理健康问题的因素之一。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-009-03",
+    "passageId": "reading-009",
+    "stem": "What does the word 'compounds' mean in the phrase 'Financial stress compounds the problem'?",
+    "options": [
+      "Simplifies",
+      "Resolves",
+      "Makes worse or adds to",
+      "Has no effect on"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "In this context, 'compounds' means to make something worse by adding another difficulty on top of existing problems.",
+    "explanationZh": "在这个语境中，'compounds'意味着在已有问题上增加另一个困难，使情况变得更糟。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-009-04",
+    "passageId": "reading-009",
+    "stem": "It can be inferred from the passage that the author believes stigma around mental health:",
+    "options": [
+      "No longer exists in modern universities",
+      "Is a significant barrier that prevents students from seeking help",
+      "Only affects students in Western countries",
+      "Is less important than funding issues"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage states that 'stigma continues to prevent many students from seeking help,' identifying it as a significant remaining barrier.",
+    "explanationZh": "文章指出'耻辱感继续阻止许多学生寻求帮助'，将其视为一个重要的持续障碍。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-010-01",
+    "passageId": "reading-010",
+    "stem": "What is the author's main argument about choosing a career?",
+    "options": [
+      "Students should always follow their passion regardless of financial concerns.",
+      "Career choice is an ongoing process rather than a single permanent decision.",
+      "Economic factors should be the only consideration when selecting a career.",
+      "University education is unnecessary for career success."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage concludes that 'choosing a career is not a single decision but an ongoing process of exploration, reflection, and adjustment.'",
+    "explanationZh": "文章最后总结'选择职业不是一个单一的决定，而是一个持续的探索、反思和调整的过程'。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-010-02",
+    "passageId": "reading-010",
+    "stem": "According to the passage, what is a limitation of the 'follow your passion' advice?",
+    "options": [
+      "Passion always leads to financial success.",
+      "Not every passion translates into a viable career.",
+      "Employers prefer candidates without strong passions.",
+      "Passionate people tend to be less productive."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage states that 'not every passion translates into a viable career' as one of the significant limitations of the follow-your-passion approach.",
+    "explanationZh": "文章指出'不是每种热情都能转化为可行的职业'，这是'追随激情'建议的一个重要局限性。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-010-03",
+    "passageId": "reading-010",
+    "stem": "What does the word 'repertoire' most likely mean in the final paragraph?",
+    "options": [
+      "A list of complaints",
+      "A range of skills or abilities one can draw upon",
+      "A type of musical performance",
+      "A formal business report"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "In the context of expanding one's communication abilities across cultures, 'repertoire' refers to the range of skills, styles, or resources one has available.",
+    "explanationZh": "这里 'repertoire' 指的是一个人可以运用的技能、风格或资源的范围。文中指扩展自己的沟通方式。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-010-04",
+    "passageId": "reading-010",
+    "stem": "The passage suggests that transferable skills are valuable because:",
+    "options": [
+      "They guarantee immediate employment after graduation.",
+      "They are only useful in one specific industry.",
+      "They allow individuals to succeed across multiple fields throughout their career.",
+      "They replace the need for any specialized knowledge."
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The passage states that students who cultivate transferable skills 'position themselves to thrive in multiple fields,' acknowledging that people change careers several times in their working life.",
+    "explanationZh": "文章指出培养可迁移技能的学生'能够在多个领域蓬勃发展'，并承认人们在职业生涯中会多次更换职业。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-010-05",
+    "passageId": "reading-010",
+    "stem": "According to the passage, what role does mentorship play in career decision-making?",
+    "options": [
+      "It is less useful than career quizzes and lectures.",
+      "It provides insights into the daily realities of different professions that no quiz or lecture can replicate.",
+      "It should be avoided because mentors impose their own career biases.",
+      "It is only beneficial for students studying business."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage states that internships, interviews, and part-time work 'expose students to the day-to-day realities of different professions, providing insights that no career quiz or lecture can replicate.'",
+    "explanationZh": "文章指出实习、信息面谈和兼职工作'让学生接触不同职业的日常现实，提供任何职业测试或讲座都无法复制的洞见'。",
+    "questionType": "detail"
+  }
+]

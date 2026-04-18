@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-appetizer",
+    "word": "appetizer",
+    "phonetic": "/ˈæpɪtaɪzər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small dish served before the main course to stimulate appetite",
+    "definitionZh": "开胃菜；前菜",
+    "examples": [
+      "We ordered shrimp cocktail as an appetizer.",
+      "The restaurant offers a variety of appetizers on the menu."
+    ],
+    "collocations": [
+      "serve as an appetizer",
+      "appetizer menu",
+      "light appetizer"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-apricot",
+    "word": "apricot",
+    "phonetic": "/ˈeɪprɪkɒt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, soft, orange fruit with a stone inside",
+    "definitionZh": "杏；杏子",
+    "examples": [
+      "She made a delicious apricot jam from fresh fruit.",
+      "Dried apricots are a popular healthy snack."
+    ],
+    "collocations": [
+      "dried apricot",
+      "apricot jam",
+      "apricot tree"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-asparagus",
+    "word": "asparagus",
+    "phonetic": "/əˈspærəɡəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a green vegetable with long thin stems eaten as food",
+    "definitionZh": "芦笋",
+    "examples": [
+      "Grilled asparagus pairs well with salmon.",
+      "Asparagus is a popular spring vegetable rich in vitamins."
+    ],
+    "collocations": [
+      "grilled asparagus",
+      "asparagus spear",
+      "fresh asparagus"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-avocado",
+    "word": "avocado",
+    "phonetic": "/ˌævəˈkɑːdoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tropical fruit with green or dark skin, smooth oily flesh, and a large seed",
+    "definitionZh": "牛油果；鳄梨",
+    "examples": [
+      "Avocado toast has become a trendy breakfast option.",
+      "She added sliced avocado to her salad for extra nutrition."
+    ],
+    "collocations": [
+      "avocado toast",
+      "ripe avocado",
+      "avocado oil"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bake",
+    "word": "bake",
+    "phonetic": "/beɪk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cook food in an oven using dry heat",
+    "definitionZh": "烘烤；烘焙",
+    "examples": [
+      "She loves to bake cakes for her friends' birthdays.",
+      "Bake the bread at 180 degrees for about 30 minutes."
+    ],
+    "collocations": [
+      "bake a cake",
+      "freshly baked",
+      "bake in the oven"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-barbecue",
+    "word": "barbecue",
+    "phonetic": "/ˈbɑːrbɪkjuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a method of cooking meat and vegetables over an open fire or grill",
+    "definitionZh": "烧烤；烤肉",
+    "examples": [
+      "We had a barbecue in the backyard last weekend.",
+      "The barbecue sauce gave the ribs a smoky flavor."
+    ],
+    "collocations": [
+      "barbecue sauce",
+      "backyard barbecue",
+      "barbecue grill"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-basil",
+    "word": "basil",
+    "phonetic": "/ˈbæzəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fragrant herb used in cooking, especially in Italian cuisine",
+    "definitionZh": "罗勒；九层塔",
+    "examples": [
+      "Fresh basil is essential for making authentic pesto.",
+      "He sprinkled basil leaves over the tomato soup."
+    ],
+    "collocations": [
+      "fresh basil",
+      "basil leaves",
+      "sweet basil"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-batter",
+    "word": "batter",
+    "phonetic": "/ˈbætər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mixture of flour, eggs, and milk used in cooking",
+    "definitionZh": "面糊",
+    "examples": [
+      "She poured the batter into the cake tin.",
+      "The fish was dipped in batter before frying."
+    ],
+    "collocations": [
+      "pancake batter",
+      "cake batter",
+      "thick batter"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bean",
+    "word": "bean",
+    "phonetic": "/biːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a seed or pod of various plants, used as food",
+    "definitionZh": "豆；豆子",
+    "examples": [
+      "Black beans are a staple ingredient in Mexican cuisine.",
+      "She added kidney beans to the chili for extra protein."
+    ],
+    "collocations": [
+      "green bean",
+      "kidney bean",
+      "coffee bean"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-beet",
+    "word": "beet",
+    "phonetic": "/biːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dark red root vegetable, also known as beetroot",
+    "definitionZh": "甜菜；甜菜根",
+    "examples": [
+      "Roasted beets make a colorful addition to any salad.",
+      "Beet juice is believed to improve athletic performance."
+    ],
+    "collocations": [
+      "sugar beet",
+      "beet juice",
+      "roasted beet"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-berry",
+    "word": "berry",
+    "phonetic": "/ˈberi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, juicy fruit without a stone",
+    "definitionZh": "浆果",
+    "examples": [
+      "She picked fresh berries from the garden.",
+      "Mixed berries are a great topping for yogurt and cereal."
+    ],
+    "collocations": [
+      "mixed berries",
+      "wild berry",
+      "berry smoothie"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biscuit",
+    "word": "biscuit",
+    "phonetic": "/ˈbɪskɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, flat, baked product that is usually crisp",
+    "definitionZh": "饼干",
+    "examples": [
+      "She served tea with a plate of biscuits.",
+      "Homemade biscuits taste much better than store-bought ones."
+    ],
+    "collocations": [
+      "chocolate biscuit",
+      "biscuit tin",
+      "digestive biscuit"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blender",
+    "word": "blender",
+    "phonetic": "/ˈblendər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an electric kitchen appliance used for mixing, puréeing, or liquefying food",
+    "definitionZh": "搅拌机；料理机",
+    "examples": [
+      "She used the blender to make a green smoothie.",
+      "A high-speed blender can crush ice in seconds."
+    ],
+    "collocations": [
+      "electric blender",
+      "blender jar",
+      "put in the blender"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-braise",
+    "word": "braise",
+    "phonetic": "/breɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cook food slowly in a small amount of liquid in a closed container",
+    "definitionZh": "炖；焖",
+    "examples": [
+      "The chef braised the lamb shanks for three hours.",
+      "Braised short ribs are a classic comfort food dish."
+    ],
+    "collocations": [
+      "braise slowly",
+      "braised beef",
+      "braise in wine"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-broccoli",
+    "word": "broccoli",
+    "phonetic": "/ˈbrɒkəli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a green vegetable with a thick stem and tightly packed flower heads",
+    "definitionZh": "西兰花；花椰菜",
+    "examples": [
+      "Steamed broccoli is a healthy side dish for dinner.",
+      "Broccoli is rich in vitamin C and dietary fiber."
+    ],
+    "collocations": [
+      "steamed broccoli",
+      "broccoli floret",
+      "fresh broccoli"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-broth",
+    "word": "broth",
+    "phonetic": "/brɒθ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a clear soup made by simmering meat, fish, or vegetables in water",
+    "definitionZh": "肉汤；高汤",
+    "examples": [
+      "Chicken broth is the base for many Asian soups.",
+      "She sipped warm broth to soothe her sore throat."
+    ],
+    "collocations": [
+      "chicken broth",
+      "bone broth",
+      "vegetable broth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brownie",
+    "word": "brownie",
+    "phonetic": "/ˈbraʊni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a rich, dense chocolate cake baked in a flat pan and cut into squares",
+    "definitionZh": "布朗尼蛋糕",
+    "examples": [
+      "She baked a batch of brownies for the school fundraiser.",
+      "The fudge brownie was moist and full of chocolate chips."
+    ],
+    "collocations": [
+      "chocolate brownie",
+      "fudge brownie",
+      "brownie batter"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-buffet",
+    "word": "buffet",
+    "phonetic": "/bəˈfeɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a meal at which people serve themselves from a variety of dishes set out on a table",
+    "definitionZh": "自助餐",
+    "examples": [
+      "The hotel offers an all-you-can-eat breakfast buffet.",
+      "They set up a buffet for the wedding reception."
+    ],
+    "collocations": [
+      "buffet lunch",
+      "all-you-can-eat buffet",
+      "buffet table"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cabbage",
+    "word": "cabbage",
+    "phonetic": "/ˈkæbɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large round vegetable with thick green or purple leaves",
+    "definitionZh": "卷心菜；包菜",
+    "examples": [
+      "Coleslaw is made from shredded cabbage and dressing.",
+      "She added cabbage to the stir-fry for extra crunch."
+    ],
+    "collocations": [
+      "red cabbage",
+      "shredded cabbage",
+      "cabbage soup"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-caramel",
+    "word": "caramel",
+    "phonetic": "/ˈkærəmel/",
+    "partOfSpeech": "noun",
+    "definitionEn": "sugar or syrup heated until it turns brown, used as a flavoring or coating",
+    "definitionZh": "焦糖",
+    "examples": [
+      "The caramel drizzled over the ice cream added a rich sweetness.",
+      "She made caramel from scratch by melting sugar slowly."
+    ],
+    "collocations": [
+      "salted caramel",
+      "caramel sauce",
+      "caramel popcorn"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cashew",
+    "word": "cashew",
+    "phonetic": "/ˈkæʃuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a curved edible nut from a tropical tree",
+    "definitionZh": "腰果",
+    "examples": [
+      "Cashews are often used in Thai and Indian cooking.",
+      "She snacked on roasted cashews during the movie."
+    ],
+    "collocations": [
+      "roasted cashew",
+      "cashew butter",
+      "cashew nut"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-casserole",
+    "word": "casserole",
+    "phonetic": "/ˈkæsəroʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dish made by cooking food slowly in an oven in a deep covered dish",
+    "definitionZh": "砂锅菜；炖菜",
+    "examples": [
+      "She prepared a chicken casserole for the family dinner.",
+      "The tuna casserole was a hit at the potluck."
+    ],
+    "collocations": [
+      "chicken casserole",
+      "casserole dish",
+      "baked casserole"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cauliflower",
+    "word": "cauliflower",
+    "phonetic": "/ˈkɒlɪflaʊər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large round white vegetable with a head of small close-packed flower buds",
+    "definitionZh": "花椰菜；菜花",
+    "examples": [
+      "Cauliflower rice is a popular low-carb alternative.",
+      "She roasted cauliflower with olive oil and spices."
+    ],
+    "collocations": [
+      "cauliflower rice",
+      "roasted cauliflower",
+      "cauliflower soup"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-celery",
+    "word": "celery",
+    "phonetic": "/ˈseləri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a plant with long crisp pale green stalks used as a vegetable",
+    "definitionZh": "芹菜",
+    "examples": [
+      "Celery sticks with peanut butter make a great snack.",
+      "She added diced celery to the chicken salad."
+    ],
+    "collocations": [
+      "celery stick",
+      "celery stalk",
+      "celery seed"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cereal",
+    "word": "cereal",
+    "phonetic": "/ˈsɪriəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a breakfast food made from processed grains, or a grass plant producing grain",
+    "definitionZh": "谷物；麦片",
+    "examples": [
+      "He eats a bowl of cereal with milk every morning.",
+      "Wheat, rice, and corn are the world's most important cereals."
+    ],
+    "collocations": [
+      "breakfast cereal",
+      "cereal bowl",
+      "whole grain cereal"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chestnut",
+    "word": "chestnut",
+    "phonetic": "/ˈtʃesnʌt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a glossy brown edible nut from a tree, often roasted",
+    "definitionZh": "栗子；板栗",
+    "examples": [
+      "Roasted chestnuts are a popular street food in winter.",
+      "She used chestnut flour to make a gluten-free cake."
+    ],
+    "collocations": [
+      "roasted chestnut",
+      "chestnut tree",
+      "water chestnut"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chowder",
+    "word": "chowder",
+    "phonetic": "/ˈtʃaʊdər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a rich, thick soup typically containing seafood or corn with potatoes",
+    "definitionZh": "杂烩浓汤",
+    "examples": [
+      "New England clam chowder is a classic American dish.",
+      "The corn chowder was creamy and full of flavor."
+    ],
+    "collocations": [
+      "clam chowder",
+      "corn chowder",
+      "creamy chowder"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clam",
+    "word": "clam",
+    "phonetic": "/klæm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of shellfish with two shells that lives in sand or mud",
+    "definitionZh": "蛤蜊",
+    "examples": [
+      "We dug for clams on the beach at low tide.",
+      "Steamed clams in garlic butter are a coastal delicacy."
+    ],
+    "collocations": [
+      "steamed clam",
+      "clam shell",
+      "clam chowder"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coconut",
+    "word": "coconut",
+    "phonetic": "/ˈkoʊkənʌt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the large oval brown seed of a tropical palm, with a hard shell and edible white flesh",
+    "definitionZh": "椰子",
+    "examples": [
+      "Coconut milk is a key ingredient in many Thai curries.",
+      "She used shredded coconut to decorate the cake."
+    ],
+    "collocations": [
+      "coconut milk",
+      "coconut oil",
+      "shredded coconut"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cod",
+    "word": "cod",
+    "phonetic": "/kɒd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large sea fish with white flesh, widely used as food",
+    "definitionZh": "鳕鱼",
+    "examples": [
+      "Fish and chips is traditionally made with cod.",
+      "Baked cod with lemon and herbs is a simple, healthy meal."
+    ],
+    "collocations": [
+      "Atlantic cod",
+      "cod fillet",
+      "baked cod"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-condiment",
+    "word": "condiment",
+    "phonetic": "/ˈkɒndɪmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance such as salt, mustard, or ketchup used to add flavor to food",
+    "definitionZh": "调味品",
+    "examples": [
+      "Ketchup and mustard are the most common condiments at barbecues.",
+      "The restaurant offers a wide selection of condiments on each table."
+    ],
+    "collocations": [
+      "table condiment",
+      "condiment rack",
+      "popular condiment"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-confectionery",
+    "word": "confectionery",
+    "phonetic": "/kənˈfekʃəneri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "sweets and chocolates considered collectively, or a shop that sells them",
+    "definitionZh": "糖果；甜食店",
+    "examples": [
+      "The confectionery shop displayed an array of handmade chocolates.",
+      "She bought a box of confectionery as a gift."
+    ],
+    "collocations": [
+      "confectionery shop",
+      "fine confectionery",
+      "sugar confectionery"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cookbook",
+    "word": "cookbook",
+    "phonetic": "/ˈkʊkbʊk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a book containing recipes and instructions for preparing food",
+    "definitionZh": "食谱；烹饪书",
+    "examples": [
+      "She received an Italian cookbook as a birthday present.",
+      "The cookbook features over 200 healthy recipes."
+    ],
+    "collocations": [
+      "recipe cookbook",
+      "bestselling cookbook",
+      "family cookbook"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cornstarch",
+    "word": "cornstarch",
+    "phonetic": "/ˈkɔːrnstɑːrtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fine white powder made from corn, used for thickening sauces",
+    "definitionZh": "玉米淀粉",
+    "examples": [
+      "Add cornstarch to the sauce to thicken it.",
+      "Cornstarch is commonly used in Chinese cooking."
+    ],
+    "collocations": [
+      "cornstarch slurry",
+      "thicken with cornstarch",
+      "cornstarch mixture"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cranberry",
+    "word": "cranberry",
+    "phonetic": "/ˈkrænberi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, sour red berry used in sauces, juices, and baking",
+    "definitionZh": "蔓越莓",
+    "examples": [
+      "Cranberry sauce is a traditional side dish at Thanksgiving.",
+      "She added dried cranberries to her morning oatmeal."
+    ],
+    "collocations": [
+      "cranberry juice",
+      "cranberry sauce",
+      "dried cranberry"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cream",
+    "word": "cream",
+    "phonetic": "/kriːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the thick white or pale yellow fatty liquid that rises to the top of milk",
+    "definitionZh": "奶油；奶油",
+    "examples": [
+      "She added a splash of cream to her coffee.",
+      "Whipped cream is a classic topping for strawberries."
+    ],
+    "collocations": [
+      "whipped cream",
+      "ice cream",
+      "cream cheese"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crouton",
+    "word": "crouton",
+    "phonetic": "/ˈkruːtɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small piece of toasted or fried bread served with soup or in a salad",
+    "definitionZh": "面包丁；油煎面包块",
+    "examples": [
+      "She sprinkled croutons on top of the Caesar salad.",
+      "Homemade garlic croutons are easy to prepare."
+    ],
+    "collocations": [
+      "garlic crouton",
+      "salad crouton",
+      "crunchy crouton"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cucumber",
+    "word": "cucumber",
+    "phonetic": "/ˈkjuːkʌmbər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long green-skinned fruit eaten raw in salads or pickled",
+    "definitionZh": "黄瓜",
+    "examples": [
+      "She sliced cucumbers for the Greek salad.",
+      "Cucumber sandwiches are a classic afternoon tea snack."
+    ],
+    "collocations": [
+      "sliced cucumber",
+      "cucumber salad",
+      "cool as a cucumber"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cumin",
+    "word": "cumin",
+    "phonetic": "/ˈkjuːmɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the aromatic seeds of a plant used as a spice in cooking",
+    "definitionZh": "孜然；小茴香",
+    "examples": [
+      "Cumin is an essential spice in Indian and Mexican cuisine.",
+      "She toasted cumin seeds in a dry pan to release their aroma."
+    ],
+    "collocations": [
+      "ground cumin",
+      "cumin seed",
+      "cumin powder"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-curry",
+    "word": "curry",
+    "phonetic": "/ˈkɜːri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dish of meat, vegetables, etc., cooked in a spicy sauce of Indian origin",
+    "definitionZh": "咖喱",
+    "examples": [
+      "Thai green curry is one of the most popular dishes in Southeast Asia.",
+      "She made a vegetable curry with coconut milk."
+    ],
+    "collocations": [
+      "curry powder",
+      "chicken curry",
+      "curry paste"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-custard",
+    "word": "custard",
+    "phonetic": "/ˈkʌstərd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dessert or sauce made from milk, sugar, and eggs, thickened by cooking",
+    "definitionZh": "蛋奶冻；奶黄",
+    "examples": [
+      "The custard tart had a perfectly smooth filling.",
+      "She poured warm custard over the apple crumble."
+    ],
+    "collocations": [
+      "egg custard",
+      "custard tart",
+      "baked custard"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-eggplant",
+    "word": "eggplant",
+    "phonetic": "/ˈeɡplænt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large egg-shaped dark purple fruit used as a vegetable",
+    "definitionZh": "茄子",
+    "examples": [
+      "Grilled eggplant is a common dish in Mediterranean cooking.",
+      "She made a delicious eggplant parmesan for dinner."
+    ],
+    "collocations": [
+      "grilled eggplant",
+      "eggplant parmesan",
+      "stuffed eggplant"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-entree",
+    "word": "entree",
+    "phonetic": "/ˈɒntreɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the main course of a meal",
+    "definitionZh": "主菜",
+    "examples": [
+      "The steak was the most popular entree on the menu.",
+      "For the entree, she chose grilled salmon with vegetables."
+    ],
+    "collocations": [
+      "main entree",
+      "entree selection",
+      "dinner entree"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-espresso",
+    "word": "espresso",
+    "phonetic": "/eˈspresoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong black coffee made by forcing steam through ground coffee beans",
+    "definitionZh": "浓缩咖啡",
+    "examples": [
+      "He ordered a double espresso to stay awake.",
+      "The espresso machine produces rich, aromatic coffee."
+    ],
+    "collocations": [
+      "double espresso",
+      "espresso machine",
+      "espresso shot"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fillet",
+    "word": "fillet",
+    "phonetic": "/fɪˈleɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a boneless piece of meat or fish",
+    "definitionZh": "鱼片；肉片",
+    "examples": [
+      "She ordered a salmon fillet with a side of vegetables.",
+      "The chef carefully removed the bones to prepare the fillet."
+    ],
+    "collocations": [
+      "fish fillet",
+      "chicken fillet",
+      "fillet steak"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fondue",
+    "word": "fondue",
+    "phonetic": "/fɒnˈdjuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dish in which small pieces of food are dipped into a hot sauce or melted cheese",
+    "definitionZh": "火锅；奶酪火锅",
+    "examples": [
+      "Cheese fondue is a traditional Swiss dish.",
+      "They enjoyed a chocolate fondue with fresh fruit for dessert."
+    ],
+    "collocations": [
+      "cheese fondue",
+      "chocolate fondue",
+      "fondue pot"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-garnish-b4",
+    "word": "garnish",
+    "phonetic": "/ˈɡɑːrnɪʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to decorate food with a small amount of another food item for appearance",
+    "definitionZh": "装饰（菜肴）；点缀",
+    "examples": [
+      "The chef garnished the soup with fresh parsley.",
+      "She garnished the cocktail with a slice of lime."
+    ],
+    "collocations": [
+      "garnish with herbs",
+      "fresh garnish",
+      "garnish a dish"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ginger",
+    "word": "ginger",
+    "phonetic": "/ˈdʒɪndʒər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hot-tasting spice made from the root of a tropical plant",
+    "definitionZh": "姜；生姜",
+    "examples": [
+      "Fresh ginger adds a spicy kick to stir-fry dishes.",
+      "Ginger tea is a common remedy for nausea."
+    ],
+    "collocations": [
+      "fresh ginger",
+      "ground ginger",
+      "ginger tea"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-glaze",
+    "word": "glaze",
+    "phonetic": "/ɡleɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to coat food with a glossy mixture for flavor or appearance",
+    "definitionZh": "上光；浇汁",
+    "examples": [
+      "She glazed the ham with a mixture of honey and mustard.",
+      "The doughnuts were glazed with a thin layer of sugar icing."
+    ],
+    "collocations": [
+      "glaze with honey",
+      "sugar glaze",
+      "glazed doughnut"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gourmet",
+    "word": "gourmet",
+    "phonetic": "/ɡʊərˈmeɪ/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of or relating to high-quality, finely prepared food",
+    "definitionZh": "美食的；精致的",
+    "examples": [
+      "The gourmet restaurant serves dishes made with locally sourced ingredients.",
+      "He considers himself a gourmet who appreciates fine cuisine."
+    ],
+    "collocations": [
+      "gourmet restaurant",
+      "gourmet cuisine",
+      "gourmet food"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-granola",
+    "word": "granola",
+    "phonetic": "/ɡrəˈnoʊlə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a breakfast food consisting of rolled oats, nuts, and honey baked until crisp",
+    "definitionZh": "格兰诺拉麦片",
+    "examples": [
+      "She topped her yogurt with crunchy granola and berries.",
+      "Homemade granola is healthier than most store-bought options."
+    ],
+    "collocations": [
+      "granola bar",
+      "homemade granola",
+      "granola cereal"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grapefruit",
+    "word": "grapefruit",
+    "phonetic": "/ˈɡreɪpfruːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large round citrus fruit with a slightly bitter taste",
+    "definitionZh": "葡萄柚；西柚",
+    "examples": [
+      "She starts each morning with half a grapefruit.",
+      "Grapefruit juice is rich in vitamin C."
+    ],
+    "collocations": [
+      "pink grapefruit",
+      "grapefruit juice",
+      "fresh grapefruit"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-griddle",
+    "word": "griddle",
+    "phonetic": "/ˈɡrɪdl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat metal plate used for cooking food on a stove or over a fire",
+    "definitionZh": "烤盘；煎锅",
+    "examples": [
+      "He cooked pancakes on the griddle for breakfast.",
+      "The cast-iron griddle heats evenly for perfect results."
+    ],
+    "collocations": [
+      "flat griddle",
+      "griddle pan",
+      "griddle cake"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-guacamole",
+    "word": "guacamole",
+    "phonetic": "/ˌɡwɑːkəˈmoʊli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dip made from mashed avocado mixed with onion, tomato, and seasoning",
+    "definitionZh": "鳄梨酱；牛油果酱",
+    "examples": [
+      "Fresh guacamole is best served with tortilla chips.",
+      "She made guacamole with ripe avocados, lime juice, and cilantro."
+    ],
+    "collocations": [
+      "fresh guacamole",
+      "homemade guacamole",
+      "guacamole dip"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hazelnut",
+    "word": "hazelnut",
+    "phonetic": "/ˈheɪzəlnʌt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a round brown hard-shelled nut that is the fruit of the hazel tree",
+    "definitionZh": "榛子",
+    "examples": [
+      "Hazelnut spread is a popular topping for toast.",
+      "She added chopped hazelnuts to the chocolate cake batter."
+    ],
+    "collocations": [
+      "hazelnut spread",
+      "roasted hazelnut",
+      "hazelnut flavor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jalapeno",
+    "word": "jalapeno",
+    "phonetic": "/ˌhæləˈpeɪnjoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a very hot green chili pepper used especially in Mexican cooking",
+    "definitionZh": "墨西哥辣椒",
+    "examples": [
+      "He added sliced jalapenos to his nachos for extra heat.",
+      "Jalapeno poppers are a popular appetizer at parties."
+    ],
+    "collocations": [
+      "sliced jalapeno",
+      "jalapeno pepper",
+      "pickled jalapeno"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jelly",
+    "word": "jelly",
+    "phonetic": "/ˈdʒeli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft, semi-solid food made from fruit juice and sugar, set with gelatin",
+    "definitionZh": "果冻；果酱",
+    "examples": [
+      "The children loved the strawberry jelly at the party.",
+      "She spread grape jelly on her toast for breakfast."
+    ],
+    "collocations": [
+      "fruit jelly",
+      "peanut butter and jelly",
+      "jelly bean"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-kale",
+    "word": "kale",
+    "phonetic": "/keɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of cabbage with curly or smooth dark green leaves, used as a vegetable",
+    "definitionZh": "羽衣甘蓝",
+    "examples": [
+      "Kale salad has become a trendy health food in recent years.",
+      "She blended kale into her morning smoothie for extra nutrients."
+    ],
+    "collocations": [
+      "kale salad",
+      "kale smoothie",
+      "curly kale"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-knead",
+    "word": "knead",
+    "phonetic": "/niːd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to work dough or clay with the hands by pressing and folding",
+    "definitionZh": "揉（面团）",
+    "examples": [
+      "You need to knead the dough for at least ten minutes.",
+      "She kneaded the bread dough until it was smooth and elastic."
+    ],
+    "collocations": [
+      "knead the dough",
+      "knead by hand",
+      "knead until smooth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lentil",
+    "word": "lentil",
+    "phonetic": "/ˈlentəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, round, flat dried seed used in soups and stews",
+    "definitionZh": "扁豆；小扁豆",
+    "examples": [
+      "Lentil soup is a hearty and nutritious meal.",
+      "Red lentils cook faster than green ones."
+    ],
+    "collocations": [
+      "lentil soup",
+      "red lentil",
+      "green lentil"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lobster",
+    "word": "lobster",
+    "phonetic": "/ˈlɒbstər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large shellfish with a hard shell, two large claws, and edible flesh",
+    "definitionZh": "龙虾",
+    "examples": [
+      "They ordered lobster for their anniversary dinner.",
+      "Maine is famous for its fresh lobster."
+    ],
+    "collocations": [
+      "lobster tail",
+      "lobster bisque",
+      "grilled lobster"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mango",
+    "word": "mango",
+    "phonetic": "/ˈmæŋɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tropical fruit with sweet, juicy orange-yellow flesh",
+    "definitionZh": "芒果",
+    "examples": [
+      "Fresh mango slices are a refreshing tropical snack.",
+      "She made a mango smoothie with yogurt and ice."
+    ],
+    "collocations": [
+      "ripe mango",
+      "mango smoothie",
+      "mango juice"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-margarine",
+    "word": "margarine",
+    "phonetic": "/ˈmɑːrdʒərɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a butter substitute made from vegetable oils",
+    "definitionZh": "人造黄油；植物黄油",
+    "examples": [
+      "She used margarine instead of butter in the recipe.",
+      "Margarine is often chosen as a lower-fat alternative to butter."
+    ],
+    "collocations": [
+      "soft margarine",
+      "margarine spread",
+      "use margarine"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marinade",
+    "word": "marinade",
+    "phonetic": "/ˌmærɪˈneɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mixture of oil, vinegar, spices, etc., in which food is soaked before cooking",
+    "definitionZh": "腌泡汁；腌料",
+    "examples": [
+      "The chicken was soaked in a lemon and herb marinade overnight.",
+      "A good marinade can transform an ordinary steak into something special."
+    ],
+    "collocations": [
+      "soy marinade",
+      "overnight marinade",
+      "prepare a marinade"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mayonnaise",
+    "word": "mayonnaise",
+    "phonetic": "/ˈmeɪəneɪz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thick, creamy sauce made from egg yolks, oil, and vinegar",
+    "definitionZh": "蛋黄酱；美乃滋",
+    "examples": [
+      "She added a spoonful of mayonnaise to the sandwich.",
+      "Homemade mayonnaise tastes fresher than store-bought versions."
+    ],
+    "collocations": [
+      "light mayonnaise",
+      "garlic mayonnaise",
+      "spread mayonnaise"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-melon",
+    "word": "melon",
+    "phonetic": "/ˈmelən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large round fruit with sweet juicy flesh and many seeds",
+    "definitionZh": "甜瓜；瓜",
+    "examples": [
+      "Watermelon is the most popular melon in summer.",
+      "She served sliced melon as a light dessert."
+    ],
+    "collocations": [
+      "watermelon",
+      "honeydew melon",
+      "ripe melon"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mozzarella",
+    "word": "mozzarella",
+    "phonetic": "/ˌmɒtsəˈrelə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mild, white Italian cheese with a springy texture",
+    "definitionZh": "马苏里拉奶酪",
+    "examples": [
+      "Fresh mozzarella and tomatoes make a classic caprese salad.",
+      "The pizza was topped with generous amounts of mozzarella cheese."
+    ],
+    "collocations": [
+      "fresh mozzarella",
+      "mozzarella cheese",
+      "buffalo mozzarella"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-muffin",
+    "word": "muffin",
+    "phonetic": "/ˈmʌfɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, domed cake or quick bread, often containing fruit or chocolate",
+    "definitionZh": "松饼；玛芬蛋糕",
+    "examples": [
+      "She grabbed a blueberry muffin from the bakery on her way to work.",
+      "Banana nut muffins are a great way to use overripe bananas."
+    ],
+    "collocations": [
+      "blueberry muffin",
+      "muffin tin",
+      "English muffin"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mushroom",
+    "word": "mushroom",
+    "phonetic": "/ˈmʌʃruːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of fungus with a dome-shaped cap, many varieties of which are edible",
+    "definitionZh": "蘑菇",
+    "examples": [
+      "She sautéed mushrooms with garlic and butter.",
+      "Wild mushrooms should only be picked by experienced foragers."
+    ],
+    "collocations": [
+      "wild mushroom",
+      "mushroom soup",
+      "sliced mushroom"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mussel",
+    "word": "mussel",
+    "phonetic": "/ˈmʌsəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small shellfish with a dark shell, often cooked and eaten as food",
+    "definitionZh": "贻贝；青口",
+    "examples": [
+      "Mussels steamed in white wine are a classic French dish.",
+      "She gathered mussels from the rocks along the shoreline."
+    ],
+    "collocations": [
+      "steamed mussel",
+      "mussel shell",
+      "fresh mussel"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nutmeg",
+    "word": "nutmeg",
+    "phonetic": "/ˈnʌtmeɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hard aromatic seed used as a spice when grated or ground",
+    "definitionZh": "肉豆蔻",
+    "examples": [
+      "A pinch of nutmeg enhances the flavor of béchamel sauce.",
+      "She grated fresh nutmeg over the warm eggnog."
+    ],
+    "collocations": [
+      "ground nutmeg",
+      "pinch of nutmeg",
+      "grated nutmeg"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oregano",
+    "word": "oregano",
+    "phonetic": "/ɔːˈreɡənoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an aromatic herb related to marjoram, used in Italian and Greek cooking",
+    "definitionZh": "牛至；披萨草",
+    "examples": [
+      "Oregano is a key ingredient in Italian tomato sauce.",
+      "She dried fresh oregano from her garden for winter cooking."
+    ],
+    "collocations": [
+      "dried oregano",
+      "fresh oregano",
+      "oregano leaves"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oyster",
+    "word": "oyster",
+    "phonetic": "/ˈɔɪstər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of shellfish, often eaten raw or cooked as a delicacy",
+    "definitionZh": "牡蛎；生蚝",
+    "examples": [
+      "Fresh oysters served on ice are a popular appetizer.",
+      "The oyster bar offers a variety of preparations."
+    ],
+    "collocations": [
+      "raw oyster",
+      "oyster sauce",
+      "oyster shell"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paprika",
+    "word": "paprika",
+    "phonetic": "/pəˈpriːkə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a powdered spice made from dried red peppers, used for color and flavor",
+    "definitionZh": "红椒粉；辣椒粉",
+    "examples": [
+      "Paprika is essential in Hungarian goulash.",
+      "She sprinkled smoked paprika over the deviled eggs."
+    ],
+    "collocations": [
+      "smoked paprika",
+      "sweet paprika",
+      "Hungarian paprika"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parmesan",
+    "word": "parmesan",
+    "phonetic": "/ˈpɑːrmɪzæn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hard, dry Italian cheese used grated as a topping",
+    "definitionZh": "帕尔马干酪；帕玛森芝士",
+    "examples": [
+      "She grated parmesan over the pasta before serving.",
+      "Parmesan cheese adds a rich, savory flavor to any dish."
+    ],
+    "collocations": [
+      "grated parmesan",
+      "parmesan cheese",
+      "parmesan crust"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peach",
+    "word": "peach",
+    "phonetic": "/piːtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a round, juicy fruit with fuzzy yellow-red skin and a stone inside",
+    "definitionZh": "桃子",
+    "examples": [
+      "Ripe peaches are sweet and fragrant in summer.",
+      "She made a peach cobbler with fresh fruit from the orchard."
+    ],
+    "collocations": [
+      "ripe peach",
+      "peach cobbler",
+      "peach tree"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peanut",
+    "word": "peanut",
+    "phonetic": "/ˈpiːnʌt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small oval seed that grows underground, eaten as a snack or used in cooking",
+    "definitionZh": "花生",
+    "examples": [
+      "Peanut butter is a staple in many American households.",
+      "Be careful with peanuts as they are a common allergen."
+    ],
+    "collocations": [
+      "peanut butter",
+      "roasted peanut",
+      "peanut allergy"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pineapple",
+    "word": "pineapple",
+    "phonetic": "/ˈpaɪnæpəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large tropical fruit with a tough spiny skin and sweet yellow flesh",
+    "definitionZh": "菠萝；凤梨",
+    "examples": [
+      "Pineapple slices are a common pizza topping in some countries.",
+      "Fresh pineapple juice is refreshing on a hot day."
+    ],
+    "collocations": [
+      "fresh pineapple",
+      "pineapple juice",
+      "pineapple slice"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-platter",
+    "word": "platter",
+    "phonetic": "/ˈplætər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large flat dish used for serving food",
+    "definitionZh": "大浅盘；拼盘",
+    "examples": [
+      "The waiter brought a platter of assorted cheeses.",
+      "She arranged the sushi on a decorative platter."
+    ],
+    "collocations": [
+      "cheese platter",
+      "serving platter",
+      "seafood platter"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pomegranate",
+    "word": "pomegranate",
+    "phonetic": "/ˈpɒmɪɡrænɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a round fruit with a tough reddish outer skin and many seeds inside",
+    "definitionZh": "石榴",
+    "examples": [
+      "Pomegranate seeds add a burst of color to salads.",
+      "She drank fresh pomegranate juice for its antioxidant benefits."
+    ],
+    "collocations": [
+      "pomegranate seed",
+      "pomegranate juice",
+      "fresh pomegranate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-porridge",
+    "word": "porridge",
+    "phonetic": "/ˈpɒrɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft food made by boiling oats or other grains in water or milk",
+    "definitionZh": "粥；麦片粥",
+    "examples": [
+      "A warm bowl of porridge is a comforting breakfast on cold mornings.",
+      "She added honey and cinnamon to her porridge."
+    ],
+    "collocations": [
+      "oat porridge",
+      "warm porridge",
+      "porridge oats"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prawn",
+    "word": "prawn",
+    "phonetic": "/prɔːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large shellfish similar to a shrimp, used as food",
+    "definitionZh": "大虾；对虾",
+    "examples": [
+      "Garlic prawns are a popular tapas dish in Spain.",
+      "She ordered a prawn cocktail as a starter."
+    ],
+    "collocations": [
+      "king prawn",
+      "prawn cocktail",
+      "grilled prawn"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pretzel",
+    "word": "pretzel",
+    "phonetic": "/ˈpretsəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a baked bread snack twisted into a knot shape, often salted",
+    "definitionZh": "椒盐脆饼；扭结饼",
+    "examples": [
+      "Soft pretzels with mustard are a classic street food.",
+      "She bought a bag of mini pretzels for the road trip."
+    ],
+    "collocations": [
+      "soft pretzel",
+      "pretzel twist",
+      "salted pretzel"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pudding",
+    "word": "pudding",
+    "phonetic": "/ˈpʊdɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sweet dessert, typically soft or creamy in texture",
+    "definitionZh": "布丁；甜品",
+    "examples": [
+      "Chocolate pudding is a favorite dessert among children.",
+      "She made a traditional rice pudding for the holiday."
+    ],
+    "collocations": [
+      "rice pudding",
+      "chocolate pudding",
+      "bread pudding"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pumpkin",
+    "word": "pumpkin",
+    "phonetic": "/ˈpʌmpkɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large round orange fruit used in cooking and as decoration",
+    "definitionZh": "南瓜",
+    "examples": [
+      "Pumpkin pie is a traditional Thanksgiving dessert.",
+      "She roasted pumpkin seeds as a healthy snack."
+    ],
+    "collocations": [
+      "pumpkin pie",
+      "pumpkin seed",
+      "pumpkin spice"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-radish",
+    "word": "radish",
+    "phonetic": "/ˈrædɪʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, round red or white root vegetable with a sharp, peppery taste",
+    "definitionZh": "萝卜；小红萝卜",
+    "examples": [
+      "Sliced radishes add a peppery crunch to salads.",
+      "She pickled radishes as a side dish for Korean barbecue."
+    ],
+    "collocations": [
+      "sliced radish",
+      "pickled radish",
+      "red radish"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-raisin",
+    "word": "raisin",
+    "phonetic": "/ˈreɪzən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dried grape used in cooking and as a snack",
+    "definitionZh": "葡萄干",
+    "examples": [
+      "She added raisins to the oatmeal cookies.",
+      "Raisins are a convenient and nutritious snack for hikers."
+    ],
+    "collocations": [
+      "golden raisin",
+      "raisin bread",
+      "dried raisin"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-raspberry",
+    "word": "raspberry",
+    "phonetic": "/ˈræzberi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, soft red fruit made up of many tiny drupelets",
+    "definitionZh": "覆盆子；树莓",
+    "examples": [
+      "She decorated the cake with fresh raspberries.",
+      "Raspberry jam is delicious on warm scones."
+    ],
+    "collocations": [
+      "fresh raspberry",
+      "raspberry jam",
+      "raspberry sauce"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ravioli",
+    "word": "ravioli",
+    "phonetic": "/ˌræviˈoʊli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "small squares of pasta filled with meat, cheese, or vegetables",
+    "definitionZh": "意大利方饺",
+    "examples": [
+      "She ordered spinach and ricotta ravioli at the Italian restaurant.",
+      "Homemade ravioli takes time but is worth the effort."
+    ],
+    "collocations": [
+      "cheese ravioli",
+      "homemade ravioli",
+      "stuffed ravioli"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-risotto",
+    "word": "risotto",
+    "phonetic": "/rɪˈzɒtoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an Italian dish of rice cooked slowly in broth with other ingredients",
+    "definitionZh": "意大利烩饭",
+    "examples": [
+      "Mushroom risotto is a comforting and elegant dinner option.",
+      "The key to a good risotto is stirring it constantly."
+    ],
+    "collocations": [
+      "mushroom risotto",
+      "creamy risotto",
+      "seafood risotto"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rosemary",
+    "word": "rosemary",
+    "phonetic": "/ˈroʊzməri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an aromatic evergreen herb used in cooking, especially with roasted meats",
+    "definitionZh": "迷迭香",
+    "examples": [
+      "She added fresh rosemary to the roasted lamb.",
+      "Rosemary grows well in warm, sunny climates."
+    ],
+    "collocations": [
+      "fresh rosemary",
+      "rosemary sprig",
+      "rosemary and thyme"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-saffron",
+    "word": "saffron",
+    "phonetic": "/ˈsæfrən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an expensive orange-yellow spice obtained from the crocus flower",
+    "definitionZh": "藏红花；番红花",
+    "examples": [
+      "Saffron gives paella its distinctive golden color.",
+      "Due to its labor-intensive harvest, saffron is the most expensive spice."
+    ],
+    "collocations": [
+      "saffron thread",
+      "saffron rice",
+      "pinch of saffron"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-salmon",
+    "word": "salmon",
+    "phonetic": "/ˈsæmən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large fish with pink flesh that is widely eaten as food",
+    "definitionZh": "三文鱼；鲑鱼",
+    "examples": [
+      "Grilled salmon with lemon is a healthy dinner choice.",
+      "Wild salmon has a richer flavor than farmed salmon."
+    ],
+    "collocations": [
+      "smoked salmon",
+      "grilled salmon",
+      "salmon fillet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sardine",
+    "word": "sardine",
+    "phonetic": "/sɑːrˈdiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small edible sea fish, often preserved in cans",
+    "definitionZh": "沙丁鱼",
+    "examples": [
+      "Canned sardines are an affordable source of omega-3 fatty acids.",
+      "She grilled fresh sardines with olive oil and garlic."
+    ],
+    "collocations": [
+      "canned sardine",
+      "grilled sardine",
+      "sardine tin"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-saute",
+    "word": "saute",
+    "phonetic": "/sɔːˈteɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cook food quickly in a small amount of hot fat",
+    "definitionZh": "煎炒；嫩煎",
+    "examples": [
+      "Saute the onions until they become translucent.",
+      "She sautéed the vegetables in olive oil before adding them to the pasta."
+    ],
+    "collocations": [
+      "saute in butter",
+      "saute vegetables",
+      "lightly saute"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scallop",
+    "word": "scallop",
+    "phonetic": "/ˈskæləp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an edible bivalve mollusk with a ribbed shell, prized as a delicacy",
+    "definitionZh": "扇贝",
+    "examples": [
+      "Pan-seared scallops are a popular gourmet dish.",
+      "She served scallops with a citrus butter sauce."
+    ],
+    "collocations": [
+      "seared scallop",
+      "sea scallop",
+      "scallop shell"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-smoothie",
+    "word": "smoothie",
+    "phonetic": "/ˈsmuːði/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thick, smooth drink made from blended fruit, yogurt, or milk",
+    "definitionZh": "果昔；奶昔",
+    "examples": [
+      "She made a banana and strawberry smoothie for breakfast.",
+      "Green smoothies packed with spinach and kale are very popular."
+    ],
+    "collocations": [
+      "fruit smoothie",
+      "green smoothie",
+      "smoothie bowl"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sourdough",
+    "word": "sourdough",
+    "phonetic": "/ˈsaʊərdoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "bread made from dough that has been fermented using naturally occurring yeast",
+    "definitionZh": "酸面包；酸面团",
+    "examples": [
+      "Sourdough bread has a tangy flavor from the fermentation process.",
+      "She started a sourdough starter from scratch during quarantine."
+    ],
+    "collocations": [
+      "sourdough bread",
+      "sourdough starter",
+      "sourdough loaf"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spinach",
+    "word": "spinach",
+    "phonetic": "/ˈspɪnɪtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dark green leafy vegetable rich in iron and vitamins",
+    "definitionZh": "菠菜",
+    "examples": [
+      "Spinach is a nutritious addition to salads and smoothies.",
+      "She made creamed spinach as a side dish for dinner."
+    ],
+    "collocations": [
+      "fresh spinach",
+      "baby spinach",
+      "spinach salad"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-squash",
+    "word": "squash",
+    "phonetic": "/skwɒʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large fleshy fruit of the gourd family, cooked and eaten as a vegetable",
+    "definitionZh": "南瓜属蔬菜；笋瓜",
+    "examples": [
+      "Butternut squash soup is a warming autumn dish.",
+      "She roasted acorn squash with brown sugar and butter."
+    ],
+    "collocations": [
+      "butternut squash",
+      "acorn squash",
+      "squash soup"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "food",
+      "lifestyle"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

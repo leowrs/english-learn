@@ -1,0 +1,2498 @@
+[
+  {
+    "id": "vocab-algorithm-b4",
+    "word": "algorithm",
+    "phonetic": "/ˈælɡərɪðəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of rules or steps used to solve a problem or perform a computation",
+    "definitionZh": "算法；计算程序",
+    "examples": [
+      "The search engine uses a complex algorithm to rank web pages.",
+      "Researchers developed a new algorithm to detect fraudulent transactions."
+    ],
+    "collocations": [
+      "sorting algorithm",
+      "machine learning algorithm",
+      "design an algorithm"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-antenna-b4",
+    "word": "antenna",
+    "phonetic": "/ænˈtenə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device used for receiving or transmitting radio or television signals",
+    "definitionZh": "天线；触角",
+    "examples": [
+      "The satellite dish antenna was installed on the rooftop.",
+      "Insects use their antennae to sense their surroundings."
+    ],
+    "collocations": [
+      "television antenna",
+      "antenna signal",
+      "antenna tower"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-asteroid",
+    "word": "asteroid",
+    "phonetic": "/ˈæstərɔɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small rocky body orbiting the sun, mostly found between Mars and Jupiter",
+    "definitionZh": "小行星",
+    "examples": [
+      "Scientists are tracking an asteroid that will pass close to Earth next year.",
+      "The asteroid belt contains millions of rocky objects of various sizes."
+    ],
+    "collocations": [
+      "asteroid belt",
+      "asteroid impact",
+      "near-Earth asteroid"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-automation-b4",
+    "word": "automation",
+    "phonetic": "/ˌɔːtəˈmeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of technology to perform tasks with minimal human intervention",
+    "definitionZh": "自动化",
+    "examples": [
+      "Factory automation has significantly increased production efficiency.",
+      "The rise of automation has raised concerns about job displacement."
+    ],
+    "collocations": [
+      "industrial automation",
+      "office automation",
+      "automation technology"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bandwidth-b4",
+    "word": "bandwidth",
+    "phonetic": "/ˈbændwɪdθ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the maximum rate of data transfer across a network or internet connection",
+    "definitionZh": "带宽",
+    "examples": [
+      "Streaming high-definition video requires significant bandwidth.",
+      "The company upgraded its bandwidth to handle more web traffic."
+    ],
+    "collocations": [
+      "network bandwidth",
+      "bandwidth capacity",
+      "high bandwidth"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-binary-b4",
+    "word": "binary",
+    "phonetic": "/ˈbaɪnəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or composed of two things; using only 0 and 1 in computing",
+    "definitionZh": "二进制的；二元的",
+    "examples": [
+      "Computers process information using binary code of zeros and ones.",
+      "The binary system is fundamental to all modern digital technology."
+    ],
+    "collocations": [
+      "binary code",
+      "binary system",
+      "binary data"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biodegradable",
+    "word": "biodegradable",
+    "phonetic": "/ˌbaɪoʊdɪˈɡreɪdəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "capable of being decomposed by bacteria or other living organisms",
+    "definitionZh": "可生物降解的",
+    "examples": [
+      "The company switched to biodegradable packaging to reduce waste.",
+      "Not all plastics are biodegradable, which contributes to pollution."
+    ],
+    "collocations": [
+      "biodegradable material",
+      "biodegradable waste",
+      "biodegradable plastic"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biofuel",
+    "word": "biofuel",
+    "phonetic": "/ˈbaɪoʊfjuːəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "fuel derived from biological sources such as plant materials or animal waste",
+    "definitionZh": "生物燃料",
+    "examples": [
+      "Biofuel production from corn has become a major industry in the United States.",
+      "Researchers are developing advanced biofuels from algae and waste materials."
+    ],
+    "collocations": [
+      "biofuel production",
+      "biofuel energy",
+      "advanced biofuel"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biomass",
+    "word": "biomass",
+    "phonetic": "/ˈbaɪoʊmæs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "organic matter used as fuel or the total mass of organisms in a given area",
+    "definitionZh": "生物质；生物量",
+    "examples": [
+      "Biomass energy is considered a renewable alternative to fossil fuels.",
+      "The forest's total biomass was measured to assess ecosystem health."
+    ],
+    "collocations": [
+      "biomass energy",
+      "biomass fuel",
+      "plant biomass"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biotechnology",
+    "word": "biotechnology",
+    "phonetic": "/ˌbaɪoʊtekˈnɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of living organisms or biological systems to develop products and technologies",
+    "definitionZh": "生物技术",
+    "examples": [
+      "Biotechnology has revolutionized the pharmaceutical industry.",
+      "Advances in biotechnology are helping scientists develop disease-resistant crops."
+    ],
+    "collocations": [
+      "biotechnology company",
+      "biotechnology research",
+      "medical biotechnology"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-broadband-b4",
+    "word": "broadband",
+    "phonetic": "/ˈbrɔːdbænd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a high-capacity data transmission technology using a wide range of frequencies",
+    "definitionZh": "宽带",
+    "examples": [
+      "Broadband internet access is now available in most urban areas.",
+      "The government plans to expand broadband coverage to rural communities."
+    ],
+    "collocations": [
+      "broadband connection",
+      "broadband access",
+      "broadband speed"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-browser-b4",
+    "word": "browser",
+    "phonetic": "/ˈbraʊzər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a software application used to access and view websites on the internet",
+    "definitionZh": "浏览器",
+    "examples": [
+      "You need to update your browser to access the latest web features.",
+      "The new browser extension blocks unwanted advertisements automatically."
+    ],
+    "collocations": [
+      "web browser",
+      "browser history",
+      "browser extension"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-calibrate-b4",
+    "word": "calibrate",
+    "phonetic": "/ˈkælɪbreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to adjust or mark a measuring instrument to ensure accuracy",
+    "definitionZh": "校准；标定",
+    "examples": [
+      "Technicians must calibrate the equipment before running experiments.",
+      "The thermometer needs to be calibrated every six months for accurate readings."
+    ],
+    "collocations": [
+      "calibrate instruments",
+      "calibrate settings",
+      "carefully calibrate"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carbon-b4",
+    "word": "carbon",
+    "phonetic": "/ˈkɑːrbən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical element that forms the basis of all known life and many fuels",
+    "definitionZh": "碳",
+    "examples": [
+      "Reducing carbon emissions is essential for combating climate change.",
+      "Carbon is found in all organic compounds and living organisms."
+    ],
+    "collocations": [
+      "carbon dioxide",
+      "carbon footprint",
+      "carbon emissions"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cellular",
+    "word": "cellular",
+    "phonetic": "/ˈseljʊlər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to biological cells or to a mobile phone network",
+    "definitionZh": "细胞的；蜂窝式的",
+    "examples": [
+      "Cellular biology studies the structure and function of cells.",
+      "The cellular network provides coverage across the entire country."
+    ],
+    "collocations": [
+      "cellular network",
+      "cellular structure",
+      "cellular phone"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chromosome",
+    "word": "chromosome",
+    "phonetic": "/ˈkroʊməsoʊm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thread-like structure of DNA that carries genetic information in cells",
+    "definitionZh": "染色体",
+    "examples": [
+      "Humans have 23 pairs of chromosomes in each cell.",
+      "A mutation in a single chromosome can cause genetic disorders."
+    ],
+    "collocations": [
+      "chromosome pair",
+      "sex chromosome",
+      "chromosome abnormality"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-combustion-b4",
+    "word": "combustion",
+    "phonetic": "/kəmˈbʌstʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of burning something, especially fuel to produce energy",
+    "definitionZh": "燃烧；氧化",
+    "examples": [
+      "Internal combustion engines power most cars on the road today.",
+      "Incomplete combustion of fossil fuels releases harmful pollutants."
+    ],
+    "collocations": [
+      "internal combustion",
+      "combustion engine",
+      "combustion process"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-configuration",
+    "word": "configuration",
+    "phonetic": "/kənˌfɪɡjʊˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an arrangement of elements in a particular form or combination",
+    "definitionZh": "配置；构造",
+    "examples": [
+      "The software configuration must be adjusted for optimal performance.",
+      "The network configuration was changed to improve security."
+    ],
+    "collocations": [
+      "system configuration",
+      "network configuration",
+      "default configuration"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-connectivity-b4",
+    "word": "connectivity",
+    "phonetic": "/ˌkɒnekˈtɪvɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being connected, especially to the internet or a network",
+    "definitionZh": "连通性；连接能力",
+    "examples": [
+      "Poor connectivity in rural areas limits access to online education.",
+      "The new router improved wireless connectivity throughout the building."
+    ],
+    "collocations": [
+      "internet connectivity",
+      "wireless connectivity",
+      "network connectivity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-constellation",
+    "word": "constellation",
+    "phonetic": "/ˌkɒnstəˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of stars forming a recognizable pattern in the sky",
+    "definitionZh": "星座；星群",
+    "examples": [
+      "The constellation Orion is easily visible during winter nights.",
+      "Ancient sailors used constellations to navigate across the ocean."
+    ],
+    "collocations": [
+      "star constellation",
+      "constellation pattern",
+      "constellation map"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cybersecurity-b4",
+    "word": "cybersecurity",
+    "phonetic": "/ˌsaɪbərsɪˈkjʊərɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of protecting computer systems and networks from digital attacks",
+    "definitionZh": "网络安全",
+    "examples": [
+      "Companies invest heavily in cybersecurity to protect sensitive data.",
+      "Cybersecurity experts warn that phishing attacks are becoming more sophisticated."
+    ],
+    "collocations": [
+      "cybersecurity threat",
+      "cybersecurity measures",
+      "cybersecurity expert"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-database-b4",
+    "word": "database",
+    "phonetic": "/ˈdeɪtəbeɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a structured set of data held in a computer and accessible in various ways",
+    "definitionZh": "数据库",
+    "examples": [
+      "The hospital maintains a database of all patient medical records.",
+      "The database was updated to include the latest research findings."
+    ],
+    "collocations": [
+      "database management",
+      "database system",
+      "relational database"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-decode",
+    "word": "decode",
+    "phonetic": "/diːˈkoʊd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to convert a coded message into intelligible language or format",
+    "definitionZh": "解码；破译",
+    "examples": [
+      "Scientists worked for years to decode the ancient manuscript.",
+      "The software can decode encrypted messages in real time."
+    ],
+    "collocations": [
+      "decode a message",
+      "decode signals",
+      "decode data"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diagnostic",
+    "word": "diagnostic",
+    "phonetic": "/ˌdaɪəɡˈnɒstɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the identification of a problem or disease through examination",
+    "definitionZh": "诊断的；判断的",
+    "examples": [
+      "The mechanic ran a diagnostic test on the car's computer system.",
+      "New diagnostic tools allow doctors to detect diseases at earlier stages."
+    ],
+    "collocations": [
+      "diagnostic test",
+      "diagnostic tool",
+      "diagnostic procedure"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-digital-b4",
+    "word": "digital",
+    "phonetic": "/ˈdɪdʒɪtl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to technology that uses electronic signals, especially computers",
+    "definitionZh": "数字的；数码的",
+    "examples": [
+      "The digital revolution has transformed the way we communicate.",
+      "Many traditional businesses are undergoing digital transformation."
+    ],
+    "collocations": [
+      "digital technology",
+      "digital age",
+      "digital transformation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-download-b4",
+    "word": "download",
+    "phonetic": "/ˈdaʊnloʊd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to transfer data from a remote system to a local computer or device",
+    "definitionZh": "下载",
+    "examples": [
+      "You can download the application for free from the official website.",
+      "It took several minutes to download the large video file."
+    ],
+    "collocations": [
+      "download files",
+      "download speed",
+      "free download"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-drone-b4",
+    "word": "drone",
+    "phonetic": "/droʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an unmanned aircraft or vehicle guided by remote control or onboard computers",
+    "definitionZh": "无人机；无人驾驶飞行器",
+    "examples": [
+      "Drones are increasingly used for aerial photography and package delivery.",
+      "The military deployed surveillance drones to monitor the border area."
+    ],
+    "collocations": [
+      "drone technology",
+      "drone delivery",
+      "surveillance drone"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ecosystem",
+    "word": "ecosystem",
+    "phonetic": "/ˈiːkoʊsɪstəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a biological community of interacting organisms and their physical environment",
+    "definitionZh": "生态系统",
+    "examples": [
+      "Coral reefs are among the most diverse ecosystems on the planet.",
+      "Pollution threatens the delicate balance of marine ecosystems."
+    ],
+    "collocations": [
+      "marine ecosystem",
+      "ecosystem balance",
+      "digital ecosystem"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-electrode-b4",
+    "word": "electrode",
+    "phonetic": "/ɪˈlektroʊd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a conductor through which electricity enters or leaves a substance or device",
+    "definitionZh": "电极",
+    "examples": [
+      "The electrodes in the battery need to be replaced after extensive use.",
+      "Researchers attached electrodes to the patient's scalp to measure brain activity."
+    ],
+    "collocations": [
+      "positive electrode",
+      "electrode surface",
+      "carbon electrode"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-electromagnetic-b4",
+    "word": "electromagnetic",
+    "phonetic": "/ɪˌlektroʊmæɡˈnetɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the interaction of electric and magnetic fields",
+    "definitionZh": "电磁的",
+    "examples": [
+      "Electromagnetic waves include visible light, radio waves, and X-rays.",
+      "The device shields sensitive equipment from electromagnetic interference."
+    ],
+    "collocations": [
+      "electromagnetic radiation",
+      "electromagnetic field",
+      "electromagnetic spectrum"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-emission-b4",
+    "word": "emission",
+    "phonetic": "/ɪˈmɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the production and release of something, especially gas or radiation",
+    "definitionZh": "排放；发射",
+    "examples": [
+      "The factory must reduce its carbon emissions to comply with regulations.",
+      "Vehicle emission standards have become stricter in recent years."
+    ],
+    "collocations": [
+      "carbon emission",
+      "emission reduction",
+      "greenhouse gas emission"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-encrypt-b4",
+    "word": "encrypt",
+    "phonetic": "/ɪnˈkrɪpt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to convert data into a coded form to prevent unauthorized access",
+    "definitionZh": "加密",
+    "examples": [
+      "All sensitive data should be encrypted before being transmitted online.",
+      "The messaging app encrypts conversations to protect user privacy."
+    ],
+    "collocations": [
+      "encrypt data",
+      "encrypt messages",
+      "encrypt files"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-enzyme",
+    "word": "enzyme",
+    "phonetic": "/ˈenzaɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a protein that acts as a biological catalyst to speed up chemical reactions",
+    "definitionZh": "酶",
+    "examples": [
+      "Digestive enzymes help break down food in the stomach.",
+      "Scientists engineered a new enzyme to break down plastic waste."
+    ],
+    "collocations": [
+      "digestive enzyme",
+      "enzyme activity",
+      "enzyme reaction"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-firmware-b4",
+    "word": "firmware",
+    "phonetic": "/ˈfɜːrmwer/",
+    "partOfSpeech": "noun",
+    "definitionEn": "permanent software programmed into a hardware device's read-only memory",
+    "definitionZh": "固件",
+    "examples": [
+      "The manufacturer released a firmware update to fix the security vulnerability.",
+      "Updating the router's firmware improved its performance significantly."
+    ],
+    "collocations": [
+      "firmware update",
+      "firmware version",
+      "device firmware"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fossil",
+    "word": "fossil",
+    "phonetic": "/ˈfɒsl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the preserved remains of prehistoric organisms found in rock or sediment",
+    "definitionZh": "化石",
+    "examples": [
+      "Scientists discovered a dinosaur fossil dating back 65 million years.",
+      "Burning fossil fuels is a major cause of global warming."
+    ],
+    "collocations": [
+      "fossil fuel",
+      "fossil record",
+      "fossil discovery"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-frequency",
+    "word": "frequency",
+    "phonetic": "/ˈfriːkwənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the rate at which something occurs or the number of cycles per second of a wave",
+    "definitionZh": "频率；频繁",
+    "examples": [
+      "Radio stations broadcast on different frequency bands.",
+      "The frequency of natural disasters has increased in recent decades."
+    ],
+    "collocations": [
+      "high frequency",
+      "radio frequency",
+      "frequency range"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fusion-b4",
+    "word": "fusion",
+    "phonetic": "/ˈfjuːʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of combining two or more things into one; a nuclear reaction joining atomic nuclei",
+    "definitionZh": "融合；核聚变",
+    "examples": [
+      "Nuclear fusion could provide an almost unlimited source of clean energy.",
+      "The restaurant offers a fusion of Asian and European cuisines."
+    ],
+    "collocations": [
+      "nuclear fusion",
+      "fusion energy",
+      "cultural fusion"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-galaxy",
+    "word": "galaxy",
+    "phonetic": "/ˈɡæləksi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of millions or billions of stars held together by gravity",
+    "definitionZh": "星系；银河",
+    "examples": [
+      "Our solar system is located in the Milky Way galaxy.",
+      "Astronomers have discovered thousands of galaxies beyond our own."
+    ],
+    "collocations": [
+      "spiral galaxy",
+      "Milky Way galaxy",
+      "distant galaxy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-genome",
+    "word": "genome",
+    "phonetic": "/ˈdʒiːnoʊm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the complete set of genetic material present in an organism",
+    "definitionZh": "基因组",
+    "examples": [
+      "The Human Genome Project mapped all the genes in human DNA.",
+      "Genome editing technology has opened new possibilities in medicine."
+    ],
+    "collocations": [
+      "human genome",
+      "genome sequencing",
+      "genome editing"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-geothermal",
+    "word": "geothermal",
+    "phonetic": "/ˌdʒiːoʊˈθɜːrml/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to heat generated within the earth",
+    "definitionZh": "地热的",
+    "examples": [
+      "Iceland generates most of its electricity from geothermal sources.",
+      "Geothermal energy is a clean and sustainable power source."
+    ],
+    "collocations": [
+      "geothermal energy",
+      "geothermal power",
+      "geothermal heating"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gigabyte-b4",
+    "word": "gigabyte",
+    "phonetic": "/ˈɡɪɡəbaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a unit of digital information equal to approximately one billion bytes",
+    "definitionZh": "千兆字节；吉字节",
+    "examples": [
+      "The hard drive has a storage capacity of 500 gigabytes.",
+      "Downloading the software update requires at least two gigabytes of free space."
+    ],
+    "collocations": [
+      "gigabyte storage",
+      "gigabyte capacity",
+      "per gigabyte"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gravity-b4",
+    "word": "gravity",
+    "phonetic": "/ˈɡrævɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the force that attracts objects toward the center of the earth or other celestial bodies",
+    "definitionZh": "重力；引力",
+    "examples": [
+      "Gravity keeps the planets in orbit around the sun.",
+      "Astronauts experience weightlessness due to the absence of gravity in space."
+    ],
+    "collocations": [
+      "force of gravity",
+      "zero gravity",
+      "gravitational pull"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hardware-b4",
+    "word": "hardware",
+    "phonetic": "/ˈhɑːrdwer/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the physical components of a computer or electronic system",
+    "definitionZh": "硬件",
+    "examples": [
+      "The company designs both hardware and software for mobile devices.",
+      "A hardware failure caused the server to crash unexpectedly."
+    ],
+    "collocations": [
+      "computer hardware",
+      "hardware components",
+      "hardware failure"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hologram-b4",
+    "word": "hologram",
+    "phonetic": "/ˈhɒləɡræm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a three-dimensional image created by laser light or other coherent light sources",
+    "definitionZh": "全息图",
+    "examples": [
+      "The museum displayed a hologram of the extinct dinosaur species.",
+      "Hologram technology is being explored for use in virtual meetings."
+    ],
+    "collocations": [
+      "hologram display",
+      "hologram technology",
+      "3D hologram"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hybrid-b4",
+    "word": "hybrid",
+    "phonetic": "/ˈhaɪbrɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "made by combining two different elements; having a mixed origin",
+    "definitionZh": "混合的；杂交的",
+    "examples": [
+      "Hybrid cars use both an electric motor and a gasoline engine.",
+      "The scientist developed a hybrid crop that resists drought and pests."
+    ],
+    "collocations": [
+      "hybrid vehicle",
+      "hybrid model",
+      "hybrid technology"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hydraulic-b4",
+    "word": "hydraulic",
+    "phonetic": "/haɪˈdrɔːlɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "operated by or involving the pressure of a liquid, especially water or oil",
+    "definitionZh": "液压的；水力的",
+    "examples": [
+      "The construction crane uses a hydraulic system to lift heavy loads.",
+      "Hydraulic brakes provide more stopping power than mechanical ones."
+    ],
+    "collocations": [
+      "hydraulic system",
+      "hydraulic pressure",
+      "hydraulic power"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infrared-b4",
+    "word": "infrared",
+    "phonetic": "/ˌɪnfrəˈred/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to electromagnetic radiation with wavelengths longer than visible light",
+    "definitionZh": "红外线的",
+    "examples": [
+      "Infrared cameras can detect heat signatures in complete darkness.",
+      "The remote control uses infrared signals to communicate with the television."
+    ],
+    "collocations": [
+      "infrared radiation",
+      "infrared sensor",
+      "infrared light"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-innovation",
+    "word": "innovation",
+    "phonetic": "/ˌɪnəˈveɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the introduction of new ideas, methods, or products",
+    "definitionZh": "创新；革新",
+    "examples": [
+      "Technological innovation drives economic growth in modern societies.",
+      "The company encourages innovation by giving employees time for personal projects."
+    ],
+    "collocations": [
+      "technological innovation",
+      "drive innovation",
+      "innovation process"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-interface-b4",
+    "word": "interface",
+    "phonetic": "/ˈɪntərfeɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a point where two systems or subjects meet and interact",
+    "definitionZh": "界面；接口",
+    "examples": [
+      "The user interface was redesigned to be more intuitive and accessible.",
+      "The software provides an interface between the database and the web application."
+    ],
+    "collocations": [
+      "user interface",
+      "graphical interface",
+      "interface design"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-isotope",
+    "word": "isotope",
+    "phonetic": "/ˈaɪsətoʊp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a variant of a chemical element that has a different number of neutrons",
+    "definitionZh": "同位素",
+    "examples": [
+      "Radioactive isotopes are used in medical imaging and cancer treatment.",
+      "Carbon-14 is an isotope used for dating ancient organic materials."
+    ],
+    "collocations": [
+      "radioactive isotope",
+      "stable isotope",
+      "isotope analysis"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-kinetic-b4",
+    "word": "kinetic",
+    "phonetic": "/kɪˈnetɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or resulting from motion",
+    "definitionZh": "动力的；运动的",
+    "examples": [
+      "Kinetic energy increases as an object moves faster.",
+      "The artist created a kinetic sculpture that moves with the wind."
+    ],
+    "collocations": [
+      "kinetic energy",
+      "kinetic theory",
+      "kinetic art"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-latitude",
+    "word": "latitude",
+    "phonetic": "/ˈlætɪtjuːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the angular distance of a place north or south of the earth's equator",
+    "definitionZh": "纬度",
+    "examples": [
+      "The city is located at a latitude of 40 degrees north.",
+      "Higher latitudes experience longer periods of daylight in summer."
+    ],
+    "collocations": [
+      "high latitude",
+      "latitude and longitude",
+      "northern latitude"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-longitude",
+    "word": "longitude",
+    "phonetic": "/ˈlɒndʒɪtjuːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the angular distance of a place east or west of the Greenwich meridian",
+    "definitionZh": "经度",
+    "examples": [
+      "GPS devices calculate your exact latitude and longitude.",
+      "The prime meridian marks zero degrees longitude."
+    ],
+    "collocations": [
+      "degrees of longitude",
+      "longitude line",
+      "east longitude"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-magnetic",
+    "word": "magnetic",
+    "phonetic": "/mæɡˈnetɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having the properties of a magnet; capable of attracting iron",
+    "definitionZh": "磁性的；有吸引力的",
+    "examples": [
+      "The Earth's magnetic field protects us from solar radiation.",
+      "Data is stored on the magnetic surface of a hard disk drive."
+    ],
+    "collocations": [
+      "magnetic field",
+      "magnetic force",
+      "magnetic resonance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-malware-b4",
+    "word": "malware",
+    "phonetic": "/ˈmælwer/",
+    "partOfSpeech": "noun",
+    "definitionEn": "software designed to damage, disrupt, or gain unauthorized access to a computer",
+    "definitionZh": "恶意软件",
+    "examples": [
+      "The antivirus software detected and removed the malware from the system.",
+      "Clicking on suspicious links can install malware on your device."
+    ],
+    "collocations": [
+      "malware attack",
+      "malware detection",
+      "malware protection"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-membrane",
+    "word": "membrane",
+    "phonetic": "/ˈmembreɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thin layer of tissue or material that covers, lines, or separates structures",
+    "definitionZh": "膜；薄膜",
+    "examples": [
+      "The cell membrane controls what enters and exits the cell.",
+      "A special membrane is used to filter impurities from the water supply."
+    ],
+    "collocations": [
+      "cell membrane",
+      "membrane filter",
+      "thin membrane"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-metabolism",
+    "word": "metabolism",
+    "phonetic": "/məˈtæbəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the chemical processes occurring within a living organism to maintain life",
+    "definitionZh": "新陈代谢",
+    "examples": [
+      "Regular exercise can boost your metabolism and help burn more calories.",
+      "The drug works by altering the metabolism of fat cells in the body."
+    ],
+    "collocations": [
+      "boost metabolism",
+      "metabolic rate",
+      "cell metabolism"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-microchip",
+    "word": "microchip",
+    "phonetic": "/ˈmaɪkroʊtʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tiny integrated circuit used in electronic devices to process information",
+    "definitionZh": "微芯片",
+    "examples": [
+      "Modern smartphones contain microchips more powerful than early computers.",
+      "Pets are often implanted with microchips for identification purposes."
+    ],
+    "collocations": [
+      "microchip technology",
+      "silicon microchip",
+      "microchip implant"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-microscope-b4",
+    "word": "microscope",
+    "phonetic": "/ˈmaɪkrəskoʊp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an optical instrument used to view objects too small for the naked eye",
+    "definitionZh": "显微镜",
+    "examples": [
+      "The biologist examined the tissue sample under a microscope.",
+      "Electron microscopes can magnify objects up to two million times."
+    ],
+    "collocations": [
+      "electron microscope",
+      "under a microscope",
+      "microscope lens"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-molecule-b4",
+    "word": "molecule",
+    "phonetic": "/ˈmɒlɪkjuːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the smallest unit of a chemical compound that retains its chemical properties",
+    "definitionZh": "分子",
+    "examples": [
+      "A water molecule consists of two hydrogen atoms and one oxygen atom.",
+      "Scientists are studying how molecules interact at the nanoscale level."
+    ],
+    "collocations": [
+      "water molecule",
+      "molecule structure",
+      "organic molecule"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nanotechnology-b4",
+    "word": "nanotechnology",
+    "phonetic": "/ˌnænoʊtekˈnɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of technology dealing with materials and devices on an extremely small scale",
+    "definitionZh": "纳米技术",
+    "examples": [
+      "Nanotechnology is being used to develop targeted drug delivery systems.",
+      "Advances in nanotechnology could lead to stronger and lighter materials."
+    ],
+    "collocations": [
+      "nanotechnology research",
+      "nanotechnology applications",
+      "advances in nanotechnology"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neural",
+    "word": "neural",
+    "phonetic": "/ˈnjʊərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to nerves or the nervous system",
+    "definitionZh": "神经的；神经系统的",
+    "examples": [
+      "Neural networks in artificial intelligence mimic the human brain.",
+      "The injury caused damage to the neural pathways in his spinal cord."
+    ],
+    "collocations": [
+      "neural network",
+      "neural pathway",
+      "neural activity"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neutron",
+    "word": "neutron",
+    "phonetic": "/ˈnjuːtrɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a subatomic particle with no electric charge found in the nucleus of an atom",
+    "definitionZh": "中子",
+    "examples": [
+      "Neutrons and protons make up the nucleus of an atom.",
+      "Neutron bombardment is used to initiate nuclear fission reactions."
+    ],
+    "collocations": [
+      "neutron star",
+      "neutron bomb",
+      "neutron radiation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nitrogen",
+    "word": "nitrogen",
+    "phonetic": "/ˈnaɪtrədʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical element that makes up about 78% of the earth's atmosphere",
+    "definitionZh": "氮",
+    "examples": [
+      "Nitrogen is an essential nutrient for plant growth.",
+      "Liquid nitrogen is used to rapidly freeze biological samples."
+    ],
+    "collocations": [
+      "liquid nitrogen",
+      "nitrogen cycle",
+      "nitrogen gas"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nuclear-b4",
+    "word": "nuclear",
+    "phonetic": "/ˈnjuːkliər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the nucleus of an atom or to energy produced by nuclear reactions",
+    "definitionZh": "核的；核能的",
+    "examples": [
+      "Nuclear power plants generate electricity without producing carbon emissions.",
+      "The debate over nuclear energy continues to divide public opinion."
+    ],
+    "collocations": [
+      "nuclear energy",
+      "nuclear power",
+      "nuclear weapon"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-optic",
+    "word": "optic",
+    "phonetic": "/ˈɒptɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to sight or the science of light and vision",
+    "definitionZh": "光学的；视觉的",
+    "examples": [
+      "Fiber optic cables transmit data at the speed of light.",
+      "The optic nerve carries visual information from the eye to the brain."
+    ],
+    "collocations": [
+      "fiber optic",
+      "optic nerve",
+      "optic fiber"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-orbit",
+    "word": "orbit",
+    "phonetic": "/ˈɔːrbɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the curved path of a celestial body or satellite around a star or planet",
+    "definitionZh": "轨道；运行轨迹",
+    "examples": [
+      "The International Space Station completes one orbit around Earth every 90 minutes.",
+      "The satellite was placed into orbit to monitor weather patterns."
+    ],
+    "collocations": [
+      "Earth orbit",
+      "orbit around",
+      "orbital path"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-organism",
+    "word": "organism",
+    "phonetic": "/ˈɔːrɡənɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an individual living thing, such as a plant, animal, or bacterium",
+    "definitionZh": "有机体；生物",
+    "examples": [
+      "Bacteria are single-celled organisms that can be found almost everywhere.",
+      "Genetically modified organisms are used widely in modern agriculture."
+    ],
+    "collocations": [
+      "living organism",
+      "micro-organism",
+      "genetically modified organism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oxygen",
+    "word": "oxygen",
+    "phonetic": "/ˈɒksɪdʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical element essential for respiration and combustion",
+    "definitionZh": "氧气",
+    "examples": [
+      "Plants produce oxygen through the process of photosynthesis.",
+      "The patient was given supplemental oxygen to help with breathing."
+    ],
+    "collocations": [
+      "oxygen supply",
+      "oxygen level",
+      "oxygen mask"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-photon",
+    "word": "photon",
+    "phonetic": "/ˈfoʊtɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a particle of light or electromagnetic radiation",
+    "definitionZh": "光子",
+    "examples": [
+      "Solar panels convert photons from sunlight into electrical energy.",
+      "Photons travel at the speed of light in a vacuum."
+    ],
+    "collocations": [
+      "photon energy",
+      "photon emission",
+      "single photon"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-photovoltaic",
+    "word": "photovoltaic",
+    "phonetic": "/ˌfoʊtoʊvɒlˈteɪɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the conversion of light into electricity using semiconductor materials",
+    "definitionZh": "光伏的",
+    "examples": [
+      "Photovoltaic panels on the roof generate enough electricity to power the house.",
+      "The cost of photovoltaic technology has dropped significantly in recent years."
+    ],
+    "collocations": [
+      "photovoltaic cell",
+      "photovoltaic panel",
+      "photovoltaic system"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pixel-b4",
+    "word": "pixel",
+    "phonetic": "/ˈpɪksl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the smallest controllable element of a picture represented on a screen",
+    "definitionZh": "像素",
+    "examples": [
+      "The camera captures images at a resolution of 12 million pixels.",
+      "Each pixel on the display can produce over 16 million different colors."
+    ],
+    "collocations": [
+      "pixel density",
+      "pixel resolution",
+      "per pixel"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plasma",
+    "word": "plasma",
+    "phonetic": "/ˈplæzmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the fourth state of matter consisting of ionized gas; the liquid part of blood",
+    "definitionZh": "等离子体；血浆",
+    "examples": [
+      "Plasma televisions use small cells of ionized gas to produce images.",
+      "Blood plasma carries nutrients and proteins throughout the body."
+    ],
+    "collocations": [
+      "blood plasma",
+      "plasma screen",
+      "plasma physics"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-polymer",
+    "word": "polymer",
+    "phonetic": "/ˈpɒlɪmər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large molecule made up of repeating smaller molecular units",
+    "definitionZh": "聚合物；高分子",
+    "examples": [
+      "Plastics are synthetic polymers derived from petroleum products.",
+      "Scientists are developing new biodegradable polymers to replace traditional plastics."
+    ],
+    "collocations": [
+      "synthetic polymer",
+      "polymer chain",
+      "polymer material"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-processor-b4",
+    "word": "processor",
+    "phonetic": "/ˈprɒsesər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a component in a computer that performs calculations and executes instructions",
+    "definitionZh": "处理器",
+    "examples": [
+      "The new processor is twice as fast as the previous generation.",
+      "A multi-core processor can handle several tasks simultaneously."
+    ],
+    "collocations": [
+      "central processor",
+      "processor speed",
+      "multi-core processor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-propulsion-b4",
+    "word": "propulsion",
+    "phonetic": "/prəˈpʌlʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of driving or pushing something forward",
+    "definitionZh": "推进；推进力",
+    "examples": [
+      "Jet propulsion revolutionized air travel in the twentieth century.",
+      "Scientists are researching new forms of propulsion for deep space missions."
+    ],
+    "collocations": [
+      "jet propulsion",
+      "rocket propulsion",
+      "propulsion system"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-quantum",
+    "word": "quantum",
+    "phonetic": "/ˈkwɒntəm/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the smallest discrete unit of energy or matter in physics",
+    "definitionZh": "量子的",
+    "examples": [
+      "Quantum computing promises to solve problems that classical computers cannot.",
+      "Quantum mechanics describes the behavior of particles at the subatomic level."
+    ],
+    "collocations": [
+      "quantum physics",
+      "quantum computing",
+      "quantum mechanics"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-radar",
+    "word": "radar",
+    "phonetic": "/ˈreɪdɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system that uses radio waves to detect the position and speed of objects",
+    "definitionZh": "雷达",
+    "examples": [
+      "Air traffic controllers use radar to track aircraft in flight.",
+      "The weather radar detected a severe storm approaching the coast."
+    ],
+    "collocations": [
+      "radar system",
+      "radar detection",
+      "weather radar"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-radiation-b4",
+    "word": "radiation",
+    "phonetic": "/ˌreɪdiˈeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "energy emitted as electromagnetic waves or moving subatomic particles",
+    "definitionZh": "辐射；放射线",
+    "examples": [
+      "Excessive exposure to ultraviolet radiation can cause skin cancer.",
+      "Radiation therapy is commonly used to treat certain types of cancer."
+    ],
+    "collocations": [
+      "radiation exposure",
+      "radiation therapy",
+      "solar radiation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reactor-b4",
+    "word": "reactor",
+    "phonetic": "/riˈæktər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an apparatus in which nuclear fission or fusion is initiated and controlled",
+    "definitionZh": "反应堆；反应器",
+    "examples": [
+      "The nuclear reactor generates enough power for an entire city.",
+      "Engineers are designing safer reactor systems to prevent meltdowns."
+    ],
+    "collocations": [
+      "nuclear reactor",
+      "reactor core",
+      "fusion reactor"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-receptor",
+    "word": "receptor",
+    "phonetic": "/rɪˈseptər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a structure on a cell that responds to specific chemical signals",
+    "definitionZh": "受体；感受器",
+    "examples": [
+      "Pain receptors in the skin send signals to the brain when tissue is damaged.",
+      "The drug works by blocking specific receptors in the brain."
+    ],
+    "collocations": [
+      "pain receptor",
+      "receptor site",
+      "cell receptor"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-renewable-b4",
+    "word": "renewable",
+    "phonetic": "/rɪˈnjuːəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "capable of being replenished naturally and not depleted by use",
+    "definitionZh": "可再生的；可更新的",
+    "examples": [
+      "Wind and solar are the fastest growing renewable energy sources.",
+      "The country has committed to generating 50% of its power from renewable sources."
+    ],
+    "collocations": [
+      "renewable energy",
+      "renewable resources",
+      "renewable power"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-robotics-b4",
+    "word": "robotics",
+    "phonetic": "/roʊˈbɒtɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of technology that deals with the design and operation of robots",
+    "definitionZh": "机器人学；机器人技术",
+    "examples": [
+      "Robotics is transforming manufacturing with more efficient assembly lines.",
+      "Students in the robotics club built a robot that can navigate a maze."
+    ],
+    "collocations": [
+      "robotics engineering",
+      "robotics industry",
+      "advanced robotics"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-router-b4",
+    "word": "router",
+    "phonetic": "/ˈraʊtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device that forwards data packets between computer networks",
+    "definitionZh": "路由器",
+    "examples": [
+      "Restarting the router often fixes internet connectivity problems.",
+      "The wireless router provides internet access to all devices in the house."
+    ],
+    "collocations": [
+      "wireless router",
+      "network router",
+      "router settings"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-satellite-b4",
+    "word": "satellite",
+    "phonetic": "/ˈsætəlaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an artificial or natural body that orbits a planet or star",
+    "definitionZh": "卫星",
+    "examples": [
+      "Communication satellites enable television broadcasts across the globe.",
+      "Weather satellites provide data used to predict storms and climate patterns."
+    ],
+    "collocations": [
+      "satellite image",
+      "satellite communication",
+      "satellite orbit"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-semiconductor-b4",
+    "word": "semiconductor",
+    "phonetic": "/ˌsemikənˈdʌktər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a material with electrical conductivity between that of a conductor and an insulator",
+    "definitionZh": "半导体",
+    "examples": [
+      "Silicon is the most widely used semiconductor in the electronics industry.",
+      "The global shortage of semiconductors disrupted automobile production."
+    ],
+    "collocations": [
+      "semiconductor industry",
+      "semiconductor chip",
+      "semiconductor material"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sensor-b4",
+    "word": "sensor",
+    "phonetic": "/ˈsensər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device that detects changes in physical conditions and sends signals",
+    "definitionZh": "传感器",
+    "examples": [
+      "Motion sensors automatically turn on the lights when someone enters the room.",
+      "The temperature sensor triggers an alarm if the equipment overheats."
+    ],
+    "collocations": [
+      "motion sensor",
+      "temperature sensor",
+      "sensor technology"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-server-b4",
+    "word": "server",
+    "phonetic": "/ˈsɜːrvər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a computer or program that provides data or services to other computers",
+    "definitionZh": "服务器",
+    "examples": [
+      "The company's web server crashed due to an unexpected surge in traffic.",
+      "Cloud servers allow businesses to store data remotely and access it anywhere."
+    ],
+    "collocations": [
+      "web server",
+      "server room",
+      "cloud server"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-silicon-b4",
+    "word": "silicon",
+    "phonetic": "/ˈsɪlɪkən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical element used as a semiconductor in electronic components",
+    "definitionZh": "硅",
+    "examples": [
+      "Silicon Valley is named after the element used in computer chips.",
+      "Silicon wafers are the foundation of most modern electronic devices."
+    ],
+    "collocations": [
+      "silicon chip",
+      "silicon wafer",
+      "Silicon Valley"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-software-b4",
+    "word": "software",
+    "phonetic": "/ˈsɒftwer/",
+    "partOfSpeech": "noun",
+    "definitionEn": "programs and operating information used by a computer",
+    "definitionZh": "软件",
+    "examples": [
+      "The company develops accounting software for small businesses.",
+      "You should always keep your software updated to prevent security breaches."
+    ],
+    "collocations": [
+      "software development",
+      "software update",
+      "open-source software"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-solar-b4",
+    "word": "solar",
+    "phonetic": "/ˈsoʊlər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the sun or energy derived from the sun's radiation",
+    "definitionZh": "太阳的；太阳能的",
+    "examples": [
+      "Solar panels on the rooftop provide clean energy for the household.",
+      "The solar system consists of the sun and the objects that orbit it."
+    ],
+    "collocations": [
+      "solar energy",
+      "solar panel",
+      "solar system"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spacecraft",
+    "word": "spacecraft",
+    "phonetic": "/ˈspeɪskrɑːft/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a vehicle designed for traveling or operating in outer space",
+    "definitionZh": "航天器；宇宙飞船",
+    "examples": [
+      "The spacecraft successfully landed on the surface of Mars.",
+      "Engineers are building a new spacecraft capable of carrying astronauts to the moon."
+    ],
+    "collocations": [
+      "manned spacecraft",
+      "spacecraft design",
+      "launch a spacecraft"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-synthetic-b4",
+    "word": "synthetic",
+    "phonetic": "/sɪnˈθetɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "made by chemical synthesis to imitate a natural product; not genuine",
+    "definitionZh": "合成的；人造的",
+    "examples": [
+      "Synthetic fabrics like polyester dry faster than natural fibers.",
+      "Researchers created a synthetic version of the hormone for medical use."
+    ],
+    "collocations": [
+      "synthetic material",
+      "synthetic fiber",
+      "synthetic biology"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-telecommunications",
+    "word": "telecommunications",
+    "phonetic": "/ˌtelɪkəˌmjuːnɪˈkeɪʃənz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the transmission of information over significant distances by electronic means",
+    "definitionZh": "电信；通信",
+    "examples": [
+      "The telecommunications industry has grown rapidly with the rise of mobile phones.",
+      "Advances in telecommunications have made global communication instant."
+    ],
+    "collocations": [
+      "telecommunications company",
+      "telecommunications network",
+      "telecommunications industry"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-telescope-b4",
+    "word": "telescope",
+    "phonetic": "/ˈtelɪskoʊp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an optical instrument designed to observe distant objects in space",
+    "definitionZh": "望远镜",
+    "examples": [
+      "The Hubble Space Telescope has captured breathtaking images of distant galaxies.",
+      "Amateur astronomers use telescopes to observe planets and star clusters."
+    ],
+    "collocations": [
+      "space telescope",
+      "radio telescope",
+      "telescope observation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thermal",
+    "word": "thermal",
+    "phonetic": "/ˈθɜːrml/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to heat or temperature",
+    "definitionZh": "热的；热力的",
+    "examples": [
+      "Thermal imaging cameras are used to detect heat loss in buildings.",
+      "The spacecraft is protected by a thermal shield during re-entry."
+    ],
+    "collocations": [
+      "thermal energy",
+      "thermal imaging",
+      "thermal insulation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transmit",
+    "word": "transmit",
+    "phonetic": "/trænzˈmɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to send or convey a signal, message, or substance from one place to another",
+    "definitionZh": "传输；发射；传播",
+    "examples": [
+      "The antenna transmits radio signals across a range of 50 kilometers.",
+      "Mosquitoes can transmit dangerous diseases such as malaria."
+    ],
+    "collocations": [
+      "transmit data",
+      "transmit signals",
+      "transmit information"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-turbine-b4",
+    "word": "turbine",
+    "phonetic": "/ˈtɜːrbaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a machine with rotating blades driven by water, steam, or gas to generate power",
+    "definitionZh": "涡轮机；透平",
+    "examples": [
+      "Wind turbines convert the kinetic energy of wind into electricity.",
+      "The hydroelectric dam uses water turbines to generate clean power."
+    ],
+    "collocations": [
+      "wind turbine",
+      "gas turbine",
+      "turbine blade"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ultraviolet",
+    "word": "ultraviolet",
+    "phonetic": "/ˌʌltrəˈvaɪələt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to electromagnetic radiation with wavelengths shorter than visible light",
+    "definitionZh": "紫外线的",
+    "examples": [
+      "Ultraviolet light from the sun can damage skin cells and cause sunburn.",
+      "Ultraviolet sterilizers are used to purify drinking water."
+    ],
+    "collocations": [
+      "ultraviolet radiation",
+      "ultraviolet light",
+      "ultraviolet rays"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-upload-b4",
+    "word": "upload",
+    "phonetic": "/ˈʌploʊd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to transfer data from a local device to a remote system or network",
+    "definitionZh": "上传",
+    "examples": [
+      "You can upload your photos to the cloud for safekeeping.",
+      "The student uploaded her assignment to the university portal before the deadline."
+    ],
+    "collocations": [
+      "upload files",
+      "upload speed",
+      "upload data"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vaccine",
+    "word": "vaccine",
+    "phonetic": "/vækˈsiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a biological preparation that stimulates immunity against a specific disease",
+    "definitionZh": "疫苗",
+    "examples": [
+      "The vaccine was developed in record time to combat the pandemic.",
+      "Children receive vaccines against measles, mumps, and other diseases."
+    ],
+    "collocations": [
+      "vaccine development",
+      "vaccine dose",
+      "vaccine distribution"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-velocity-b4",
+    "word": "velocity",
+    "phonetic": "/vəˈlɒsɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the speed of something in a given direction",
+    "definitionZh": "速度；速率",
+    "examples": [
+      "The velocity of light in a vacuum is approximately 300,000 kilometers per second.",
+      "The rocket must reach escape velocity to leave the Earth's atmosphere."
+    ],
+    "collocations": [
+      "escape velocity",
+      "high velocity",
+      "velocity measurement"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wavelength-b4",
+    "word": "wavelength",
+    "phonetic": "/ˈweɪvleŋθ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the distance between successive peaks of a wave, especially an electromagnetic wave",
+    "definitionZh": "波长",
+    "examples": [
+      "Different colors of light correspond to different wavelengths.",
+      "Radio stations broadcast on specific wavelengths to avoid interference."
+    ],
+    "collocations": [
+      "light wavelength",
+      "wavelength range",
+      "short wavelength"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wireless-b4",
+    "word": "wireless",
+    "phonetic": "/ˈwaɪərləs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "using radio waves rather than wires or cables to transmit signals",
+    "definitionZh": "无线的",
+    "examples": [
+      "Wireless headphones have become increasingly popular among commuters.",
+      "The office installed a wireless network for all employees to use."
+    ],
+    "collocations": [
+      "wireless network",
+      "wireless connection",
+      "wireless technology"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "technology",
+      "innovation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

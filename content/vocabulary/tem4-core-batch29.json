@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "vocab-amendment-b4",
+    "word": "amendment",
+    "phonetic": "/əˈmendmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a change or addition to a legal document, law, or constitution",
+    "definitionZh": "修正案；修改",
+    "examples": [
+      "The First Amendment protects freedom of speech.",
+      "Congress proposed an amendment to the tax bill."
+    ],
+    "collocations": [
+      "constitutional amendment",
+      "propose an amendment"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anarchism",
+    "word": "anarchism",
+    "phonetic": "/ˈænərkɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a political theory that advocates the abolition of all government and the organization of society on a voluntary basis",
+    "definitionZh": "无政府主义",
+    "examples": [
+      "Anarchism gained followers during the labor movements of the 19th century.",
+      "The philosopher wrote extensively about anarchism and individual liberty."
+    ],
+    "collocations": [
+      "political anarchism",
+      "advocate anarchism"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-annexation",
+    "word": "annexation",
+    "phonetic": "/ˌænekˈseɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of annexing territory, especially by force",
+    "definitionZh": "吞并；兼并",
+    "examples": [
+      "The annexation of the territory sparked international protests.",
+      "History books describe the annexation as a turning point in the conflict."
+    ],
+    "collocations": [
+      "territorial annexation",
+      "forcible annexation"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aristocracy",
+    "word": "aristocracy",
+    "phonetic": "/ˌærɪˈstɒkrəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the highest class in certain societies, or government by a privileged minority",
+    "definitionZh": "贵族阶层；贵族政治",
+    "examples": [
+      "The aristocracy held most of the land in medieval Europe.",
+      "He studied the decline of the aristocracy after the revolution."
+    ],
+    "collocations": [
+      "landed aristocracy",
+      "ruling aristocracy"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-authoritarian",
+    "word": "authoritarian",
+    "phonetic": "/ɔːˌθɒrɪˈteəriən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "favoring or enforcing strict obedience to authority at the expense of personal freedom",
+    "definitionZh": "独裁主义的；专制的",
+    "examples": [
+      "The authoritarian regime suppressed all forms of dissent.",
+      "Critics accused the leader of authoritarian tendencies."
+    ],
+    "collocations": [
+      "authoritarian regime",
+      "authoritarian rule"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-autocracy",
+    "word": "autocracy",
+    "phonetic": "/ɔːˈtɒkrəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of government by one person with absolute power",
+    "definitionZh": "独裁政体；专制政治",
+    "examples": [
+      "The country transitioned from autocracy to democracy.",
+      "Under autocracy, citizens had very few political rights."
+    ],
+    "collocations": [
+      "absolute autocracy",
+      "overthrow an autocracy"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bicameral",
+    "word": "bicameral",
+    "phonetic": "/baɪˈkæmərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having two legislative chambers, such as a senate and a house of representatives",
+    "definitionZh": "两院制的",
+    "examples": [
+      "The United States has a bicameral legislature.",
+      "Many democracies adopt a bicameral system to balance power."
+    ],
+    "collocations": [
+      "bicameral legislature",
+      "bicameral system"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bilateral-b4",
+    "word": "bilateral",
+    "phonetic": "/baɪˈlætərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "involving two parties, especially countries",
+    "definitionZh": "双边的；双方的",
+    "examples": [
+      "The two nations signed a bilateral trade agreement.",
+      "Bilateral talks were held to resolve the border dispute."
+    ],
+    "collocations": [
+      "bilateral agreement",
+      "bilateral relations"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bipartisan",
+    "word": "bipartisan",
+    "phonetic": "/baɪˈpɑːrtɪzən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "involving the agreement or cooperation of two political parties",
+    "definitionZh": "两党的；两党合作的",
+    "examples": [
+      "The bill received bipartisan support in Congress.",
+      "Leaders called for bipartisan cooperation on healthcare reform."
+    ],
+    "collocations": [
+      "bipartisan support",
+      "bipartisan effort"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bureaucrat",
+    "word": "bureaucrat",
+    "phonetic": "/ˈbjʊərəkræt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official in a government department, especially one perceived as inflexible",
+    "definitionZh": "官僚；官僚主义者",
+    "examples": [
+      "The bureaucrat insisted on following every procedural rule.",
+      "Citizens often complain about unresponsive bureaucrats."
+    ],
+    "collocations": [
+      "government bureaucrat",
+      "senior bureaucrat"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-caucus",
+    "word": "caucus",
+    "phonetic": "/ˈkɔːkəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a meeting of members of a political party to select candidates or decide policy",
+    "definitionZh": "核心会议；党团会议",
+    "examples": [
+      "The Iowa caucus is the first major event in the presidential race.",
+      "Party members gathered for the caucus to discuss their platform."
+    ],
+    "collocations": [
+      "party caucus",
+      "hold a caucus"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chancellor",
+    "word": "chancellor",
+    "phonetic": "/ˈtʃɑːnsələr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a senior state or legal official, or the head of government in some countries",
+    "definitionZh": "总理；大臣；校长",
+    "examples": [
+      "The chancellor announced new economic policies.",
+      "Germany's chancellor met with foreign leaders at the summit."
+    ],
+    "collocations": [
+      "federal chancellor",
+      "Chancellor of the Exchequer"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-charter",
+    "word": "charter",
+    "phonetic": "/ˈtʃɑːrtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a written grant by a country's legislative or sovereign power, defining the rights of a body",
+    "definitionZh": "宪章；特许状",
+    "examples": [
+      "The United Nations Charter was signed in 1945.",
+      "The city's charter outlines the powers of local government."
+    ],
+    "collocations": [
+      "royal charter",
+      "charter of rights"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clemency",
+    "word": "clemency",
+    "phonetic": "/ˈkleməns i/",
+    "partOfSpeech": "noun",
+    "definitionEn": "mercy or leniency shown toward someone being punished",
+    "definitionZh": "宽大；仁慈",
+    "examples": [
+      "The prisoner appealed for clemency from the governor.",
+      "Acts of clemency can include pardons and commutations."
+    ],
+    "collocations": [
+      "grant clemency",
+      "appeal for clemency"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coercion",
+    "word": "coercion",
+    "phonetic": "/koʊˈɜːrʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of persuading someone to do something by using force or threats",
+    "definitionZh": "强制；胁迫",
+    "examples": [
+      "The confession was obtained through coercion.",
+      "International law prohibits coercion between sovereign states."
+    ],
+    "collocations": [
+      "political coercion",
+      "use coercion"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-communism",
+    "word": "communism",
+    "phonetic": "/ˈkɒmjʊnɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a political theory advocating class war and leading to a society where all property is publicly owned",
+    "definitionZh": "共产主义",
+    "examples": [
+      "Communism became a dominant ideology in several countries during the 20th century.",
+      "The fall of the Berlin Wall symbolized the decline of communism in Europe."
+    ],
+    "collocations": [
+      "rise of communism",
+      "communist ideology"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-confederacy",
+    "word": "confederacy",
+    "phonetic": "/kənˈfedərəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a league or alliance, especially of states or groups united for a common purpose",
+    "definitionZh": "联盟；邦联",
+    "examples": [
+      "The confederacy of tribes formed to resist colonial expansion.",
+      "Several states joined the confederacy to protect their shared interests."
+    ],
+    "collocations": [
+      "form a confederacy",
+      "political confederacy"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-congressman",
+    "word": "congressman",
+    "phonetic": "/ˈkɒŋɡresmən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a member of the US Congress, especially a member of the House of Representatives",
+    "definitionZh": "国会议员",
+    "examples": [
+      "The congressman introduced a new bill on education reform.",
+      "Voters elected a new congressman to represent their district."
+    ],
+    "collocations": [
+      "elect a congressman",
+      "local congressman"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conscription",
+    "word": "conscription",
+    "phonetic": "/kənˈskrɪpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "compulsory enlistment for military service",
+    "definitionZh": "征兵制；义务兵役制",
+    "examples": [
+      "Conscription was introduced during the war to bolster the army.",
+      "Many young people protested against conscription."
+    ],
+    "collocations": [
+      "military conscription",
+      "abolish conscription"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-consul",
+    "word": "consul",
+    "phonetic": "/ˈkɒnsəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official appointed by a government to live in a foreign city and protect the interests of its citizens",
+    "definitionZh": "领事",
+    "examples": [
+      "The consul helped stranded tourists obtain emergency travel documents.",
+      "She was appointed consul to the embassy in Paris."
+    ],
+    "collocations": [
+      "honorary consul",
+      "consul general"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-consulate",
+    "word": "consulate",
+    "phonetic": "/ˈkɒnsjʊlət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the building or office in which a consul works",
+    "definitionZh": "领事馆",
+    "examples": [
+      "Citizens can apply for visas at the nearest consulate.",
+      "The consulate was closed during the national holiday."
+    ],
+    "collocations": [
+      "visit the consulate",
+      "consulate office"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-constituent",
+    "word": "constituent",
+    "phonetic": "/kənˈstɪtjʊənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a voter in a particular electoral district, or a component part of something",
+    "definitionZh": "选民；组成部分",
+    "examples": [
+      "The senator held a town hall to hear from her constituents.",
+      "Each constituent of the plan was carefully reviewed."
+    ],
+    "collocations": [
+      "local constituent",
+      "constituent assembly"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-constitutional",
+    "word": "constitutional",
+    "phonetic": "/ˌkɒnstɪˈtjuːʃənəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or in accordance with a political constitution",
+    "definitionZh": "宪法的；合宪的",
+    "examples": [
+      "The court ruled the new law was constitutional.",
+      "Constitutional reform was at the top of the political agenda."
+    ],
+    "collocations": [
+      "constitutional right",
+      "constitutional reform"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-decree",
+    "word": "decree",
+    "phonetic": "/dɪˈkriː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official order issued by a legal authority or ruler",
+    "definitionZh": "法令；政令",
+    "examples": [
+      "The president issued a decree banning the export of certain goods.",
+      "A royal decree established the new holiday."
+    ],
+    "collocations": [
+      "issue a decree",
+      "presidential decree"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-delegate",
+    "word": "delegate",
+    "phonetic": "/ˈdelɪɡət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person sent or authorized to represent others at a conference or assembly",
+    "definitionZh": "代表；委派的人",
+    "examples": [
+      "Each country sent a delegate to the international summit.",
+      "The delegate spoke on behalf of her constituents."
+    ],
+    "collocations": [
+      "send a delegate",
+      "elected delegate"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-demagogue",
+    "word": "demagogue",
+    "phonetic": "/ˈdeməɡɒɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a political leader who seeks support by appealing to popular desires and prejudices",
+    "definitionZh": "蛊惑人心的政客；煽动者",
+    "examples": [
+      "The demagogue exploited public fear to gain votes.",
+      "History is full of demagogues who led nations astray."
+    ],
+    "collocations": [
+      "populist demagogue",
+      "dangerous demagogue"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-detente",
+    "word": "detente",
+    "phonetic": "/deɪˈtɑːnt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the easing of hostility or strained relations between countries",
+    "definitionZh": "缓和；（国际关系的）缓和期",
+    "examples": [
+      "The policy of detente helped reduce Cold War tensions.",
+      "Diplomatic detente led to new trade agreements."
+    ],
+    "collocations": [
+      "policy of detente",
+      "diplomatic detente"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dictatorship",
+    "word": "dictatorship",
+    "phonetic": "/dɪkˈteɪtərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "government by a dictator; absolute authority in any sphere",
+    "definitionZh": "独裁统治；独裁政权",
+    "examples": [
+      "The country suffered under a brutal dictatorship for decades.",
+      "Overthrowing the dictatorship was the rebels' primary goal."
+    ],
+    "collocations": [
+      "military dictatorship",
+      "overthrow a dictatorship"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diplomat",
+    "word": "diplomat",
+    "phonetic": "/ˈdɪpləmæt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official representing a country abroad",
+    "definitionZh": "外交官",
+    "examples": [
+      "The diplomat negotiated a peace deal between the two nations.",
+      "As a skilled diplomat, she resolved conflicts through dialogue."
+    ],
+    "collocations": [
+      "career diplomat",
+      "senior diplomat"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diplomacy",
+    "word": "diplomacy",
+    "phonetic": "/dɪˈploʊməsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the profession or skill of managing international relations",
+    "definitionZh": "外交；外交手腕",
+    "examples": [
+      "Diplomacy is often preferred over military action.",
+      "Her diplomacy prevented the conflict from escalating."
+    ],
+    "collocations": [
+      "international diplomacy",
+      "practice diplomacy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disarmament",
+    "word": "disarmament",
+    "phonetic": "/dɪsˈɑːrməmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the reduction or withdrawal of military forces and weapons",
+    "definitionZh": "裁军；解除武装",
+    "examples": [
+      "Nuclear disarmament was a key issue during the Cold War.",
+      "The treaty called for the disarmament of all militia groups."
+    ],
+    "collocations": [
+      "nuclear disarmament",
+      "complete disarmament"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissolution",
+    "word": "dissolution",
+    "phonetic": "/ˌdɪsəˈluːʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the formal ending of a parliament, partnership, or official body",
+    "definitionZh": "解散；终止",
+    "examples": [
+      "The dissolution of parliament triggered a general election.",
+      "The dissolution of the Soviet Union changed the world order."
+    ],
+    "collocations": [
+      "dissolution of parliament",
+      "dissolution of a partnership"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-electoral",
+    "word": "electoral",
+    "phonetic": "/ɪˈlektərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to elections or electors",
+    "definitionZh": "选举的；选举人的",
+    "examples": [
+      "The electoral system determines how votes are counted.",
+      "Electoral fraud can undermine public trust in democracy."
+    ],
+    "collocations": [
+      "electoral college",
+      "electoral reform"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-electorate",
+    "word": "electorate",
+    "phonetic": "/ɪˈlektərət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "all the people in a country or area who are entitled to vote",
+    "definitionZh": "全体选民；选区",
+    "examples": [
+      "The electorate was deeply divided on the issue.",
+      "Politicians must earn the trust of the electorate."
+    ],
+    "collocations": [
+      "appeal to the electorate",
+      "informed electorate"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-embassy",
+    "word": "embassy",
+    "phonetic": "/ˈembəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the official residence or offices of an ambassador in a foreign country",
+    "definitionZh": "大使馆",
+    "examples": [
+      "She visited the embassy to renew her passport.",
+      "The embassy issued a warning to citizens abroad."
+    ],
+    "collocations": [
+      "foreign embassy",
+      "embassy official"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-emissary",
+    "word": "emissary",
+    "phonetic": "/ˈemɪsəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person sent on a special mission, usually as a diplomatic representative",
+    "definitionZh": "使者；特使",
+    "examples": [
+      "The king sent an emissary to negotiate peace.",
+      "The emissary carried secret documents across the border."
+    ],
+    "collocations": [
+      "peace emissary",
+      "send an emissary"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-enact",
+    "word": "enact",
+    "phonetic": "/ɪˈnækt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a bill or proposal into law",
+    "definitionZh": "颁布；制定（法律）",
+    "examples": [
+      "Congress voted to enact the new healthcare legislation.",
+      "The government enacted strict environmental regulations."
+    ],
+    "collocations": [
+      "enact a law",
+      "enact legislation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-envoy",
+    "word": "envoy",
+    "phonetic": "/ˈenvɔɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a messenger or representative, especially one on a diplomatic mission",
+    "definitionZh": "特使；使节",
+    "examples": [
+      "The UN envoy traveled to the region to mediate.",
+      "A special envoy was appointed to handle the crisis."
+    ],
+    "collocations": [
+      "special envoy",
+      "UN envoy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-espionage",
+    "word": "espionage",
+    "phonetic": "/ˈespiənɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of spying, especially by governments to obtain political or military intelligence",
+    "definitionZh": "间谍活动",
+    "examples": [
+      "He was charged with espionage after leaking classified documents.",
+      "Industrial espionage costs companies billions of dollars each year."
+    ],
+    "collocations": [
+      "industrial espionage",
+      "commit espionage"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-extradite",
+    "word": "extradite",
+    "phonetic": "/ˈekstrədaɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to hand over a person accused of a crime to the jurisdiction where the crime was committed",
+    "definitionZh": "引渡",
+    "examples": [
+      "The court ordered the government to extradite the suspect.",
+      "Several countries refused to extradite the political dissident."
+    ],
+    "collocations": [
+      "extradite a suspect",
+      "extradition treaty"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-filibuster",
+    "word": "filibuster",
+    "phonetic": "/ˈfɪlɪbʌstər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a prolonged speech or action that obstructs progress in a legislative assembly",
+    "definitionZh": "拖延议事；阻挠",
+    "examples": [
+      "The senator launched a filibuster to block the vote.",
+      "The filibuster lasted over twelve hours."
+    ],
+    "collocations": [
+      "launch a filibuster",
+      "end a filibuster"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-geopolitical",
+    "word": "geopolitical",
+    "phonetic": "/ˌdʒiːoʊpəˈlɪtɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to politics, especially international relations, as influenced by geographical factors",
+    "definitionZh": "地缘政治的",
+    "examples": [
+      "The region has significant geopolitical importance due to its oil reserves.",
+      "Geopolitical tensions continue to shape global trade routes."
+    ],
+    "collocations": [
+      "geopolitical strategy",
+      "geopolitical tension"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gubernatorial",
+    "word": "gubernatorial",
+    "phonetic": "/ˌɡuːbərnəˈtɔːriəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a state governor or the office of state governor",
+    "definitionZh": "州长的；总督的",
+    "examples": [
+      "She announced her gubernatorial candidacy at a rally.",
+      "The gubernatorial election drew record voter turnout."
+    ],
+    "collocations": [
+      "gubernatorial race",
+      "gubernatorial candidate"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hegemony",
+    "word": "hegemony",
+    "phonetic": "/hɪˈdʒeməni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "leadership or dominance, especially by one country or social group over others",
+    "definitionZh": "霸权；领导权",
+    "examples": [
+      "The empire maintained its hegemony over the region for centuries.",
+      "Cultural hegemony influences values and beliefs across societies."
+    ],
+    "collocations": [
+      "political hegemony",
+      "cultural hegemony"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impeach",
+    "word": "impeach",
+    "phonetic": "/ɪmˈpiːtʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to charge a public official with misconduct in office",
+    "definitionZh": "弹劾",
+    "examples": [
+      "The House voted to impeach the president.",
+      "Several governors have been impeached for corruption."
+    ],
+    "collocations": [
+      "impeach the president",
+      "vote to impeach"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-imperialism",
+    "word": "imperialism",
+    "phonetic": "/ɪmˈpɪəriəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a policy of extending a country's power through diplomacy or military force",
+    "definitionZh": "帝国主义",
+    "examples": [
+      "European imperialism shaped the borders of many African nations.",
+      "Critics denounced the invasion as a form of modern imperialism."
+    ],
+    "collocations": [
+      "Western imperialism",
+      "cultural imperialism"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inaugurate",
+    "word": "inaugurate",
+    "phonetic": "/ɪˈnɔːɡjʊreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to admit someone formally to office with a ceremony",
+    "definitionZh": "使就职；为…举行就职典礼",
+    "examples": [
+      "The president was inaugurated on January 20th.",
+      "The ceremony to inaugurate the new governor was attended by thousands."
+    ],
+    "collocations": [
+      "inaugurate a president",
+      "inauguration ceremony"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-incumbent",
+    "word": "incumbent",
+    "phonetic": "/ɪnˈkʌmbənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "currently holding an official position; necessary as a duty",
+    "definitionZh": "现任的；在职的",
+    "examples": [
+      "The incumbent president won re-election by a narrow margin.",
+      "It is incumbent upon leaders to serve their people."
+    ],
+    "collocations": [
+      "incumbent president",
+      "incumbent upon"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-injunction",
+    "word": "injunction",
+    "phonetic": "/ɪnˈdʒʌŋkʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a judicial order restraining a person from an action or compelling a specific action",
+    "definitionZh": "禁令；法院指令",
+    "examples": [
+      "The court issued an injunction to stop the construction project.",
+      "An injunction was granted to prevent the company from polluting the river."
+    ],
+    "collocations": [
+      "court injunction",
+      "issue an injunction"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insurrection",
+    "word": "insurrection",
+    "phonetic": "/ˌɪnsəˈrekʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a violent uprising against an authority or government",
+    "definitionZh": "暴动；起义",
+    "examples": [
+      "The insurrection was quickly suppressed by the military.",
+      "History records many insurrections that changed the course of nations."
+    ],
+    "collocations": [
+      "armed insurrection",
+      "suppress an insurrection"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-judiciary",
+    "word": "judiciary",
+    "phonetic": "/dʒuːˈdɪʃəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the judicial authorities of a country; judges collectively",
+    "definitionZh": "司法部门；法官的总称",
+    "examples": [
+      "An independent judiciary is essential for a fair legal system.",
+      "The judiciary ruled the policy unconstitutional."
+    ],
+    "collocations": [
+      "independent judiciary",
+      "federal judiciary"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jurisprudence",
+    "word": "jurisprudence",
+    "phonetic": "/ˌdʒʊərɪsˈpruːdəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the theory or philosophy of law",
+    "definitionZh": "法学；法理学",
+    "examples": [
+      "She studied jurisprudence at a leading university.",
+      "The case established important principles of jurisprudence."
+    ],
+    "collocations": [
+      "study jurisprudence",
+      "medical jurisprudence"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-legislature",
+    "word": "legislature",
+    "phonetic": "/ˈledʒɪsleɪtʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the legislative body of a country or state",
+    "definitionZh": "立法机关；立法机构",
+    "examples": [
+      "The state legislature passed the bill with a wide majority.",
+      "Members of the legislature debated the proposed changes."
+    ],
+    "collocations": [
+      "state legislature",
+      "national legislature"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-legitimacy",
+    "word": "legitimacy",
+    "phonetic": "/lɪˈdʒɪtɪməsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "conformity to the law or to rules; the quality of being legitimate",
+    "definitionZh": "合法性；正当性",
+    "examples": [
+      "The election's legitimacy was questioned by opposition parties.",
+      "The government sought to establish legitimacy through democratic reforms."
+    ],
+    "collocations": [
+      "political legitimacy",
+      "question the legitimacy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mandate",
+    "word": "mandate",
+    "phonetic": "/ˈmændeɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official order or commission to do something; the authority to carry out a policy",
+    "definitionZh": "授权；命令；委托",
+    "examples": [
+      "The president claimed a mandate from the people to reform healthcare.",
+      "The UN issued a mandate for peacekeeping forces in the region."
+    ],
+    "collocations": [
+      "electoral mandate",
+      "government mandate"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manifesto",
+    "word": "manifesto",
+    "phonetic": "/ˌmænɪˈfestoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a public declaration of policy and aims, especially by a political party",
+    "definitionZh": "宣言；声明",
+    "examples": [
+      "The party published its manifesto ahead of the election.",
+      "The manifesto outlined plans for economic reform."
+    ],
+    "collocations": [
+      "party manifesto",
+      "election manifesto"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-martial",
+    "word": "martial",
+    "phonetic": "/ˈmɑːrʃəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to fighting or war; military",
+    "definitionZh": "军事的；战争的",
+    "examples": [
+      "The government declared martial law after the uprising.",
+      "He practiced martial arts for self-discipline."
+    ],
+    "collocations": [
+      "martial law",
+      "martial arts"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monarchy",
+    "word": "monarchy",
+    "phonetic": "/ˈmɒnərki/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a form of government with a monarch at the head",
+    "definitionZh": "君主制；君主政体",
+    "examples": [
+      "The country transitioned from monarchy to a republic.",
+      "Constitutional monarchy limits the power of the sovereign."
+    ],
+    "collocations": [
+      "constitutional monarchy",
+      "absolute monarchy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-multilateral",
+    "word": "multilateral",
+    "phonetic": "/ˌmʌltɪˈlætərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "agreed upon or participated in by three or more parties, especially governments",
+    "definitionZh": "多边的；多方的",
+    "examples": [
+      "The multilateral trade agreement benefited all participating nations.",
+      "Multilateral diplomacy is essential for addressing global challenges."
+    ],
+    "collocations": [
+      "multilateral agreement",
+      "multilateral negotiations"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neutrality",
+    "word": "neutrality",
+    "phonetic": "/njuːˈtrælɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of not supporting or helping either side in a conflict",
+    "definitionZh": "中立；中立地位",
+    "examples": [
+      "Switzerland is famous for its policy of neutrality.",
+      "The journalist maintained neutrality while reporting on the dispute."
+    ],
+    "collocations": [
+      "political neutrality",
+      "maintain neutrality"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nominate",
+    "word": "nominate",
+    "phonetic": "/ˈnɒmɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to formally choose someone as a candidate for election or for an honor",
+    "definitionZh": "提名；推荐",
+    "examples": [
+      "The party decided to nominate her for the presidency.",
+      "He was nominated for the Nobel Peace Prize."
+    ],
+    "collocations": [
+      "nominate a candidate",
+      "nominate for an award"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oligarchy",
+    "word": "oligarchy",
+    "phonetic": "/ˈɒlɪɡɑːrki/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a form of government in which power rests with a small number of people",
+    "definitionZh": "寡头政治",
+    "examples": [
+      "The country was effectively ruled by an oligarchy of wealthy elites.",
+      "Critics warned that corporate influence was creating an oligarchy."
+    ],
+    "collocations": [
+      "ruling oligarchy",
+      "financial oligarchy"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ordinance",
+    "word": "ordinance",
+    "phonetic": "/ˈɔːrdɪnəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an authoritative order or decree, especially a municipal regulation",
+    "definitionZh": "法令；条例",
+    "examples": [
+      "The city council passed an ordinance restricting noise levels.",
+      "Local ordinances regulate building heights in the district."
+    ],
+    "collocations": [
+      "city ordinance",
+      "local ordinance"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parliament",
+    "word": "parliament",
+    "phonetic": "/ˈpɑːrləmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the highest legislature in certain countries, consisting of elected representatives",
+    "definitionZh": "议会；国会",
+    "examples": [
+      "Parliament voted to approve the new budget.",
+      "She was elected to parliament at the age of thirty."
+    ],
+    "collocations": [
+      "member of parliament",
+      "dissolve parliament"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-partisan",
+    "word": "partisan",
+    "phonetic": "/ˈpɑːrtɪzən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "prejudiced in favor of a particular cause; strongly supporting a party",
+    "definitionZh": "党派的；偏袒的",
+    "examples": [
+      "The debate became increasingly partisan and divisive.",
+      "Partisan politics often prevent meaningful legislation."
+    ],
+    "collocations": [
+      "partisan politics",
+      "partisan divide"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-patriarchy",
+    "word": "patriarchy",
+    "phonetic": "/ˈpeɪtriɑːrki/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of society or government in which men hold the power and women are largely excluded",
+    "definitionZh": "父权制；男权社会",
+    "examples": [
+      "Feminist scholars analyze how patriarchy affects social structures.",
+      "The movement challenged the foundations of patriarchy."
+    ],
+    "collocations": [
+      "challenge patriarchy",
+      "dismantle patriarchy"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plebiscite",
+    "word": "plebiscite",
+    "phonetic": "/ˈplebɪsɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the direct vote of all members of an electorate on an important public question",
+    "definitionZh": "公民投票；全民公决",
+    "examples": [
+      "The government held a plebiscite on the proposed constitutional change.",
+      "The plebiscite resulted in overwhelming support for independence."
+    ],
+    "collocations": [
+      "hold a plebiscite",
+      "national plebiscite"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plurality",
+    "word": "plurality",
+    "phonetic": "/plʊˈrælɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the number of votes cast for a candidate who receives more than any other but not an absolute majority",
+    "definitionZh": "相对多数；多数",
+    "examples": [
+      "She won the election with a plurality of the votes.",
+      "A plurality, not a majority, is sufficient for victory in some systems."
+    ],
+    "collocations": [
+      "win a plurality",
+      "plurality of votes"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-policymaker",
+    "word": "policymaker",
+    "phonetic": "/ˈpɒlɪsiˌmeɪkər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person responsible for making policy, especially in government",
+    "definitionZh": "政策制定者",
+    "examples": [
+      "Policymakers debated the merits of the new tax plan.",
+      "Environmental policymakers face difficult trade-offs."
+    ],
+    "collocations": [
+      "government policymaker",
+      "senior policymaker"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-politicize",
+    "word": "politicize",
+    "phonetic": "/pəˈlɪtɪsaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause an activity or event to become political in character",
+    "definitionZh": "使政治化",
+    "examples": [
+      "Critics accused the media of trying to politicize the disaster.",
+      "Education should not be politicized for partisan gain."
+    ],
+    "collocations": [
+      "politicize an issue",
+      "highly politicized"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-populism",
+    "word": "populism",
+    "phonetic": "/ˈpɒpjʊlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a political approach that appeals to ordinary people who feel their concerns are disregarded by elites",
+    "definitionZh": "民粹主义",
+    "examples": [
+      "Populism has risen sharply in many Western democracies.",
+      "The candidate's message of populism resonated with rural voters."
+    ],
+    "collocations": [
+      "rise of populism",
+      "right-wing populism"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-preamble",
+    "word": "preamble",
+    "phonetic": "/ˈpriːæmbəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an introductory statement, especially the introduction to a formal document such as a constitution",
+    "definitionZh": "序言；前言",
+    "examples": [
+      "The preamble to the Constitution outlines the nation's founding principles.",
+      "He skipped the preamble and got straight to the main argument."
+    ],
+    "collocations": [
+      "preamble to the constitution",
+      "without preamble"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-precedent-b4",
+    "word": "precedent",
+    "phonetic": "/ˈpresɪdənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an earlier event or action regarded as an example or guide for similar circumstances",
+    "definitionZh": "先例；前例",
+    "examples": [
+      "The ruling set a legal precedent for future cases.",
+      "There was no precedent for such a decision in the country's history."
+    ],
+    "collocations": [
+      "set a precedent",
+      "legal precedent"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proclamation",
+    "word": "proclamation",
+    "phonetic": "/ˌprɒkləˈmeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a public or official announcement dealing with a matter of great importance",
+    "definitionZh": "公告；宣言",
+    "examples": [
+      "The Emancipation Proclamation freed enslaved people in the Confederacy.",
+      "The mayor issued a proclamation declaring the week a time of celebration."
+    ],
+    "collocations": [
+      "issue a proclamation",
+      "royal proclamation"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-promulgate",
+    "word": "promulgate",
+    "phonetic": "/ˈprɒməlɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a law or decree known by public declaration; to promote widely",
+    "definitionZh": "颁布；公布",
+    "examples": [
+      "The government promulgated new regulations on data privacy.",
+      "The church promulgated its teachings throughout the region."
+    ],
+    "collocations": [
+      "promulgate a law",
+      "promulgate regulations"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proponent",
+    "word": "proponent",
+    "phonetic": "/prəˈpoʊnənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who advocates for or supports a theory, proposal, or project",
+    "definitionZh": "支持者；提倡者",
+    "examples": [
+      "She is a leading proponent of criminal justice reform.",
+      "Proponents of the bill argued it would create jobs."
+    ],
+    "collocations": [
+      "strong proponent",
+      "proponent of reform"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prosecutor",
+    "word": "prosecutor",
+    "phonetic": "/ˈprɒsɪkjuːtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a legal official who conducts proceedings against a defendant in a court of law",
+    "definitionZh": "检察官；公诉人",
+    "examples": [
+      "The prosecutor presented compelling evidence against the accused.",
+      "A special prosecutor was appointed to investigate the case."
+    ],
+    "collocations": [
+      "public prosecutor",
+      "special prosecutor"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-quorum",
+    "word": "quorum",
+    "phonetic": "/ˈkwɔːrəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the minimum number of members of an assembly that must be present for valid proceedings",
+    "definitionZh": "法定人数",
+    "examples": [
+      "The meeting was postponed because they lacked a quorum.",
+      "A quorum of ten members is required to hold a vote."
+    ],
+    "collocations": [
+      "reach a quorum",
+      "lack a quorum"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ratification",
+    "word": "ratification",
+    "phonetic": "/ˌrætɪfɪˈkeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the formal consent to a treaty or agreement, making it officially valid",
+    "definitionZh": "批准；认可",
+    "examples": [
+      "The ratification of the treaty took several months.",
+      "Without ratification from all member states, the agreement cannot proceed."
+    ],
+    "collocations": [
+      "treaty ratification",
+      "process of ratification"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-redistrict",
+    "word": "redistrict",
+    "phonetic": "/riːˈdɪstrɪkt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to divide a region into new political or electoral districts",
+    "definitionZh": "重新划分选区",
+    "examples": [
+      "The state was redistricted after the latest census.",
+      "Opposition parties accused the government of redistricting to gain political advantage."
+    ],
+    "collocations": [
+      "redistrict a state",
+      "redistricting plan"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-republic",
+    "word": "republic",
+    "phonetic": "/rɪˈpʌblɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a state in which supreme power is held by the people and their elected representatives",
+    "definitionZh": "共和国；共和政体",
+    "examples": [
+      "France became a republic after the revolution.",
+      "The constitution established the country as a democratic republic."
+    ],
+    "collocations": [
+      "democratic republic",
+      "founding of the republic"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-repression",
+    "word": "repression",
+    "phonetic": "/rɪˈpreʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of subduing someone or something by force; political suppression",
+    "definitionZh": "压制；镇压",
+    "examples": [
+      "The regime's repression of free speech drew international condemnation.",
+      "Years of repression led to widespread public unrest."
+    ],
+    "collocations": [
+      "political repression",
+      "state repression"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-secession",
+    "word": "secession",
+    "phonetic": "/sɪˈseʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the withdrawal of a group from a larger entity, especially a political state",
+    "definitionZh": "脱离；分离",
+    "examples": [
+      "The secession of the southern states led to the Civil War.",
+      "Calls for secession grew louder after the disputed election."
+    ],
+    "collocations": [
+      "threat of secession",
+      "declare secession"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-senator",
+    "word": "senator",
+    "phonetic": "/ˈsenətər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a member of a senate, especially the US Senate",
+    "definitionZh": "参议员",
+    "examples": [
+      "The senator introduced a bill to improve public education.",
+      "She served as senator for two consecutive terms."
+    ],
+    "collocations": [
+      "state senator",
+      "senior senator"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-statute",
+    "word": "statute",
+    "phonetic": "/ˈstætʃuːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a written law passed by a legislative body",
+    "definitionZh": "法规；法令",
+    "examples": [
+      "The statute requires all vehicles to carry insurance.",
+      "A new statute was enacted to protect consumers."
+    ],
+    "collocations": [
+      "federal statute",
+      "statute of limitations"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subpoena",
+    "word": "subpoena",
+    "phonetic": "/səˈpiːnə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a writ ordering a person to attend a court",
+    "definitionZh": "传票",
+    "examples": [
+      "The witness received a subpoena to testify before the grand jury.",
+      "The committee issued subpoenas for financial records."
+    ],
+    "collocations": [
+      "issue a subpoena",
+      "serve a subpoena"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-theocracy",
+    "word": "theocracy",
+    "phonetic": "/θiˈɒkrəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of government in which priests rule in the name of God or a god",
+    "definitionZh": "神权政治；神权国家",
+    "examples": [
+      "The country was governed as a theocracy for centuries.",
+      "Some scholars debate whether the ancient kingdom was truly a theocracy."
+    ],
+    "collocations": [
+      "religious theocracy",
+      "rule as a theocracy"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-totalitarian",
+    "word": "totalitarian",
+    "phonetic": "/toʊˌtælɪˈteəriən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a system of government that is centralized and requires complete subservience to the state",
+    "definitionZh": "极权主义的",
+    "examples": [
+      "The totalitarian state controlled every aspect of public life.",
+      "Citizens resisted the totalitarian regime through underground movements."
+    ],
+    "collocations": [
+      "totalitarian regime",
+      "totalitarian state"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tyranny",
+    "word": "tyranny",
+    "phonetic": "/ˈtɪrəni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "cruel and oppressive government or rule",
+    "definitionZh": "暴政；专制统治",
+    "examples": [
+      "The people rose up against the tyranny of the dictator.",
+      "Tyranny thrives when citizens remain silent."
+    ],
+    "collocations": [
+      "resist tyranny",
+      "overthrow tyranny"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-unilateral",
+    "word": "unilateral",
+    "phonetic": "/ˌjuːnɪˈlætərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "performed by or affecting only one party",
+    "definitionZh": "单方面的",
+    "examples": [
+      "The country's unilateral withdrawal from the treaty alarmed its allies.",
+      "Unilateral decisions often cause friction in international relations."
+    ],
+    "collocations": [
+      "unilateral action",
+      "unilateral decision"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-veto",
+    "word": "veto",
+    "phonetic": "/ˈviːtoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a constitutional right to reject a decision or proposal made by a lawmaking body",
+    "definitionZh": "否决；否决权",
+    "examples": [
+      "The president exercised his veto over the spending bill.",
+      "The UN Security Council member used its veto to block the resolution."
+    ],
+    "collocations": [
+      "exercise a veto",
+      "presidential veto"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-adjudicate",
+    "word": "adjudicate",
+    "phonetic": "/əˈdʒuːdɪkeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a formal judgment or decision about a dispute",
+    "definitionZh": "裁决；判决",
+    "examples": [
+      "An independent panel was appointed to adjudicate the dispute.",
+      "The court will adjudicate claims from both parties."
+    ],
+    "collocations": [
+      "adjudicate a dispute",
+      "adjudicate a case"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-amnesty",
+    "word": "amnesty",
+    "phonetic": "/ˈæmnɪsti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official pardon for people who have been convicted of political offenses",
+    "definitionZh": "大赦；特赦",
+    "examples": [
+      "The government offered amnesty to political prisoners.",
+      "An amnesty was declared for all those involved in the protest."
+    ],
+    "collocations": [
+      "grant amnesty",
+      "declare amnesty"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-apportion",
+    "word": "apportion",
+    "phonetic": "/əˈpɔːrʃən/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to divide and allocate something, especially responsibility or resources",
+    "definitionZh": "分配；分摊",
+    "examples": [
+      "The committee must apportion funds among the departments.",
+      "Congressional seats are apportioned based on population."
+    ],
+    "collocations": [
+      "apportion blame",
+      "apportion resources"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-armistice",
+    "word": "armistice",
+    "phonetic": "/ˈɑːrmɪstɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an agreement to stop fighting temporarily, especially as a prelude to peace negotiations",
+    "definitionZh": "停战；休战协定",
+    "examples": [
+      "The armistice was signed on November 11, 1918.",
+      "Both sides agreed to an armistice while peace terms were negotiated."
+    ],
+    "collocations": [
+      "sign an armistice",
+      "armistice agreement"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abstention",
+    "word": "abstention",
+    "phonetic": "/əbˈstenʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of deliberately not voting for or against a proposal",
+    "definitionZh": "弃权；戒绝",
+    "examples": [
+      "There were three votes in favor, two against, and one abstention.",
+      "His abstention surprised many members of the committee."
+    ],
+    "collocations": [
+      "vote abstention",
+      "record an abstention"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-depose",
+    "word": "depose",
+    "phonetic": "/dɪˈpoʊz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to remove a ruler from power; to testify under oath",
+    "definitionZh": "废黜；免职",
+    "examples": [
+      "The military coup deposed the elected president.",
+      "The witness was deposed before the trial began."
+    ],
+    "collocations": [
+      "depose a ruler",
+      "depose a witness"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-despotism",
+    "word": "despotism",
+    "phonetic": "/ˈdespətɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the exercise of absolute power, especially in a cruel and oppressive way",
+    "definitionZh": "专制；暴政",
+    "examples": [
+      "The philosopher argued that despotism was the greatest threat to liberty.",
+      "Enlightened despotism attempted to combine absolute power with reform."
+    ],
+    "collocations": [
+      "enlightened despotism",
+      "absolute despotism"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plenipotentiary",
+    "word": "plenipotentiary",
+    "phonetic": "/ˌplenɪpəˈtenʃəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person, especially a diplomat, invested with full power to act on behalf of their government",
+    "definitionZh": "全权代表",
+    "examples": [
+      "The plenipotentiary signed the peace treaty on behalf of the nation.",
+      "A plenipotentiary was sent to negotiate the terms of surrender."
+    ],
+    "collocations": [
+      "envoy plenipotentiary",
+      "minister plenipotentiary"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-usurp",
+    "word": "usurp",
+    "phonetic": "/juːˈzɜːrp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to take a position of power or authority illegally or by force",
+    "definitionZh": "篡夺；霸占",
+    "examples": [
+      "The general attempted to usurp the throne from the king.",
+      "Critics accused the executive of trying to usurp legislative authority."
+    ],
+    "collocations": [
+      "usurp power",
+      "usurp the throne"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-advertising",
+    "word": "advertising",
+    "phonetic": "/ˈædvərtaɪzɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the activity or profession of producing advertisements for commercial products or services",
+    "definitionZh": "广告业；广告活动",
+    "examples": [
+      "The company spent millions on advertising to launch its new product line.",
+      "Online advertising has overtaken traditional media in terms of revenue."
+    ],
+    "collocations": [
+      "advertising campaign",
+      "advertising agency",
+      "advertising revenue"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-billboard",
+    "word": "billboard",
+    "phonetic": "/ˈbɪlbɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large outdoor board for displaying advertisements",
+    "definitionZh": "广告牌；布告板",
+    "examples": [
+      "The billboard along the highway attracted thousands of daily commuters.",
+      "They rented a billboard in Times Square to promote the brand."
+    ],
+    "collocations": [
+      "digital billboard",
+      "billboard advertisement",
+      "billboard space"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slogan",
+    "word": "slogan",
+    "phonetic": "/ˈsloʊɡən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short and memorable phrase used in advertising or associated with a political party or group",
+    "definitionZh": "标语；口号；广告语",
+    "examples": [
+      "The marketing team brainstormed several slogans before choosing the final one.",
+      "A catchy slogan can make a brand instantly recognizable to consumers."
+    ],
+    "collocations": [
+      "catchy slogan",
+      "campaign slogan",
+      "brand slogan"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-testimonial",
+    "word": "testimonial",
+    "phonetic": "/ˌtestɪˈmoʊniəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal written or spoken statement praising someone or something, often used in advertising",
+    "definitionZh": "推荐书；证明书；客户评价",
+    "examples": [
+      "Customer testimonials on the website helped build trust with new buyers.",
+      "The athlete provided a testimonial endorsing the sports drink."
+    ],
+    "collocations": [
+      "customer testimonial",
+      "written testimonial",
+      "video testimonial"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-publicity",
+    "word": "publicity",
+    "phonetic": "/pʌˈblɪsəti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "attention given to someone or something by the media; the business of generating public attention",
+    "definitionZh": "宣传；公众关注；知名度",
+    "examples": [
+      "The scandal generated a great deal of negative publicity for the corporation.",
+      "The charity event was organized partly for publicity purposes."
+    ],
+    "collocations": [
+      "negative publicity",
+      "publicity stunt",
+      "generate publicity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sponsorship",
+    "word": "sponsorship",
+    "phonetic": "/ˈspɑːnsərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "financial support given by a sponsor, typically in exchange for advertising or promotion",
+    "definitionZh": "赞助；资助",
+    "examples": [
+      "The team secured a major sponsorship deal with a multinational corporation.",
+      "Corporate sponsorship of the arts has increased significantly in recent years."
+    ],
+    "collocations": [
+      "corporate sponsorship",
+      "sponsorship deal",
+      "sponsorship agreement"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-merchandise-b4",
+    "word": "merchandise",
+    "phonetic": "/ˈmɜːrtʃəndaɪz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "goods to be bought and sold; commercial products",
+    "definitionZh": "商品；货物",
+    "examples": [
+      "The store displayed its merchandise attractively to encourage impulse buying.",
+      "Official merchandise from the film franchise sold out within hours."
+    ],
+    "collocations": [
+      "branded merchandise",
+      "display merchandise",
+      "licensed merchandise"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-promotion",
+    "word": "promotion",
+    "phonetic": "/prəˈmoʊʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "activity that supports or encourages a cause, venture, or aim; advancement in rank or position",
+    "definitionZh": "促销；推广；晋升",
+    "examples": [
+      "The store ran a buy-one-get-one-free promotion to attract new customers.",
+      "She earned a promotion to regional manager after three years of outstanding performance."
+    ],
+    "collocations": [
+      "sales promotion",
+      "job promotion",
+      "promotion strategy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-consumer-b4",
+    "word": "consumer",
+    "phonetic": "/kənˈsuːmər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who purchases goods and services for personal use",
+    "definitionZh": "消费者；顾客",
+    "examples": [
+      "Consumer confidence dropped sharply after the economic downturn.",
+      "The new regulations were designed to protect consumers from misleading advertisements."
+    ],
+    "collocations": [
+      "consumer behavior",
+      "consumer protection",
+      "consumer demand"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-segmentation",
+    "word": "segmentation",
+    "phonetic": "/ˌseɡmənˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the division of a market into distinct groups of buyers with different needs or characteristics",
+    "definitionZh": "市场细分；分割",
+    "examples": [
+      "Market segmentation allowed the firm to tailor products to specific customer groups.",
+      "Geographic segmentation is one of the simplest ways to categorize a target audience."
+    ],
+    "collocations": [
+      "market segmentation",
+      "customer segmentation",
+      "segmentation strategy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-positioning",
+    "word": "positioning",
+    "phonetic": "/pəˈzɪʃənɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the way a product or brand is perceived in the minds of consumers relative to competitors",
+    "definitionZh": "市场定位；品牌定位",
+    "examples": [
+      "Effective brand positioning distinguishes a product from its competitors.",
+      "The company changed its positioning to appeal to a younger demographic."
+    ],
+    "collocations": [
+      "brand positioning",
+      "market positioning",
+      "competitive positioning"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-viral",
+    "word": "viral",
+    "phonetic": "/ˈvaɪrəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or involving the rapid spread of information, especially through the internet",
+    "definitionZh": "病毒式传播的；迅速流行的",
+    "examples": [
+      "The company's humorous advertisement went viral on social media overnight.",
+      "Viral marketing relies on consumers sharing content with their networks."
+    ],
+    "collocations": [
+      "go viral",
+      "viral marketing",
+      "viral content"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-newsletter",
+    "word": "newsletter",
+    "phonetic": "/ˈnuːzˌletər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a bulletin issued periodically to members of a society or organization",
+    "definitionZh": "通讯；简报；新闻信",
+    "examples": [
+      "Subscribers receive a weekly newsletter with industry updates and special offers.",
+      "The company redesigned its email newsletter to improve open rates."
+    ],
+    "collocations": [
+      "email newsletter",
+      "monthly newsletter",
+      "subscribe to a newsletter"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clientele",
+    "word": "clientele",
+    "phonetic": "/ˌklaɪənˈtel/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the customers or clients of a business collectively",
+    "definitionZh": "客户群；顾客（总称）",
+    "examples": [
+      "The boutique hotel caters to an exclusive clientele of wealthy travelers.",
+      "Building a loyal clientele takes years of consistent service quality."
+    ],
+    "collocations": [
+      "loyal clientele",
+      "exclusive clientele",
+      "build a clientele"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-influencer",
+    "word": "influencer",
+    "phonetic": "/ˈɪnfluənsər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who has the power to affect purchasing decisions of others because of their authority or reach",
+    "definitionZh": "网红；意见领袖；有影响力的人",
+    "examples": [
+      "The brand partnered with a social media influencer to reach a younger audience.",
+      "Influencer marketing has become a billion-dollar industry worldwide."
+    ],
+    "collocations": [
+      "social media influencer",
+      "influencer marketing",
+      "brand influencer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-distributor",
+    "word": "distributor",
+    "phonetic": "/dɪˈstrɪbjətər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a company or person that supplies goods to retailers or other businesses",
+    "definitionZh": "分销商；经销商",
+    "examples": [
+      "The manufacturer appointed an exclusive distributor for the Asian market.",
+      "Local distributors handle the logistics of delivering products to retail stores."
+    ],
+    "collocations": [
+      "authorized distributor",
+      "wholesale distributor",
+      "exclusive distributor"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brochure",
+    "word": "brochure",
+    "phonetic": "/broʊˈʃʊr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small booklet or pamphlet containing information or advertising about a product or service",
+    "definitionZh": "宣传册；小册子",
+    "examples": [
+      "The travel agency handed out colorful brochures showcasing holiday destinations.",
+      "Please pick up a brochure at the front desk for details about our services."
+    ],
+    "collocations": [
+      "marketing brochure",
+      "travel brochure",
+      "product brochure"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-logo",
+    "word": "logo",
+    "phonetic": "/ˈloʊɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a symbol or design adopted by an organization to identify its products or brand",
+    "definitionZh": "商标；标识；标志",
+    "examples": [
+      "The company redesigned its logo to convey a more modern image.",
+      "A well-designed logo is essential for brand recognition."
+    ],
+    "collocations": [
+      "company logo",
+      "brand logo",
+      "logo design"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canvass",
+    "word": "canvass",
+    "phonetic": "/ˈkænvəs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to solicit opinions, orders, or support from people, typically by going door to door",
+    "definitionZh": "征求意见；拉选票；推销",
+    "examples": [
+      "Sales representatives canvassed the neighborhood to find potential customers.",
+      "The team canvassed local businesses to gauge interest in the new service."
+    ],
+    "collocations": [
+      "canvass for support",
+      "canvass opinions",
+      "canvass the area"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-publicize",
+    "word": "publicize",
+    "phonetic": "/ˈpʌblɪsaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something widely known; to give publicity to",
+    "definitionZh": "宣传；公布；推广",
+    "examples": [
+      "The firm hired a PR agency to publicize the launch of its new product.",
+      "The event was widely publicized through social media and local newspapers."
+    ],
+    "collocations": [
+      "widely publicized",
+      "publicize an event",
+      "publicize a product"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-accountability",
+    "word": "accountability",
+    "phonetic": "/əˌkaʊntəˈbɪləti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the fact or condition of being responsible for one's actions and decisions",
+    "definitionZh": "问责制；责任；可说明性",
+    "examples": [
+      "Greater accountability in corporate governance helps prevent financial misconduct.",
+      "The manager stressed the importance of accountability within the team."
+    ],
+    "collocations": [
+      "corporate accountability",
+      "personal accountability",
+      "hold someone to accountability"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-recruitment",
+    "word": "recruitment",
+    "phonetic": "/rɪˈkruːtmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of finding and hiring new employees for an organization",
+    "definitionZh": "招聘；招募",
+    "examples": [
+      "The recruitment process for senior positions can take several months.",
+      "Online platforms have transformed recruitment practices in most industries."
+    ],
+    "collocations": [
+      "recruitment agency",
+      "recruitment drive",
+      "recruitment process"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-onboarding",
+    "word": "onboarding",
+    "phonetic": "/ˈɑːnbɔːrdɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of integrating a new employee into an organization",
+    "definitionZh": "入职培训；新员工融入流程",
+    "examples": [
+      "A well-structured onboarding program reduces employee turnover significantly.",
+      "The onboarding process includes orientation sessions and mentoring assignments."
+    ],
+    "collocations": [
+      "onboarding process",
+      "employee onboarding",
+      "onboarding program"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-morale",
+    "word": "morale",
+    "phonetic": "/məˈræl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the confidence, enthusiasm, and discipline of a person or group at a particular time",
+    "definitionZh": "士气；精神面貌",
+    "examples": [
+      "Employee morale dropped after the announcement of widespread layoffs.",
+      "Team-building activities can significantly boost morale in the workplace."
+    ],
+    "collocations": [
+      "boost morale",
+      "low morale",
+      "employee morale"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-downsizing",
+    "word": "downsizing",
+    "phonetic": "/ˈdaʊnsaɪzɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of reducing the number of employees in a company to cut costs",
+    "definitionZh": "裁员；缩编；精简机构",
+    "examples": [
+      "The corporation announced a downsizing plan that would affect over 2,000 workers.",
+      "Downsizing during a recession often leads to a loss of institutional knowledge."
+    ],
+    "collocations": [
+      "corporate downsizing",
+      "downsizing strategy",
+      "massive downsizing"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oversight",
+    "word": "oversight",
+    "phonetic": "/ˈoʊvərsaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of overseeing something; supervisory responsibility; also an unintentional failure to notice",
+    "definitionZh": "监管；监督；疏忽",
+    "examples": [
+      "The board provides oversight of the company's financial operations.",
+      "Due to an oversight, the contract was sent without the required signatures."
+    ],
+    "collocations": [
+      "regulatory oversight",
+      "management oversight",
+      "oversight committee"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-personnel",
+    "word": "personnel",
+    "phonetic": "/ˌpɜːrsəˈnel/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the people employed in an organization or for a particular purpose",
+    "definitionZh": "人员；员工；人事部门",
+    "examples": [
+      "All personnel must attend the mandatory safety training session.",
+      "The personnel department handles recruitment, benefits, and employee relations."
+    ],
+    "collocations": [
+      "personnel department",
+      "key personnel",
+      "military personnel"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-payroll-b4",
+    "word": "payroll",
+    "phonetic": "/ˈpeɪroʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a list of a company's employees and the amount of money they are to be paid",
+    "definitionZh": "工资单；薪金总额",
+    "examples": [
+      "The company has over 5,000 employees on its payroll.",
+      "Payroll errors can seriously damage employee trust and morale."
+    ],
+    "collocations": [
+      "payroll tax",
+      "payroll system",
+      "on the payroll"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proactive",
+    "word": "proactive",
+    "phonetic": "/proʊˈæktɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "creating or controlling a situation rather than just responding to it after it has happened",
+    "definitionZh": "积极主动的；先发制人的",
+    "examples": [
+      "A proactive approach to risk management can prevent costly mistakes.",
+      "Successful managers are proactive in identifying opportunities for improvement."
+    ],
+    "collocations": [
+      "proactive approach",
+      "proactive measures",
+      "proactive management"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deadline",
+    "word": "deadline",
+    "phonetic": "/ˈdedlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the latest time or date by which something should be completed",
+    "definitionZh": "截止日期；最后期限",
+    "examples": [
+      "The project team worked overtime to meet the tight deadline.",
+      "Missing the deadline could result in a penalty clause being triggered."
+    ],
+    "collocations": [
+      "meet a deadline",
+      "tight deadline",
+      "deadline extension"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bureaucratic",
+    "word": "bureaucratic",
+    "phonetic": "/ˌbjʊrəˈkrætɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a system of government or management with many complicated rules and processes",
+    "definitionZh": "官僚的；官僚主义的",
+    "examples": [
+      "Bureaucratic procedures often slow down decision-making in large organizations.",
+      "The startup aimed to avoid the bureaucratic culture typical of established corporations."
+    ],
+    "collocations": [
+      "bureaucratic process",
+      "bureaucratic red tape",
+      "bureaucratic structure"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-layoff",
+    "word": "layoff",
+    "phonetic": "/ˈleɪɔːf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a temporary or permanent discharge of a worker or workers",
+    "definitionZh": "裁员；解雇；下岗",
+    "examples": [
+      "The factory announced mass layoffs due to declining orders.",
+      "Employees affected by the layoff will receive a generous severance package."
+    ],
+    "collocations": [
+      "mass layoff",
+      "temporary layoff",
+      "layoff notice"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-predecessor",
+    "word": "predecessor",
+    "phonetic": "/ˈpredəsesər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who held a job or office before the current holder",
+    "definitionZh": "前任；前辈",
+    "examples": [
+      "The new CEO inherited several unresolved issues from her predecessor.",
+      "Unlike his predecessor, the new manager adopted an open-door policy."
+    ],
+    "collocations": [
+      "immediate predecessor",
+      "predecessor in office",
+      "unlike one's predecessor"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-successor",
+    "word": "successor",
+    "phonetic": "/səkˈsesər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or thing that succeeds another; one who follows in a position",
+    "definitionZh": "继任者；接班人",
+    "examples": [
+      "The retiring director named her successor at the annual board meeting.",
+      "Finding a suitable successor for the founder proved to be a major challenge."
+    ],
+    "collocations": [
+      "appoint a successor",
+      "legal successor",
+      "successor to the position"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resignation",
+    "word": "resignation",
+    "phonetic": "/ˌrezɪɡˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of voluntarily leaving a job or position",
+    "definitionZh": "辞职；辞呈",
+    "examples": [
+      "She submitted her resignation after accepting an offer from a competitor.",
+      "The CEO's sudden resignation sent shockwaves through the financial markets."
+    ],
+    "collocations": [
+      "letter of resignation",
+      "submit a resignation",
+      "tender one's resignation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-corporate-b4",
+    "word": "corporate",
+    "phonetic": "/ˈkɔːrpərət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a large company or group; of or shared by all members of a group",
+    "definitionZh": "公司的；企业的；法人的",
+    "examples": [
+      "The corporate headquarters are located in downtown Manhattan.",
+      "Corporate culture plays a significant role in attracting top talent."
+    ],
+    "collocations": [
+      "corporate governance",
+      "corporate culture",
+      "corporate responsibility"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-enterprise-b4",
+    "word": "enterprise",
+    "phonetic": "/ˈentərpraɪz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a business or company; a project or undertaking, especially a bold one",
+    "definitionZh": "企业；事业；进取心",
+    "examples": [
+      "Small and medium-sized enterprises account for the majority of employment.",
+      "The joint enterprise between the two firms proved highly profitable."
+    ],
+    "collocations": [
+      "private enterprise",
+      "free enterprise",
+      "enterprise zone"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "entrepreneurship"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-headquarters",
+    "word": "headquarters",
+    "phonetic": "/ˈhedkwɔːrtərz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the main offices of an organization; the center of operations",
+    "definitionZh": "总部；总公司；司令部",
+    "examples": [
+      "The company moved its headquarters from London to Singapore.",
+      "All major decisions are made at the corporate headquarters."
+    ],
+    "collocations": [
+      "corporate headquarters",
+      "global headquarters",
+      "regional headquarters"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overdue-b4",
+    "word": "overdue",
+    "phonetic": "/ˌoʊvərˈduː/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not having arrived, happened, or been done by the expected time; past due",
+    "definitionZh": "过期的；逾期的；迟到的",
+    "examples": [
+      "The client was charged interest on the overdue payment.",
+      "A thorough review of our safety procedures is long overdue."
+    ],
+    "collocations": [
+      "overdue payment",
+      "long overdue",
+      "overdue invoice"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-credential",
+    "word": "credential",
+    "phonetic": "/krɪˈdenʃəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a qualification, achievement, or aspect of a person's background used to indicate suitability",
+    "definitionZh": "资质；证书；资历",
+    "examples": [
+      "Applicants must present their credentials during the interview process.",
+      "Her impressive credentials made her the top candidate for the executive role."
+    ],
+    "collocations": [
+      "professional credentials",
+      "academic credentials",
+      "verify credentials"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crowdfunding",
+    "word": "crowdfunding",
+    "phonetic": "/ˈkraʊdfʌndɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of funding a project by raising small amounts of money from a large number of people, typically via the internet",
+    "definitionZh": "众筹；群众募资",
+    "examples": [
+      "The startup raised over a million dollars through a crowdfunding campaign.",
+      "Crowdfunding platforms have democratized access to capital for entrepreneurs."
+    ],
+    "collocations": [
+      "crowdfunding campaign",
+      "crowdfunding platform",
+      "launch crowdfunding"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "entrepreneurship"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-freelance",
+    "word": "freelance",
+    "phonetic": "/ˈfriːlæns/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "working for different companies at different times rather than being permanently employed by one",
+    "definitionZh": "自由职业的；自由撰稿的",
+    "examples": [
+      "She left her corporate job to pursue a freelance career in graphic design.",
+      "Many freelance workers struggle with inconsistent income and lack of benefits."
+    ],
+    "collocations": [
+      "freelance writer",
+      "freelance work",
+      "go freelance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "entrepreneurship"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-investor-b4",
+    "word": "investor",
+    "phonetic": "/ɪnˈvestər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or organization that puts money into financial schemes, property, or a commercial venture",
+    "definitionZh": "投资者；投资人",
+    "examples": [
+      "Angel investors provided the seed funding needed to launch the startup.",
+      "Foreign investors have shown growing interest in the emerging market."
+    ],
+    "collocations": [
+      "angel investor",
+      "institutional investor",
+      "foreign investor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-profitability-b4",
+    "word": "profitability",
+    "phonetic": "/ˌprɑːfɪtəˈbɪləti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the degree to which a business or activity yields profit or financial gain",
+    "definitionZh": "盈利能力；收益性",
+    "examples": [
+      "The company's profitability improved after it streamlined its supply chain.",
+      "Long-term profitability depends on sustainable business practices."
+    ],
+    "collocations": [
+      "improve profitability",
+      "long-term profitability",
+      "profitability ratio"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-globalization",
+    "word": "globalization",
+    "phonetic": "/ˌɡloʊbələˈzeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process by which businesses or organizations develop international influence or start operating on a global scale",
+    "definitionZh": "全球化",
+    "examples": [
+      "Globalization has intensified competition among manufacturers worldwide.",
+      "Critics argue that globalization benefits wealthy nations at the expense of developing ones."
+    ],
+    "collocations": [
+      "economic globalization",
+      "effects of globalization",
+      "globalization of trade"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-goodwill",
+    "word": "goodwill",
+    "phonetic": "/ɡʊdˈwɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an intangible asset representing the established reputation of a business; friendly or helpful feelings",
+    "definitionZh": "商誉；善意；友好",
+    "examples": [
+      "The acquisition price included a significant premium for the brand's goodwill.",
+      "The company built goodwill in the community through charitable donations."
+    ],
+    "collocations": [
+      "goodwill gesture",
+      "goodwill impairment",
+      "brand goodwill"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manufacturer",
+    "word": "manufacturer",
+    "phonetic": "/ˌmænjəˈfæktʃərər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or company that makes goods for sale, especially in large quantities",
+    "definitionZh": "制造商；生产厂家",
+    "examples": [
+      "The manufacturer recalled thousands of defective products from the market.",
+      "Several manufacturers are competing for the government contract."
+    ],
+    "collocations": [
+      "leading manufacturer",
+      "automobile manufacturer",
+      "manufacturer's warranty"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-supplier",
+    "word": "supplier",
+    "phonetic": "/səˈplaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or organization that provides something needed or wanted",
+    "definitionZh": "供应商；供货商",
+    "examples": [
+      "The company switched to a more reliable supplier to avoid production delays.",
+      "Negotiating favorable terms with suppliers is crucial for maintaining profit margins."
+    ],
+    "collocations": [
+      "key supplier",
+      "supplier agreement",
+      "supplier chain"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subcontract",
+    "word": "subcontract",
+    "phonetic": "/ˌsʌbˈkɑːntrækt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to hire another company or person to do part of a job that one has been contracted to do",
+    "definitionZh": "转包；分包",
+    "examples": [
+      "The construction firm subcontracted the electrical work to a specialized company.",
+      "Companies often subcontract tasks that fall outside their core competencies."
+    ],
+    "collocations": [
+      "subcontract work",
+      "subcontract to a firm",
+      "subcontract out"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syndicate-b4",
+    "word": "syndicate",
+    "phonetic": "/ˈsɪndɪkət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of individuals or organizations combined to promote a common interest, especially in business or finance",
+    "definitionZh": "财团；辛迪加；联合企业",
+    "examples": [
+      "A syndicate of banks jointly funded the massive infrastructure project.",
+      "The media syndicate distributes content to newspapers across the country."
+    ],
+    "collocations": [
+      "banking syndicate",
+      "investment syndicate",
+      "syndicate loan"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-royalty",
+    "word": "royalty",
+    "phonetic": "/ˈrɔɪəlti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sum paid to the owner of a patent, copyright, or property for the use of it",
+    "definitionZh": "版税；特许权使用费；专利使用费",
+    "examples": [
+      "The author earns a royalty of ten percent on every book sold.",
+      "The company pays a royalty to the patent holder for each unit manufactured."
+    ],
+    "collocations": [
+      "royalty payment",
+      "royalty rate",
+      "earn royalties"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exporter",
+    "word": "exporter",
+    "phonetic": "/ɪkˈspɔːrtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or country that sends goods to another country for sale",
+    "definitionZh": "出口商；出口国",
+    "examples": [
+      "China is one of the world's largest exporters of electronic goods.",
+      "The exporter must comply with customs regulations in both countries."
+    ],
+    "collocations": [
+      "major exporter",
+      "leading exporter",
+      "net exporter"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-importer",
+    "word": "importer",
+    "phonetic": "/ɪmˈpɔːrtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or country that brings goods into a country from abroad for sale",
+    "definitionZh": "进口商；进口国",
+    "examples": [
+      "The importer must pay customs duties before the goods can be released.",
+      "Japan is a major importer of agricultural products from Australia."
+    ],
+    "collocations": [
+      "major importer",
+      "net importer",
+      "authorized importer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-partnership",
+    "word": "partnership",
+    "phonetic": "/ˈpɑːrtnərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an association of two or more people as partners in a business venture",
+    "definitionZh": "合伙；合作关系；伙伴关系",
+    "examples": [
+      "The two companies formed a strategic partnership to enter the Asian market.",
+      "A limited partnership allows some partners to have limited liability."
+    ],
+    "collocations": [
+      "strategic partnership",
+      "business partnership",
+      "form a partnership"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bankrupt-b4",
+    "word": "bankrupt",
+    "phonetic": "/ˈbæŋkrʌpt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "declared in law as unable to pay outstanding debts",
+    "definitionZh": "破产的；倒闭的",
+    "examples": [
+      "The company went bankrupt after failing to adapt to new market conditions.",
+      "Several small businesses were declared bankrupt during the economic crisis."
+    ],
+    "collocations": [
+      "go bankrupt",
+      "declare bankrupt",
+      "morally bankrupt"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-solicit",
+    "word": "solicit",
+    "phonetic": "/səˈlɪsɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to ask for or try to obtain something from someone; to seek business or donations",
+    "definitionZh": "征求；恳求；招揽",
+    "examples": [
+      "The firm solicited bids from several contractors before selecting one.",
+      "It is illegal to solicit clients in the hospital waiting room."
+    ],
+    "collocations": [
+      "solicit feedback",
+      "solicit donations",
+      "solicit bids"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "marketing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monopolize-b4",
+    "word": "monopolize",
+    "phonetic": "/məˈnɑːpəlaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to obtain exclusive possession or control of a trade, commodity, or service",
+    "definitionZh": "垄断；独占",
+    "examples": [
+      "The tech giant was accused of trying to monopolize the search engine market.",
+      "Antitrust laws prevent any single company from monopolizing an entire industry."
+    ],
+    "collocations": [
+      "monopolize the market",
+      "monopolize a conversation",
+      "monopolize trade"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pitch",
+    "word": "pitch",
+    "phonetic": "/pɪtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a persuasive presentation or speech designed to sell a product, service, or idea",
+    "definitionZh": "推销话术；宣传；商业提案",
+    "examples": [
+      "The entrepreneur delivered a compelling pitch to the panel of investors.",
+      "A strong elevator pitch should last no more than sixty seconds."
+    ],
+    "collocations": [
+      "sales pitch",
+      "elevator pitch",
+      "pitch to investors"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "entrepreneurship"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vendor-b4",
+    "word": "vendor",
+    "phonetic": "/ˈvendər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or company offering something for sale, especially a trader in the street",
+    "definitionZh": "供应商；卖方；小贩",
+    "examples": [
+      "The event organizer hired several food vendors for the outdoor festival.",
+      "We evaluated multiple software vendors before choosing the best solution."
+    ],
+    "collocations": [
+      "street vendor",
+      "software vendor",
+      "vendor management"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-feasibility",
+    "word": "feasibility",
+    "phonetic": "/ˌfiːzəˈbɪləti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state or degree of being easily or conveniently done; practicability",
+    "definitionZh": "可行性；可能性",
+    "examples": [
+      "A feasibility study was conducted before committing resources to the project.",
+      "The board questioned the financial feasibility of expanding into new markets."
+    ],
+    "collocations": [
+      "feasibility study",
+      "economic feasibility",
+      "assess feasibility"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stalemate",
+    "word": "stalemate",
+    "phonetic": "/ˈsteɪlmeɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a situation in which further action or progress by opposing parties seems impossible; a deadlock",
+    "definitionZh": "僵局；僵持状态",
+    "examples": [
+      "The negotiations ended in a stalemate, with neither side willing to compromise.",
+      "The trade dispute reached a stalemate that lasted several months."
+    ],
+    "collocations": [
+      "reach a stalemate",
+      "break a stalemate",
+      "political stalemate"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impasse",
+    "word": "impasse",
+    "phonetic": "/ˈɪmpæs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a situation in which no progress is possible, especially because of disagreement",
+    "definitionZh": "僵局；死胡同；绝境",
+    "examples": [
+      "Labor talks reached an impasse over the issue of overtime pay.",
+      "A skilled mediator was brought in to break the impasse between the two parties."
+    ],
+    "collocations": [
+      "reach an impasse",
+      "break an impasse",
+      "diplomatic impasse"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-concede",
+    "word": "concede",
+    "phonetic": "/kənˈsiːd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to admit that something is true after first denying it; to yield or surrender a right or privilege",
+    "definitionZh": "承认；让步；退让",
+    "examples": [
+      "The company conceded that the product recall was necessary for safety reasons.",
+      "After weeks of negotiation, the union conceded on two of its five demands."
+    ],
+    "collocations": [
+      "concede a point",
+      "concede defeat",
+      "reluctantly concede"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deadlock",
+    "word": "deadlock",
+    "phonetic": "/ˈdedlɑːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a situation in which opposing parties in a dispute cannot reach agreement",
+    "definitionZh": "僵局；死锁",
+    "examples": [
+      "The board meeting ended in a deadlock, with votes evenly split.",
+      "International mediators attempted to resolve the deadlock in trade negotiations."
+    ],
+    "collocations": [
+      "break a deadlock",
+      "reach a deadlock",
+      "deadlock in negotiations"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ultimatum",
+    "word": "ultimatum",
+    "phonetic": "/ˌʌltɪˈmeɪtəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a final demand or statement of terms, the rejection of which will result in a breakdown in relations or action",
+    "definitionZh": "最后通牒；最终条件",
+    "examples": [
+      "The supplier issued an ultimatum demanding full payment within 48 hours.",
+      "Faced with the ultimatum, the negotiators had no choice but to accept the terms."
+    ],
+    "collocations": [
+      "issue an ultimatum",
+      "deliver an ultimatum",
+      "face an ultimatum"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bilateral",
+    "word": "bilateral",
+    "phonetic": "/baɪˈlætərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "involving two parties, especially countries; affecting both sides",
+    "definitionZh": "双边的；双方的",
+    "examples": [
+      "The two nations signed a bilateral trade agreement to reduce tariffs.",
+      "Bilateral negotiations are often more productive than multilateral ones."
+    ],
+    "collocations": [
+      "bilateral agreement",
+      "bilateral trade",
+      "bilateral relations"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bid-b4",
+    "word": "bid",
+    "phonetic": "/bɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an offer of a particular amount of money for something; a formal proposal to do work at a stated price",
+    "definitionZh": "投标；出价；竞标",
+    "examples": [
+      "Three companies submitted bids for the government construction contract.",
+      "The highest bid at the auction was well above the estimated value."
+    ],
+    "collocations": [
+      "submit a bid",
+      "competitive bid",
+      "winning bid"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boycott",
+    "word": "boycott",
+    "phonetic": "/ˈbɔɪkɑːt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to withdraw from commercial or social relations with a country, organization, or person as a protest",
+    "definitionZh": "抵制；联合抵制",
+    "examples": [
+      "Consumers threatened to boycott the brand over its environmental practices.",
+      "The trade union called on members to boycott products from the factory."
+    ],
+    "collocations": [
+      "boycott a product",
+      "consumer boycott",
+      "trade boycott"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-persuade",
+    "word": "persuade",
+    "phonetic": "/pərˈsweɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause someone to do something through reasoning or argument",
+    "definitionZh": "说服；劝服",
+    "examples": [
+      "The sales team persuaded the client to upgrade to a premium service plan.",
+      "It took several meetings to persuade the investors to fund the project."
+    ],
+    "collocations": [
+      "persuade someone to do",
+      "persuade a client",
+      "hard to persuade"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undercut",
+    "word": "undercut",
+    "phonetic": "/ˌʌndərˈkʌt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to offer goods or services at a lower price than a competitor",
+    "definitionZh": "削价竞争；以低于对手的价格出售",
+    "examples": [
+      "The new entrant undercut established brands by offering significantly lower prices.",
+      "Foreign manufacturers were able to undercut domestic producers on price."
+    ],
+    "collocations": [
+      "undercut competitors",
+      "undercut prices",
+      "undercut the market"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-propose",
+    "word": "propose",
+    "phonetic": "/prəˈpoʊz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to put forward a plan or suggestion for consideration",
+    "definitionZh": "提议；建议；提出",
+    "examples": [
+      "The consultant proposed a new organizational structure to improve efficiency.",
+      "Management proposed a five percent salary increase during the annual review."
+    ],
+    "collocations": [
+      "propose a plan",
+      "propose changes",
+      "propose a solution"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-counteroffer",
+    "word": "counteroffer",
+    "phonetic": "/ˈkaʊntərˌɔːfər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an offer made in response to a previous offer, typically with different terms",
+    "definitionZh": "还价；还盘；反提议",
+    "examples": [
+      "After rejecting the initial proposal, the buyer submitted a counteroffer.",
+      "The seller considered the counteroffer carefully before responding."
+    ],
+    "collocations": [
+      "make a counteroffer",
+      "reject a counteroffer",
+      "submit a counteroffer"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-caveat",
+    "word": "caveat",
+    "phonetic": "/ˈkæviæt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a warning or proviso of specific conditions or limitations",
+    "definitionZh": "警告；附加说明；注意事项",
+    "examples": [
+      "The contract comes with an important caveat regarding early termination fees.",
+      "One caveat to this investment strategy is that returns are not guaranteed."
+    ],
+    "collocations": [
+      "important caveat",
+      "caveat emptor",
+      "with the caveat that"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stipulation",
+    "word": "stipulation",
+    "phonetic": "/ˌstɪpjəˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a condition or requirement that is specified or demanded as part of an agreement",
+    "definitionZh": "规定；条款；约定条件",
+    "examples": [
+      "One stipulation of the contract was that all deliveries must be made within 30 days.",
+      "The loan was granted with the stipulation that it be repaid within five years."
+    ],
+    "collocations": [
+      "contractual stipulation",
+      "key stipulation",
+      "stipulation of the agreement"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contractual",
+    "word": "contractual",
+    "phonetic": "/kənˈtræktʃuəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "agreed in or relating to a contract",
+    "definitionZh": "合同的；契约的",
+    "examples": [
+      "Both parties have a contractual obligation to fulfill the terms of the agreement.",
+      "Any changes to the scope of work require a formal contractual amendment."
+    ],
+    "collocations": [
+      "contractual obligation",
+      "contractual agreement",
+      "contractual terms"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-precedent",
+    "word": "precedent",
+    "phonetic": "/ˈpresɪdənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an earlier event or action regarded as an example or guide for similar future situations",
+    "definitionZh": "先例；前例；判例",
+    "examples": [
+      "The court ruling set a precedent for future intellectual property disputes.",
+      "There is no precedent for such a large-scale corporate merger in this industry."
+    ],
+    "collocations": [
+      "set a precedent",
+      "legal precedent",
+      "without precedent"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-forfeit",
+    "word": "forfeit",
+    "phonetic": "/ˈfɔːrfɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to lose or be deprived of property, a right, or privilege as a penalty for wrongdoing",
+    "definitionZh": "丧失；被没收；（因违规）失去",
+    "examples": [
+      "The contractor was forced to forfeit the deposit for failing to meet the deadline.",
+      "Employees who resign before the vesting period forfeit their stock options."
+    ],
+    "collocations": [
+      "forfeit a deposit",
+      "forfeit the right",
+      "forfeit a game"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rescind",
+    "word": "rescind",
+    "phonetic": "/rɪˈsɪnd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to revoke, cancel, or repeal a law, order, or agreement",
+    "definitionZh": "撤销；废除；取消",
+    "examples": [
+      "The board voted to rescind the previous decision due to new evidence.",
+      "The government rescinded the trade restrictions after diplomatic talks."
+    ],
+    "collocations": [
+      "rescind an order",
+      "rescind a contract",
+      "rescind a decision"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-severance",
+    "word": "severance",
+    "phonetic": "/ˈsevərəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a payment made to an employee upon termination of employment, beyond what is owed in wages",
+    "definitionZh": "遣散费；解聘金；分离",
+    "examples": [
+      "The laid-off workers each received a generous severance package.",
+      "The severance agreement included a non-compete clause lasting two years."
+    ],
+    "collocations": [
+      "severance package",
+      "severance pay",
+      "severance agreement"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-amendment",
+    "word": "amendment",
+    "phonetic": "/əˈmendmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a minor change or addition designed to improve a text, piece of legislation, or agreement",
+    "definitionZh": "修正案；修改；修订",
+    "examples": [
+      "Both parties agreed to an amendment extending the contract by six months.",
+      "The amendment to the partnership agreement clarified the profit-sharing terms."
+    ],
+    "collocations": [
+      "propose an amendment",
+      "contract amendment",
+      "constitutional amendment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-binding",
+    "word": "binding",
+    "phonetic": "/ˈbaɪndɪŋ/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "involving an obligation that cannot be broken; having legal force",
+    "definitionZh": "有约束力的；必须遵守的",
+    "examples": [
+      "Once signed, the agreement becomes legally binding on both parties.",
+      "The arbitrator's decision is final and binding."
+    ],
+    "collocations": [
+      "legally binding",
+      "binding agreement",
+      "binding contract"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contingency",
+    "word": "contingency",
+    "phonetic": "/kənˈtɪndʒənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a future event or circumstance that is possible but cannot be predicted with certainty; a provision for such an event",
+    "definitionZh": "意外事件；应急措施；不测事件",
+    "examples": [
+      "The business plan includes a contingency for unexpected supply chain disruptions.",
+      "A contingency fund was established to cover unforeseen expenses."
+    ],
+    "collocations": [
+      "contingency plan",
+      "contingency fund",
+      "contingency fee"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compensation-b4",
+    "word": "compensation",
+    "phonetic": "/ˌkɑːmpənˈseɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "something awarded to someone in recognition of loss, suffering, or effort; remuneration for work",
+    "definitionZh": "补偿；赔偿；薪酬",
+    "examples": [
+      "The total compensation package includes salary, bonuses, and health benefits.",
+      "Victims of the data breach received financial compensation from the company."
+    ],
+    "collocations": [
+      "compensation package",
+      "financial compensation",
+      "executive compensation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-consignment",
+    "word": "consignment",
+    "phonetic": "/kənˈsaɪnmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a batch of goods sent or delivered to someone; an arrangement where goods are left with someone to sell",
+    "definitionZh": "托运；寄售；委托货物",
+    "examples": [
+      "The latest consignment of goods arrived at the warehouse this morning.",
+      "Under the consignment arrangement, the retailer only pays for items actually sold."
+    ],
+    "collocations": [
+      "on consignment",
+      "consignment stock",
+      "consignment note"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-strategy",
+    "word": "strategy",
+    "phonetic": "/ˈstrætədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a plan of action designed to achieve a long-term or overall aim",
+    "definitionZh": "策略；战略；方略",
+    "examples": [
+      "The company adopted an aggressive pricing strategy to capture market share.",
+      "A clear business strategy is essential for sustainable growth."
+    ],
+    "collocations": [
+      "business strategy",
+      "marketing strategy",
+      "growth strategy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intermediary",
+    "word": "intermediary",
+    "phonetic": "/ˌɪntərˈmiːdiəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who acts as a link between people in order to try to bring about an agreement; a go-between",
+    "definitionZh": "中间人；调解人；中介",
+    "examples": [
+      "The bank acted as an intermediary between the buyer and the seller.",
+      "An intermediary was hired to facilitate the merger negotiations."
+    ],
+    "collocations": [
+      "financial intermediary",
+      "act as an intermediary",
+      "trusted intermediary"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-notarize",
+    "word": "notarize",
+    "phonetic": "/ˈnoʊtəraɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to have a document officially certified by a notary public",
+    "definitionZh": "公证；对……进行公证",
+    "examples": [
+      "All contracts must be notarized before they are considered legally valid.",
+      "She went to a law office to have her signature notarized on the deed."
+    ],
+    "collocations": [
+      "notarize a document",
+      "notarize a signature",
+      "notarized copy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obligate",
+    "word": "obligate",
+    "phonetic": "/ˈɑːblɪɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to bind or compel someone legally or morally",
+    "definitionZh": "使负有义务；强制；约束",
+    "examples": [
+      "The contract obligates both parties to complete the project within twelve months.",
+      "Signing the agreement obligates the tenant to pay rent on the first of each month."
+    ],
+    "collocations": [
+      "legally obligated",
+      "obligated to pay",
+      "contractually obligated"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-penalty",
+    "word": "penalty",
+    "phonetic": "/ˈpenəlti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a punishment imposed for breaking a law, rule, or contract",
+    "definitionZh": "罚款；处罚；违约金",
+    "examples": [
+      "Late delivery will incur a penalty of five percent of the contract value.",
+      "The regulatory body imposed a heavy penalty on the firm for non-compliance."
+    ],
+    "collocations": [
+      "financial penalty",
+      "penalty clause",
+      "impose a penalty"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reimbursement",
+    "word": "reimbursement",
+    "phonetic": "/ˌriːɪmˈbɜːrsmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of paying back money to someone who has spent it on your behalf",
+    "definitionZh": "报销；补偿；偿还",
+    "examples": [
+      "Employees must submit receipts to claim travel expense reimbursement.",
+      "The insurance company processed the reimbursement within ten business days."
+    ],
+    "collocations": [
+      "expense reimbursement",
+      "seek reimbursement",
+      "reimbursement policy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-solicitor",
+    "word": "solicitor",
+    "phonetic": "/səˈlɪsɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a legal practitioner who traditionally deals with conveyancing, wills, and other legal matters",
+    "definitionZh": "律师；法律顾问；事务律师",
+    "examples": [
+      "The company hired a solicitor to review the terms of the contract.",
+      "A solicitor advised the client on the legal implications of the merger."
+    ],
+    "collocations": [
+      "hire a solicitor",
+      "corporate solicitor",
+      "solicitor's fees"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-consolidation",
+    "word": "consolidation",
+    "phonetic": "/kənˌsɑːlɪˈdeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of combining several things into a single more effective or coherent whole",
+    "definitionZh": "合并；巩固；整合",
+    "examples": [
+      "Industry consolidation has reduced the number of major competitors from ten to four.",
+      "The consolidation of the two departments led to greater operational efficiency."
+    ],
+    "collocations": [
+      "industry consolidation",
+      "debt consolidation",
+      "market consolidation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-salary-b4",
+    "word": "salary",
+    "phonetic": "/ˈsæləri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fixed regular payment made by an employer to an employee, typically paid on a monthly basis",
+    "definitionZh": "薪水；工资",
+    "examples": [
+      "The average salary for this position is around 80,000 dollars per year.",
+      "She negotiated a higher starting salary before accepting the job offer."
+    ],
+    "collocations": [
+      "annual salary",
+      "starting salary",
+      "salary negotiation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "management"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insurance-b4",
+    "word": "insurance",
+    "phonetic": "/ɪnˈʃʊrəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an arrangement by which a company provides a guarantee of compensation for specified loss or damage in return for a premium",
+    "definitionZh": "保险；保险费；保险业",
+    "examples": [
+      "The company provides health insurance and life insurance as part of the benefits package.",
+      "Business interruption insurance helped the firm recover after the flood."
+    ],
+    "collocations": [
+      "health insurance",
+      "insurance policy",
+      "insurance premium"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-budget-b4",
+    "word": "budget",
+    "phonetic": "/ˈbʌdʒɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an estimate of income and expenditure for a set period of time",
+    "definitionZh": "预算；经费",
+    "examples": [
+      "The marketing department exceeded its budget by fifteen percent last quarter.",
+      "Setting a realistic budget is the first step in financial planning."
+    ],
+    "collocations": [
+      "annual budget",
+      "budget allocation",
+      "within budget"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proprietorship-b4",
+    "word": "proprietorship",
+    "phonetic": "/prəˈpraɪətərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state or right of owning a business; a business owned by one individual",
+    "definitionZh": "独资经营；所有权；业主身份",
+    "examples": [
+      "A sole proprietorship is the simplest form of business structure.",
+      "The risks of proprietorship include unlimited personal liability."
+    ],
+    "collocations": [
+      "sole proprietorship",
+      "business proprietorship",
+      "proprietorship structure"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "entrepreneurship"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-arbitrate",
+    "word": "arbitrate",
+    "phonetic": "/ˈɑːrbɪtreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to reach an authoritative judgment or settlement in a dispute between parties",
+    "definitionZh": "仲裁；公断",
+    "examples": [
+      "An independent panel was appointed to arbitrate the contract dispute.",
+      "The labor relations board agreed to arbitrate between the union and management."
+    ],
+    "collocations": [
+      "arbitrate a dispute",
+      "agree to arbitrate",
+      "arbitrate between parties"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "negotiation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-signatory",
+    "word": "signatory",
+    "phonetic": "/ˈsɪɡnətɔːri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a party that has signed an agreement, especially a country that has signed a treaty",
+    "definitionZh": "签署者；签约方",
+    "examples": [
+      "All signatories to the agreement are bound by its terms and conditions.",
+      "The company became a signatory to the industry code of conduct."
+    ],
+    "collocations": [
+      "signatory to a treaty",
+      "original signatory",
+      "authorized signatory"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-statutory",
+    "word": "statutory",
+    "phonetic": "/ˈstætʃətɔːri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "required, permitted, or enacted by statute; relating to rules or laws formally enacted",
+    "definitionZh": "法定的；法规的；依据法令的",
+    "examples": [
+      "Employers must ensure compliance with all statutory requirements for workplace safety.",
+      "The statutory minimum wage was increased by the government this year."
+    ],
+    "collocations": [
+      "statutory requirement",
+      "statutory obligation",
+      "statutory right"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-litigate",
+    "word": "litigate",
+    "phonetic": "/ˈlɪtɪɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to take a dispute or claim to a court of law",
+    "definitionZh": "提起诉讼；打官司",
+    "examples": [
+      "The company decided to litigate rather than settle the patent infringement case.",
+      "Small businesses often cannot afford to litigate against larger corporations."
+    ],
+    "collocations": [
+      "litigate a case",
+      "decide to litigate",
+      "litigate a dispute"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "contracts"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

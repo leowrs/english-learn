@@ -238,17 +238,20 @@ function validateGrammar(): void {
 
 function validateReading(): string[] {
   const passageIds: string[] = [];
+  const readingDir = join(contentDir, 'reading');
 
-  const passagesPath = join(contentDir, 'reading', 'passages.json');
-  if (existsSync(passagesPath)) {
-    const data = readJson(passagesPath);
+  // Validate all passage files
+  const passageFiles = readdirSync(readingDir).filter((f) => f.startsWith('passages') && f.endsWith('.json'));
+  for (const file of passageFiles) {
+    const filePath = join(readingDir, file);
+    const data = readJson(filePath);
     if (data) {
       const items = (data as { passages?: unknown[] }).passages ?? (Array.isArray(data) ? data : []);
       if (Array.isArray(items)) {
         for (let i = 0; i < items.length; i++) {
           const result = readingPassageSchema.safeParse(items[i]);
           if (!result.success) {
-            addError(passagesPath, `Passage ${i}: ${result.error.issues.map((e) => e.message).join(', ')}`);
+            addError(filePath, `Passage ${i}: ${result.error.issues.map((e) => e.message).join(', ')}`);
           } else {
             passageIds.push(result.data.id);
           }
@@ -257,8 +260,10 @@ function validateReading(): string[] {
     }
   }
 
-  const questionsPath = join(contentDir, 'reading', 'questions.json');
-  if (existsSync(questionsPath)) {
+  // Validate all question files
+  const questionFiles = readdirSync(readingDir).filter((f) => f.startsWith('questions') && f.endsWith('.json'));
+  for (const qFile of questionFiles) {
+    const questionsPath = join(readingDir, qFile);
     const data = readJson(questionsPath);
     if (data) {
       const items = (data as { questions?: unknown[] }).questions ?? (Array.isArray(data) ? data : []);

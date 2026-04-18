@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-warfare",
+    "word": "warfare",
+    "phonetic": "/ˈwɔːrfɛr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "engagement in or the activities involved in war or conflict",
+    "definitionZh": "战争；战事；作战",
+    "examples": [
+      "Modern warfare relies heavily on advanced technology and intelligence systems.",
+      "Trench warfare characterized much of the fighting during World War I."
+    ],
+    "collocations": [
+      "trench warfare",
+      "modern warfare",
+      "guerrilla warfare"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trench-b4",
+    "word": "trench",
+    "phonetic": "/trɛntʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, narrow ditch dug by troops for protection from enemy fire",
+    "definitionZh": "战壕；沟渠",
+    "examples": [
+      "Soldiers spent months in the trenches under constant threat of enemy bombardment.",
+      "The conditions in the trenches were appalling, with mud, rats, and disease everywhere."
+    ],
+    "collocations": [
+      "dig a trench",
+      "trench warfare",
+      "front-line trench"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infantry",
+    "word": "infantry",
+    "phonetic": "/ˈɪnfəntri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "soldiers marching or fighting on foot; foot soldiers collectively",
+    "definitionZh": "步兵；步兵部队",
+    "examples": [
+      "The infantry advanced across the open field under heavy artillery fire.",
+      "Infantry divisions formed the backbone of most armies throughout history."
+    ],
+    "collocations": [
+      "infantry division",
+      "infantry regiment",
+      "light infantry"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cavalry",
+    "word": "cavalry",
+    "phonetic": "/ˈkævəlri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "soldiers who fight on horseback; a mechanized military force",
+    "definitionZh": "骑兵；骑兵部队",
+    "examples": [
+      "The cavalry charged across the battlefield in a decisive flanking maneuver.",
+      "By the twentieth century, cavalry units were largely replaced by armored vehicles."
+    ],
+    "collocations": [
+      "cavalry charge",
+      "cavalry regiment",
+      "light cavalry"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-artillery",
+    "word": "artillery",
+    "phonetic": "/ɑːrˈtɪləri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "large-caliber guns used in warfare on land; a branch of the armed forces that uses these",
+    "definitionZh": "炮兵；大炮",
+    "examples": [
+      "The artillery bombardment lasted for hours before the infantry was ordered to advance.",
+      "Artillery played a devastating role in the major battles of both World Wars."
+    ],
+    "collocations": [
+      "artillery fire",
+      "artillery bombardment",
+      "heavy artillery"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-battalion",
+    "word": "battalion",
+    "phonetic": "/bəˈtæljən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large body of troops, typically consisting of several hundred soldiers",
+    "definitionZh": "营；大队",
+    "examples": [
+      "The battalion was deployed to the front line to reinforce the weakened defenses.",
+      "Each battalion consisted of roughly eight hundred soldiers organized into companies."
+    ],
+    "collocations": [
+      "infantry battalion",
+      "battalion commander",
+      "deploy a battalion"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-regiment",
+    "word": "regiment",
+    "phonetic": "/ˈrɛdʒɪmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a permanent unit of an army, typically commanded by a colonel and divided into several battalions",
+    "definitionZh": "团；联队",
+    "examples": [
+      "He served with distinction in the regiment for over twenty years.",
+      "The regiment was honored for its bravery during the campaign."
+    ],
+    "collocations": [
+      "infantry regiment",
+      "cavalry regiment",
+      "join a regiment"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-garrison",
+    "word": "garrison",
+    "phonetic": "/ˈɡærɪsən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the troops stationed in a fortress or town to defend it",
+    "definitionZh": "驻军；卫戍部队",
+    "examples": [
+      "The garrison held the fortress against repeated attacks for over a month.",
+      "A small garrison was left behind to protect the border outpost."
+    ],
+    "collocations": [
+      "military garrison",
+      "garrison town",
+      "garrison duty"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conscription-b4",
+    "word": "conscription",
+    "phonetic": "/kənˈskrɪpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "compulsory enrollment of persons for military service; the draft",
+    "definitionZh": "征兵制；义务兵役制",
+    "examples": [
+      "Conscription was introduced at the outbreak of war to bolster the ranks of the armed forces.",
+      "Many young men tried to avoid conscription by fleeing the country."
+    ],
+    "collocations": [
+      "military conscription",
+      "introduce conscription",
+      "avoid conscription"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conscript",
+    "word": "conscript",
+    "phonetic": "/ˈkɑːnskrɪpt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person enrolled compulsorily for military service",
+    "definitionZh": "应征入伍者；被征兵者",
+    "examples": [
+      "The army was made up largely of conscripts with minimal training.",
+      "Many conscripts were sent to the front lines within weeks of being drafted."
+    ],
+    "collocations": [
+      "military conscript",
+      "young conscript",
+      "conscript army"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mobilization",
+    "word": "mobilization",
+    "phonetic": "/ˌmoʊbɪlɪˈzeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of organizing and preparing troops and resources for active service",
+    "definitionZh": "动员；调动",
+    "examples": [
+      "The mobilization of the armed forces signaled the country's preparation for war.",
+      "Full mobilization required calling up millions of reservists across the nation."
+    ],
+    "collocations": [
+      "military mobilization",
+      "general mobilization",
+      "mass mobilization"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-demobilize",
+    "word": "demobilize",
+    "phonetic": "/diːˈmoʊbɪlaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to release troops from military service after a war",
+    "definitionZh": "复员；遣散（军队）",
+    "examples": [
+      "After the war ended, the government demobilized millions of soldiers.",
+      "It took several months to fully demobilize the armed forces and return soldiers to civilian life."
+    ],
+    "collocations": [
+      "demobilize troops",
+      "demobilize soldiers",
+      "fully demobilize"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-combatant-b4",
+    "word": "combatant",
+    "phonetic": "/kəmˈbætənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or nation engaged in fighting during a war",
+    "definitionZh": "战斗人员；参战者",
+    "examples": [
+      "International law protects both combatants and non-combatants during armed conflict.",
+      "The peace agreement required all combatants to lay down their weapons."
+    ],
+    "collocations": [
+      "enemy combatant",
+      "non-combatant",
+      "armed combatant"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-casualty-b4",
+    "word": "casualty",
+    "phonetic": "/ˈkæʒuəlti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person killed or injured in a war or accident",
+    "definitionZh": "伤亡人员；伤亡",
+    "examples": [
+      "The battle resulted in heavy casualties on both sides.",
+      "Civilian casualties mounted as the conflict spread to urban areas."
+    ],
+    "collocations": [
+      "heavy casualties",
+      "civilian casualties",
+      "casualty figures"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-atrocity-b4",
+    "word": "atrocity",
+    "phonetic": "/əˈtrɑːsɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an extremely wicked or cruel act, typically involving physical violence or injury",
+    "definitionZh": "暴行；残暴行为",
+    "examples": [
+      "The atrocities committed during the war shocked the international community.",
+      "A tribunal was established to investigate wartime atrocities and bring the perpetrators to justice."
+    ],
+    "collocations": [
+      "commit atrocities",
+      "war atrocity",
+      "wartime atrocities"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-massacre",
+    "word": "massacre",
+    "phonetic": "/ˈmæsəkər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an indiscriminate and brutal slaughter of many people",
+    "definitionZh": "大屠杀；残杀",
+    "examples": [
+      "The massacre of innocent civilians was condemned by governments around the world.",
+      "Survivors of the massacre provided testimony at the war crimes tribunal."
+    ],
+    "collocations": [
+      "brutal massacre",
+      "massacre of civilians",
+      "commit a massacre"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bombardment",
+    "word": "bombardment",
+    "phonetic": "/bɑːmˈbɑːrdmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sustained attack with bombs, shells, or other missiles",
+    "definitionZh": "炮击；轰炸",
+    "examples": [
+      "The city endured weeks of relentless bombardment before the enemy was repelled.",
+      "The aerial bombardment destroyed much of the industrial infrastructure."
+    ],
+    "collocations": [
+      "aerial bombardment",
+      "artillery bombardment",
+      "heavy bombardment"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blitz",
+    "word": "blitz",
+    "phonetic": "/blɪts/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an intensive or sudden military attack; the German air raids on Britain in 1940-41",
+    "definitionZh": "闪电战；突击",
+    "examples": [
+      "London suffered greatly during the Blitz, with nightly bombing raids lasting months.",
+      "The blitz on the harbor destroyed most of the naval fleet stationed there."
+    ],
+    "collocations": [
+      "London Blitz",
+      "blitz attack",
+      "survive the blitz"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-airstrike",
+    "word": "airstrike",
+    "phonetic": "/ˈɛrstraɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an attack made by aircraft on a ground target",
+    "definitionZh": "空袭",
+    "examples": [
+      "The airstrike targeted enemy supply lines and communication centers.",
+      "Precision airstrikes were designed to minimize collateral damage to civilian areas."
+    ],
+    "collocations": [
+      "launch an airstrike",
+      "precision airstrike",
+      "military airstrike"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blockade",
+    "word": "blockade",
+    "phonetic": "/blɑːˈkeɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an act or means of sealing off a place to prevent goods or people from entering or leaving",
+    "definitionZh": "封锁",
+    "examples": [
+      "The naval blockade cut off the enemy's supply of food and weapons.",
+      "The blockade of the port lasted for months and caused severe shortages."
+    ],
+    "collocations": [
+      "naval blockade",
+      "impose a blockade",
+      "lift a blockade"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ration",
+    "word": "ration",
+    "phonetic": "/ˈræʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fixed amount of a commodity officially allowed to each person during a time of shortage",
+    "definitionZh": "配给量；定量供应",
+    "examples": [
+      "During the war, each family received a weekly ration of bread, sugar, and meat.",
+      "Soldiers carried emergency rations in case they were cut off from their supply lines."
+    ],
+    "collocations": [
+      "food ration",
+      "daily ration",
+      "ration card"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rationing",
+    "word": "rationing",
+    "phonetic": "/ˈræʃənɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the controlled distribution of scarce resources, goods, or services",
+    "definitionZh": "配给制；定量配给",
+    "examples": [
+      "Rationing was introduced during the war to ensure fair distribution of essential goods.",
+      "Food rationing continued for several years after the war ended."
+    ],
+    "collocations": [
+      "food rationing",
+      "wartime rationing",
+      "introduce rationing"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-munitions",
+    "word": "munitions",
+    "phonetic": "/mjuːˈnɪʃənz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "military weapons, ammunition, equipment, and stores",
+    "definitionZh": "军火；弹药",
+    "examples": [
+      "The factory was converted to produce munitions for the war effort.",
+      "Vast quantities of munitions were stockpiled in preparation for the campaign."
+    ],
+    "collocations": [
+      "munitions factory",
+      "munitions depot",
+      "produce munitions"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ammunition",
+    "word": "ammunition",
+    "phonetic": "/ˌæmjuˈnɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a supply of bullets, shells, and other projectiles for firearms and weapons",
+    "definitionZh": "弹药；军火",
+    "examples": [
+      "The troops were running low on ammunition after days of continuous fighting.",
+      "Supply lines were essential for delivering food, ammunition, and medical supplies."
+    ],
+    "collocations": [
+      "live ammunition",
+      "ammunition supply",
+      "run out of ammunition"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-espionage-b4",
+    "word": "espionage",
+    "phonetic": "/ˈɛspiənɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of spying, typically by governments to obtain political or military information",
+    "definitionZh": "间谍活动；谍报工作",
+    "examples": [
+      "Cold War espionage involved elaborate networks of spies operating in enemy territory.",
+      "He was convicted of espionage for passing classified documents to a foreign government."
+    ],
+    "collocations": [
+      "industrial espionage",
+      "espionage network",
+      "espionage agency"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reconnaissance",
+    "word": "reconnaissance",
+    "phonetic": "/rɪˈkɑːnɪsəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "military observation of a region to locate an enemy or ascertain strategic features",
+    "definitionZh": "侦察；勘察",
+    "examples": [
+      "A reconnaissance mission was sent ahead to gather intelligence on enemy positions.",
+      "Aerial reconnaissance provided crucial information about the terrain before the attack."
+    ],
+    "collocations": [
+      "aerial reconnaissance",
+      "reconnaissance mission",
+      "reconnaissance patrol"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sabotage",
+    "word": "sabotage",
+    "phonetic": "/ˈsæbətɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the deliberate destruction or obstruction of something for military or political advantage",
+    "definitionZh": "蓄意破坏；破坏活动",
+    "examples": [
+      "Resistance fighters carried out acts of sabotage against the occupying forces.",
+      "The sabotage of the railway bridge halted enemy supply trains for weeks."
+    ],
+    "collocations": [
+      "act of sabotage",
+      "industrial sabotage",
+      "commit sabotage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resistance",
+    "word": "resistance",
+    "phonetic": "/rɪˈzɪstəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the refusal to accept or comply with something; an organized covert movement fighting against occupying forces",
+    "definitionZh": "抵抗；反抗；抵抗运动",
+    "examples": [
+      "The French Resistance played a vital role in undermining the German occupation.",
+      "Armed resistance against the colonial government grew stronger over the decades."
+    ],
+    "collocations": [
+      "armed resistance",
+      "resistance movement",
+      "fierce resistance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-partisan-b4",
+    "word": "partisan",
+    "phonetic": "/ˈpɑːrtɪzæn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a member of an armed group fighting secretly against an occupying force",
+    "definitionZh": "游击队员；游击战士",
+    "examples": [
+      "Partisan fighters harassed the occupying army with hit-and-run attacks.",
+      "The partisans operated from hidden bases deep in the forests and mountains."
+    ],
+    "collocations": [
+      "partisan fighter",
+      "partisan warfare",
+      "partisan group"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-guerrilla",
+    "word": "guerrilla",
+    "phonetic": "/ɡəˈrɪlə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a member of a small independent group taking part in irregular fighting against larger forces",
+    "definitionZh": "游击队员",
+    "examples": [
+      "The guerrilla fighters used the jungle terrain to their advantage against the regular army.",
+      "Guerrilla tactics proved highly effective against the conventional military forces."
+    ],
+    "collocations": [
+      "guerrilla warfare",
+      "guerrilla fighter",
+      "guerrilla tactics"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-occupation",
+    "word": "occupation",
+    "phonetic": "/ˌɑːkjuˈpeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action or fact of occupying a place; the control of a country by a foreign military force",
+    "definitionZh": "占领；占据",
+    "examples": [
+      "The military occupation of the country lasted for over five years.",
+      "Life under foreign occupation was marked by curfews, censorship, and restrictions."
+    ],
+    "collocations": [
+      "military occupation",
+      "foreign occupation",
+      "under occupation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-liberate",
+    "word": "liberate",
+    "phonetic": "/ˈlɪbəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to set someone free from imprisonment, oppression, or foreign control",
+    "definitionZh": "解放；使自由",
+    "examples": [
+      "Allied forces liberated Paris from German occupation in August 1944.",
+      "The prisoners were liberated when the enemy camp was overrun by advancing troops."
+    ],
+    "collocations": [
+      "liberate a city",
+      "liberate a country",
+      "liberate prisoners"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-capitulation",
+    "word": "capitulation",
+    "phonetic": "/kəˌpɪtʃuˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of surrendering or ceasing to resist an opponent or demand",
+    "definitionZh": "投降；屈服",
+    "examples": [
+      "The capitulation of the garrison ended the siege and brought peace to the region.",
+      "The enemy's unconditional capitulation marked the formal end of the war."
+    ],
+    "collocations": [
+      "unconditional capitulation",
+      "sign a capitulation",
+      "demand capitulation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reparation",
+    "word": "reparation",
+    "phonetic": "/ˌrɛpəˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the making of amends for a wrong; compensation demanded from a defeated nation for damage during war",
+    "definitionZh": "赔偿；战争赔款",
+    "examples": [
+      "Germany was required to pay enormous reparations to the Allied powers after World War I.",
+      "The issue of war reparations remained a contentious diplomatic subject for decades."
+    ],
+    "collocations": [
+      "war reparations",
+      "pay reparations",
+      "demand reparations"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-demilitarize",
+    "word": "demilitarize",
+    "phonetic": "/diːˈmɪlɪtəraɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to remove all military forces from an area",
+    "definitionZh": "非军事化；解除军备",
+    "examples": [
+      "The treaty required both nations to demilitarize the border region.",
+      "The demilitarized zone served as a buffer between the two rival countries."
+    ],
+    "collocations": [
+      "demilitarized zone",
+      "demilitarize a region",
+      "fully demilitarize"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disarmament-b4",
+    "word": "disarmament",
+    "phonetic": "/dɪsˈɑːrməmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the reduction or withdrawal of military forces and weapons",
+    "definitionZh": "裁军；解除武装",
+    "examples": [
+      "Nuclear disarmament has been a central goal of international diplomacy for decades.",
+      "The disarmament agreement limited the number of warheads each country could maintain."
+    ],
+    "collocations": [
+      "nuclear disarmament",
+      "disarmament talks",
+      "disarmament agreement"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deterrent-b4",
+    "word": "deterrent",
+    "phonetic": "/dɪˈtɜːrənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing that discourages or is intended to discourage someone from doing something",
+    "definitionZh": "威慑力量；制止因素",
+    "examples": [
+      "Nuclear weapons were seen as the ultimate deterrent against a full-scale war.",
+      "The military buildup was intended to serve as a deterrent to potential aggressors."
+    ],
+    "collocations": [
+      "nuclear deterrent",
+      "effective deterrent",
+      "act as a deterrent"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deterrence",
+    "word": "deterrence",
+    "phonetic": "/dɪˈtɜːrəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of discouraging an action or event through instilling doubt or fear of consequences",
+    "definitionZh": "威慑；遏制",
+    "examples": [
+      "The policy of nuclear deterrence kept the superpowers from direct confrontation.",
+      "Deterrence relies on the credibility of the threat to retaliate."
+    ],
+    "collocations": [
+      "nuclear deterrence",
+      "strategy of deterrence",
+      "effective deterrence"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-superpower",
+    "word": "superpower",
+    "phonetic": "/ˈsuːpərpaʊər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a very powerful and influential nation, especially one of the dominant ones during the Cold War",
+    "definitionZh": "超级大国",
+    "examples": [
+      "The United States and the Soviet Union emerged as superpowers after World War II.",
+      "The rivalry between the two superpowers defined global politics for nearly half a century."
+    ],
+    "collocations": [
+      "global superpower",
+      "military superpower",
+      "superpower rivalry"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brinkmanship",
+    "word": "brinkmanship",
+    "phonetic": "/ˈbrɪŋkmənʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art or practice of pursuing a dangerous policy to the limits of safety before stopping",
+    "definitionZh": "边缘政策",
+    "examples": [
+      "Cold War brinkmanship brought the world dangerously close to nuclear conflict.",
+      "Critics condemned the leader's brinkmanship as reckless and irresponsible."
+    ],
+    "collocations": [
+      "political brinkmanship",
+      "nuclear brinkmanship",
+      "dangerous brinkmanship"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-containment",
+    "word": "containment",
+    "phonetic": "/kənˈteɪnmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of keeping something harmful under control or within limits; a Cold War policy to prevent the spread of communism",
+    "definitionZh": "遏制；控制",
+    "examples": [
+      "The containment policy aimed to prevent the spread of communism beyond its existing borders.",
+      "Containment became the cornerstone of American foreign policy during the Cold War."
+    ],
+    "collocations": [
+      "policy of containment",
+      "containment strategy",
+      "nuclear containment"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-detente-b4",
+    "word": "detente",
+    "phonetic": "/deɪˈtɑːnt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the easing of hostility or strained relations, especially between countries",
+    "definitionZh": "缓和（国际关系）",
+    "examples": [
+      "The period of detente in the 1970s reduced tensions between the superpowers.",
+      "Arms control agreements were a hallmark of the era of detente."
+    ],
+    "collocations": [
+      "period of detente",
+      "Cold War detente",
+      "pursue detente"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-appeasement",
+    "word": "appeasement",
+    "phonetic": "/əˈpiːzmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the policy of making concessions to an aggressor in order to avoid conflict",
+    "definitionZh": "绥靖政策；安抚",
+    "examples": [
+      "The policy of appeasement toward Nazi Germany is widely regarded as a diplomatic failure.",
+      "Critics argued that appeasement only emboldened the dictator to make further demands."
+    ],
+    "collocations": [
+      "policy of appeasement",
+      "pursue appeasement",
+      "appeasement strategy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-totalitarian-b4",
+    "word": "totalitarian",
+    "phonetic": "/toʊˌtælɪˈtɛriən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a system of government that is centralized, dictatorial, and requires complete subservience to the state",
+    "definitionZh": "极权主义的",
+    "examples": [
+      "Totalitarian regimes suppress all forms of political opposition and free expression.",
+      "The novel portrays a dystopian future under a totalitarian government."
+    ],
+    "collocations": [
+      "totalitarian regime",
+      "totalitarian state",
+      "totalitarian rule"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-totalitarianism",
+    "word": "totalitarianism",
+    "phonetic": "/toʊˌtælɪˈtɛriənɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of government that is centralized and dictatorial, requiring complete subservience to the state",
+    "definitionZh": "极权主义",
+    "examples": [
+      "Totalitarianism reached its most extreme forms in the twentieth century.",
+      "Philosophers and writers warned of the dangers of totalitarianism in modern society."
+    ],
+    "collocations": [
+      "rise of totalitarianism",
+      "fight against totalitarianism",
+      "defeat totalitarianism"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fascism",
+    "word": "fascism",
+    "phonetic": "/ˈfæʃɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an authoritarian and nationalistic right-wing system of government and social organization",
+    "definitionZh": "法西斯主义",
+    "examples": [
+      "Fascism rose to power in Italy and Germany in the years between the two World Wars.",
+      "The defeat of fascism in 1945 was followed by efforts to rebuild democratic institutions."
+    ],
+    "collocations": [
+      "rise of fascism",
+      "fight fascism",
+      "defeat fascism"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fascist",
+    "word": "fascist",
+    "phonetic": "/ˈfæʃɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an advocate or follower of fascism",
+    "definitionZh": "法西斯主义者",
+    "examples": [
+      "The fascist regime imposed strict controls on the press and eliminated political opposition.",
+      "Resistance groups formed across Europe to fight against fascist occupation."
+    ],
+    "collocations": [
+      "fascist regime",
+      "fascist movement",
+      "fascist ideology"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-communism-b4",
+    "word": "communism",
+    "phonetic": "/ˈkɑːmjunɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a political theory advocating class war and leading to a society in which all property is publicly owned",
+    "definitionZh": "共产主义",
+    "examples": [
+      "Communism became a dominant ideology in much of Eastern Europe after World War II.",
+      "The fall of the Berlin Wall symbolized the collapse of communism in Eastern Europe."
+    ],
+    "collocations": [
+      "spread of communism",
+      "collapse of communism",
+      "fight against communism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-communist",
+    "word": "communist",
+    "phonetic": "/ˈkɑːmjunɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who supports or believes in the principles of communism",
+    "definitionZh": "共产主义者",
+    "examples": [
+      "The communist government nationalized all major industries and private businesses.",
+      "Communist parties held power in numerous countries throughout the twentieth century."
+    ],
+    "collocations": [
+      "communist party",
+      "communist regime",
+      "communist state"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-authoritarian-b4",
+    "word": "authoritarian",
+    "phonetic": "/əˌθɔːrɪˈtɛriən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "favoring or enforcing strict obedience to authority at the expense of personal freedom",
+    "definitionZh": "独裁的；专制的",
+    "examples": [
+      "The authoritarian government cracked down on dissent and restricted civil liberties.",
+      "Citizens living under authoritarian rule have limited freedom of speech and assembly."
+    ],
+    "collocations": [
+      "authoritarian regime",
+      "authoritarian rule",
+      "authoritarian government"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dictatorship-b4",
+    "word": "dictatorship",
+    "phonetic": "/dɪkˈteɪtərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "government by a dictator; a country governed by a dictator",
+    "definitionZh": "独裁政权；专政",
+    "examples": [
+      "The country suffered under a military dictatorship for nearly three decades.",
+      "The transition from dictatorship to democracy was a long and difficult process."
+    ],
+    "collocations": [
+      "military dictatorship",
+      "under a dictatorship",
+      "overthrow a dictatorship"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dictator",
+    "word": "dictator",
+    "phonetic": "/ˈdɪkteɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a ruler with total power over a country, typically one who has obtained control by force",
+    "definitionZh": "独裁者；专制者",
+    "examples": [
+      "The dictator ruled the country with an iron fist for over two decades.",
+      "The overthrow of the dictator was celebrated as a victory for democracy."
+    ],
+    "collocations": [
+      "military dictator",
+      "overthrow a dictator",
+      "ruthless dictator"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-militarism",
+    "word": "militarism",
+    "phonetic": "/ˈmɪlɪtərɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the belief that a country should maintain a strong military capability and use it aggressively to advance national interests",
+    "definitionZh": "军国主义",
+    "examples": [
+      "Militarism was one of the major factors that led to the outbreak of World War I.",
+      "The rise of militarism in the region alarmed neighboring countries and sparked an arms race."
+    ],
+    "collocations": [
+      "rise of militarism",
+      "Japanese militarism",
+      "oppose militarism"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pacifism",
+    "word": "pacifism",
+    "phonetic": "/ˈpæsɪfɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the belief that any violence, including war, is unjustifiable and that all disputes should be settled by peaceful means",
+    "definitionZh": "和平主义；反战主义",
+    "examples": [
+      "His deep commitment to pacifism led him to refuse military service during the war.",
+      "Pacifism gained widespread support after the devastating losses of the First World War."
+    ],
+    "collocations": [
+      "advocate pacifism",
+      "commit to pacifism",
+      "pacifism movement"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pacifist",
+    "word": "pacifist",
+    "phonetic": "/ˈpæsɪfɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who believes that war and violence are unjustifiable",
+    "definitionZh": "和平主义者",
+    "examples": [
+      "As a committed pacifist, she organized numerous anti-war demonstrations.",
+      "Pacifists were often persecuted for their refusal to support the war effort."
+    ],
+    "collocations": [
+      "devoted pacifist",
+      "pacifist movement",
+      "pacifist beliefs"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissident-b4",
+    "word": "dissident",
+    "phonetic": "/ˈdɪsɪdənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who opposes official policy, especially that of an authoritarian state",
+    "definitionZh": "持不同政见者；异议人士",
+    "examples": [
+      "The dissident was imprisoned for speaking out against the authoritarian government.",
+      "Dissidents risked their lives to smuggle information about human rights abuses abroad."
+    ],
+    "collocations": [
+      "political dissident",
+      "dissident movement",
+      "imprison a dissident"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-defector",
+    "word": "defector",
+    "phonetic": "/dɪˈfɛktər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who abandons their country or cause in favor of an opposing one",
+    "definitionZh": "叛逃者；变节者",
+    "examples": [
+      "The intelligence defector provided valuable information about the enemy's military plans.",
+      "Several high-ranking defectors fled the country during the political upheaval."
+    ],
+    "collocations": [
+      "political defector",
+      "military defector",
+      "high-profile defector"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-displaced",
+    "word": "displaced",
+    "phonetic": "/dɪsˈpleɪst/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "forced to leave one's home, especially because of war, persecution, or natural disaster",
+    "definitionZh": "流离失所的；被迫离开的",
+    "examples": [
+      "Millions of displaced people sought refuge in neighboring countries during the conflict.",
+      "Camps were set up to provide shelter and food for the displaced population."
+    ],
+    "collocations": [
+      "displaced persons",
+      "internally displaced",
+      "displaced population"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-evacuation",
+    "word": "evacuation",
+    "phonetic": "/ɪˌvækjuˈeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of moving people from a dangerous place to safety",
+    "definitionZh": "疏散；撤离",
+    "examples": [
+      "The evacuation of Dunkirk rescued over three hundred thousand soldiers from the beaches.",
+      "An emergency evacuation was ordered as the enemy forces approached the city."
+    ],
+    "collocations": [
+      "emergency evacuation",
+      "mass evacuation",
+      "evacuation plan"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-evacuee",
+    "word": "evacuee",
+    "phonetic": "/ɪˌvækjuˈiː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person evacuated from a place of danger to somewhere safe",
+    "definitionZh": "被疏散者；撤离者",
+    "examples": [
+      "Thousands of child evacuees were sent to the countryside to escape the bombings.",
+      "The evacuees were housed in temporary shelters until it was safe to return home."
+    ],
+    "collocations": [
+      "war evacuee",
+      "child evacuee",
+      "evacuee camp"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monument-b4",
+    "word": "monument",
+    "phonetic": "/ˈmɑːnjumənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a statue, building, or other structure erected to commemorate a notable person or event",
+    "definitionZh": "纪念碑；纪念物；古迹",
+    "examples": [
+      "The war monument honors the soldiers who gave their lives in defense of the country.",
+      "Ancient monuments like Stonehenge continue to fascinate historians and tourists alike."
+    ],
+    "collocations": [
+      "war monument",
+      "historical monument",
+      "national monument"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-restoration-b4",
+    "word": "restoration",
+    "phonetic": "/ˌrɛstəˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of returning something to a former condition; the process of repairing a building or work of art",
+    "definitionZh": "修复；恢复",
+    "examples": [
+      "The restoration of the ancient cathedral took over a decade to complete.",
+      "Experts used traditional techniques for the restoration of the damaged frescoes."
+    ],
+    "collocations": [
+      "building restoration",
+      "art restoration",
+      "restoration project"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conservator",
+    "word": "conservator",
+    "phonetic": "/ˈkɑːnsərveɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person responsible for the repair and preservation of works of art, buildings, or other cultural items",
+    "definitionZh": "文物修复师；保护者",
+    "examples": [
+      "The conservator carefully cleaned and restored the centuries-old painting.",
+      "Museum conservators work to prevent further deterioration of fragile historical artifacts."
+    ],
+    "collocations": [
+      "art conservator",
+      "museum conservator",
+      "building conservator"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-custodian-b4",
+    "word": "custodian",
+    "phonetic": "/kʌˈstoʊdiən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who has responsibility for or looks after something; a guardian or keeper",
+    "definitionZh": "管理员；保管人",
+    "examples": [
+      "The custodian of the museum ensured that all artifacts were properly protected.",
+      "Local communities serve as custodians of their cultural heritage and traditions."
+    ],
+    "collocations": [
+      "museum custodian",
+      "custodian of records",
+      "custodian of heritage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paleontology",
+    "word": "paleontology",
+    "phonetic": "/ˌpeɪliɑːnˈtɑːlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of science concerned with fossil animals and plants",
+    "definitionZh": "古生物学",
+    "examples": [
+      "Paleontology has revealed much about the creatures that inhabited the earth millions of years ago.",
+      "She pursued a career in paleontology after discovering a dinosaur fossil as a child."
+    ],
+    "collocations": [
+      "study paleontology",
+      "paleontology research",
+      "paleontology museum"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-epoch",
+    "word": "epoch",
+    "phonetic": "/ˈɛpək/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a particular period of time in history or a person's life, marked by notable events or characteristics",
+    "definitionZh": "时代；纪元",
+    "examples": [
+      "The Renaissance marked a new epoch in European art, science, and culture.",
+      "The invention of the printing press ushered in a new epoch of knowledge dissemination."
+    ],
+    "collocations": [
+      "new epoch",
+      "historical epoch",
+      "epoch-making"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-era",
+    "word": "era",
+    "phonetic": "/ˈɪrə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long and distinct period of history with a particular feature or characteristic",
+    "definitionZh": "时代；年代",
+    "examples": [
+      "The Victorian era was characterized by rapid industrialization and social change.",
+      "We are living in a new era of digital communication and global connectivity."
+    ],
+    "collocations": [
+      "new era",
+      "modern era",
+      "era of change"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chronology",
+    "word": "chronology",
+    "phonetic": "/krəˈnɑːlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the arrangement of events or dates in the order of their occurrence",
+    "definitionZh": "年代学；年表",
+    "examples": [
+      "The historian compiled a detailed chronology of the events leading up to the war.",
+      "Establishing an accurate chronology of ancient civilizations remains a challenge."
+    ],
+    "collocations": [
+      "historical chronology",
+      "chronology of events",
+      "establish a chronology"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chronological",
+    "word": "chronological",
+    "phonetic": "/ˌkrɑːnəˈlɑːdʒɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or arranged in the order of time",
+    "definitionZh": "按时间顺序的",
+    "examples": [
+      "The exhibits are arranged in chronological order from ancient times to the present.",
+      "A chronological account of the battle helps readers understand how events unfolded."
+    ],
+    "collocations": [
+      "chronological order",
+      "chronological sequence",
+      "chronological account"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-repository",
+    "word": "repository",
+    "phonetic": "/rɪˈpɑːzɪtɔːri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place or receptacle where things are deposited for storage or safekeeping",
+    "definitionZh": "仓库；贮藏室；宝库",
+    "examples": [
+      "The national library serves as a repository of the country's literary heritage.",
+      "The museum is a repository for thousands of artifacts spanning centuries of history."
+    ],
+    "collocations": [
+      "data repository",
+      "repository of knowledge",
+      "central repository"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anthology-b4",
+    "word": "anthology",
+    "phonetic": "/ænˈθɑːlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a published collection of poems, stories, or other pieces of writing",
+    "definitionZh": "选集；文集",
+    "examples": [
+      "The anthology includes works from some of the most celebrated writers of the twentieth century.",
+      "She compiled an anthology of wartime letters written by soldiers on the front lines."
+    ],
+    "collocations": [
+      "poetry anthology",
+      "literary anthology",
+      "anthology of stories"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-patrimony",
+    "word": "patrimony",
+    "phonetic": "/ˈpætrɪmoʊni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "property inherited from one's father or ancestors; heritage",
+    "definitionZh": "遗产；世袭财产",
+    "examples": [
+      "The ancient temples are considered part of the nation's cultural patrimony.",
+      "Laws were enacted to protect the country's artistic patrimony from being sold abroad."
+    ],
+    "collocations": [
+      "cultural patrimony",
+      "national patrimony",
+      "artistic patrimony"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-landmark-b4",
+    "word": "landmark",
+    "phonetic": "/ˈlændmɑːrk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an object or feature of a landscape or town that is easily seen and recognized; an important event or achievement",
+    "definitionZh": "地标；里程碑",
+    "examples": [
+      "The Eiffel Tower is one of the most recognizable landmarks in the world.",
+      "The signing of the peace accord was a landmark moment in the country's history."
+    ],
+    "collocations": [
+      "historical landmark",
+      "landmark decision",
+      "famous landmark"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-edifice",
+    "word": "edifice",
+    "phonetic": "/ˈɛdɪfɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a building, especially a large, imposing one",
+    "definitionZh": "大建筑物；宏伟建筑",
+    "examples": [
+      "The grand edifice of the parliament building dominates the city skyline.",
+      "The ancient edifice has withstood centuries of earthquakes and storms."
+    ],
+    "collocations": [
+      "grand edifice",
+      "imposing edifice",
+      "stone edifice"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-basilica",
+    "word": "basilica",
+    "phonetic": "/bəˈzɪlɪkə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large, important church or a Roman public building with a broad nave and colonnades",
+    "definitionZh": "大教堂；长方形廊柱大厅",
+    "examples": [
+      "St. Peter's Basilica in Vatican City is one of the most famous churches in the world.",
+      "The ancient basilica was originally used as a Roman court of law."
+    ],
+    "collocations": [
+      "Roman basilica",
+      "papal basilica",
+      "ancient basilica"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-minaret",
+    "word": "minaret",
+    "phonetic": "/ˌmɪnəˈrɛt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tall slender tower of a mosque, from which the faithful are called to prayer",
+    "definitionZh": "宣礼塔；清真寺尖塔",
+    "examples": [
+      "The city's skyline is dotted with the minarets of numerous historic mosques.",
+      "The call to prayer echoed from the minaret across the ancient city."
+    ],
+    "collocations": [
+      "mosque minaret",
+      "slender minaret",
+      "minaret tower"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pagoda-b4",
+    "word": "pagoda",
+    "phonetic": "/pəˈɡoʊdə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a Hindu or Buddhist temple or sacred building, typically a many-tiered tower",
+    "definitionZh": "宝塔；佛塔",
+    "examples": [
+      "The ancient pagoda has stood for over a thousand years in the temple complex.",
+      "Visitors climb the pagoda's many levels to enjoy views of the surrounding countryside."
+    ],
+    "collocations": [
+      "Buddhist pagoda",
+      "ancient pagoda",
+      "pagoda temple"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-acropolis",
+    "word": "acropolis",
+    "phonetic": "/əˈkrɑːpəlɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a citadel or fortified part of an ancient Greek city, typically built on a hill",
+    "definitionZh": "卫城（古希腊城市的高地要塞）",
+    "examples": [
+      "The Acropolis of Athens, crowned by the Parthenon, is a symbol of ancient Greek civilization.",
+      "Visitors climb the steps of the acropolis to admire the ruins of the ancient temples."
+    ],
+    "collocations": [
+      "Athenian Acropolis",
+      "ancient acropolis",
+      "acropolis ruins"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-amphitheater",
+    "word": "amphitheater",
+    "phonetic": "/ˈæmfɪθiːətər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an open circular or oval building with a central space for performances, surrounded by tiers of seats",
+    "definitionZh": "露天圆形剧场",
+    "examples": [
+      "The Roman amphitheater could seat thousands of spectators who came to watch gladiatorial contests.",
+      "The ancient amphitheater has been restored and is now used for summer concerts."
+    ],
+    "collocations": [
+      "Roman amphitheater",
+      "ancient amphitheater",
+      "open-air amphitheater"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aqueduct",
+    "word": "aqueduct",
+    "phonetic": "/ˈækwɪdʌkt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an artificial channel for conveying water, typically in the form of a bridge across a valley",
+    "definitionZh": "渡槽；引水渠",
+    "examples": [
+      "The Roman aqueduct is an engineering marvel that transported water across miles of terrain.",
+      "Many ancient aqueducts still stand as testaments to the ingenuity of their builders."
+    ],
+    "collocations": [
+      "Roman aqueduct",
+      "ancient aqueduct",
+      "aqueduct bridge"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pantheon",
+    "word": "pantheon",
+    "phonetic": "/ˈpænθiɑːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a temple dedicated to all the gods; a group of particularly famous or important people",
+    "definitionZh": "万神殿；名人堂",
+    "examples": [
+      "The Pantheon in Rome is one of the best-preserved ancient buildings in the world.",
+      "She has earned her place in the pantheon of great scientists."
+    ],
+    "collocations": [
+      "Roman Pantheon",
+      "literary pantheon",
+      "pantheon of heroes"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crypt",
+    "word": "crypt",
+    "phonetic": "/krɪpt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an underground room or vault beneath a church, used as a burial place",
+    "definitionZh": "地下室；墓穴",
+    "examples": [
+      "The ancient crypt beneath the cathedral contains the tombs of several kings.",
+      "Visitors can descend into the crypt to view centuries-old burial chambers."
+    ],
+    "collocations": [
+      "cathedral crypt",
+      "underground crypt",
+      "ancient crypt"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-catacomb",
+    "word": "catacomb",
+    "phonetic": "/ˈkætəkoʊm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an underground cemetery consisting of tunnels and rooms with recesses for tombs",
+    "definitionZh": "地下墓穴",
+    "examples": [
+      "The catacombs beneath Rome stretch for miles and contain the remains of thousands of people.",
+      "Early Christians used the catacombs as secret places of worship during times of persecution."
+    ],
+    "collocations": [
+      "Roman catacombs",
+      "underground catacomb",
+      "explore the catacombs"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tombstone",
+    "word": "tombstone",
+    "phonetic": "/ˈtuːmstoʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat stone slab or marker placed over a grave, inscribed with the name of the deceased",
+    "definitionZh": "墓碑",
+    "examples": [
+      "The weathered tombstone bore an inscription dating back to the eighteenth century.",
+      "Historians studied the tombstones in the old cemetery to learn about the community's past."
+    ],
+    "collocations": [
+      "ancient tombstone",
+      "weathered tombstone",
+      "tombstone inscription"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-epitaph",
+    "word": "epitaph",
+    "phonetic": "/ˈɛpɪtæf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a phrase or statement written in memory of a person who has died, especially as an inscription on a tombstone",
+    "definitionZh": "墓志铭",
+    "examples": [
+      "The epitaph on the soldier's gravestone reads, 'He gave his life for his country.'",
+      "Shakespeare's epitaph famously warns against moving his bones."
+    ],
+    "collocations": [
+      "write an epitaph",
+      "epitaph on a tombstone",
+      "famous epitaph"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stele",
+    "word": "stele",
+    "phonetic": "/ˈstiːli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an upright stone slab or pillar bearing an inscription or design, serving as a monument or marker",
+    "definitionZh": "石碑",
+    "examples": [
+      "The ancient stele was inscribed with a legal code that governed the kingdom.",
+      "Archaeologists unearthed a commemorative stele at the entrance to the ruined temple."
+    ],
+    "collocations": [
+      "ancient stele",
+      "commemorative stele",
+      "inscribed stele"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-frieze",
+    "word": "frieze",
+    "phonetic": "/friːz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a broad horizontal band of sculpted or painted decoration on a wall near the ceiling or on a building",
+    "definitionZh": "（建筑物上的）横饰带；浮雕带",
+    "examples": [
+      "The Parthenon frieze depicts a grand procession of figures in remarkable detail.",
+      "The restored frieze along the top of the building showcases scenes from ancient mythology."
+    ],
+    "collocations": [
+      "decorative frieze",
+      "Parthenon frieze",
+      "sculptured frieze"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-etching",
+    "word": "etching",
+    "phonetic": "/ˈɛtʃɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a print produced by the process of printing from an etched metal plate; the art of producing such prints",
+    "definitionZh": "蚀刻画；蚀刻术",
+    "examples": [
+      "The museum's collection includes rare etchings by Rembrandt and other Dutch masters.",
+      "The artist's etchings capture the detailed landscapes of the English countryside."
+    ],
+    "collocations": [
+      "copper etching",
+      "fine etching",
+      "etching technique"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-textile",
+    "word": "textile",
+    "phonetic": "/ˈtɛkstaɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of cloth or woven fabric",
+    "definitionZh": "纺织品；织物",
+    "examples": [
+      "Ancient textiles found in the tomb provide insight into the weaving techniques of the period.",
+      "The textile industry was one of the first to be mechanized during the Industrial Revolution."
+    ],
+    "collocations": [
+      "textile industry",
+      "textile production",
+      "ancient textile"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-porcelain",
+    "word": "porcelain",
+    "phonetic": "/ˈpɔːrsəlɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hard, white, translucent ceramic material, originally from China",
+    "definitionZh": "瓷器",
+    "examples": [
+      "The delicate porcelain vases were imported from China along the Silk Road.",
+      "The museum's porcelain collection spans several centuries and includes pieces from Asia and Europe."
+    ],
+    "collocations": [
+      "fine porcelain",
+      "Chinese porcelain",
+      "porcelain vase"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jade",
+    "word": "jade",
+    "phonetic": "/dʒeɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hard, typically green stone used for ornaments and implements, especially prized in Chinese culture",
+    "definitionZh": "玉；翡翠",
+    "examples": [
+      "The jade pendant was intricately carved and considered a priceless cultural treasure.",
+      "In ancient China, jade was valued more highly than gold for its beauty and symbolic meaning."
+    ],
+    "collocations": [
+      "jade carving",
+      "jade ornament",
+      "precious jade"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-provenance",
+    "word": "provenance",
+    "phonetic": "/ˈprɑːvənəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the place of origin or earliest known history of something; the record of ownership of a work of art",
+    "definitionZh": "出处；来历",
+    "examples": [
+      "The provenance of the painting was traced back to a private collection in the seventeenth century.",
+      "Establishing the provenance of ancient artifacts is essential for verifying their authenticity."
+    ],
+    "collocations": [
+      "establish provenance",
+      "provenance of a painting",
+      "verify provenance"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-catalog",
+    "word": "catalog",
+    "phonetic": "/ˈkætəlɔːɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a complete list of items, typically one in alphabetical or systematic order",
+    "definitionZh": "目录；商品目录",
+    "examples": [
+      "The museum published a comprehensive catalog of its entire art collection.",
+      "Researchers used the library's digital catalog to locate rare historical documents."
+    ],
+    "collocations": [
+      "museum catalog",
+      "library catalog",
+      "catalog of works"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exhibition",
+    "word": "exhibition",
+    "phonetic": "/ˌɛksɪˈbɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a public display of works of art or other items of interest",
+    "definitionZh": "展览；展览会",
+    "examples": [
+      "The exhibition of ancient Egyptian artifacts attracted record numbers of visitors.",
+      "A special exhibition on the history of the Renaissance opens at the gallery next month."
+    ],
+    "collocations": [
+      "art exhibition",
+      "special exhibition",
+      "exhibition hall"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-memorabilia",
+    "word": "memorabilia",
+    "phonetic": "/ˌmɛmərəˈbɪliə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "objects kept or collected because of their historical interest or associations",
+    "definitionZh": "纪念品；值得纪念的东西",
+    "examples": [
+      "The collection of wartime memorabilia includes uniforms, medals, and personal letters.",
+      "Sports memorabilia from the early twentieth century can fetch high prices at auction."
+    ],
+    "collocations": [
+      "wartime memorabilia",
+      "historical memorabilia",
+      "collect memorabilia"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commemoration",
+    "word": "commemoration",
+    "phonetic": "/kəˌmɛməˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of recalling and showing respect for a person or event",
+    "definitionZh": "纪念；纪念活动",
+    "examples": [
+      "The commemoration of the armistice is held every November with solemn ceremonies.",
+      "A special commemoration was organized to mark the centennial of the historic battle."
+    ],
+    "collocations": [
+      "annual commemoration",
+      "commemoration ceremony",
+      "in commemoration of"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cenotaph",
+    "word": "cenotaph",
+    "phonetic": "/ˈsɛnətæf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a monument erected in honor of a person or group of people whose remains are elsewhere",
+    "definitionZh": "衣冠冢；纪念碑",
+    "examples": [
+      "Wreaths are laid at the cenotaph each year in memory of fallen soldiers.",
+      "The cenotaph in the town square commemorates the local men who died in the Great War."
+    ],
+    "collocations": [
+      "war cenotaph",
+      "lay wreaths at the cenotaph",
+      "national cenotaph"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wreath",
+    "word": "wreath",
+    "phonetic": "/riːθ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an arrangement of flowers, leaves, or stems fastened in a ring and used for decoration or as a mark of honor",
+    "definitionZh": "花圈；花环",
+    "examples": [
+      "Officials laid a wreath at the war memorial to honor the fallen soldiers.",
+      "A laurel wreath was traditionally awarded to victors in ancient Greek competitions."
+    ],
+    "collocations": [
+      "lay a wreath",
+      "laurel wreath",
+      "memorial wreath"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pillar",
+    "word": "pillar",
+    "phonetic": "/ˈpɪlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tall vertical structure of stone, wood, or metal, used as a support for a building or as a monument",
+    "definitionZh": "柱子；支柱",
+    "examples": [
+      "The ancient temple's massive stone pillars have stood for over two thousand years.",
+      "He was considered a pillar of the community for his decades of charitable work."
+    ],
+    "collocations": [
+      "stone pillar",
+      "pillar of support",
+      "marble pillar"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-turret",
+    "word": "turret",
+    "phonetic": "/ˈtɜːrɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small tower at the corner of a building or defensive wall",
+    "definitionZh": "塔楼；角楼",
+    "examples": [
+      "The castle's turrets offered a commanding view of the surrounding countryside.",
+      "Archers positioned in the turrets could defend the fortress from approaching enemies."
+    ],
+    "collocations": [
+      "castle turret",
+      "corner turret",
+      "defensive turret"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "history",
+      "heritage"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

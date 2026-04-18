@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-journalism",
+    "word": "journalism",
+    "phonetic": "/ˈdʒɜːrnəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the activity or profession of writing for newspapers, magazines, or broadcasting",
+    "definitionZh": "新闻业；新闻工作",
+    "examples": [
+      "She studied journalism at university.",
+      "Investigative journalism plays a vital role in a democratic society."
+    ],
+    "collocations": [
+      "investigative journalism",
+      "broadcast journalism",
+      "journalism school"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-correspondent",
+    "word": "correspondent",
+    "phonetic": "/ˌkɔːrɪˈspɑːndənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a journalist who reports news from a particular region or on a particular subject",
+    "definitionZh": "记者；通讯员",
+    "examples": [
+      "The foreign correspondent reported live from the war zone.",
+      "She works as a political correspondent for a national newspaper."
+    ],
+    "collocations": [
+      "foreign correspondent",
+      "war correspondent",
+      "special correspondent"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-headline",
+    "word": "headline",
+    "phonetic": "/ˈhedlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a heading at the top of a newspaper article indicating the nature of the content",
+    "definitionZh": "标题；头条新闻",
+    "examples": [
+      "The scandal made headlines around the world.",
+      "She always reads the headlines before the full articles."
+    ],
+    "collocations": [
+      "front-page headline",
+      "make headlines",
+      "newspaper headline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-editorial",
+    "word": "editorial",
+    "phonetic": "/ˌedɪˈtɔːriəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a newspaper article expressing the editor's opinion on a topic",
+    "definitionZh": "社论；评论文章",
+    "examples": [
+      "The newspaper published an editorial criticizing the new policy.",
+      "She writes editorials on social issues for the weekly magazine."
+    ],
+    "collocations": [
+      "newspaper editorial",
+      "editorial board",
+      "write an editorial"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-broadcast",
+    "word": "broadcast",
+    "phonetic": "/ˈbrɔːdkæst/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to transmit a program or information by radio or television",
+    "definitionZh": "广播；播放",
+    "examples": [
+      "The concert was broadcast live on national television.",
+      "The radio station broadcasts news every hour."
+    ],
+    "collocations": [
+      "broadcast live",
+      "broadcast a program",
+      "news broadcast"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anchor-b4",
+    "word": "anchor",
+    "phonetic": "/ˈæŋkər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a presenter who introduces news reports and interviews on television",
+    "definitionZh": "新闻主播",
+    "examples": [
+      "She became the lead anchor of the evening news program.",
+      "The anchor interviewed the prime minister about the economic crisis."
+    ],
+    "collocations": [
+      "news anchor",
+      "TV anchor",
+      "anchor desk"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-column",
+    "word": "column",
+    "phonetic": "/ˈkɑːləm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a regular section of a newspaper or magazine on a particular subject",
+    "definitionZh": "专栏",
+    "examples": [
+      "She writes a weekly column on technology for the newspaper.",
+      "His opinion column attracts thousands of readers."
+    ],
+    "collocations": [
+      "newspaper column",
+      "opinion column",
+      "weekly column"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-circulation",
+    "word": "circulation",
+    "phonetic": "/ˌsɜːrkjəˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the number of copies of a newspaper or magazine distributed",
+    "definitionZh": "发行量；流通",
+    "examples": [
+      "The newspaper has a daily circulation of over one million.",
+      "Circulation numbers have declined with the rise of digital media."
+    ],
+    "collocations": [
+      "daily circulation",
+      "wide circulation",
+      "circulation figures"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tabloid",
+    "word": "tabloid",
+    "phonetic": "/ˈtæblɔɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a newspaper that focuses on sensational stories and celebrity gossip",
+    "definitionZh": "小报；通俗报刊",
+    "examples": [
+      "The tabloids published photos of the celebrity's private life.",
+      "He avoids reading tabloid newspapers."
+    ],
+    "collocations": [
+      "tabloid newspaper",
+      "tabloid press",
+      "tabloid journalism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coverage",
+    "word": "coverage",
+    "phonetic": "/ˈkʌvərɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the reporting of news and events by the media",
+    "definitionZh": "报道；覆盖范围",
+    "examples": [
+      "The election received extensive media coverage.",
+      "Live coverage of the event attracted millions of viewers."
+    ],
+    "collocations": [
+      "media coverage",
+      "news coverage",
+      "live coverage"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bulletin",
+    "word": "bulletin",
+    "phonetic": "/ˈbʊlətɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short official statement or broadcast summary of news",
+    "definitionZh": "公告；新闻简报",
+    "examples": [
+      "The radio station interrupted programming for a news bulletin.",
+      "A bulletin was issued warning residents of the approaching storm."
+    ],
+    "collocations": [
+      "news bulletin",
+      "weather bulletin",
+      "bulletin board"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-press-conference",
+    "word": "press conference",
+    "phonetic": "/ˈpres ˌkɑːnfərəns/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "an interview given to journalists by a prominent person to make an announcement",
+    "definitionZh": "新闻发布会",
+    "examples": [
+      "The president held a press conference to address the crisis.",
+      "Reporters gathered at the press conference to ask questions."
+    ],
+    "collocations": [
+      "hold a press conference",
+      "attend a press conference",
+      "press conference statement"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reporter",
+    "word": "reporter",
+    "phonetic": "/rɪˈpɔːrtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who reports news for a newspaper, broadcasting company, or other media",
+    "definitionZh": "记者；报道者",
+    "examples": [
+      "The reporter covered the story from the scene of the accident.",
+      "She started her career as a local newspaper reporter."
+    ],
+    "collocations": [
+      "news reporter",
+      "investigative reporter",
+      "field reporter"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paparazzi",
+    "word": "paparazzi",
+    "phonetic": "/ˌpæpəˈrɑːtsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "freelance photographers who aggressively pursue celebrities to take their pictures",
+    "definitionZh": "狗仔队",
+    "examples": [
+      "The actress was followed by paparazzi everywhere she went.",
+      "Paparazzi camped outside the hotel hoping for a photograph."
+    ],
+    "collocations": [
+      "paparazzi photos",
+      "chased by paparazzi",
+      "paparazzi culture"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scoop",
+    "word": "scoop",
+    "phonetic": "/skuːp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an exclusive news story obtained before rival journalists",
+    "definitionZh": "独家新闻",
+    "examples": [
+      "The journalist landed a major scoop about government corruption.",
+      "Getting the scoop before other papers is every reporter's dream."
+    ],
+    "collocations": [
+      "news scoop",
+      "exclusive scoop",
+      "get the scoop"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bias-b4",
+    "word": "bias",
+    "phonetic": "/ˈbaɪəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "prejudice in favor of or against one thing, person, or group",
+    "definitionZh": "偏见；偏向",
+    "examples": [
+      "Readers should be aware of potential bias in news reporting.",
+      "The documentary was criticized for its political bias."
+    ],
+    "collocations": [
+      "media bias",
+      "political bias",
+      "confirmation bias"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-censorship",
+    "word": "censorship",
+    "phonetic": "/ˈsensərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the suppression of speech or public communication considered objectionable",
+    "definitionZh": "审查制度",
+    "examples": [
+      "Press censorship is common in authoritarian regimes.",
+      "The film faced censorship due to its controversial content."
+    ],
+    "collocations": [
+      "media censorship",
+      "government censorship",
+      "internet censorship"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anonymous-b4",
+    "word": "anonymous",
+    "phonetic": "/əˈnɑːnɪməs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of unknown name or identity",
+    "definitionZh": "匿名的；无名的",
+    "examples": [
+      "The journalist protected the identity of her anonymous source.",
+      "An anonymous donor gave a million dollars to the museum."
+    ],
+    "collocations": [
+      "anonymous source",
+      "remain anonymous",
+      "anonymous tip"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-podcast",
+    "word": "podcast",
+    "phonetic": "/ˈpɑːdkæst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a digital audio file available for download, typically part of a series",
+    "definitionZh": "播客",
+    "examples": [
+      "She hosts a popular podcast about film criticism.",
+      "I listen to several podcasts during my commute."
+    ],
+    "collocations": [
+      "podcast episode",
+      "host a podcast",
+      "listen to a podcast"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-streaming-b4",
+    "word": "streaming",
+    "phonetic": "/ˈstriːmɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the transmission of audio or video content over the internet in real time",
+    "definitionZh": "流媒体",
+    "examples": [
+      "Music streaming has revolutionized the industry.",
+      "The movie is available on several streaming platforms."
+    ],
+    "collocations": [
+      "streaming service",
+      "live streaming",
+      "streaming platform"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-viral-b4",
+    "word": "viral",
+    "phonetic": "/ˈvaɪrəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "spreading rapidly and widely on the internet through social sharing",
+    "definitionZh": "病毒式传播的",
+    "examples": [
+      "The video went viral and was viewed millions of times.",
+      "Her tweet about the incident quickly became viral."
+    ],
+    "collocations": [
+      "go viral",
+      "viral video",
+      "viral content"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-follower",
+    "word": "follower",
+    "phonetic": "/ˈfɑːloʊər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who subscribes to another user's account on social media",
+    "definitionZh": "粉丝；关注者",
+    "examples": [
+      "The influencer has over two million followers on Instagram.",
+      "She gained thousands of new followers after the interview."
+    ],
+    "collocations": [
+      "social media followers",
+      "gain followers",
+      "loyal followers"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-influencer-b4",
+    "word": "influencer",
+    "phonetic": "/ˈɪnfluənsər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person with the ability to influence others' purchasing decisions through social media",
+    "definitionZh": "网红；意见领袖",
+    "examples": [
+      "The brand partnered with a popular influencer to promote their product.",
+      "Social media influencers can earn substantial incomes from sponsorships."
+    ],
+    "collocations": [
+      "social media influencer",
+      "beauty influencer",
+      "influencer marketing"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hashtag",
+    "word": "hashtag",
+    "phonetic": "/ˈhæʃtæɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a word or phrase preceded by the symbol # used on social media to identify messages on a topic",
+    "definitionZh": "话题标签",
+    "examples": [
+      "The hashtag trended worldwide after the announcement.",
+      "Users are encouraged to use the event hashtag in their posts."
+    ],
+    "collocations": [
+      "trending hashtag",
+      "use a hashtag",
+      "popular hashtag"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-algorithm-b4-b4",
+    "word": "algorithm",
+    "phonetic": "/ˈælɡərɪðəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of rules followed by a computer in calculations or problem-solving",
+    "definitionZh": "算法",
+    "examples": [
+      "Social media platforms use algorithms to determine what content users see.",
+      "The search algorithm ranks results by relevance."
+    ],
+    "collocations": [
+      "search algorithm",
+      "social media algorithm",
+      "recommendation algorithm"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subscribe",
+    "word": "subscribe",
+    "phonetic": "/səbˈskraɪb/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to arrange to receive a publication or service regularly",
+    "definitionZh": "订阅",
+    "examples": [
+      "You can subscribe to the channel for free.",
+      "She subscribed to the online magazine for its in-depth articles."
+    ],
+    "collocations": [
+      "subscribe to a channel",
+      "subscribe to a newsletter",
+      "paid subscription"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-platform",
+    "word": "platform",
+    "phonetic": "/ˈplætfɔːrm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a digital service or website that enables users to create and share content",
+    "definitionZh": "平台",
+    "examples": [
+      "The new social media platform attracted millions of users within months.",
+      "She uses multiple platforms to reach a wider audience."
+    ],
+    "collocations": [
+      "social media platform",
+      "online platform",
+      "streaming platform"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-engagement",
+    "word": "engagement",
+    "phonetic": "/ɪnˈɡeɪdʒmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the level of interaction and involvement that content receives from an audience",
+    "definitionZh": "参与度；互动",
+    "examples": [
+      "Posts with images tend to get higher engagement.",
+      "The company measures engagement through likes, comments, and shares."
+    ],
+    "collocations": [
+      "audience engagement",
+      "social media engagement",
+      "engagement rate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trending",
+    "word": "trending",
+    "phonetic": "/ˈtrendɪŋ/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "currently popular or widely discussed on social media",
+    "definitionZh": "热门的；流行中的",
+    "examples": [
+      "The topic was trending on social media for three days.",
+      "Check the trending section to see what people are talking about."
+    ],
+    "collocations": [
+      "trending topic",
+      "currently trending",
+      "trending hashtag"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-memoir-b4",
+    "word": "memoir",
+    "phonetic": "/ˈmemwɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a historical account written from personal knowledge or experience",
+    "definitionZh": "回忆录；自传",
+    "examples": [
+      "The actress published a memoir about her childhood.",
+      "His memoir of the war became a bestseller."
+    ],
+    "collocations": [
+      "publish a memoir",
+      "write a memoir",
+      "personal memoir"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manuscript",
+    "word": "manuscript",
+    "phonetic": "/ˈmænjəskrɪpt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an author's text that has not yet been published",
+    "definitionZh": "手稿；原稿",
+    "examples": [
+      "She submitted her manuscript to several publishers.",
+      "The original manuscript of the novel is kept in the British Library."
+    ],
+    "collocations": [
+      "submit a manuscript",
+      "original manuscript",
+      "manuscript draft"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-publisher",
+    "word": "publisher",
+    "phonetic": "/ˈpʌblɪʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a company or person that prepares and issues books, journals, or music for sale",
+    "definitionZh": "出版商；出版社",
+    "examples": [
+      "The publisher offered her a two-book deal.",
+      "Several major publishers rejected the manuscript before it was accepted."
+    ],
+    "collocations": [
+      "book publisher",
+      "major publisher",
+      "publishing house"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-editor",
+    "word": "editor",
+    "phonetic": "/ˈedɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who prepares written material for publication by correcting and revising it",
+    "definitionZh": "编辑",
+    "examples": [
+      "The editor suggested several changes to the final chapter.",
+      "She works as an editor for a major publishing house."
+    ],
+    "collocations": [
+      "chief editor",
+      "copy editor",
+      "editor-in-chief"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bestseller",
+    "word": "bestseller",
+    "phonetic": "/ˌbestˈselər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a book or other product that sells in very large numbers",
+    "definitionZh": "畅销书；畅销品",
+    "examples": [
+      "Her first novel became an instant bestseller.",
+      "The book remained on the bestseller list for over a year."
+    ],
+    "collocations": [
+      "bestseller list",
+      "instant bestseller",
+      "international bestseller"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-excerpt",
+    "word": "excerpt",
+    "phonetic": "/ˈeksɜːrpt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short extract from a film, broadcast, or piece of writing",
+    "definitionZh": "摘录；节选",
+    "examples": [
+      "The magazine published an excerpt from the upcoming novel.",
+      "He read an excerpt from his new book at the event."
+    ],
+    "collocations": [
+      "book excerpt",
+      "short excerpt",
+      "read an excerpt"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anthology",
+    "word": "anthology",
+    "phonetic": "/ænˈθɑːlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a published collection of poems, stories, or other writings",
+    "definitionZh": "文集；选集",
+    "examples": [
+      "The anthology features works by twenty different poets.",
+      "She compiled an anthology of short stories from the 20th century."
+    ],
+    "collocations": [
+      "poetry anthology",
+      "story anthology",
+      "compile an anthology"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-critique-b4",
+    "word": "critique",
+    "phonetic": "/krɪˈtiːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a detailed analysis and assessment of something",
+    "definitionZh": "评论；批评",
+    "examples": [
+      "The professor offered a thorough critique of the student's essay.",
+      "Her critique of the exhibition was published in the art journal."
+    ],
+    "collocations": [
+      "literary critique",
+      "film critique",
+      "constructive critique"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proofread",
+    "word": "proofread",
+    "phonetic": "/ˈpruːfriːd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to read and correct errors in written or printed material",
+    "definitionZh": "校对",
+    "examples": [
+      "Please proofread the document before submitting it.",
+      "She proofreads articles for the newspaper."
+    ],
+    "collocations": [
+      "proofread a document",
+      "carefully proofread",
+      "proofread for errors"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-typography",
+    "word": "typography",
+    "phonetic": "/taɪˈpɑːɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art or process of arranging type for printing or display",
+    "definitionZh": "排版；版式设计",
+    "examples": [
+      "Good typography is essential for readability.",
+      "The book's beautiful typography makes it a pleasure to read."
+    ],
+    "collocations": [
+      "modern typography",
+      "typography design",
+      "typography style"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-layout",
+    "word": "layout",
+    "phonetic": "/ˈleɪaʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the way in which text and images are arranged on a page or screen",
+    "definitionZh": "版面设计；布局",
+    "examples": [
+      "The designer created a clean layout for the magazine.",
+      "The website's layout makes it easy to navigate."
+    ],
+    "collocations": [
+      "page layout",
+      "layout design",
+      "clean layout"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-graphic",
+    "word": "graphic",
+    "phonetic": "/ˈɡræfɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to visual art or computer graphics",
+    "definitionZh": "图形的；视觉艺术的",
+    "examples": [
+      "She works as a graphic designer for an advertising agency.",
+      "The report included several graphic illustrations."
+    ],
+    "collocations": [
+      "graphic design",
+      "graphic novel",
+      "graphic illustration"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-illustration",
+    "word": "illustration",
+    "phonetic": "/ˌɪləˈstreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a picture or drawing used to explain or decorate something",
+    "definitionZh": "插图；插画",
+    "examples": [
+      "The children's book is full of colorful illustrations.",
+      "She provided illustrations for the science textbook."
+    ],
+    "collocations": [
+      "book illustration",
+      "detailed illustration",
+      "digital illustration"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-logo-b4",
+    "word": "logo",
+    "phonetic": "/ˈloʊɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a symbol or design adopted by an organization to identify its products or brand",
+    "definitionZh": "标志；商标",
+    "examples": [
+      "The company redesigned its logo to look more modern.",
+      "The brand logo is instantly recognizable around the world."
+    ],
+    "collocations": [
+      "company logo",
+      "brand logo",
+      "logo design"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brochure-b4",
+    "word": "brochure",
+    "phonetic": "/broʊˈʃʊr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small booklet containing information about a product or service",
+    "definitionZh": "小册子；宣传册",
+    "examples": [
+      "The travel agency gave us a brochure about holiday packages.",
+      "The company produced a glossy brochure to promote its new products."
+    ],
+    "collocations": [
+      "travel brochure",
+      "information brochure",
+      "product brochure"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-font",
+    "word": "font",
+    "phonetic": "/fɑːnt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of type of one particular face and size",
+    "definitionZh": "字体",
+    "examples": [
+      "The designer chose an elegant font for the wedding invitation.",
+      "Sans-serif fonts are often easier to read on screens."
+    ],
+    "collocations": [
+      "font size",
+      "font style",
+      "choose a font"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pixel-b4-b4",
+    "word": "pixel",
+    "phonetic": "/ˈpɪksəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the smallest unit of a digital image or display",
+    "definitionZh": "像素",
+    "examples": [
+      "The image was so small that individual pixels were visible.",
+      "Modern cameras can capture images with millions of pixels."
+    ],
+    "collocations": [
+      "pixel density",
+      "pixel art",
+      "pixel resolution"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resolution-b4",
+    "word": "resolution",
+    "phonetic": "/ˌrezəˈluːʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the degree of detail visible in a photographic or television image",
+    "definitionZh": "分辨率；清晰度",
+    "examples": [
+      "The camera captures photos in high resolution.",
+      "The video was uploaded in low resolution to save bandwidth."
+    ],
+    "collocations": [
+      "high resolution",
+      "screen resolution",
+      "image resolution"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-render",
+    "word": "render",
+    "phonetic": "/ˈrendər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to produce a final digital image or design from a model or draft",
+    "definitionZh": "渲染",
+    "examples": [
+      "It took hours to render the 3D animation scene.",
+      "The architect rendered a realistic image of the proposed building."
+    ],
+    "collocations": [
+      "render an image",
+      "3D rendering",
+      "render a scene"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-montage",
+    "word": "montage",
+    "phonetic": "/mɑːnˈtɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a composite image made by combining several separate pictures or film clips",
+    "definitionZh": "蒙太奇；剪辑",
+    "examples": [
+      "The opening montage sets the mood for the entire film.",
+      "She created a photo montage of her travels."
+    ],
+    "collocations": [
+      "photo montage",
+      "film montage",
+      "opening montage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-archive-b4",
+    "word": "archive",
+    "phonetic": "/ˈɑːrkaɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a collection of historical documents or records",
+    "definitionZh": "档案；档案馆",
+    "examples": [
+      "The university archive contains letters from famous scientists.",
+      "Researchers can access the digital archive online."
+    ],
+    "collocations": [
+      "digital archive",
+      "national archive",
+      "archive collection"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plagiarism",
+    "word": "plagiarism",
+    "phonetic": "/ˈpleɪdʒərɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of taking someone else's work or ideas and presenting them as one's own",
+    "definitionZh": "抄袭；剽窃",
+    "examples": [
+      "The student was expelled for plagiarism.",
+      "Software can now detect plagiarism in academic papers."
+    ],
+    "collocations": [
+      "academic plagiarism",
+      "detect plagiarism",
+      "plagiarism checker"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-copyright",
+    "word": "copyright",
+    "phonetic": "/ˈkɑːpiraɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the exclusive legal right to reproduce, publish, or sell a literary or artistic work",
+    "definitionZh": "版权；著作权",
+    "examples": [
+      "The author owns the copyright to all her published works.",
+      "Using copyrighted material without permission is illegal."
+    ],
+    "collocations": [
+      "copyright law",
+      "copyright holder",
+      "copyright protection"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syndicate-b4-b4",
+    "word": "syndicate",
+    "phonetic": "/ˈsɪndɪkət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an agency that supplies material simultaneously to multiple newspapers or media outlets",
+    "definitionZh": "辛迪加；联合组织",
+    "examples": [
+      "The comic strip is distributed by a media syndicate.",
+      "The news syndicate supplies articles to papers around the country."
+    ],
+    "collocations": [
+      "news syndicate",
+      "media syndicate",
+      "syndicate content"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-freelance-b4",
+    "word": "freelance",
+    "phonetic": "/ˈfriːlæns/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "working for different companies at different times rather than being permanently employed",
+    "definitionZh": "自由职业的",
+    "examples": [
+      "She works as a freelance journalist for several magazines.",
+      "Many designers prefer the flexibility of freelance work."
+    ],
+    "collocations": [
+      "freelance writer",
+      "freelance designer",
+      "freelance work"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deadline-b4",
+    "word": "deadline",
+    "phonetic": "/ˈdedlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the latest time or date by which something should be completed",
+    "definitionZh": "截止日期",
+    "examples": [
+      "The reporter worked through the night to meet the deadline.",
+      "We need to submit the article before the Friday deadline."
+    ],
+    "collocations": [
+      "meet a deadline",
+      "tight deadline",
+      "deadline pressure"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-draft",
+    "word": "draft",
+    "phonetic": "/dræft/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a preliminary version of a piece of writing",
+    "definitionZh": "草稿；草案",
+    "examples": [
+      "She completed the first draft of her novel in three months.",
+      "The editor reviewed the rough draft and suggested improvements."
+    ],
+    "collocations": [
+      "first draft",
+      "rough draft",
+      "final draft"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-revise",
+    "word": "revise",
+    "phonetic": "/rɪˈvaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to examine and make corrections or alterations to written material",
+    "definitionZh": "修改；修订",
+    "examples": [
+      "The author revised the manuscript several times before publication.",
+      "She needs to revise her essay to improve the argument."
+    ],
+    "collocations": [
+      "revise a draft",
+      "revise an article",
+      "thoroughly revise"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-glossy",
+    "word": "glossy",
+    "phonetic": "/ˈɡlɑːsi/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a shiny, smooth surface; superficially attractive",
+    "definitionZh": "有光泽的；光滑的",
+    "examples": [
+      "The magazine was printed on glossy paper.",
+      "The glossy brochure showcased luxury holiday destinations."
+    ],
+    "collocations": [
+      "glossy magazine",
+      "glossy paper",
+      "glossy finish"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-caption",
+    "word": "caption",
+    "phonetic": "/ˈkæpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a title or brief explanation accompanying an illustration or photograph",
+    "definitionZh": "说明文字；字幕",
+    "examples": [
+      "The caption beneath the photo identified all the people in it.",
+      "She wrote a witty caption for her Instagram post."
+    ],
+    "collocations": [
+      "photo caption",
+      "write a caption",
+      "image caption"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pamphlet",
+    "word": "pamphlet",
+    "phonetic": "/ˈpæmflɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small booklet containing information or arguments about a single subject",
+    "definitionZh": "小册子；宣传单",
+    "examples": [
+      "Volunteers handed out pamphlets about the charity event.",
+      "The pamphlet explained the health risks of smoking."
+    ],
+    "collocations": [
+      "information pamphlet",
+      "distribute pamphlets",
+      "hand out pamphlets"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-periodical-b4",
+    "word": "periodical",
+    "phonetic": "/ˌpɪriˈɑːdɪkəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a magazine or newspaper published at regular intervals",
+    "definitionZh": "期刊；定期出版物",
+    "examples": [
+      "The library subscribes to hundreds of periodicals.",
+      "She published her research in a leading academic periodical."
+    ],
+    "collocations": [
+      "academic periodical",
+      "monthly periodical",
+      "periodical publication"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-testimonial-b4",
+    "word": "testimonial",
+    "phonetic": "/ˌtestɪˈmoʊniəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal written statement praising someone's qualities or a product's value",
+    "definitionZh": "推荐书；证明",
+    "examples": [
+      "The website features testimonials from satisfied customers.",
+      "She included several testimonials in her portfolio."
+    ],
+    "collocations": [
+      "customer testimonial",
+      "written testimonial",
+      "glowing testimonial"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slogan-b4",
+    "word": "slogan",
+    "phonetic": "/ˈsloʊɡən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short memorable phrase used in advertising or associated with a group",
+    "definitionZh": "口号；标语",
+    "examples": [
+      "The company's slogan has become iconic.",
+      "They created a catchy slogan for the marketing campaign."
+    ],
+    "collocations": [
+      "advertising slogan",
+      "catchy slogan",
+      "campaign slogan"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sponsor",
+    "word": "sponsor",
+    "phonetic": "/ˈspɑːnsər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or organization that provides funds for an event or activity in return for publicity",
+    "definitionZh": "赞助商",
+    "examples": [
+      "The event was funded by several corporate sponsors.",
+      "The team is looking for a new main sponsor."
+    ],
+    "collocations": [
+      "corporate sponsor",
+      "main sponsor",
+      "event sponsor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-billboard-b4",
+    "word": "billboard",
+    "phonetic": "/ˈbɪlbɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large outdoor board for displaying advertisements",
+    "definitionZh": "广告牌",
+    "examples": [
+      "The highway was lined with billboards advertising fast food.",
+      "They rented a billboard in the city center for the campaign."
+    ],
+    "collocations": [
+      "advertising billboard",
+      "digital billboard",
+      "billboard campaign"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-propaganda",
+    "word": "propaganda",
+    "phonetic": "/ˌprɑːpəˈɡændə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "information used to promote a particular political cause or point of view",
+    "definitionZh": "宣传；政治宣传",
+    "examples": [
+      "The government used propaganda to influence public opinion.",
+      "The film was criticized as political propaganda."
+    ],
+    "collocations": [
+      "political propaganda",
+      "propaganda campaign",
+      "spread propaganda"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-satire-b4",
+    "word": "satire",
+    "phonetic": "/ˈsætaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of humor, irony, or exaggeration to criticize people or society",
+    "definitionZh": "讽刺；讽刺作品",
+    "examples": [
+      "The show is a sharp satire of modern politics.",
+      "Political satire has a long tradition in British literature."
+    ],
+    "collocations": [
+      "political satire",
+      "social satire",
+      "sharp satire"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parody",
+    "word": "parody",
+    "phonetic": "/ˈpærədi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an imitation of the style of a particular writer, artist, or genre with deliberate exaggeration for comic effect",
+    "definitionZh": "模仿讽刺作品；恶搞",
+    "examples": [
+      "The film is a parody of classic horror movies.",
+      "He wrote a brilliant parody of Shakespearean dialogue."
+    ],
+    "collocations": [
+      "comedy parody",
+      "film parody",
+      "parody of"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-demographic",
+    "word": "demographic",
+    "phonetic": "/ˌdeməˈɡræfɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a particular sector of a population defined by age, gender, or other characteristics",
+    "definitionZh": "人口统计学的；特定人群",
+    "examples": [
+      "The show targets a younger demographic.",
+      "Advertisers study demographics to reach the right audience."
+    ],
+    "collocations": [
+      "target demographic",
+      "key demographic",
+      "demographic data"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syndication",
+    "word": "syndication",
+    "phonetic": "/ˌsɪndɪˈkeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sale or licensing of material for publication in multiple outlets",
+    "definitionZh": "内容联合发行",
+    "examples": [
+      "The TV show was sold into syndication after its third season.",
+      "Syndication allows one article to appear in many newspapers."
+    ],
+    "collocations": [
+      "TV syndication",
+      "content syndication",
+      "syndication deal"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mainstream-b4",
+    "word": "mainstream",
+    "phonetic": "/ˈmeɪnstriːm/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "considered normal and accepted by most people in a society",
+    "definitionZh": "主流的",
+    "examples": [
+      "The band achieved mainstream success with their third album.",
+      "Mainstream media often overlooks independent artists."
+    ],
+    "collocations": [
+      "mainstream media",
+      "mainstream culture",
+      "mainstream audience"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-niche",
+    "word": "niche",
+    "phonetic": "/niːʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a specialized segment of the market for a particular kind of product or service",
+    "definitionZh": "利基；小众市场",
+    "examples": [
+      "The magazine caters to a niche audience of vintage car enthusiasts.",
+      "She found her niche in documentary photography."
+    ],
+    "collocations": [
+      "niche market",
+      "niche audience",
+      "find a niche"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-palette-design",
+    "word": "palette-design",
+    "phonetic": "/ˈpælɪt dɪˈzaɪn/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "the selection and arrangement of colors for a design project",
+    "definitionZh": "配色设计",
+    "examples": [
+      "The palette design for the website uses earth tones.",
+      "A well-chosen palette design enhances the user experience."
+    ],
+    "collocations": [
+      "color palette design",
+      "brand palette design",
+      "palette design tool"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infographic",
+    "word": "infographic",
+    "phonetic": "/ˌɪnfoʊˈɡræfɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a visual representation of information or data designed to be easily understood",
+    "definitionZh": "信息图；信息图表",
+    "examples": [
+      "The infographic clearly summarized the survey results.",
+      "Infographics are popular for sharing data on social media."
+    ],
+    "collocations": [
+      "create an infographic",
+      "data infographic",
+      "interactive infographic"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mockup",
+    "word": "mockup",
+    "phonetic": "/ˈmɑːkʌp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a model or replica of a design used for demonstration or evaluation",
+    "definitionZh": "模型；样机",
+    "examples": [
+      "The designer presented a mockup of the new website.",
+      "We reviewed the product mockup before starting production."
+    ],
+    "collocations": [
+      "design mockup",
+      "website mockup",
+      "product mockup"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prototype",
+    "word": "prototype",
+    "phonetic": "/ˈproʊtətaɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a first or preliminary version of a device or design from which others are developed",
+    "definitionZh": "原型；雏形",
+    "examples": [
+      "The team built a prototype of the new device.",
+      "The prototype was tested before mass production began."
+    ],
+    "collocations": [
+      "build a prototype",
+      "working prototype",
+      "prototype design"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-portfolio",
+    "word": "portfolio",
+    "phonetic": "/pɔːrtˈfoʊlioʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a collection of an artist's or designer's work used to showcase their abilities",
+    "definitionZh": "作品集；投资组合",
+    "examples": [
+      "She included her best projects in her design portfolio.",
+      "The photographer's portfolio impressed the hiring manager."
+    ],
+    "collocations": [
+      "design portfolio",
+      "creative portfolio",
+      "portfolio review"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commission-b4-b4",
+    "word": "commission",
+    "phonetic": "/kəˈmɪʃən/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to order or authorize the production of something, especially a work of art",
+    "definitionZh": "委托创作；委任",
+    "examples": [
+      "The city commissioned a sculpture for the new park.",
+      "She was commissioned to paint a mural for the library."
+    ],
+    "collocations": [
+      "commission a work",
+      "commission an artist",
+      "commissioned piece"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-panorama",
+    "word": "panorama",
+    "phonetic": "/ˌpænəˈræmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an unbroken view of the whole area surrounding an observer; a wide-angle photograph",
+    "definitionZh": "全景；全貌",
+    "examples": [
+      "The hilltop offers a stunning panorama of the valley.",
+      "She took a panorama photo of the city skyline."
+    ],
+    "collocations": [
+      "panoramic view",
+      "panorama photo",
+      "stunning panorama"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-simulcast",
+    "word": "simulcast",
+    "phonetic": "/ˈsaɪməlkæst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a simultaneous transmission of a program on radio and television, or across platforms",
+    "definitionZh": "同步播出",
+    "examples": [
+      "The concert was simulcast on both radio and television.",
+      "The event will be simulcast across multiple streaming platforms."
+    ],
+    "collocations": [
+      "live simulcast",
+      "radio simulcast",
+      "simulcast event"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transcript",
+    "word": "transcript",
+    "phonetic": "/ˈtrænskrɪpt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a written or printed version of spoken material",
+    "definitionZh": "文字记录；抄本",
+    "examples": [
+      "The transcript of the interview was published online.",
+      "Court transcripts are available for public viewing."
+    ],
+    "collocations": [
+      "interview transcript",
+      "official transcript",
+      "full transcript"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-retouch",
+    "word": "retouch",
+    "phonetic": "/riːˈtʌtʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to improve or alter a photograph or image by making small changes",
+    "definitionZh": "润色；修饰",
+    "examples": [
+      "The photographer retouched the portrait to remove blemishes.",
+      "Magazine photos are often heavily retouched."
+    ],
+    "collocations": [
+      "retouch a photo",
+      "digitally retouch",
+      "retouch an image"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pixelated",
+    "word": "pixelated",
+    "phonetic": "/ˈpɪksəleɪtɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "displayed with visible pixels, resulting in a blurry or blocky image",
+    "definitionZh": "像素化的；模糊的",
+    "examples": [
+      "The image was so pixelated that you could barely see the details.",
+      "Enlarging a small photo makes it look pixelated."
+    ],
+    "collocations": [
+      "pixelated image",
+      "heavily pixelated",
+      "pixelated video"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-filter",
+    "word": "filter",
+    "phonetic": "/ˈfɪltər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a software effect applied to a photograph to alter its appearance",
+    "definitionZh": "滤镜",
+    "examples": [
+      "She applied a vintage filter to the photo before posting it.",
+      "The app offers dozens of different photo filters."
+    ],
+    "collocations": [
+      "photo filter",
+      "apply a filter",
+      "Instagram filter"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-saturate",
+    "word": "saturate",
+    "phonetic": "/ˈsætʃəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make colors more vivid and intense",
+    "definitionZh": "使饱和；使浓烈",
+    "examples": [
+      "The designer saturated the colors to make the image more vivid.",
+      "Over-saturated photos can look unnatural."
+    ],
+    "collocations": [
+      "saturate colors",
+      "highly saturated",
+      "color saturation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-embargo",
+    "word": "embargo",
+    "phonetic": "/ɪmˈbɑːrɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a restriction placed on the publication of news until a specified time",
+    "definitionZh": "禁令；新闻封锁",
+    "examples": [
+      "The press agreed to an embargo until the official announcement.",
+      "The news outlet broke the embargo by publishing the story early."
+    ],
+    "collocations": [
+      "news embargo",
+      "press embargo",
+      "lift an embargo"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outlet",
+    "word": "outlet",
+    "phonetic": "/ˈaʊtlet/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a means of expressing or publishing, especially a news or media organization",
+    "definitionZh": "媒体机构；出口",
+    "examples": [
+      "The story was picked up by several major news outlets.",
+      "Social media has become an important outlet for artists."
+    ],
+    "collocations": [
+      "news outlet",
+      "media outlet",
+      "creative outlet"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exclusive",
+    "word": "exclusive",
+    "phonetic": "/ɪkˈskluːsɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "restricted to a particular person, group, or area; not shared with others",
+    "definitionZh": "独家的；排他的",
+    "examples": [
+      "The newspaper obtained an exclusive interview with the CEO.",
+      "The streaming platform released an exclusive documentary series."
+    ],
+    "collocations": [
+      "exclusive interview",
+      "exclusive content",
+      "exclusive access"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-publicize-b4",
+    "word": "publicize",
+    "phonetic": "/ˈpʌblɪsaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make widely known; to promote or advertise",
+    "definitionZh": "宣传；公布",
+    "examples": [
+      "The charity event was well publicized in local media.",
+      "She used social media to publicize her new book."
+    ],
+    "collocations": [
+      "widely publicized",
+      "publicize an event",
+      "publicize a product"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clickbait",
+    "word": "clickbait",
+    "phonetic": "/ˈklɪkbeɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "online content designed to attract attention and encourage clicking on a link",
+    "definitionZh": "标题党；诱导点击内容",
+    "examples": [
+      "The article was dismissed as clickbait by many readers.",
+      "Clickbait headlines often exaggerate the actual content."
+    ],
+    "collocations": [
+      "clickbait headline",
+      "clickbait article",
+      "avoid clickbait"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-curate",
+    "word": "curate",
+    "phonetic": "/kjʊˈreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to select and organize content or items for presentation",
+    "definitionZh": "策展；精心挑选",
+    "examples": [
+      "She curates a popular playlist on the music platform.",
+      "The team curates content for the company's social media accounts."
+    ],
+    "collocations": [
+      "curate content",
+      "carefully curated",
+      "curate a collection"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-typeface",
+    "word": "typeface",
+    "phonetic": "/ˈtaɪpfeɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a particular design of printed letters and characters",
+    "definitionZh": "字体设计",
+    "examples": [
+      "The designer chose a modern typeface for the company logo.",
+      "Serif typefaces are often used in printed books."
+    ],
+    "collocations": [
+      "serif typeface",
+      "modern typeface",
+      "typeface design"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crop",
+    "word": "crop",
+    "phonetic": "/krɑːp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cut away the outer parts of a photograph to improve framing",
+    "definitionZh": "裁剪",
+    "examples": [
+      "She cropped the photo to focus on the main subject.",
+      "The image looks better after cropping out the background."
+    ],
+    "collocations": [
+      "crop an image",
+      "crop a photo",
+      "tightly cropped"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-storyboard",
+    "word": "storyboard",
+    "phonetic": "/ˈstɔːribɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sequence of drawings representing the shots planned for a film or video",
+    "definitionZh": "分镜头脚本",
+    "examples": [
+      "The director reviewed the storyboard before filming began.",
+      "The animator created a detailed storyboard for the scene."
+    ],
+    "collocations": [
+      "create a storyboard",
+      "film storyboard",
+      "storyboard artist"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-feature",
+    "word": "feature",
+    "phonetic": "/ˈfiːtʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a special or prominent article in a newspaper or magazine",
+    "definitionZh": "特写报道；专题",
+    "examples": [
+      "The magazine ran a feature on the rising star.",
+      "She wrote a feature article about sustainable fashion."
+    ],
+    "collocations": [
+      "feature article",
+      "front-page feature",
+      "feature story"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-redact",
+    "word": "redact",
+    "phonetic": "/rɪˈdækt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to edit text for publication; to censor or obscure parts of a document",
+    "definitionZh": "编辑；删改",
+    "examples": [
+      "The government redacted sensitive information from the report.",
+      "Names were redacted to protect the privacy of those involved."
+    ],
+    "collocations": [
+      "redact information",
+      "heavily redacted",
+      "redact a document"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stringer",
+    "word": "stringer",
+    "phonetic": "/ˈstrɪŋər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a freelance journalist who is retained on a part-time basis to cover a particular area",
+    "definitionZh": "特约记者；兼职记者",
+    "examples": [
+      "The newspaper hired a stringer to cover local events.",
+      "As a stringer, she filed reports from several small towns."
+    ],
+    "collocations": [
+      "local stringer",
+      "freelance stringer",
+      "news stringer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-byline",
+    "word": "byline",
+    "phonetic": "/ˈbaɪlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a line in a newspaper naming the writer of an article",
+    "definitionZh": "署名行；作者标注",
+    "examples": [
+      "Her byline appeared on the front page for the first time.",
+      "The article carried no byline, making its authorship unknown."
+    ],
+    "collocations": [
+      "front-page byline",
+      "carry a byline",
+      "under the byline"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-retract",
+    "word": "retract",
+    "phonetic": "/rɪˈtrækt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to withdraw a statement or accusation as untrue or unjustified",
+    "definitionZh": "撒回；收回",
+    "examples": [
+      "The newspaper was forced to retract the false story.",
+      "He retracted his earlier statement after new evidence emerged."
+    ],
+    "collocations": [
+      "retract a statement",
+      "forced to retract",
+      "retract a claim"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-masthead",
+    "word": "masthead",
+    "phonetic": "/ˈmæsthed/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the title of a newspaper or magazine at the head of the front page",
+    "definitionZh": "报头；刊头",
+    "examples": [
+      "The newspaper changed its masthead after the redesign.",
+      "The masthead listed all the editors and contributors."
+    ],
+    "collocations": [
+      "newspaper masthead",
+      "magazine masthead",
+      "under the masthead"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

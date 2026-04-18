@@ -86,10 +86,20 @@ tools/            CLI tools (validate-content.ts)
 - **Portrait system:** SVG components with expression props in `src/assets/portraits/index.ts`
 - **Scene transitions:** Background key stored per node in chapter JSON; tracked via React state in StoryScreen
 - **Keyboard navigation:** Space/Enter advances dialogue; 1-4 selects choices; Escape returns to menu
-- **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz, VocabularyQuiz, or ClozeQuiz overlay via `useChallengeSession` hook (no screen navigation)
+- **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz, VocabularyQuiz, ClozeQuiz, ListeningQuiz, or ReadingChallenge overlay via `useChallengeSession` hook (no screen navigation)
 - **Story persistence:** Progress saved to `storyStore` (chapterId, nodeId, visitedNodes, choicesMade, completedChapters)
 - **Chapter select:** ChapterSelectScreen shows all chapters with lock/unlock status based on completion and skill requirements
 - **Screen transitions:** AnimatePresence + motion.div fade transitions (300ms) on all screen changes
+- **Ending system:** Chapter 8 ending nodes display special "The End" screen with ending title, credits, and return-to-menu button
+- **Story arc (8 chapters):**
+  - Ch1 "The First Word" — Entrance, Resonance awakening (gate-entrance, courtyard, study-hall, dormitory)
+  - Ch2 "The Library of Echoes" — Library study, meets SuWan (library, garden)
+  - Ch3 "The Forbidden Archive" — Forbidden zone, meets JiBai/PeiZheng (library, garden)
+  - Ch4 "The First Trial" — Academy exam, JiBai rivalry (academy-hall, study-hall)
+  - Ch5 "Bonds and Rivalries" — Post-exam relationships, PeiZheng clues (dormitory, courtyard)
+  - Ch6 "The Subjunctive Gate" — Gate investigation, PeiZheng reveal (garden, library)
+  - Ch7 "Helix's Shadow" — Helix Academy threat, alliance choices (academy-hall, gate-entrance)
+  - Ch8 "The Final Word" — Finale with 3 endings: Seal (grammar≥4), Control (lexicon≥4), Compromise (default)
 
 ### Audio
 - `src/systems/audio/audioManager.ts` — singleton managing BGM (Howler.js fallback + programmatic) and SFX
@@ -174,7 +184,7 @@ tools/            CLI tools (validate-content.ts)
 - `src/components/mini-games/listening/ListeningQuiz.tsx` — listen to sentence, choose correct Chinese translation
 - `src/systems/scoring/listeningScorer.ts` — score with replay penalty (pure functions)
 - `src/data/schemas/listeningSchema.ts` — Zod schema for listening questions
-- Content: `content/listening/listening-01.json` (15 questions, difficulty 2-5)
+- Content: `content/listening/listening-01.json` (15 questions, D2-5) + `listening-02.json` (15 questions, D3-5)
 - Keyboard: 1-4 select answer, R replay audio, Enter/Space continue
 - Adaptive difficulty filtering applied to listening question selection
 
@@ -203,17 +213,36 @@ tools/            CLI tools (validate-content.ts)
 
 ```
 content/
-  vocabulary/   tem4-core-batch{1-5}.json  (500 words total, Zod-validated)
-  grammar/      questions.json + advanced-grammar.json (108 questions, difficulty 1-5)
-  reading/      Passages + question sets
-  story/        Chapter JSON with per-node backgrounds (chapter-01 through chapter-04, characters.json)
-  cloze/        Fill-in-the-blank exercises (cloze-grammar-01 through 03 — 40 total)
-  writing/      Sentence rewrite and composition prompts (sentence-rewrite-01.json)
-  listening/    Listening comprehension (listening-01.json — 15 questions, difficulty 2-5)
+  vocabulary/   tem4-core-batch{1-40}.json  (3977 words, 12 themes, D1-5, Zod-validated)
+  grammar/      questions.json + advanced-grammar.json + grammar-contextual.json (128 questions, D1-5)
+  reading/      passages.json + passages-advanced.json (10 passages) + questions.json + questions-advanced.json
+  story/        chapter-01 through chapter-08 + characters.json (8 chapters, 333 nodes, 3 endings)
+  cloze/        cloze-grammar-01 through 04 (55 questions, D1-5)
+  writing/      sentence-rewrite-01.json (12 prompts)
+  listening/    listening-01.json + listening-02.json (30 questions, D2-5)
 ```
 
-Vocabulary JSON schema: `{ id, word, phonetic, partOfSpeech, definitionZh, examples[], tags[], difficulty }`
+Vocabulary themes (40 batches):
+- Batch 1-5: TEM-4 core (500 words, D1-5)
+- Batch 6-8: Daily life (300 words, D1-2)
+- Batch 9-11: Academic/education (300 words, D2-3)
+- Batch 12-14: Technology/innovation (300 words, D3-4)
+- Batch 15-17: Society/culture (300 words, D2-3)
+- Batch 18-20: Business/economics (300 words, D3-4)
+- Batch 21-23: Environment/nature (300 words, D2-3)
+- Batch 24-25: Health/medicine (200 words, D3-4)
+- Batch 26-27: Arts/entertainment (200 words, D2-3)
+- Batch 28: Psychology/emotions (100 words, D2-3)
+- Batch 29-30: Politics/law (200 words, D4-5)
+- Batch 31-32: Travel/geography (200 words, D2-3)
+- Batch 33-34: Media/communication (200 words, D3-4)
+- Batch 35-36: History/heritage (200 words, D3-4)
+- Batch 37-38: Food/lifestyle (200 words, D1-2)
+- Batch 39-40: Sports/general (200 words, D2-3)
+
+Vocabulary JSON schema: `{ id, word, phonetic, partOfSpeech, definitionEn, definitionZh, examples[], collocations[], difficulty, tags[], source, chapterIds[] }`
 Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextNodeId?, choices?, triggerChallenge?, skillGate? }`
+triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 
 ## Keyboard Navigation
 
@@ -242,8 +271,8 @@ Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextN
 
 ## Testing
 
-- 43 test files, 720 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 3-4 content validation, listening content validation, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
+- 47 test files, 740 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, listening content validation, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
 - E2E: 3 Playwright spec files covering story, challenges, navigation
 - Run `npx vitest run` before every commit
 
@@ -255,3 +284,5 @@ Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextN
 - Writing scorer uses simple keyword matching (no NLP)
 - E2E tests require dev server running (auto-started by Playwright config)
 - CI does not run E2E tests (browser not available in CI without additional setup)
+- Vocabulary total is 3977 (not exact 4000 due to deduplication across batches)
+- Listening uses SpeechSynthesis API (requires browser support, quality varies by device)

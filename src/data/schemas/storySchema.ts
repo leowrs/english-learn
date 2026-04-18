@@ -40,7 +40,7 @@ export const dialogueNodeSchema = z.object({
   choices: z.array(dialogueChoiceSchema).optional(),
   triggerChallenge: z
     .object({
-      type: z.enum(['grammar', 'reading', 'vocabulary', 'cloze']),
+      type: z.enum(['grammar', 'reading', 'vocabulary', 'cloze', 'listening']),
       challengeId: z.string().optional(),
       difficulty: z.number().int().min(1).max(5).optional(),
     })

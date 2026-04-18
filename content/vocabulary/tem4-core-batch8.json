@@ -1,0 +1,2409 @@
+[
+  {
+    "id": "vocab-ambulance",
+    "word": "ambulance",
+    "phonetic": "/ˈæmbjələns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a vehicle equipped to transport sick or injured people to a hospital",
+    "definitionZh": "救护车",
+    "examples": [
+      "An ambulance was called after the car accident.",
+      "The ambulance arrived within ten minutes of the emergency call."
+    ],
+    "collocations": [
+      "call an ambulance",
+      "ambulance service",
+      "ambulance driver"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bargain",
+    "word": "bargain",
+    "phonetic": "/ˈbɑːrɡɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "something bought or offered at a lower price than usual; a good deal",
+    "definitionZh": "便宜货；交易",
+    "examples": [
+      "She found a real bargain at the weekend market.",
+      "At that price, the coat was a bargain."
+    ],
+    "collocations": [
+      "a real bargain",
+      "bargain price",
+      "bargain hunter"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bicycle",
+    "word": "bicycle",
+    "phonetic": "/ˈbaɪsɪkl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a vehicle with two wheels that is powered by pedaling",
+    "definitionZh": "自行车",
+    "examples": [
+      "She rides her bicycle to work every day.",
+      "The children were learning to ride their bicycles in the park."
+    ],
+    "collocations": [
+      "ride a bicycle",
+      "bicycle lane",
+      "bicycle helmet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blouse",
+    "word": "blouse",
+    "phonetic": "/blaʊs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a loose-fitting upper garment, typically worn by women",
+    "definitionZh": "女衬衫；上衣",
+    "examples": [
+      "She wore a silk blouse with a dark skirt to the office.",
+      "The white blouse goes well with jeans."
+    ],
+    "collocations": [
+      "silk blouse",
+      "cotton blouse",
+      "wear a blouse"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boot",
+    "word": "boot",
+    "phonetic": "/buːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a type of shoe that covers the foot and part of the leg",
+    "definitionZh": "靴子",
+    "examples": [
+      "She put on her boots before going out in the snow.",
+      "Hiking boots are essential for walking on rough trails."
+    ],
+    "collocations": [
+      "rain boots",
+      "hiking boots",
+      "leather boots"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-breeze",
+    "word": "breeze",
+    "phonetic": "/briːz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a gentle wind",
+    "definitionZh": "微风；轻风",
+    "examples": [
+      "A cool breeze blew in from the sea.",
+      "The curtains fluttered in the light breeze."
+    ],
+    "collocations": [
+      "gentle breeze",
+      "cool breeze",
+      "sea breeze"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-buckle",
+    "word": "buckle",
+    "phonetic": "/ˈbʌkl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat metal or plastic device used for fastening a belt or strap",
+    "definitionZh": "扣环；皮带扣",
+    "examples": [
+      "He fastened the buckle on his belt.",
+      "The shoe has a silver buckle on the side."
+    ],
+    "collocations": [
+      "belt buckle",
+      "shoe buckle",
+      "fasten the buckle"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bus-stop",
+    "word": "bus stop",
+    "phonetic": "/bʌs stɒp/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a place at the side of a road where buses stop to pick up and drop off passengers",
+    "definitionZh": "公共汽车站",
+    "examples": [
+      "She waited at the bus stop for twenty minutes.",
+      "The nearest bus stop is two blocks away."
+    ],
+    "collocations": [
+      "at the bus stop",
+      "nearest bus stop",
+      "bus stop shelter"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cardigan",
+    "word": "cardigan",
+    "phonetic": "/ˈkɑːrdɪɡən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a knitted sweater that fastens with buttons down the front",
+    "definitionZh": "开衫毛衣",
+    "examples": [
+      "She wore a cozy cardigan over her dress.",
+      "He buttoned up his cardigan because the room was chilly."
+    ],
+    "collocations": [
+      "wool cardigan",
+      "button-up cardigan",
+      "wear a cardigan"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cargo",
+    "word": "cargo",
+    "phonetic": "/ˈkɑːrɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "goods carried by a ship, aircraft, or other vehicle",
+    "definitionZh": "货物；货运",
+    "examples": [
+      "The ship was loaded with cargo bound for Europe.",
+      "The cargo plane delivers packages overnight."
+    ],
+    "collocations": [
+      "cargo ship",
+      "air cargo",
+      "cargo hold"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cashier",
+    "word": "cashier",
+    "phonetic": "/kæˈʃɪr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who handles payments in a shop or bank",
+    "definitionZh": "收银员；出纳",
+    "examples": [
+      "The cashier scanned each item and told me the total.",
+      "She works as a cashier at the local supermarket."
+    ],
+    "collocations": [
+      "pay at the cashier",
+      "cashier counter",
+      "head cashier"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-celsius",
+    "word": "Celsius",
+    "phonetic": "/ˈsɛlsiəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a scale of temperature in which water freezes at 0 degrees and boils at 100 degrees",
+    "definitionZh": "摄氏度",
+    "examples": [
+      "The temperature today is 25 degrees Celsius.",
+      "Water boils at 100 degrees Celsius at sea level."
+    ],
+    "collocations": [
+      "degrees Celsius",
+      "below zero Celsius",
+      "Celsius scale"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cloudy",
+    "word": "cloudy",
+    "phonetic": "/ˈklaʊdi/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having many clouds in the sky",
+    "definitionZh": "多云的；阴天的",
+    "examples": [
+      "It was a cloudy day with no sunshine at all.",
+      "The forecast says it will be cloudy with a chance of rain."
+    ],
+    "collocations": [
+      "cloudy sky",
+      "partly cloudy",
+      "cloudy weather"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-collar",
+    "word": "collar",
+    "phonetic": "/ˈkɒlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the part of a shirt, coat, or other garment that goes around the neck",
+    "definitionZh": "衣领；领子",
+    "examples": [
+      "He turned up his collar against the cold wind.",
+      "The shirt has a stiff white collar."
+    ],
+    "collocations": [
+      "shirt collar",
+      "turn up the collar",
+      "collar bone"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commute",
+    "word": "commute",
+    "phonetic": "/kəˈmjuːt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to travel some distance between one's home and workplace on a regular basis",
+    "definitionZh": "通勤；上下班往返",
+    "examples": [
+      "She commutes to the office by train every morning.",
+      "His daily commute takes about forty-five minutes."
+    ],
+    "collocations": [
+      "daily commute",
+      "commute to work",
+      "commute by train"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-congestion",
+    "word": "congestion",
+    "phonetic": "/kənˈdʒɛstʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being overcrowded, especially with traffic",
+    "definitionZh": "拥堵；拥挤",
+    "examples": [
+      "Traffic congestion is a major problem in big cities.",
+      "The new road was built to ease congestion in the town center."
+    ],
+    "collocations": [
+      "traffic congestion",
+      "ease congestion",
+      "congestion charge"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cotton",
+    "word": "cotton",
+    "phonetic": "/ˈkɒtn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft white fiber that grows around the seeds of a plant, used to make cloth",
+    "definitionZh": "棉；棉花；棉布",
+    "examples": [
+      "This shirt is made of 100% pure cotton.",
+      "Cotton is one of the most widely used fabrics in the world."
+    ],
+    "collocations": [
+      "cotton fabric",
+      "cotton shirt",
+      "pure cotton"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coupon",
+    "word": "coupon",
+    "phonetic": "/ˈkuːpɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a voucher that gives a discount on a particular product",
+    "definitionZh": "优惠券；折扣券",
+    "examples": [
+      "She used a coupon to get 20% off her purchase.",
+      "The newspaper had several coupons for local restaurants."
+    ],
+    "collocations": [
+      "discount coupon",
+      "use a coupon",
+      "coupon code"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crosswalk",
+    "word": "crosswalk",
+    "phonetic": "/ˈkrɒswɔːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a marked part of a road where pedestrians have the right to cross",
+    "definitionZh": "人行横道；斑马线",
+    "examples": [
+      "Always use the crosswalk when crossing a busy street.",
+      "The crosswalk lights turned green and the pedestrians crossed."
+    ],
+    "collocations": [
+      "pedestrian crosswalk",
+      "at the crosswalk",
+      "crosswalk signal"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-customer",
+    "word": "customer",
+    "phonetic": "/ˈkʌstəmər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who buys goods or services from a shop or business",
+    "definitionZh": "顾客；客户",
+    "examples": [
+      "The store has many loyal customers who shop there every week.",
+      "Customer satisfaction is the company's top priority."
+    ],
+    "collocations": [
+      "loyal customer",
+      "customer service",
+      "regular customer"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-denim",
+    "word": "denim",
+    "phonetic": "/ˈdɛnɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hard-wearing cotton twill fabric, typically blue, used for jeans and other clothing",
+    "definitionZh": "牛仔布；丹宁布",
+    "examples": [
+      "She wore a denim jacket over her summer dress.",
+      "Denim jeans are a wardrobe staple for most people."
+    ],
+    "collocations": [
+      "denim jacket",
+      "denim jeans",
+      "blue denim"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-departure",
+    "word": "departure",
+    "phonetic": "/dɪˈpɑːrtʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of leaving a place, especially to start a journey",
+    "definitionZh": "出发；离开",
+    "examples": [
+      "The departure of the flight was delayed by two hours.",
+      "Please arrive at the airport two hours before your departure."
+    ],
+    "collocations": [
+      "departure time",
+      "departure gate",
+      "departure lounge"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-discount",
+    "word": "discount",
+    "phonetic": "/ˈdɪskaʊnt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a reduction in the usual price of something",
+    "definitionZh": "折扣；优惠",
+    "examples": [
+      "Students get a 10% discount at this bookstore.",
+      "The shop is offering big discounts during the holiday sale."
+    ],
+    "collocations": [
+      "at a discount",
+      "discount price",
+      "student discount"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-drizzle",
+    "word": "drizzle",
+    "phonetic": "/ˈdrɪzl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "light rain falling in very fine drops",
+    "definitionZh": "毛毛雨；细雨",
+    "examples": [
+      "A light drizzle began to fall as we left the house.",
+      "She didn't bother with an umbrella because it was only a drizzle."
+    ],
+    "collocations": [
+      "light drizzle",
+      "fine drizzle",
+      "drizzle of rain"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-elevator",
+    "word": "elevator",
+    "phonetic": "/ˈɛlɪveɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a platform or compartment for moving people or goods to different floors in a building",
+    "definitionZh": "电梯",
+    "examples": [
+      "Take the elevator to the fifth floor.",
+      "The elevator was out of order, so we had to use the stairs."
+    ],
+    "collocations": [
+      "take the elevator",
+      "elevator button",
+      "elevator shaft"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-escalator",
+    "word": "escalator",
+    "phonetic": "/ˈɛskəleɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a moving staircase consisting of steps on a circulating belt",
+    "definitionZh": "自动扶梯",
+    "examples": [
+      "She took the escalator up to the second floor of the mall.",
+      "Stand on the right side of the escalator and walk on the left."
+    ],
+    "collocations": [
+      "take the escalator",
+      "escalator up",
+      "moving escalator"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fabric",
+    "word": "fabric",
+    "phonetic": "/ˈfæbrɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "cloth produced by weaving or knitting fibers",
+    "definitionZh": "织物；布料",
+    "examples": [
+      "The dress is made from a lightweight cotton fabric.",
+      "She chose a floral fabric for the new curtains."
+    ],
+    "collocations": [
+      "cotton fabric",
+      "silk fabric",
+      "fabric softener"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fare",
+    "word": "fare",
+    "phonetic": "/fɛr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the money paid for a journey on public transport",
+    "definitionZh": "车费；票价",
+    "examples": [
+      "The bus fare has gone up to two dollars.",
+      "She paid the taxi fare and got out of the cab."
+    ],
+    "collocations": [
+      "bus fare",
+      "taxi fare",
+      "one-way fare"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fitting-room",
+    "word": "fitting room",
+    "phonetic": "/ˈfɪtɪŋ ruːm/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a room in a shop where you can try on clothes before buying them",
+    "definitionZh": "试衣间",
+    "examples": [
+      "She took three dresses into the fitting room to try on.",
+      "The fitting rooms are located at the back of the store."
+    ],
+    "collocations": [
+      "in the fitting room",
+      "try on in the fitting room",
+      "fitting room mirror"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-foggy",
+    "word": "foggy",
+    "phonetic": "/ˈfɒɡi/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "full of or accompanied by fog; not clear",
+    "definitionZh": "有雾的；雾蒙蒙的",
+    "examples": [
+      "It was a foggy morning and visibility was very poor.",
+      "Drive carefully on foggy roads."
+    ],
+    "collocations": [
+      "foggy morning",
+      "foggy weather",
+      "foggy day"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-forecast",
+    "word": "forecast",
+    "phonetic": "/ˈfɔːrkæst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a prediction or estimate of future conditions, especially the weather",
+    "definitionZh": "预报；预测",
+    "examples": [
+      "The weather forecast says it will rain tomorrow.",
+      "Check the forecast before planning an outdoor event."
+    ],
+    "collocations": [
+      "weather forecast",
+      "forecast rain",
+      "five-day forecast"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-freight",
+    "word": "freight",
+    "phonetic": "/freɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "goods transported by truck, train, ship, or aircraft",
+    "definitionZh": "货物；运费",
+    "examples": [
+      "The freight was shipped by sea to reduce costs.",
+      "A freight train passed through the station without stopping."
+    ],
+    "collocations": [
+      "freight train",
+      "air freight",
+      "freight charges"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-frost",
+    "word": "frost",
+    "phonetic": "/frɒst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thin layer of ice crystals that forms on surfaces when the temperature drops below freezing",
+    "definitionZh": "霜；霜冻",
+    "examples": [
+      "There was a thick frost on the car windshield this morning.",
+      "The first frost of the season arrived in late October."
+    ],
+    "collocations": [
+      "morning frost",
+      "heavy frost",
+      "frost on the ground"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-garment",
+    "word": "garment",
+    "phonetic": "/ˈɡɑːrmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of clothing",
+    "definitionZh": "衣服；服装",
+    "examples": [
+      "The delicate garment should be hand-washed only.",
+      "This store sells high-quality garments for men and women."
+    ],
+    "collocations": [
+      "garment industry",
+      "delicate garment",
+      "garment bag"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-glove",
+    "word": "glove",
+    "phonetic": "/ɡlʌv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a covering for the hand with separate parts for each finger",
+    "definitionZh": "手套",
+    "examples": [
+      "She put on her gloves before going out in the cold.",
+      "A pair of leather gloves would make a nice gift."
+    ],
+    "collocations": [
+      "leather gloves",
+      "rubber gloves",
+      "pair of gloves"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hail",
+    "word": "hail",
+    "phonetic": "/heɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "pellets of frozen rain that fall from the sky during storms",
+    "definitionZh": "冰雹",
+    "examples": [
+      "The hail damaged several cars in the parking lot.",
+      "A sudden hailstorm forced everyone indoors."
+    ],
+    "collocations": [
+      "hailstorm",
+      "hail damage",
+      "hail stones"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-handbag",
+    "word": "handbag",
+    "phonetic": "/ˈhændbæɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small bag used to carry personal items, typically by women",
+    "definitionZh": "手提包；手袋",
+    "examples": [
+      "She put her wallet and keys in her handbag.",
+      "The designer handbag was on sale at half price."
+    ],
+    "collocations": [
+      "leather handbag",
+      "designer handbag",
+      "carry a handbag"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-helmet",
+    "word": "helmet",
+    "phonetic": "/ˈhɛlmɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hard hat worn to protect the head",
+    "definitionZh": "头盔；安全帽",
+    "examples": [
+      "Always wear a helmet when riding a motorcycle.",
+      "The construction workers wore yellow helmets on the site."
+    ],
+    "collocations": [
+      "safety helmet",
+      "bicycle helmet",
+      "wear a helmet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-humid",
+    "word": "humid",
+    "phonetic": "/ˈhjuːmɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a high level of moisture in the air",
+    "definitionZh": "潮湿的；湿热的",
+    "examples": [
+      "The weather in summer is hot and humid.",
+      "The tropical climate is humid all year round."
+    ],
+    "collocations": [
+      "hot and humid",
+      "humid climate",
+      "humid weather"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hurricane-b4",
+    "word": "hurricane",
+    "phonetic": "/ˈhʌrɪkeɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a severe tropical storm with very strong winds",
+    "definitionZh": "飓风",
+    "examples": [
+      "The hurricane caused massive damage along the coast.",
+      "Residents were advised to evacuate before the hurricane arrived."
+    ],
+    "collocations": [
+      "hurricane season",
+      "hurricane warning",
+      "category five hurricane"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intersection",
+    "word": "intersection",
+    "phonetic": "/ˌɪntərˈsɛkʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a point where two or more roads cross each other",
+    "definitionZh": "十字路口；交叉点",
+    "examples": [
+      "Turn left at the next intersection.",
+      "The accident happened at a busy intersection."
+    ],
+    "collocations": [
+      "busy intersection",
+      "at the intersection",
+      "road intersection"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jacket",
+    "word": "jacket",
+    "phonetic": "/ˈdʒækɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short coat, typically extending to the waist or hips",
+    "definitionZh": "夹克；外套",
+    "examples": [
+      "He wore a leather jacket and jeans to the concert.",
+      "Don't forget to bring a jacket; it gets cold in the evening."
+    ],
+    "collocations": [
+      "leather jacket",
+      "rain jacket",
+      "winter jacket"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lane",
+    "word": "lane",
+    "phonetic": "/leɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a narrow road or a division of a wider road for a single line of traffic",
+    "definitionZh": "车道；小路",
+    "examples": [
+      "Stay in the left lane if you want to turn.",
+      "The bicycle lane is marked with a green line."
+    ],
+    "collocations": [
+      "fast lane",
+      "bicycle lane",
+      "change lanes"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-linen",
+    "word": "linen",
+    "phonetic": "/ˈlɪnɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fabric made from flax fibers, or household articles such as sheets and tablecloths",
+    "definitionZh": "亚麻布；床上用品",
+    "examples": [
+      "She bought a linen suit for the summer.",
+      "The hotel provides fresh bed linen every day."
+    ],
+    "collocations": [
+      "linen cloth",
+      "bed linen",
+      "linen shirt"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-luggage",
+    "word": "luggage",
+    "phonetic": "/ˈlʌɡɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "suitcases or other bags used for carrying personal belongings while traveling",
+    "definitionZh": "行李",
+    "examples": [
+      "Please keep your luggage with you at all times.",
+      "She checked her luggage in at the airport counter."
+    ],
+    "collocations": [
+      "carry-on luggage",
+      "luggage allowance",
+      "luggage claim"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mall",
+    "word": "mall",
+    "phonetic": "/mɔːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large enclosed shopping area with many different stores",
+    "definitionZh": "购物中心；商场",
+    "examples": [
+      "They spent the afternoon shopping at the mall.",
+      "The new mall has over a hundred stores and a cinema."
+    ],
+    "collocations": [
+      "shopping mall",
+      "go to the mall",
+      "mall entrance"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mitten",
+    "word": "mitten",
+    "phonetic": "/ˈmɪtn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a glove with a single section for all four fingers and a separate section for the thumb",
+    "definitionZh": "连指手套",
+    "examples": [
+      "The children wore thick mittens to play in the snow.",
+      "She lost one of her mittens on the bus."
+    ],
+    "collocations": [
+      "warm mittens",
+      "wool mittens",
+      "pair of mittens"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overcast",
+    "word": "overcast",
+    "phonetic": "/ˌoʊvərˈkæst/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having the sky completely covered with clouds",
+    "definitionZh": "阴天的；多云的",
+    "examples": [
+      "The sky was overcast all day, but it didn't rain.",
+      "We decided to postpone the picnic because of the overcast weather."
+    ],
+    "collocations": [
+      "overcast sky",
+      "overcast day",
+      "overcast weather"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-passport",
+    "word": "passport",
+    "phonetic": "/ˈpæspɔːrt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official document that identifies a person and allows them to travel to foreign countries",
+    "definitionZh": "护照",
+    "examples": [
+      "You need a valid passport to travel abroad.",
+      "Her passport expires next month, so she needs to renew it."
+    ],
+    "collocations": [
+      "valid passport",
+      "passport control",
+      "renew a passport"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pedestrian",
+    "word": "pedestrian",
+    "phonetic": "/pəˈdɛstriən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person walking rather than traveling in a vehicle",
+    "definitionZh": "行人；步行者",
+    "examples": [
+      "Drivers should always watch out for pedestrians at crosswalks.",
+      "The pedestrian zone in the city center is closed to traffic."
+    ],
+    "collocations": [
+      "pedestrian crossing",
+      "pedestrian zone",
+      "pedestrian bridge"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-platform-b4",
+    "word": "platform",
+    "phonetic": "/ˈplætfɔːrm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a raised surface at a railway station where passengers get on and off trains",
+    "definitionZh": "站台；月台",
+    "examples": [
+      "The train to London departs from platform three.",
+      "She waited on the platform for the next train."
+    ],
+    "collocations": [
+      "train platform",
+      "platform number",
+      "on the platform"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pocket",
+    "word": "pocket",
+    "phonetic": "/ˈpɒkɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small bag sewn into or on clothing for carrying small articles",
+    "definitionZh": "口袋；衣袋",
+    "examples": [
+      "He put his keys in his jacket pocket.",
+      "The dress has two pockets on the sides."
+    ],
+    "collocations": [
+      "back pocket",
+      "breast pocket",
+      "pocket money"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-raincoat",
+    "word": "raincoat",
+    "phonetic": "/ˈreɪnkoʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a waterproof coat worn to protect against rain",
+    "definitionZh": "雨衣",
+    "examples": [
+      "She grabbed her raincoat before heading out into the storm.",
+      "A lightweight raincoat is handy for unpredictable weather."
+    ],
+    "collocations": [
+      "wear a raincoat",
+      "waterproof raincoat",
+      "pack a raincoat"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-receipt",
+    "word": "receipt",
+    "phonetic": "/rɪˈsiːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a written or printed statement that something has been paid for",
+    "definitionZh": "收据；发票",
+    "examples": [
+      "Keep your receipt in case you need to return the item.",
+      "The cashier printed the receipt and handed it to her."
+    ],
+    "collocations": [
+      "keep the receipt",
+      "sales receipt",
+      "receipt for payment"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-refund",
+    "word": "refund",
+    "phonetic": "/ˈriːfʌnd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sum of money paid back, typically to a customer who is not satisfied with goods or services",
+    "definitionZh": "退款",
+    "examples": [
+      "She returned the broken item and got a full refund.",
+      "The airline offered a refund for the canceled flight."
+    ],
+    "collocations": [
+      "full refund",
+      "get a refund",
+      "refund policy"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-roundabout",
+    "word": "roundabout",
+    "phonetic": "/ˈraʊndəbaʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a circular junction where traffic flows in one direction around a central island",
+    "definitionZh": "环形交叉路口；转盘",
+    "examples": [
+      "Take the second exit at the roundabout.",
+      "The roundabout was built to improve traffic flow."
+    ],
+    "collocations": [
+      "at the roundabout",
+      "traffic roundabout",
+      "go around the roundabout"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-runway",
+    "word": "runway",
+    "phonetic": "/ˈrʌnweɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strip of hard ground along which aircraft take off and land",
+    "definitionZh": "跑道（飞机）",
+    "examples": [
+      "The plane taxied along the runway before taking off.",
+      "The airport has two runways for commercial flights."
+    ],
+    "collocations": [
+      "airport runway",
+      "on the runway",
+      "runway lights"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sandal",
+    "word": "sandal",
+    "phonetic": "/ˈsændl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a light shoe with straps, worn in warm weather",
+    "definitionZh": "凉鞋",
+    "examples": [
+      "She wore sandals and a sundress to the beach.",
+      "These leather sandals are perfect for summer."
+    ],
+    "collocations": [
+      "leather sandals",
+      "wear sandals",
+      "beach sandals"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scarf",
+    "word": "scarf",
+    "phonetic": "/skɑːrf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a length of fabric worn around the neck or head for warmth or fashion",
+    "definitionZh": "围巾；头巾",
+    "examples": [
+      "She wrapped a warm scarf around her neck in the cold wind.",
+      "The silk scarf added a touch of elegance to her outfit."
+    ],
+    "collocations": [
+      "wool scarf",
+      "silk scarf",
+      "winter scarf"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shoelace",
+    "word": "shoelace",
+    "phonetic": "/ˈʃuːleɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cord or strip used for lacing up a shoe",
+    "definitionZh": "鞋带",
+    "examples": [
+      "He bent down to tie his shoelace before the race.",
+      "One of my shoelaces came undone while I was walking."
+    ],
+    "collocations": [
+      "tie a shoelace",
+      "untied shoelace",
+      "shoelace knot"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sidewalk",
+    "word": "sidewalk",
+    "phonetic": "/ˈsaɪdwɔːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a paved path for pedestrians at the side of a road",
+    "definitionZh": "人行道",
+    "examples": [
+      "They walked along the sidewalk to the coffee shop.",
+      "The sidewalk was crowded with people during the festival."
+    ],
+    "collocations": [
+      "on the sidewalk",
+      "sidewalk cafe",
+      "along the sidewalk"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sleeve",
+    "word": "sleeve",
+    "phonetic": "/sliːv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the part of a garment that covers the arm",
+    "definitionZh": "袖子",
+    "examples": [
+      "He rolled up his sleeves before washing the dishes.",
+      "The dress has short sleeves and a round neckline."
+    ],
+    "collocations": [
+      "long sleeves",
+      "short sleeves",
+      "roll up sleeves"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slippery",
+    "word": "slippery",
+    "phonetic": "/ˈslɪpəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "difficult to hold, stand on, or move across because of being smooth, wet, or icy",
+    "definitionZh": "滑的；湿滑的",
+    "examples": [
+      "The roads are slippery after the ice storm.",
+      "Be careful, the bathroom floor is slippery when wet."
+    ],
+    "collocations": [
+      "slippery road",
+      "slippery surface",
+      "slippery when wet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sneaker",
+    "word": "sneaker",
+    "phonetic": "/ˈsniːkər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft shoe with a rubber sole, worn for sports or casual occasions",
+    "definitionZh": "运动鞋",
+    "examples": [
+      "He bought a new pair of sneakers for jogging.",
+      "White sneakers go with almost any outfit."
+    ],
+    "collocations": [
+      "running sneakers",
+      "pair of sneakers",
+      "white sneakers"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-snowflake",
+    "word": "snowflake",
+    "phonetic": "/ˈsnoʊfleɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a single crystal of snow that falls from the sky",
+    "definitionZh": "雪花",
+    "examples": [
+      "Each snowflake has a unique crystal pattern.",
+      "The first snowflakes of winter fell gently on the ground."
+    ],
+    "collocations": [
+      "delicate snowflake",
+      "snowflake pattern",
+      "falling snowflakes"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stripe",
+    "word": "stripe",
+    "phonetic": "/straɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long narrow band or strip of a different color or texture from the surface on either side of it",
+    "definitionZh": "条纹；条带",
+    "examples": [
+      "He wore a shirt with blue and white stripes.",
+      "The flag has red and white horizontal stripes."
+    ],
+    "collocations": [
+      "bold stripes",
+      "pinstripe",
+      "stripe pattern"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subway",
+    "word": "subway",
+    "phonetic": "/ˈsʌbweɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an underground railway system in a city",
+    "definitionZh": "地铁",
+    "examples": [
+      "She takes the subway to work every day.",
+      "The subway station is just around the corner."
+    ],
+    "collocations": [
+      "subway station",
+      "take the subway",
+      "subway line"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-suitcase",
+    "word": "suitcase",
+    "phonetic": "/ˈsuːtkeɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a case with a handle and a hinged lid, used for carrying clothes and personal possessions",
+    "definitionZh": "手提箱；行李箱",
+    "examples": [
+      "She packed her suitcase the night before the trip.",
+      "The suitcase was too heavy to lift into the overhead compartment."
+    ],
+    "collocations": [
+      "pack a suitcase",
+      "roll a suitcase",
+      "carry-on suitcase"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sunglasses",
+    "word": "sunglasses",
+    "phonetic": "/ˈsʌnɡlæsɪz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "glasses with dark lenses to protect the eyes from bright sunlight",
+    "definitionZh": "太阳镜；墨镜",
+    "examples": [
+      "Don't forget your sunglasses; it's very sunny outside.",
+      "She bought a stylish pair of sunglasses at the airport."
+    ],
+    "collocations": [
+      "wear sunglasses",
+      "pair of sunglasses",
+      "polarized sunglasses"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sunshine",
+    "word": "sunshine",
+    "phonetic": "/ˈsʌnʃaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "direct light from the sun",
+    "definitionZh": "阳光",
+    "examples": [
+      "The garden looks beautiful in the sunshine.",
+      "After a week of rain, we finally got some sunshine."
+    ],
+    "collocations": [
+      "bright sunshine",
+      "warm sunshine",
+      "hours of sunshine"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sweater",
+    "word": "sweater",
+    "phonetic": "/ˈswɛtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a knitted garment worn on the upper body for warmth",
+    "definitionZh": "毛衣；针织衫",
+    "examples": [
+      "She wore a cozy wool sweater on the chilly day.",
+      "He always wears a sweater under his jacket in winter."
+    ],
+    "collocations": [
+      "wool sweater",
+      "warm sweater",
+      "turtleneck sweater"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-terminal",
+    "word": "terminal",
+    "phonetic": "/ˈtɜːrmɪnl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a building at an airport or bus station where passengers arrive and depart",
+    "definitionZh": "航站楼；终点站",
+    "examples": [
+      "International flights depart from Terminal 2.",
+      "A shuttle bus connects the two airport terminals."
+    ],
+    "collocations": [
+      "airport terminal",
+      "bus terminal",
+      "terminal building"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thunder",
+    "word": "thunder",
+    "phonetic": "/ˈθʌndər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the loud rumbling sound that follows a flash of lightning during a storm",
+    "definitionZh": "雷；雷声",
+    "examples": [
+      "The thunder was so loud it shook the windows.",
+      "Lightning flashed across the sky, followed by a crack of thunder."
+    ],
+    "collocations": [
+      "thunder and lightning",
+      "clap of thunder",
+      "thunderstorm"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-timetable",
+    "word": "timetable",
+    "phonetic": "/ˈtaɪmteɪbl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a schedule showing the times at which events are planned to happen, especially buses or trains",
+    "definitionZh": "时刻表；课程表",
+    "examples": [
+      "Check the timetable for the next train to Manchester.",
+      "The bus timetable is posted at every bus stop."
+    ],
+    "collocations": [
+      "train timetable",
+      "bus timetable",
+      "check the timetable"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-toll",
+    "word": "toll",
+    "phonetic": "/toʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a charge paid for using a bridge or road",
+    "definitionZh": "通行费；过路费",
+    "examples": [
+      "There is a toll to cross the bridge during peak hours.",
+      "The toll road saves thirty minutes compared to the regular route."
+    ],
+    "collocations": [
+      "toll road",
+      "toll booth",
+      "pay a toll"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tornado",
+    "word": "tornado",
+    "phonetic": "/tɔːrˈneɪdoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a violent rotating column of air that extends from a thunderstorm to the ground",
+    "definitionZh": "龙卷风",
+    "examples": [
+      "The tornado destroyed several homes in the area.",
+      "A tornado warning was issued for the county."
+    ],
+    "collocations": [
+      "tornado warning",
+      "tornado alley",
+      "powerful tornado"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tracksuit",
+    "word": "tracksuit",
+    "phonetic": "/ˈtræksuːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a loose warm outfit consisting of a sweatshirt and pants, worn for exercise or casual wear",
+    "definitionZh": "运动服；运动套装",
+    "examples": [
+      "She changed into a tracksuit after getting home from work.",
+      "He wore a blue tracksuit to the gym."
+    ],
+    "collocations": [
+      "wear a tracksuit",
+      "tracksuit bottoms",
+      "matching tracksuit"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-traffic-jam",
+    "word": "traffic jam",
+    "phonetic": "/ˈtræfɪk dʒæm/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a line of vehicles on a road that are unable to move or are moving very slowly",
+    "definitionZh": "交通堵塞",
+    "examples": [
+      "We were stuck in a traffic jam for over an hour.",
+      "Traffic jams are common during the morning rush hour."
+    ],
+    "collocations": [
+      "stuck in a traffic jam",
+      "cause a traffic jam",
+      "avoid the traffic jam"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trolley",
+    "word": "trolley",
+    "phonetic": "/ˈtrɒli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a wheeled cart used for carrying goods, especially in a shop or at an airport",
+    "definitionZh": "手推车；购物车",
+    "examples": [
+      "She pushed a trolley around the supermarket filling it with groceries.",
+      "The airport provides free trolleys for passengers with heavy luggage."
+    ],
+    "collocations": [
+      "shopping trolley",
+      "luggage trolley",
+      "push a trolley"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trousers",
+    "word": "trousers",
+    "phonetic": "/ˈtraʊzərz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an outer garment covering the body from the waist to the ankles, with a separate part for each leg",
+    "definitionZh": "裤子；长裤",
+    "examples": [
+      "He wore grey trousers and a white shirt to the meeting.",
+      "These trousers need to be taken in at the waist."
+    ],
+    "collocations": [
+      "pair of trousers",
+      "dress trousers",
+      "cotton trousers"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-umbrella",
+    "word": "umbrella",
+    "phonetic": "/ʌmˈbrɛlə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device used for protection against rain, consisting of a folding frame with a cloth covering",
+    "definitionZh": "雨伞",
+    "examples": [
+      "She always carries an umbrella in case it rains.",
+      "He opened his umbrella as the rain started to pour."
+    ],
+    "collocations": [
+      "carry an umbrella",
+      "open an umbrella",
+      "umbrella stand"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vest",
+    "word": "vest",
+    "phonetic": "/vɛst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sleeveless garment worn on the upper body, typically under a jacket",
+    "definitionZh": "背心；马甲",
+    "examples": [
+      "He wore a vest and tie under his suit jacket.",
+      "A reflective vest is required on the construction site."
+    ],
+    "collocations": [
+      "safety vest",
+      "knit vest",
+      "down vest"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-warranty",
+    "word": "warranty",
+    "phonetic": "/ˈwɒrənti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a written guarantee that a product will be repaired or replaced if faulty within a specified period",
+    "definitionZh": "保修；质保",
+    "examples": [
+      "The laptop comes with a two-year warranty.",
+      "The warranty does not cover accidental damage."
+    ],
+    "collocations": [
+      "under warranty",
+      "warranty period",
+      "extend the warranty"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-windshield",
+    "word": "windshield",
+    "phonetic": "/ˈwɪndʃiːld/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the front window of a vehicle, made of glass",
+    "definitionZh": "挡风玻璃",
+    "examples": [
+      "The windshield was covered in frost on the cold morning.",
+      "A stone cracked the windshield while we were driving on the highway."
+    ],
+    "collocations": [
+      "windshield wiper",
+      "cracked windshield",
+      "clean the windshield"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-zipper",
+    "word": "zipper",
+    "phonetic": "/ˈzɪpər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fastening device consisting of two strips of metal or plastic teeth that can be interlocked by a slider",
+    "definitionZh": "拉链",
+    "examples": [
+      "The zipper on my jacket is stuck and won't close.",
+      "She pulled up the zipper on her dress."
+    ],
+    "collocations": [
+      "zip the zipper",
+      "broken zipper",
+      "zipper pull"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aisle",
+    "word": "aisle",
+    "phonetic": "/aɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a passage between rows of seats or shelves in a shop",
+    "definitionZh": "走道；过道",
+    "examples": [
+      "The cereal is in aisle three of the supermarket.",
+      "Please keep the aisles clear for other shoppers."
+    ],
+    "collocations": [
+      "aisle seat",
+      "down the aisle",
+      "shopping aisle"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-apron-clothing",
+    "word": "overcoat",
+    "phonetic": "/ˈoʊvərkoʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long warm coat worn over other clothes, especially in cold weather",
+    "definitionZh": "大衣；外套",
+    "examples": [
+      "He put on his overcoat before stepping into the snow.",
+      "A wool overcoat is essential for surviving the winter."
+    ],
+    "collocations": [
+      "wool overcoat",
+      "heavy overcoat",
+      "winter overcoat"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blizzard",
+    "word": "blizzard",
+    "phonetic": "/ˈblɪzərd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a severe snowstorm with strong winds and heavy snow",
+    "definitionZh": "暴风雪",
+    "examples": [
+      "The blizzard shut down all the highways in the region.",
+      "Schools were closed due to the blizzard warning."
+    ],
+    "collocations": [
+      "blizzard conditions",
+      "blizzard warning",
+      "severe blizzard"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boutique",
+    "word": "boutique",
+    "phonetic": "/buːˈtiːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small shop selling fashionable clothes or other items",
+    "definitionZh": "精品店；时装店",
+    "examples": [
+      "She found a lovely dress at a boutique downtown.",
+      "The boutique specializes in handmade jewelry."
+    ],
+    "collocations": [
+      "fashion boutique",
+      "boutique hotel",
+      "boutique shop"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canopy-b4",
+    "word": "canopy",
+    "phonetic": "/ˈkænəpi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an overhead covering or shelter, often of fabric, used for shade or protection",
+    "definitionZh": "遮篷；天篷",
+    "examples": [
+      "The market stalls were covered by colorful canopies.",
+      "They set up a canopy to protect the outdoor event from rain."
+    ],
+    "collocations": [
+      "rain canopy",
+      "shade canopy",
+      "under the canopy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-checkout",
+    "word": "checkout",
+    "phonetic": "/ˈtʃɛkaʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the place in a store where you pay for your purchases",
+    "definitionZh": "收银台；结账处",
+    "examples": [
+      "There was a long queue at the checkout counter.",
+      "Self-checkout machines are becoming more common in supermarkets."
+    ],
+    "collocations": [
+      "checkout counter",
+      "self-checkout",
+      "checkout line"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-corduroy",
+    "word": "corduroy",
+    "phonetic": "/ˈkɔːrdərɔɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thick cotton fabric with raised parallel ridges on its surface",
+    "definitionZh": "灯芯绒",
+    "examples": [
+      "He wore corduroy trousers and a flannel shirt.",
+      "Corduroy jackets are popular in autumn fashion."
+    ],
+    "collocations": [
+      "corduroy jacket",
+      "corduroy trousers",
+      "fine corduroy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-detour",
+    "word": "detour",
+    "phonetic": "/ˈdiːtʊr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an alternative route taken to avoid something or to visit somewhere along the way",
+    "definitionZh": "绕道；绕行路线",
+    "examples": [
+      "We had to take a detour because of roadworks.",
+      "The detour added an extra twenty minutes to the journey."
+    ],
+    "collocations": [
+      "take a detour",
+      "road detour",
+      "detour sign"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-drought-b4",
+    "word": "drought",
+    "phonetic": "/draʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a prolonged period of abnormally low rainfall, leading to a shortage of water",
+    "definitionZh": "干旱",
+    "examples": [
+      "The region experienced a severe drought last summer.",
+      "Farmers lost their crops because of the drought."
+    ],
+    "collocations": [
+      "severe drought",
+      "drought conditions",
+      "drought relief"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-embroidery",
+    "word": "embroidery",
+    "phonetic": "/ɪmˈbrɔɪdəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art or process of decorating fabric with needlework",
+    "definitionZh": "刺绣；绣花",
+    "examples": [
+      "The tablecloth featured beautiful floral embroidery.",
+      "She learned embroidery from her grandmother."
+    ],
+    "collocations": [
+      "hand embroidery",
+      "embroidery pattern",
+      "embroidery thread"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "clothing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ferry",
+    "word": "ferry",
+    "phonetic": "/ˈfɛri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a boat that carries passengers and sometimes vehicles across a body of water",
+    "definitionZh": "渡轮",
+    "examples": [
+      "We took the ferry across the river to reach the island.",
+      "The ferry service runs every thirty minutes."
+    ],
+    "collocations": [
+      "car ferry",
+      "ferry terminal",
+      "take the ferry"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gauge",
+    "word": "gauge",
+    "phonetic": "/ɡeɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an instrument that measures and displays the amount or level of something",
+    "definitionZh": "仪表；量规",
+    "examples": [
+      "The fuel gauge showed that the tank was nearly empty.",
+      "Check the temperature gauge before leaving."
+    ],
+    "collocations": [
+      "fuel gauge",
+      "pressure gauge",
+      "temperature gauge"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hood",
+    "word": "hood",
+    "phonetic": "/hʊd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a covering for the head and neck, often attached to a coat or jacket",
+    "definitionZh": "兜帽；连衣帽",
+    "examples": [
+      "She pulled up her hood when it started to rain.",
+      "The jacket has a detachable hood."
+    ],
+    "collocations": [
+      "pull up the hood",
+      "hooded jacket",
+      "rain hood"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "clothing",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monsoon",
+    "word": "monsoon",
+    "phonetic": "/mɒnˈsuːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a seasonal prevailing wind that brings heavy rainfall, especially in South and Southeast Asia",
+    "definitionZh": "季风；雨季",
+    "examples": [
+      "The monsoon season brings heavy rains to the region.",
+      "Flooding is common during the monsoon months."
+    ],
+    "collocations": [
+      "monsoon season",
+      "monsoon rains",
+      "monsoon winds"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "weather"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pedestrian-crossing",
+    "word": "overpass",
+    "phonetic": "/ˈoʊvərpæs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a bridge-like road or walkway that crosses over another road or railway",
+    "definitionZh": "立交桥；天桥",
+    "examples": [
+      "Take the overpass to cross the busy highway safely.",
+      "The new overpass reduced traffic congestion significantly."
+    ],
+    "collocations": [
+      "highway overpass",
+      "pedestrian overpass",
+      "overpass bridge"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "transport"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

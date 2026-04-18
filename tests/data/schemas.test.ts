@@ -407,7 +407,7 @@ describe('dialogueNodeSchema', () => {
   it('rejects triggerChallenge with invalid type', () => {
     const node = {
       ...validDialogueNode(),
-      triggerChallenge: { type: 'listening', challengeId: 'x' },
+      triggerChallenge: { type: 'dancing', challengeId: 'x' },
     };
     expect(dialogueNodeSchema.safeParse(node).success).toBe(false);
   });

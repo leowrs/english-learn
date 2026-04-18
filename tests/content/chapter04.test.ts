@@ -30,7 +30,7 @@ describe('Chapter 4 content', () => {
     const chapter = data.chapters[0];
     expect(chapter.id).toBe('chapter-04');
     expect(chapter.number).toBe(4);
-    expect(chapter.title).toBe('Midnight Resonance');
+    expect(chapter.title).toBe('The First Trial');
   });
 
   it('has at least 30 nodes', () => {
@@ -71,9 +71,9 @@ describe('Chapter 4 content', () => {
     expect(challengeNodes.length).toBeGreaterThanOrEqual(2);
   });
 
-  it('uses dormitory background', () => {
+  it('uses study-hall background', () => {
     const nodes = data.chapters[0].nodes;
-    const backgrounds = nodes.filter((n: { background?: string }) => n.background === 'dormitory');
+    const backgrounds = nodes.filter((n: { background?: string }) => n.background === 'study-hall');
     expect(backgrounds.length).toBeGreaterThan(0);
   });
 

@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "vocab-ancestor",
+    "word": "ancestor",
+    "phonetic": "/ˈænsestər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person from whom one is descended, especially one more remote than a grandparent",
+    "definitionZh": "祖先；祖宗",
+    "examples": [
+      "Her ancestors emigrated from Ireland during the Great Famine.",
+      "The festival honors the spirits of deceased ancestors."
+    ],
+    "collocations": ["common ancestor", "ancestor worship", "distant ancestor"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anthem",
+    "word": "anthem",
+    "phonetic": "/ˈænθəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a rousing song identified with a particular group or cause; a national song",
+    "definitionZh": "国歌；颂歌",
+    "examples": [
+      "The crowd stood and sang the national anthem before the match began.",
+      "The song became an anthem for the civil rights movement."
+    ],
+    "collocations": ["national anthem", "protest anthem", "sing the anthem"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-antique",
+    "word": "antique",
+    "phonetic": "/ænˈtiːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an object that is old and often valuable, especially a collectible item",
+    "definitionZh": "古董；古物",
+    "examples": [
+      "The antique vase from the Ming Dynasty was sold for a record price.",
+      "She enjoys visiting antique shops to find unique pieces of furniture."
+    ],
+    "collocations": ["antique shop", "antique furniture", "antique collection"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-archaeologist",
+    "word": "archaeologist",
+    "phonetic": "/ˌɑːrkiˈɒlədʒɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who studies human history through excavation of sites and analysis of artifacts",
+    "definitionZh": "考古学家",
+    "examples": [
+      "The archaeologist discovered the remains of an ancient Roman villa.",
+      "Archaeologists carefully excavated the site to preserve the artifacts."
+    ],
+    "collocations": ["marine archaeologist", "archaeologist team", "archaeologist discovery"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-archive",
+    "word": "archive",
+    "phonetic": "/ˈɑːrkaɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a collection of historical documents or records providing information about a place or institution",
+    "definitionZh": "档案馆；档案",
+    "examples": [
+      "The national archive contains documents dating back to the founding of the nation.",
+      "Researchers spent months examining the archive for rare manuscripts."
+    ],
+    "collocations": ["national archive", "digital archive", "archive collection"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-artifact",
+    "word": "artifact",
+    "phonetic": "/ˈɑːrtɪfækt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an object made by a human being, typically of historical or cultural interest",
+    "definitionZh": "人工制品；文物",
+    "examples": [
+      "The museum displays artifacts from ancient Egyptian civilizations.",
+      "The artifact was carefully restored to its original condition."
+    ],
+    "collocations": ["cultural artifact", "historical artifact", "ancient artifact"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-artisan",
+    "word": "artisan",
+    "phonetic": "/ˈɑːrtɪzən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a skilled worker who makes things by hand",
+    "definitionZh": "工匠；手艺人",
+    "examples": [
+      "Local artisans sell handmade pottery and jewelry at the market.",
+      "The village is famous for its artisans who create beautiful wood carvings."
+    ],
+    "collocations": ["skilled artisan", "local artisan", "artisan craft"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ballet",
+    "word": "ballet",
+    "phonetic": "/bæˈleɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an artistic dance form performed to music with precise and graceful movements",
+    "definitionZh": "芭蕾舞",
+    "examples": [
+      "She has been studying ballet since she was five years old.",
+      "The ballet company performed Swan Lake to a sold-out audience."
+    ],
+    "collocations": ["ballet dancer", "ballet performance", "classical ballet"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-baroque",
+    "word": "baroque",
+    "phonetic": "/bəˈroʊk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a highly ornate artistic style of the 17th and 18th centuries",
+    "definitionZh": "巴洛克式的；华丽的",
+    "examples": [
+      "The baroque architecture of the cathedral features elaborate sculptures and gilding.",
+      "Baroque music by composers like Bach and Vivaldi remains popular today."
+    ],
+    "collocations": ["baroque style", "baroque architecture", "baroque music"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-calligraphy",
+    "word": "calligraphy",
+    "phonetic": "/kəˈlɪɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art of producing decorative handwriting or lettering",
+    "definitionZh": "书法",
+    "examples": [
+      "Chinese calligraphy is considered one of the highest forms of visual art.",
+      "She enrolled in a calligraphy class to learn the art of beautiful writing."
+    ],
+    "collocations": ["Chinese calligraphy", "calligraphy brush", "calligraphy art"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carnival",
+    "word": "carnival",
+    "phonetic": "/ˈkɑːrnɪvl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a festive event with music, dancing, and entertainment, often held before Lent",
+    "definitionZh": "狂欢节；嘉年华",
+    "examples": [
+      "The Rio Carnival attracts millions of visitors from around the world.",
+      "The town holds an annual carnival with parades and street performances."
+    ],
+    "collocations": ["carnival season", "carnival parade", "carnival celebration"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carve",
+    "word": "carve",
+    "phonetic": "/kɑːrv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cut a hard material to produce an object, design, or inscription",
+    "definitionZh": "雕刻；切割",
+    "examples": [
+      "The sculptor carved a beautiful figure from a block of marble.",
+      "Villagers carve intricate patterns on wooden masks for the festival."
+    ],
+    "collocations": ["carve wood", "carve stone", "carve a sculpture"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cathedral",
+    "word": "cathedral",
+    "phonetic": "/kəˈθiːdrəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the principal church of a diocese, containing the bishop's official seat",
+    "definitionZh": "大教堂",
+    "examples": [
+      "Notre-Dame is one of the most famous cathedrals in the world.",
+      "The medieval cathedral took over a hundred years to build."
+    ],
+    "collocations": ["Gothic cathedral", "cathedral city", "cathedral church"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-celebrate",
+    "word": "celebrate",
+    "phonetic": "/ˈselɪbreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to acknowledge a significant event or occasion with festivities",
+    "definitionZh": "庆祝；纪念",
+    "examples": [
+      "Families gather to celebrate the Lunar New Year with feasts and fireworks.",
+      "The city celebrated its 200th anniversary with a week-long festival."
+    ],
+    "collocations": ["celebrate a festival", "celebrate an anniversary", "celebrate success"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ceremony",
+    "word": "ceremony",
+    "phonetic": "/ˈserɪmoʊni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal event performed on a special occasion, often following a set of rituals",
+    "definitionZh": "仪式；典礼",
+    "examples": [
+      "The wedding ceremony was held in a beautiful garden by the lake.",
+      "A traditional tea ceremony requires patience and precise movements."
+    ],
+    "collocations": ["wedding ceremony", "opening ceremony", "graduation ceremony"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-choreography",
+    "word": "choreography",
+    "phonetic": "/ˌkɒriˈɒɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art or practice of designing sequences of movements for dance performances",
+    "definitionZh": "编舞；舞蹈设计",
+    "examples": [
+      "The choreography of the musical was praised for its creativity and energy.",
+      "She spent months perfecting the choreography for the dance competition."
+    ],
+    "collocations": ["dance choreography", "choreography style", "original choreography"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-civilization",
+    "word": "civilization",
+    "phonetic": "/ˌsɪvɪlaɪˈzeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an advanced state of human society with developed culture, industry, and government",
+    "definitionZh": "文明；文明社会",
+    "examples": [
+      "Ancient Greek civilization made lasting contributions to philosophy and science.",
+      "The rise and fall of civilizations has shaped the course of human history."
+    ],
+    "collocations": ["ancient civilization", "Western civilization", "human civilization"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commemorate",
+    "word": "commemorate",
+    "phonetic": "/kəˈmeməreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to recall and show respect for someone or something in a ceremony",
+    "definitionZh": "纪念；缅怀",
+    "examples": [
+      "A monument was erected to commemorate the soldiers who died in the war.",
+      "The nation commemorates its independence day with parades and fireworks."
+    ],
+    "collocations": ["commemorate an event", "commemorate the anniversary", "commemorate the fallen"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cosmopolitan",
+    "word": "cosmopolitan",
+    "phonetic": "/ˌkɒzməˈpɒlɪtən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "including people from many different countries; having a wide international outlook",
+    "definitionZh": "国际化的；世界性的",
+    "examples": [
+      "London is a cosmopolitan city with residents from over two hundred nations.",
+      "Her cosmopolitan upbringing gave her a broad perspective on global issues."
+    ],
+    "collocations": ["cosmopolitan city", "cosmopolitan culture", "cosmopolitan outlook"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-costume",
+    "word": "costume",
+    "phonetic": "/ˈkɒstjuːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of clothes worn to portray a character or for a special occasion",
+    "definitionZh": "服装；戏服",
+    "examples": [
+      "Children dressed in colorful costumes for the Halloween parade.",
+      "The traditional costume is worn during the annual harvest festival."
+    ],
+    "collocations": ["traditional costume", "costume design", "costume party"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-courtship",
+    "word": "courtship",
+    "phonetic": "/ˈkɔːrtʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the period during which a couple develops a romantic relationship before marriage",
+    "definitionZh": "求爱；求婚期",
+    "examples": [
+      "In many cultures, courtship involves specific rituals and customs.",
+      "Their courtship lasted two years before they decided to get married."
+    ],
+    "collocations": ["courtship ritual", "courtship period", "traditional courtship"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-craft",
+    "word": "craft",
+    "phonetic": "/kræft/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an activity involving skill in making things by hand; a skilled trade",
+    "definitionZh": "手工艺；工艺",
+    "examples": [
+      "Traditional crafts such as weaving and pottery are passed down through generations.",
+      "The craft fair showcased handmade goods from local artisans."
+    ],
+    "collocations": ["traditional craft", "craft skill", "arts and crafts"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cultural",
+    "word": "cultural",
+    "phonetic": "/ˈkʌltʃərəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the ideas, customs, and social behavior of a society",
+    "definitionZh": "文化的",
+    "examples": [
+      "Cultural exchange programs help students understand different traditions.",
+      "The region is known for its rich cultural heritage and historical landmarks."
+    ],
+    "collocations": ["cultural heritage", "cultural diversity", "cultural exchange"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-custom",
+    "word": "custom",
+    "phonetic": "/ˈkʌstəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a traditional practice or usual way of acting in a given society",
+    "definitionZh": "习俗；惯例",
+    "examples": [
+      "It is a local custom to exchange gifts during the spring festival.",
+      "Different countries have different customs regarding greetings and hospitality."
+    ],
+    "collocations": ["local custom", "social custom", "ancient custom"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-decorate",
+    "word": "decorate",
+    "phonetic": "/ˈdekəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something look more attractive by adding ornaments or color",
+    "definitionZh": "装饰；布置",
+    "examples": [
+      "Families decorate their homes with lanterns and banners for the festival.",
+      "The artist was hired to decorate the walls of the community center."
+    ],
+    "collocations": ["decorate a room", "decorate for Christmas", "beautifully decorated"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deity",
+    "word": "deity",
+    "phonetic": "/ˈdiːɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a god or goddess in a polytheistic religion",
+    "definitionZh": "神；神灵",
+    "examples": [
+      "The temple was built to honor the deity of harvest and prosperity.",
+      "Ancient cultures worshipped various deities associated with nature."
+    ],
+    "collocations": ["supreme deity", "Hindu deity", "worship a deity"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dialect",
+    "word": "dialect",
+    "phonetic": "/ˈdaɪəlekt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a regional or social variety of a language distinguished by vocabulary and grammar",
+    "definitionZh": "方言；土语",
+    "examples": [
+      "The village speaks a dialect that is quite different from standard Mandarin.",
+      "Linguists study dialects to understand how languages evolve over time."
+    ],
+    "collocations": ["local dialect", "regional dialect", "speak a dialect"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dynasty",
+    "word": "dynasty",
+    "phonetic": "/ˈdɪnəsti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a line of hereditary rulers of a country",
+    "definitionZh": "朝代；王朝",
+    "examples": [
+      "The Tang Dynasty is considered a golden age of Chinese culture.",
+      "The dynasty ruled the kingdom for over three hundred years."
+    ],
+    "collocations": ["ruling dynasty", "royal dynasty", "dynasty era"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-emblem",
+    "word": "emblem",
+    "phonetic": "/ˈembləm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a symbol or design representing a quality, type, or group",
+    "definitionZh": "象征；徽章",
+    "examples": [
+      "The eagle is the national emblem of the United States.",
+      "The red cross is an emblem recognized worldwide as a symbol of humanitarian aid."
+    ],
+    "collocations": ["national emblem", "emblem of", "official emblem"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-epic",
+    "word": "epic",
+    "phonetic": "/ˈepɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long narrative poem or story celebrating heroic deeds and events",
+    "definitionZh": "史诗；叙事诗",
+    "examples": [
+      "The Iliad is one of the most famous epic poems in Western literature.",
+      "The film was an epic tale of adventure spanning three continents."
+    ],
+    "collocations": ["epic poem", "epic story", "epic adventure"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-etiquette",
+    "word": "etiquette",
+    "phonetic": "/ˈetɪket/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the customary code of polite behavior in society or among members of a group",
+    "definitionZh": "礼仪；礼节",
+    "examples": [
+      "Business etiquette varies considerably from one culture to another.",
+      "Proper dining etiquette requires placing the napkin on your lap."
+    ],
+    "collocations": ["social etiquette", "business etiquette", "etiquette rules"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exhibit",
+    "word": "exhibit",
+    "phonetic": "/ɪɡˈzɪbɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a public display of works of art or items of interest in a museum or gallery",
+    "definitionZh": "展览；展品",
+    "examples": [
+      "The museum's new exhibit features paintings from the Renaissance period.",
+      "Thousands of visitors attended the science exhibit over the weekend."
+    ],
+    "collocations": ["museum exhibit", "art exhibit", "exhibit hall"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exotic",
+    "word": "exotic",
+    "phonetic": "/ɪɡˈzɒtɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "originating in or characteristic of a distant foreign country; strikingly unusual",
+    "definitionZh": "异国的；奇异的",
+    "examples": [
+      "The market sells exotic spices imported from Southeast Asia.",
+      "Travelers are often drawn to exotic destinations with unique cultures."
+    ],
+    "collocations": ["exotic food", "exotic destination", "exotic species"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-festival",
+    "word": "festival",
+    "phonetic": "/ˈfestɪvl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a series of events or performances celebrating a particular theme or occasion",
+    "definitionZh": "节日；节庆活动",
+    "examples": [
+      "The annual music festival attracts performers from around the world.",
+      "The harvest festival is an important cultural event in many agricultural communities."
+    ],
+    "collocations": ["music festival", "film festival", "cultural festival"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-figurine",
+    "word": "figurine",
+    "phonetic": "/ˌfɪɡjʊˈriːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small carved or molded figure, especially one of a person or animal",
+    "definitionZh": "小雕像；小塑像",
+    "examples": [
+      "The archaeologist found a clay figurine dating back to 3000 BC.",
+      "She collects porcelain figurines from different countries she has visited."
+    ],
+    "collocations": ["porcelain figurine", "clay figurine", "figurine collection"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-folklore",
+    "word": "folklore",
+    "phonetic": "/ˈfoʊklɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the traditional beliefs, customs, and stories of a community passed through generations",
+    "definitionZh": "民间传说；民俗",
+    "examples": [
+      "Chinese folklore is rich with stories of dragons and immortals.",
+      "The professor specializes in the folklore of indigenous communities."
+    ],
+    "collocations": ["local folklore", "folklore tradition", "folklore studies"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fresco",
+    "word": "fresco",
+    "phonetic": "/ˈfreskoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a painting done on wet plaster on a wall or ceiling",
+    "definitionZh": "壁画；湿壁画",
+    "examples": [
+      "The Sistine Chapel ceiling is one of the most famous frescoes in the world.",
+      "Restoring the ancient fresco required years of careful work."
+    ],
+    "collocations": ["ceiling fresco", "ancient fresco", "fresco painting"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gallery",
+    "word": "gallery",
+    "phonetic": "/ˈɡæləri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a room or building for the display of works of art",
+    "definitionZh": "画廊；美术馆",
+    "examples": [
+      "The gallery showcases contemporary art from emerging local artists.",
+      "We spent the afternoon visiting galleries in the museum district."
+    ],
+    "collocations": ["art gallery", "gallery exhibition", "gallery opening"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-genre",
+    "word": "genre",
+    "phonetic": "/ˈʒɒnrə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a category of artistic composition characterized by similarities in form or style",
+    "definitionZh": "体裁；类型",
+    "examples": [
+      "Science fiction is a popular literary genre among young readers.",
+      "The film blends elements from multiple genres including comedy and horror."
+    ],
+    "collocations": ["literary genre", "music genre", "genre fiction"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gesture",
+    "word": "gesture",
+    "phonetic": "/ˈdʒestʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a movement of part of the body to express an idea or meaning",
+    "definitionZh": "手势；姿态",
+    "examples": [
+      "In some cultures, a thumbs-up gesture is considered offensive.",
+      "The simple gesture of offering a seat shows kindness and respect."
+    ],
+    "collocations": ["hand gesture", "friendly gesture", "gesture of goodwill"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gothic",
+    "word": "gothic",
+    "phonetic": "/ˈɡɒθɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the medieval architectural style with pointed arches and tall windows",
+    "definitionZh": "哥特式的",
+    "examples": [
+      "The gothic cathedral with its towering spires dominates the city skyline.",
+      "Gothic literature often explores themes of mystery and the supernatural."
+    ],
+    "collocations": ["gothic architecture", "gothic style", "gothic novel"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-handicraft",
+    "word": "handicraft",
+    "phonetic": "/ˈhændikræft/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an activity involving the making of decorative objects by hand",
+    "definitionZh": "手工艺品；手工艺",
+    "examples": [
+      "Local handicrafts such as woven baskets are popular souvenirs.",
+      "The handicraft market offers unique items made by skilled craftspeople."
+    ],
+    "collocations": ["traditional handicraft", "handicraft market", "handicraft skill"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-harmony",
+    "word": "harmony",
+    "phonetic": "/ˈhɑːrməni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being in agreement or concord; a pleasing combination of musical notes",
+    "definitionZh": "和谐；和睦",
+    "examples": [
+      "The community lived in harmony with the natural environment.",
+      "The choir sang in perfect harmony during the concert."
+    ],
+    "collocations": ["in harmony", "social harmony", "live in harmony"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-heirloom",
+    "word": "heirloom",
+    "phonetic": "/ˈerluːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a valuable object that has been passed down through generations of a family",
+    "definitionZh": "传家宝",
+    "examples": [
+      "The gold necklace is a family heirloom dating back to the 19th century.",
+      "She treasures the antique clock as an heirloom from her grandmother."
+    ],
+    "collocations": ["family heirloom", "treasured heirloom", "heirloom piece"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hospitality",
+    "word": "hospitality",
+    "phonetic": "/ˌhɒspɪˈtælɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the friendly and generous reception and entertainment of guests or strangers",
+    "definitionZh": "好客；款待",
+    "examples": [
+      "The family was known for their warm hospitality toward visitors.",
+      "The hospitality industry includes hotels, restaurants, and tourism services."
+    ],
+    "collocations": ["warm hospitality", "hospitality industry", "show hospitality"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hymn",
+    "word": "hymn",
+    "phonetic": "/hɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a religious song or poem of praise",
+    "definitionZh": "赞美诗；圣歌",
+    "examples": [
+      "The congregation sang hymns together during the Sunday service.",
+      "The ancient hymn was composed in honor of the harvest goddess."
+    ],
+    "collocations": ["sing a hymn", "hymn book", "church hymn"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inscription",
+    "word": "inscription",
+    "phonetic": "/ɪnˈskrɪpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "words or letters carved or engraved on a surface, such as a monument or coin",
+    "definitionZh": "铭文；题字",
+    "examples": [
+      "The inscription on the statue reads 'In memory of the fallen heroes.'",
+      "Archaeologists deciphered the ancient inscription found on the temple wall."
+    ],
+    "collocations": ["ancient inscription", "stone inscription", "inscription on"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ivory",
+    "word": "ivory",
+    "phonetic": "/ˈaɪvəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hard creamy-white substance forming the tusks of elephants; a creamy-white color",
+    "definitionZh": "象牙；乳白色",
+    "examples": [
+      "The international trade of ivory has been banned to protect elephants.",
+      "The bride wore a beautiful ivory gown on her wedding day."
+    ],
+    "collocations": ["ivory trade", "ivory tower", "ivory color"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jubilee",
+    "word": "jubilee",
+    "phonetic": "/ˈdʒuːbɪliː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a special anniversary of an event, especially one celebrating 25 or 50 years",
+    "definitionZh": "周年纪念；禧年",
+    "examples": [
+      "The city held a grand jubilee to celebrate its 100th anniversary.",
+      "The queen's golden jubilee was marked by celebrations across the nation."
+    ],
+    "collocations": ["golden jubilee", "silver jubilee", "jubilee celebration"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lantern",
+    "word": "lantern",
+    "phonetic": "/ˈlæntərn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a lamp with a transparent case protecting the flame or light source",
+    "definitionZh": "灯笼；提灯",
+    "examples": [
+      "Red lanterns are hung throughout the streets during the Chinese New Year.",
+      "The children carried paper lanterns during the mid-autumn festival."
+    ],
+    "collocations": ["paper lantern", "lantern festival", "lantern parade"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-legend",
+    "word": "legend",
+    "phonetic": "/ˈledʒənd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a traditional story sometimes popularly regarded as historical but not verified",
+    "definitionZh": "传说；传奇",
+    "examples": [
+      "According to legend, the city was founded by a mythical hero.",
+      "The legend of King Arthur has inspired countless books and films."
+    ],
+    "collocations": ["urban legend", "local legend", "legend has it"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lore",
+    "word": "lore",
+    "phonetic": "/lɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a body of traditions and knowledge on a subject held by a particular group",
+    "definitionZh": "知识；传说；学问",
+    "examples": [
+      "The tribe's lore includes stories of creation and ancient battles.",
+      "Plant lore was passed down from generation to generation in rural communities."
+    ],
+    "collocations": ["ancient lore", "folk lore", "lore and legend"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mainstream",
+    "word": "mainstream",
+    "phonetic": "/ˈmeɪnstriːm/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "belonging to or characteristic of the prevailing trend or majority",
+    "definitionZh": "主流的",
+    "examples": [
+      "The band moved from underground music to mainstream popularity.",
+      "Mainstream media often overlooks stories from smaller communities."
+    ],
+    "collocations": ["mainstream media", "mainstream culture", "mainstream society"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-masterpiece",
+    "word": "masterpiece",
+    "phonetic": "/ˈmæstərpiːs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a work of outstanding artistry or skill",
+    "definitionZh": "杰作；代表作",
+    "examples": [
+      "The Mona Lisa is widely regarded as a masterpiece of Renaissance art.",
+      "The architect's latest building is considered a modern masterpiece."
+    ],
+    "collocations": ["literary masterpiece", "artistic masterpiece", "create a masterpiece"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-melody",
+    "word": "melody",
+    "phonetic": "/ˈmelədi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sequence of musical notes that form a recognizable tune",
+    "definitionZh": "旋律；曲调",
+    "examples": [
+      "The melody of the traditional folk song has been passed down for centuries.",
+      "She hummed a gentle melody while working in the garden."
+    ],
+    "collocations": ["beautiful melody", "melody line", "sing a melody"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-memorial",
+    "word": "memorial",
+    "phonetic": "/məˈmɔːriəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a statue, building, or other structure established to remind people of a person or event",
+    "definitionZh": "纪念碑；纪念物",
+    "examples": [
+      "A memorial was built in the park to honor the victims of the disaster.",
+      "The war memorial is visited by thousands of people every year."
+    ],
+    "collocations": ["war memorial", "memorial service", "memorial plaque"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monastery",
+    "word": "monastery",
+    "phonetic": "/ˈmɒnəstri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a building occupied by a community of monks living under religious vows",
+    "definitionZh": "修道院；寺院",
+    "examples": [
+      "The ancient monastery sits atop a mountain overlooking the valley.",
+      "Visitors can stay at the monastery to experience a quiet, meditative lifestyle."
+    ],
+    "collocations": ["Buddhist monastery", "ancient monastery", "monastery life"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mosaic",
+    "word": "mosaic",
+    "phonetic": "/moʊˈzeɪɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a picture or pattern produced by arranging small colored pieces of stone or glass",
+    "definitionZh": "马赛克；镶嵌画",
+    "examples": [
+      "The floor of the Roman villa is decorated with an intricate mosaic.",
+      "The artist created a beautiful mosaic using thousands of colored tiles."
+    ],
+    "collocations": ["mosaic art", "mosaic pattern", "mosaic tile"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mural",
+    "word": "mural",
+    "phonetic": "/ˈmjʊərəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large painting or artwork applied directly on a wall or ceiling",
+    "definitionZh": "壁画",
+    "examples": [
+      "The colorful mural on the school wall depicts scenes from the community's history.",
+      "Street artists painted a mural celebrating cultural diversity."
+    ],
+    "collocations": ["wall mural", "mural painting", "street mural"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-museum",
+    "word": "museum",
+    "phonetic": "/mjuːˈziːəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a building in which objects of historical, scientific, or artistic interest are displayed",
+    "definitionZh": "博物馆",
+    "examples": [
+      "The British Museum houses artifacts from civilizations around the world.",
+      "The children enjoyed the interactive exhibits at the science museum."
+    ],
+    "collocations": ["art museum", "history museum", "museum collection"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-myth",
+    "word": "myth",
+    "phonetic": "/mɪθ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a traditional story explaining natural events or cultural beliefs, often involving supernatural beings",
+    "definitionZh": "神话；迷思",
+    "examples": [
+      "Greek myths about gods and heroes continue to influence Western culture.",
+      "It is a common myth that humans only use ten percent of their brains."
+    ],
+    "collocations": ["Greek myth", "creation myth", "myth and reality"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mythology",
+    "word": "mythology",
+    "phonetic": "/mɪˈθɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a collection of myths belonging to a particular religious or cultural tradition",
+    "definitionZh": "神话学；神话体系",
+    "examples": [
+      "Norse mythology features gods such as Odin and Thor.",
+      "The course covers the mythology of ancient Egypt and Mesopotamia."
+    ],
+    "collocations": ["Greek mythology", "Norse mythology", "mythology studies"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nomadic",
+    "word": "nomadic",
+    "phonetic": "/noʊˈmædɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "living the life of a nomad; wandering from place to place",
+    "definitionZh": "游牧的；流浪的",
+    "examples": [
+      "Nomadic tribes in Central Asia move with their herds across vast grasslands.",
+      "The nomadic lifestyle is becoming increasingly rare in the modern world."
+    ],
+    "collocations": ["nomadic tribe", "nomadic lifestyle", "nomadic people"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nostalgia",
+    "word": "nostalgia",
+    "phonetic": "/nɒˈstældʒə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sentimental longing for the past, typically for a happy period",
+    "definitionZh": "怀旧；乡愁",
+    "examples": [
+      "The old photographs filled her with nostalgia for her childhood.",
+      "There is a growing nostalgia for traditional crafts in the digital age."
+    ],
+    "collocations": ["feel nostalgia", "sense of nostalgia", "nostalgia for"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-opera",
+    "word": "opera",
+    "phonetic": "/ˈɒpərə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dramatic art form combining singing, music, and theatrical performance",
+    "definitionZh": "歌剧",
+    "examples": [
+      "Peking opera is a treasured form of Chinese performing arts.",
+      "The opera house hosts performances by internationally renowned singers."
+    ],
+    "collocations": ["opera house", "opera singer", "grand opera"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pageant",
+    "word": "pageant",
+    "phonetic": "/ˈpædʒənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a public entertainment consisting of a procession or elaborate display",
+    "definitionZh": "盛典；选美比赛；游行",
+    "examples": [
+      "The beauty pageant attracted contestants from all over the country.",
+      "The historical pageant depicted key events from the town's past."
+    ],
+    "collocations": ["beauty pageant", "historical pageant", "pageant competition"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parade",
+    "word": "parade",
+    "phonetic": "/pəˈreɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a public procession of people, often with floats and music, celebrating an occasion",
+    "definitionZh": "游行；阅兵",
+    "examples": [
+      "The Thanksgiving Day parade features giant balloon characters and marching bands.",
+      "Thousands of spectators lined the streets to watch the parade."
+    ],
+    "collocations": ["military parade", "parade route", "street parade"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-patron",
+    "word": "patron",
+    "phonetic": "/ˈpeɪtrən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who supports or sponsors an artist, cause, or institution",
+    "definitionZh": "赞助人；顾客",
+    "examples": [
+      "The wealthy patron donated funds to restore the historic theater.",
+      "Patrons of the arts play a vital role in supporting cultural institutions."
+    ],
+    "collocations": ["patron of the arts", "patron saint", "loyal patron"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pavilion",
+    "word": "pavilion",
+    "phonetic": "/pəˈvɪliən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a decorative building or structure used for shelter or entertainment in a garden or park",
+    "definitionZh": "亭子；展馆",
+    "examples": [
+      "The Chinese pavilion in the garden features traditional curved rooftops.",
+      "Each country had its own pavilion at the international exposition."
+    ],
+    "collocations": ["garden pavilion", "exhibition pavilion", "pavilion design"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-percussion",
+    "word": "percussion",
+    "phonetic": "/pərˈkʌʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "musical instruments played by striking, shaking, or scraping",
+    "definitionZh": "打击乐器；打击乐",
+    "examples": [
+      "The percussion section includes drums, cymbals, and tambourines.",
+      "African percussion rhythms have influenced music genres worldwide."
+    ],
+    "collocations": ["percussion instrument", "percussion section", "percussion rhythm"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pilgrim",
+    "word": "pilgrim",
+    "phonetic": "/ˈpɪlɡrɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who journeys to a sacred place for religious reasons",
+    "definitionZh": "朝圣者；香客",
+    "examples": [
+      "Every year, millions of pilgrims travel to Mecca for the Hajj.",
+      "The pilgrim walked hundreds of miles to reach the holy shrine."
+    ],
+    "collocations": ["religious pilgrim", "pilgrim journey", "pilgrim route"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pilgrimage",
+    "word": "pilgrimage",
+    "phonetic": "/ˈpɪlɡrɪmɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a journey to a sacred place as an act of religious devotion",
+    "definitionZh": "朝圣；朝拜之旅",
+    "examples": [
+      "The pilgrimage to Santiago de Compostela attracts walkers from around the world.",
+      "Making a pilgrimage to the holy city is a lifelong dream for many believers."
+    ],
+    "collocations": ["go on a pilgrimage", "pilgrimage site", "pilgrimage route"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-portrait",
+    "word": "portrait",
+    "phonetic": "/ˈpɔːrtrɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a painting, drawing, or photograph of a person, especially of the face",
+    "definitionZh": "肖像；画像",
+    "examples": [
+      "The museum has a collection of portraits from the 18th century.",
+      "The artist painted a portrait of the queen for the national gallery."
+    ],
+    "collocations": ["portrait painting", "family portrait", "self-portrait"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pottery",
+    "word": "pottery",
+    "phonetic": "/ˈpɒtəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "objects made of fired clay, such as pots, dishes, and vases",
+    "definitionZh": "陶器；制陶术",
+    "examples": [
+      "Ancient pottery fragments were found at the archaeological site.",
+      "She enrolled in a pottery class to learn how to make ceramic bowls."
+    ],
+    "collocations": ["pottery wheel", "pottery class", "handmade pottery"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pray",
+    "word": "pray",
+    "phonetic": "/preɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a request to God or another deity; to wish or hope earnestly",
+    "definitionZh": "祈祷；祈求",
+    "examples": [
+      "The family gathered to pray before the evening meal.",
+      "Worshippers pray at the temple during religious festivals."
+    ],
+    "collocations": ["pray for peace", "pray to God", "pray together"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-preserve",
+    "word": "preserve",
+    "phonetic": "/prɪˈzɜːrv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to maintain something in its original or existing state; to protect from harm",
+    "definitionZh": "保存；保护",
+    "examples": [
+      "Efforts are being made to preserve the region's cultural heritage.",
+      "The museum uses special techniques to preserve ancient artifacts."
+    ],
+    "collocations": ["preserve heritage", "preserve traditions", "well-preserved"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-procession",
+    "word": "procession",
+    "phonetic": "/prəˈseʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a number of people moving forward in an orderly fashion, especially as part of a ceremony",
+    "definitionZh": "队列；行列；游行",
+    "examples": [
+      "The religious procession wound its way through the narrow streets.",
+      "A procession of monks carrying candles marked the beginning of the ceremony."
+    ],
+    "collocations": ["funeral procession", "religious procession", "solemn procession"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proverb",
+    "word": "proverb",
+    "phonetic": "/ˈprɒvɜːrb/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short well-known saying that expresses a general truth or piece of advice",
+    "definitionZh": "谚语；格言",
+    "examples": [
+      "The proverb 'actions speak louder than words' is widely used in English.",
+      "Chinese proverbs often contain deep wisdom about life and relationships."
+    ],
+    "collocations": ["ancient proverb", "Chinese proverb", "wise proverb"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-puppet",
+    "word": "puppet",
+    "phonetic": "/ˈpʌpɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a movable model of a person or animal used in entertainment",
+    "definitionZh": "木偶；傀儡",
+    "examples": [
+      "Shadow puppet theater is a traditional art form in Southeast Asia.",
+      "The children watched a puppet show at the cultural center."
+    ],
+    "collocations": ["puppet show", "puppet theater", "hand puppet"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-relic",
+    "word": "relic",
+    "phonetic": "/ˈrelɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an object surviving from an earlier time, especially one of historical interest",
+    "definitionZh": "遗物；遗迹",
+    "examples": [
+      "The museum holds religious relics dating back to the medieval period.",
+      "The old typewriter is a relic from the pre-digital era."
+    ],
+    "collocations": ["ancient relic", "sacred relic", "cultural relic"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-repertoire",
+    "word": "repertoire",
+    "phonetic": "/ˈrepətwɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the body of pieces or works that a performer or company can perform",
+    "definitionZh": "曲目；全部节目",
+    "examples": [
+      "The pianist's repertoire includes works by Chopin and Beethoven.",
+      "The theater company has added several new plays to its repertoire."
+    ],
+    "collocations": ["musical repertoire", "wide repertoire", "expand one's repertoire"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rhythm",
+    "word": "rhythm",
+    "phonetic": "/ˈrɪðəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong regular repeated pattern of movement or sound",
+    "definitionZh": "节奏；韵律",
+    "examples": [
+      "The dancers moved in perfect rhythm with the drum beats.",
+      "African music is known for its complex and lively rhythms."
+    ],
+    "collocations": ["musical rhythm", "sense of rhythm", "rhythm and blues"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rite",
+    "word": "rite",
+    "phonetic": "/raɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a religious or solemn ceremony consisting of a series of actions performed in a set order",
+    "definitionZh": "仪式；典礼",
+    "examples": [
+      "The coming-of-age rite is an important tradition in many cultures.",
+      "The rite of baptism is practiced in various Christian denominations."
+    ],
+    "collocations": ["rite of passage", "religious rite", "funeral rite"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ritual",
+    "word": "ritual",
+    "phonetic": "/ˈrɪtʃuəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a ceremony or series of acts regularly repeated in a set precise manner",
+    "definitionZh": "仪式；惯例",
+    "examples": [
+      "The morning tea ritual is an important part of Japanese culture.",
+      "Wedding rituals vary significantly from one culture to another."
+    ],
+    "collocations": ["religious ritual", "daily ritual", "ritual ceremony"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sacred",
+    "word": "sacred",
+    "phonetic": "/ˈseɪkrɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "regarded with great respect and reverence; connected with God or a deity",
+    "definitionZh": "神圣的；庄严的",
+    "examples": [
+      "The river is considered sacred by the local indigenous community.",
+      "Sacred texts provide guidance and wisdom for religious followers."
+    ],
+    "collocations": ["sacred place", "sacred text", "sacred tradition"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sanctuary",
+    "word": "sanctuary",
+    "phonetic": "/ˈsæŋktʃuəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place of refuge or safety; a holy place or a nature reserve",
+    "definitionZh": "圣所；庇护所；保护区",
+    "examples": [
+      "The wildlife sanctuary protects endangered species from poaching.",
+      "The church served as a sanctuary for refugees during the conflict."
+    ],
+    "collocations": ["wildlife sanctuary", "bird sanctuary", "find sanctuary"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sculpture",
+    "word": "sculpture",
+    "phonetic": "/ˈskʌlptʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art of making three-dimensional forms, or a work of art made in this way",
+    "definitionZh": "雕塑；雕刻品",
+    "examples": [
+      "The park features a modern sculpture by a world-famous artist.",
+      "Ancient Greek sculpture is admired for its realistic depiction of the human form."
+    ],
+    "collocations": ["bronze sculpture", "marble sculpture", "sculpture exhibition"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shrine",
+    "word": "shrine",
+    "phonetic": "/ʃraɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place regarded as holy because of its association with a sacred person or relic",
+    "definitionZh": "神殿；圣地",
+    "examples": [
+      "Thousands of worshippers visit the shrine during the annual pilgrimage.",
+      "The shrine at the top of the mountain has been a place of worship for centuries."
+    ],
+    "collocations": ["holy shrine", "Shinto shrine", "visit a shrine"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-silk",
+    "word": "silk",
+    "phonetic": "/sɪlk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fine soft thread produced by silkworms, used to make fabric",
+    "definitionZh": "丝绸；蚕丝",
+    "examples": [
+      "The Silk Road was an ancient trade route connecting China to the Mediterranean.",
+      "She wore a beautiful silk dress to the cultural gala."
+    ],
+    "collocations": ["silk fabric", "silk road", "silk scarf"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-souvenir",
+    "word": "souvenir",
+    "phonetic": "/ˌsuːvəˈnɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an object purchased or kept as a reminder of a place or event",
+    "definitionZh": "纪念品",
+    "examples": [
+      "She bought a small ceramic vase as a souvenir from her trip to Italy.",
+      "The souvenir shop near the temple sells traditional handicrafts."
+    ],
+    "collocations": ["souvenir shop", "buy a souvenir", "tourist souvenir"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spectacle",
+    "word": "spectacle",
+    "phonetic": "/ˈspektəkl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a visually striking performance or display; an impressive sight",
+    "definitionZh": "壮观的场面；奇观",
+    "examples": [
+      "The fireworks display was a spectacular spectacle enjoyed by thousands.",
+      "The opening ceremony of the Olympics is always a grand spectacle."
+    ],
+    "collocations": ["grand spectacle", "visual spectacle", "spectacle of"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-symphony",
+    "word": "symphony",
+    "phonetic": "/ˈsɪmfəni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an elaborate musical composition for a full orchestra, typically in four movements",
+    "definitionZh": "交响乐；交响曲",
+    "examples": [
+      "Beethoven's Fifth Symphony is one of the most recognized pieces of classical music.",
+      "The symphony orchestra performed to a packed concert hall."
+    ],
+    "collocations": ["symphony orchestra", "symphony concert", "classical symphony"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-taboo",
+    "word": "taboo",
+    "phonetic": "/təˈbuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a social or religious custom prohibiting a particular practice or association",
+    "definitionZh": "禁忌；忌讳",
+    "examples": [
+      "Discussing money openly is considered a taboo in some cultures.",
+      "The film challenges social taboos surrounding mental health."
+    ],
+    "collocations": ["social taboo", "cultural taboo", "break a taboo"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tapestry",
+    "word": "tapestry",
+    "phonetic": "/ˈtæpɪstri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of thick textile fabric with pictures or designs woven into it",
+    "definitionZh": "挂毯；织锦",
+    "examples": [
+      "The medieval tapestry depicts scenes from the Battle of Hastings.",
+      "The rich tapestry of cultures in the city makes it a vibrant place to live."
+    ],
+    "collocations": ["medieval tapestry", "woven tapestry", "tapestry of life"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-temple",
+    "word": "temple",
+    "phonetic": "/ˈtempl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a building devoted to the worship of a god or gods",
+    "definitionZh": "寺庙；神殿",
+    "examples": [
+      "The ancient temple was built over two thousand years ago.",
+      "Visitors must remove their shoes before entering the temple."
+    ],
+    "collocations": ["Buddhist temple", "ancient temple", "temple grounds"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-theatrical",
+    "word": "theatrical",
+    "phonetic": "/θiˈætrɪkl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to acting or the theater; exaggerated or dramatic in manner",
+    "definitionZh": "戏剧的；夸张的",
+    "examples": [
+      "The theatrical performance received standing ovations every night.",
+      "His theatrical gestures amused the audience during the speech."
+    ],
+    "collocations": ["theatrical performance", "theatrical production", "theatrical style"],
+    "difficulty": 3,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tomb",
+    "word": "tomb",
+    "phonetic": "/tuːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large vault or chamber for burying the dead",
+    "definitionZh": "坟墓；陵墓",
+    "examples": [
+      "The pharaoh's tomb was discovered deep inside the pyramid.",
+      "The tomb of the unknown soldier is a national monument of remembrance."
+    ],
+    "collocations": ["ancient tomb", "royal tomb", "tomb stone"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tradition",
+    "word": "tradition",
+    "phonetic": "/trəˈdɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a custom or belief passed down within a group across generations",
+    "definitionZh": "传统；惯例",
+    "examples": [
+      "The tradition of gathering for a family dinner on holidays dates back generations.",
+      "Many traditions are being revived as communities seek to preserve their cultural identity."
+    ],
+    "collocations": ["cultural tradition", "family tradition", "oral tradition"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tribal",
+    "word": "tribal",
+    "phonetic": "/ˈtraɪbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or characteristic of a tribe or tribes",
+    "definitionZh": "部落的；部族的",
+    "examples": [
+      "Tribal dances are performed during important community celebrations.",
+      "The tribal council makes decisions that affect the entire community."
+    ],
+    "collocations": ["tribal leader", "tribal culture", "tribal community"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-worship",
+    "word": "worship",
+    "phonetic": "/ˈwɜːrʃɪp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to show reverence and adoration for a deity or sacred object",
+    "definitionZh": "崇拜；礼拜",
+    "examples": [
+      "Millions of people worship at temples and churches around the world.",
+      "The ancient civilization worshipped the sun as their supreme god."
+    ],
+    "collocations": ["worship God", "place of worship", "worship service"],
+    "difficulty": 2,
+    "tags": ["society", "culture"],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

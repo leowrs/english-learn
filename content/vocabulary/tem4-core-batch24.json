@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-abdomen",
+    "word": "abdomen",
+    "phonetic": "/ˈæbdəmən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the part of the body containing the stomach, intestines, and other organs",
+    "definitionZh": "腹部",
+    "examples": [
+      "The patient complained of severe pain in the lower abdomen.",
+      "The surgeon made a small incision in the abdomen to perform the operation."
+    ],
+    "collocations": [
+      "lower abdomen",
+      "abdominal pain",
+      "abdomen area"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ailment",
+    "word": "ailment",
+    "phonetic": "/ˈeɪlmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an illness, typically a minor one",
+    "definitionZh": "疾病；小病",
+    "examples": [
+      "Common ailments such as colds and headaches can often be treated at home.",
+      "The doctor treats a wide range of ailments in her clinic."
+    ],
+    "collocations": [
+      "common ailment",
+      "minor ailment",
+      "chronic ailment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-allergy",
+    "word": "allergy",
+    "phonetic": "/ˈælərdʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an abnormal immune reaction to a substance that is harmless to most people",
+    "definitionZh": "过敏；过敏症",
+    "examples": [
+      "She has a severe allergy to peanuts and must carry an EpiPen at all times.",
+      "Seasonal allergies affect millions of people during spring."
+    ],
+    "collocations": [
+      "food allergy",
+      "allergy symptoms",
+      "allergic reaction"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-amputation",
+    "word": "amputation",
+    "phonetic": "/ˌæmpjʊˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the surgical removal of a limb or other body part",
+    "definitionZh": "截肢；切断",
+    "examples": [
+      "The infection was so severe that amputation of the leg was necessary.",
+      "Advances in prosthetics have greatly improved life after amputation."
+    ],
+    "collocations": [
+      "leg amputation",
+      "surgical amputation",
+      "amputation surgery"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anaesthesia",
+    "word": "anaesthesia",
+    "phonetic": "/ˌænəsˈθiːziə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of controlled, temporary loss of sensation or awareness induced for medical purposes",
+    "definitionZh": "麻醉",
+    "examples": [
+      "The patient was placed under general anaesthesia before the surgery.",
+      "Local anaesthesia numbs only the area being treated."
+    ],
+    "collocations": [
+      "general anaesthesia",
+      "local anaesthesia",
+      "under anaesthesia"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anatomy",
+    "word": "anatomy",
+    "phonetic": "/əˈnætəmi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of science concerned with the bodily structure of humans and animals",
+    "definitionZh": "解剖学；解剖结构",
+    "examples": [
+      "Medical students spend their first year studying human anatomy.",
+      "A detailed knowledge of anatomy is essential for surgeons."
+    ],
+    "collocations": [
+      "human anatomy",
+      "study anatomy",
+      "anatomy class"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-antibiotic",
+    "word": "antibiotic",
+    "phonetic": "/ˌæntɪbaɪˈɒtɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a medicine that inhibits the growth of or destroys bacteria",
+    "definitionZh": "抗生素",
+    "examples": [
+      "The doctor prescribed antibiotics to treat the bacterial infection.",
+      "Overuse of antibiotics has led to the rise of drug-resistant bacteria."
+    ],
+    "collocations": [
+      "prescribe antibiotics",
+      "antibiotic resistance",
+      "antibiotic treatment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-antibody",
+    "word": "antibody",
+    "phonetic": "/ˈæntɪbɒdi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a protein produced by the immune system to neutralize pathogens",
+    "definitionZh": "抗体",
+    "examples": [
+      "Vaccines work by stimulating the body to produce antibodies.",
+      "The blood test checks for antibodies against the virus."
+    ],
+    "collocations": [
+      "produce antibodies",
+      "antibody test",
+      "antibody response"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-artery",
+    "word": "artery",
+    "phonetic": "/ˈɑːrtəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large blood vessel that carries blood from the heart to the rest of the body",
+    "definitionZh": "动脉",
+    "examples": [
+      "The coronary arteries supply blood to the heart muscle.",
+      "A blocked artery can lead to a heart attack or stroke."
+    ],
+    "collocations": [
+      "coronary artery",
+      "blocked artery",
+      "artery wall"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-asthma",
+    "word": "asthma",
+    "phonetic": "/ˈæzmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a respiratory condition marked by attacks of difficulty in breathing",
+    "definitionZh": "哮喘",
+    "examples": [
+      "Air pollution can trigger asthma attacks in sensitive individuals.",
+      "The child uses an inhaler to manage her asthma symptoms."
+    ],
+    "collocations": [
+      "asthma attack",
+      "asthma symptoms",
+      "asthma inhaler"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bandage",
+    "word": "bandage",
+    "phonetic": "/ˈbændɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strip of material used to bind a wound or protect an injured part of the body",
+    "definitionZh": "绷带",
+    "examples": [
+      "The nurse applied a clean bandage to the wound.",
+      "He wrapped the sprained ankle tightly with a bandage."
+    ],
+    "collocations": [
+      "apply a bandage",
+      "bandage wound",
+      "sterile bandage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-benign",
+    "word": "benign",
+    "phonetic": "/bɪˈnaɪn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not harmful or cancerous; not threatening to health",
+    "definitionZh": "良性的；无害的",
+    "examples": [
+      "The biopsy confirmed that the tumor was benign.",
+      "Most benign tumors do not require surgical removal."
+    ],
+    "collocations": [
+      "benign tumor",
+      "benign growth",
+      "benign condition"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biopsy",
+    "word": "biopsy",
+    "phonetic": "/ˈbaɪɒpsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an examination of tissue removed from a living body to discover the presence of disease",
+    "definitionZh": "活组织检查；活检",
+    "examples": [
+      "The doctor ordered a biopsy to determine whether the lump was cancerous.",
+      "The biopsy results showed no signs of malignancy."
+    ],
+    "collocations": [
+      "tissue biopsy",
+      "biopsy results",
+      "perform a biopsy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blister",
+    "word": "blister",
+    "phonetic": "/ˈblɪstər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small bubble on the skin filled with fluid, caused by friction, burning, or infection",
+    "definitionZh": "水泡；水疱",
+    "examples": [
+      "New shoes gave her painful blisters on both feet.",
+      "Burns often cause blisters on the affected area of skin."
+    ],
+    "collocations": [
+      "blood blister",
+      "blister on the skin",
+      "burst a blister"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bruise",
+    "word": "bruise",
+    "phonetic": "/bruːz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an injury appearing as a discolored area on the skin caused by a blow or impact",
+    "definitionZh": "淤伤；瘀青",
+    "examples": [
+      "The fall left a large bruise on her knee.",
+      "Ice can help reduce swelling and bruising after an injury."
+    ],
+    "collocations": [
+      "deep bruise",
+      "bruise easily",
+      "painful bruise"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cardiac",
+    "word": "cardiac",
+    "phonetic": "/ˈkɑːrdiæk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the heart",
+    "definitionZh": "心脏的",
+    "examples": [
+      "The patient was admitted to the cardiac care unit after the heart attack.",
+      "Regular exercise reduces the risk of cardiac disease."
+    ],
+    "collocations": [
+      "cardiac arrest",
+      "cardiac surgery",
+      "cardiac care"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cartilage",
+    "word": "cartilage",
+    "phonetic": "/ˈkɑːrtɪlɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "firm, flexible connective tissue found in joints and other body structures",
+    "definitionZh": "软骨",
+    "examples": [
+      "The athlete tore the cartilage in his knee during the match.",
+      "Cartilage acts as a cushion between bones in the joints."
+    ],
+    "collocations": [
+      "knee cartilage",
+      "cartilage damage",
+      "cartilage repair"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-casualty",
+    "word": "casualty",
+    "phonetic": "/ˈkæʒuəlti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person killed or injured in an accident or war; the emergency department of a hospital",
+    "definitionZh": "伤亡人员；急诊室",
+    "examples": [
+      "The earthquake resulted in thousands of casualties.",
+      "The injured man was rushed to casualty for emergency treatment."
+    ],
+    "collocations": [
+      "civilian casualty",
+      "casualty department",
+      "casualty rate"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clinical",
+    "word": "clinical",
+    "phonetic": "/ˈklɪnɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the observation and treatment of patients rather than theory",
+    "definitionZh": "临床的",
+    "examples": [
+      "The drug is currently undergoing clinical trials.",
+      "Clinical evidence supports the effectiveness of the new treatment."
+    ],
+    "collocations": [
+      "clinical trial",
+      "clinical practice",
+      "clinical study"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clot",
+    "word": "clot",
+    "phonetic": "/klɒt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thick mass of coagulated blood",
+    "definitionZh": "血块；血栓",
+    "examples": [
+      "A blood clot in the brain can cause a stroke.",
+      "The medication helps prevent dangerous blood clots from forming."
+    ],
+    "collocations": [
+      "blood clot",
+      "clot formation",
+      "clot dissolving"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-colon",
+    "word": "colon",
+    "phonetic": "/ˈkoʊlən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the main part of the large intestine",
+    "definitionZh": "结肠",
+    "examples": [
+      "Colon cancer screening is recommended for adults over 50.",
+      "A healthy diet rich in fiber supports colon health."
+    ],
+    "collocations": [
+      "colon cancer",
+      "colon screening",
+      "colon health"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-concussion",
+    "word": "concussion",
+    "phonetic": "/kənˈkʌʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a temporary unconsciousness or confusion caused by a blow to the head",
+    "definitionZh": "脑震荡",
+    "examples": [
+      "The football player suffered a concussion during the game.",
+      "Doctors recommend rest and monitoring after a concussion."
+    ],
+    "collocations": [
+      "mild concussion",
+      "concussion symptoms",
+      "suffer a concussion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-congenital",
+    "word": "congenital",
+    "phonetic": "/kənˈdʒenɪtəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "present from birth, especially of a disease or condition",
+    "definitionZh": "先天的；天生的",
+    "examples": [
+      "The baby was born with a congenital heart defect.",
+      "Congenital conditions may be inherited or caused by environmental factors."
+    ],
+    "collocations": [
+      "congenital defect",
+      "congenital disease",
+      "congenital abnormality"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contagious",
+    "word": "contagious",
+    "phonetic": "/kənˈteɪdʒəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "able to be spread from one person to another by direct or indirect contact",
+    "definitionZh": "传染性的；有感染力的",
+    "examples": [
+      "The flu is highly contagious and spreads through respiratory droplets.",
+      "Patients with contagious diseases are isolated to prevent outbreaks."
+    ],
+    "collocations": [
+      "highly contagious",
+      "contagious disease",
+      "contagious infection"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cough",
+    "word": "cough",
+    "phonetic": "/kɒf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden expulsion of air from the lungs, typically to clear the airways",
+    "definitionZh": "咳嗽",
+    "examples": [
+      "A persistent cough can be a symptom of a more serious condition.",
+      "The doctor recommended cough medicine to relieve her symptoms."
+    ],
+    "collocations": [
+      "dry cough",
+      "persistent cough",
+      "cough medicine"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dehydration",
+    "word": "dehydration",
+    "phonetic": "/ˌdiːhaɪˈdreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the loss or removal of water from the body, potentially causing illness",
+    "definitionZh": "脱水",
+    "examples": [
+      "Dehydration is a common risk for athletes training in hot weather.",
+      "Symptoms of dehydration include dizziness, dry mouth, and fatigue."
+    ],
+    "collocations": [
+      "severe dehydration",
+      "dehydration symptoms",
+      "prevent dehydration"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dermatology",
+    "word": "dermatology",
+    "phonetic": "/ˌdɜːrməˈtɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of medicine concerned with the diagnosis and treatment of skin disorders",
+    "definitionZh": "皮肤科学；皮肤病学",
+    "examples": [
+      "She consulted a specialist in dermatology about her skin condition.",
+      "Dermatology covers diseases ranging from acne to skin cancer."
+    ],
+    "collocations": [
+      "dermatology clinic",
+      "dermatology specialist",
+      "cosmetic dermatology"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diagnose",
+    "word": "diagnose",
+    "phonetic": "/ˈdaɪəɡnoʊz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to identify the nature of an illness or problem by examination",
+    "definitionZh": "诊断",
+    "examples": [
+      "The doctor diagnosed the patient with pneumonia.",
+      "Early diagnosis of cancer significantly improves survival rates."
+    ],
+    "collocations": [
+      "diagnose a disease",
+      "correctly diagnose",
+      "difficult to diagnose"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dialysis",
+    "word": "dialysis",
+    "phonetic": "/daɪˈæləsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a medical procedure that filters waste from the blood when the kidneys cannot function properly",
+    "definitionZh": "透析；血液透析",
+    "examples": [
+      "The patient undergoes dialysis three times a week.",
+      "Kidney dialysis is necessary when kidney function drops below a critical level."
+    ],
+    "collocations": [
+      "kidney dialysis",
+      "dialysis treatment",
+      "dialysis machine"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diarrhea",
+    "word": "diarrhea",
+    "phonetic": "/ˌdaɪəˈriːə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a condition in which feces are discharged from the bowels frequently and in a liquid form",
+    "definitionZh": "腹泻",
+    "examples": [
+      "Contaminated water is a leading cause of diarrhea in developing countries.",
+      "The child was treated for diarrhea and dehydration."
+    ],
+    "collocations": [
+      "severe diarrhea",
+      "chronic diarrhea",
+      "cause diarrhea"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disinfect",
+    "word": "disinfect",
+    "phonetic": "/ˌdɪsɪnˈfekt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to clean something with chemicals to destroy bacteria and viruses",
+    "definitionZh": "消毒；杀菌",
+    "examples": [
+      "Hospital surfaces must be regularly disinfected to prevent the spread of infections.",
+      "She disinfected the wound before applying a bandage."
+    ],
+    "collocations": [
+      "disinfect surfaces",
+      "disinfect wounds",
+      "thoroughly disinfect"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disorder",
+    "word": "disorder",
+    "phonetic": "/dɪsˈɔːrdər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a condition that disrupts normal physical or mental functions",
+    "definitionZh": "障碍；紊乱；疾病",
+    "examples": [
+      "Eating disorders are serious conditions that require professional treatment.",
+      "The genetic disorder affects approximately one in every 2,000 births."
+    ],
+    "collocations": [
+      "mental disorder",
+      "genetic disorder",
+      "eating disorder"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dosage",
+    "word": "dosage",
+    "phonetic": "/ˈdoʊsɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the size or frequency of a dose of a medicine or drug",
+    "definitionZh": "剂量",
+    "examples": [
+      "The doctor adjusted the dosage of the medication to reduce side effects.",
+      "Always follow the recommended dosage on the medicine label."
+    ],
+    "collocations": [
+      "recommended dosage",
+      "dosage instructions",
+      "adjust dosage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-epidemic",
+    "word": "epidemic",
+    "phonetic": "/ˌepɪˈdemɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a widespread occurrence of an infectious disease in a community at a particular time",
+    "definitionZh": "流行病；传染病",
+    "examples": [
+      "The flu epidemic affected thousands of people across the country.",
+      "Public health measures helped contain the epidemic before it spread further."
+    ],
+    "collocations": [
+      "flu epidemic",
+      "epidemic outbreak",
+      "contain an epidemic"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fatigue",
+    "word": "fatigue",
+    "phonetic": "/fəˈtiːɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "extreme tiredness resulting from mental or physical exertion or illness",
+    "definitionZh": "疲劳；疲乏",
+    "examples": [
+      "Chronic fatigue can be a symptom of an underlying medical condition.",
+      "The long working hours caused severe fatigue among the staff."
+    ],
+    "collocations": [
+      "chronic fatigue",
+      "muscle fatigue",
+      "mental fatigue"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fever",
+    "word": "fever",
+    "phonetic": "/ˈfiːvər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an abnormally high body temperature, usually accompanying illness",
+    "definitionZh": "发烧；发热",
+    "examples": [
+      "The child had a high fever and was taken to the emergency room.",
+      "Fever is the body's natural response to fighting infection."
+    ],
+    "collocations": [
+      "high fever",
+      "fever symptoms",
+      "reduce fever"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fracture",
+    "word": "fracture",
+    "phonetic": "/ˈfræktʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a break or crack in a bone",
+    "definitionZh": "骨折",
+    "examples": [
+      "The X-ray revealed a hairline fracture in her wrist.",
+      "Hip fractures are particularly common among elderly people."
+    ],
+    "collocations": [
+      "stress fracture",
+      "bone fracture",
+      "hairline fracture"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-germ",
+    "word": "germ",
+    "phonetic": "/dʒɜːrm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a microorganism, especially one that causes disease",
+    "definitionZh": "病菌；细菌",
+    "examples": [
+      "Washing your hands frequently helps prevent the spread of germs.",
+      "Germs can survive on surfaces for hours or even days."
+    ],
+    "collocations": [
+      "spread germs",
+      "kill germs",
+      "germ-free"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hemorrhage",
+    "word": "hemorrhage",
+    "phonetic": "/ˈhemərɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an escape of blood from a ruptured blood vessel",
+    "definitionZh": "出血；大出血",
+    "examples": [
+      "The patient suffered a brain hemorrhage and was rushed to the hospital.",
+      "Internal hemorrhage can be life-threatening if not treated immediately."
+    ],
+    "collocations": [
+      "brain hemorrhage",
+      "internal hemorrhage",
+      "hemorrhage control"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hygiene",
+    "word": "hygiene",
+    "phonetic": "/ˈhaɪdʒiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "conditions or practices conducive to maintaining health and preventing disease",
+    "definitionZh": "卫生；保健",
+    "examples": [
+      "Good personal hygiene is essential for preventing the spread of disease.",
+      "The restaurant was shut down due to poor hygiene standards."
+    ],
+    "collocations": [
+      "personal hygiene",
+      "food hygiene",
+      "hygiene standards"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-implant",
+    "word": "implant",
+    "phonetic": "/ˈɪmplænt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing implanted in the body, especially a piece of tissue or a medical device",
+    "definitionZh": "植入物；植入体",
+    "examples": [
+      "The dental implant replaced her missing tooth.",
+      "Cochlear implants have helped many deaf individuals regain hearing."
+    ],
+    "collocations": [
+      "dental implant",
+      "cochlear implant",
+      "implant surgery"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-incision",
+    "word": "incision",
+    "phonetic": "/ɪnˈsɪʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a surgical cut made in skin or flesh",
+    "definitionZh": "切口；切开",
+    "examples": [
+      "The surgeon made a small incision to insert the laparoscope.",
+      "The incision healed quickly with minimal scarring."
+    ],
+    "collocations": [
+      "surgical incision",
+      "small incision",
+      "make an incision"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infection",
+    "word": "infection",
+    "phonetic": "/ɪnˈfekʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of being invaded and multiplied by pathogenic microorganisms",
+    "definitionZh": "感染；传染",
+    "examples": [
+      "The wound became red and swollen, indicating a possible infection.",
+      "Respiratory infections are more common during the winter months."
+    ],
+    "collocations": [
+      "bacterial infection",
+      "viral infection",
+      "infection control"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inflammation",
+    "word": "inflammation",
+    "phonetic": "/ˌɪnfləˈmeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a localized physical condition with redness, swelling, heat, and pain",
+    "definitionZh": "炎症；发炎",
+    "examples": [
+      "Inflammation of the joints is a common symptom of arthritis.",
+      "Anti-inflammatory drugs are used to reduce pain and inflammation."
+    ],
+    "collocations": [
+      "chronic inflammation",
+      "reduce inflammation",
+      "inflammation response"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inject",
+    "word": "inject",
+    "phonetic": "/ɪnˈdʒekt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to introduce a substance into the body with a syringe",
+    "definitionZh": "注射",
+    "examples": [
+      "The nurse injected the vaccine into the patient's upper arm.",
+      "Insulin must be injected at the same time each day."
+    ],
+    "collocations": [
+      "inject medicine",
+      "inject insulin",
+      "inject intravenously"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inpatient",
+    "word": "inpatient",
+    "phonetic": "/ˈɪnpeɪʃənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a patient who is admitted to a hospital for treatment and stays overnight",
+    "definitionZh": "住院病人",
+    "examples": [
+      "The hospital has 200 beds for inpatients.",
+      "Inpatient treatment allows doctors to monitor patients around the clock."
+    ],
+    "collocations": [
+      "inpatient care",
+      "inpatient treatment",
+      "inpatient ward"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intestine",
+    "word": "intestine",
+    "phonetic": "/ɪnˈtestɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the long tube-like organ in the body where food is digested and absorbed",
+    "definitionZh": "肠",
+    "examples": [
+      "Nutrients are primarily absorbed in the small intestine.",
+      "The large intestine absorbs water from undigested food."
+    ],
+    "collocations": [
+      "small intestine",
+      "large intestine",
+      "intestinal tract"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-kidney",
+    "word": "kidney",
+    "phonetic": "/ˈkɪdni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "each of a pair of organs that filter waste products from the blood and produce urine",
+    "definitionZh": "肾脏",
+    "examples": [
+      "The patient is waiting for a kidney transplant.",
+      "Kidney stones can cause severe pain in the lower back."
+    ],
+    "collocations": [
+      "kidney failure",
+      "kidney transplant",
+      "kidney stone"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ligament",
+    "word": "ligament",
+    "phonetic": "/ˈlɪɡəmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short band of tough flexible tissue connecting bones or cartilage at a joint",
+    "definitionZh": "韧带",
+    "examples": [
+      "She tore a ligament in her ankle while playing basketball.",
+      "Ligament injuries often require months of rehabilitation."
+    ],
+    "collocations": [
+      "torn ligament",
+      "knee ligament",
+      "ligament injury"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-liver",
+    "word": "liver",
+    "phonetic": "/ˈlɪvər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large organ in the body that cleans the blood and produces bile",
+    "definitionZh": "肝脏",
+    "examples": [
+      "Excessive alcohol consumption can damage the liver.",
+      "The liver plays a vital role in metabolizing drugs and toxins."
+    ],
+    "collocations": [
+      "liver disease",
+      "liver transplant",
+      "liver function"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lung",
+    "word": "lung",
+    "phonetic": "/lʌŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "each of the pair of organs in the chest that allow breathing",
+    "definitionZh": "肺",
+    "examples": [
+      "Smoking causes serious damage to the lungs.",
+      "Lung cancer is one of the most common types of cancer worldwide."
+    ],
+    "collocations": [
+      "lung cancer",
+      "lung disease",
+      "lung capacity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-malignant",
+    "word": "malignant",
+    "phonetic": "/məˈlɪɡnənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "tending to invade normal tissue or to recur after removal; cancerous",
+    "definitionZh": "恶性的",
+    "examples": [
+      "The biopsy revealed that the tumor was malignant.",
+      "Early detection of malignant growths increases the chance of successful treatment."
+    ],
+    "collocations": [
+      "malignant tumor",
+      "malignant growth",
+      "malignant cells"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nausea",
+    "word": "nausea",
+    "phonetic": "/ˈnɔːziə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a feeling of sickness with an inclination to vomit",
+    "definitionZh": "恶心；反胃",
+    "examples": [
+      "Nausea and dizziness are common side effects of the medication.",
+      "She felt waves of nausea during the turbulent flight."
+    ],
+    "collocations": [
+      "feel nausea",
+      "nausea and vomiting",
+      "severe nausea"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neurology",
+    "word": "neurology",
+    "phonetic": "/njʊˈrɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of medicine dealing with disorders of the nervous system",
+    "definitionZh": "神经学；神经病学",
+    "examples": [
+      "She was referred to the neurology department for her persistent headaches.",
+      "Advances in neurology have improved treatment for conditions like epilepsy."
+    ],
+    "collocations": [
+      "neurology department",
+      "neurology specialist",
+      "clinical neurology"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ointment",
+    "word": "ointment",
+    "phonetic": "/ˈɔɪntmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a smooth oily preparation applied to the skin for medicinal purposes",
+    "definitionZh": "药膏；油膏",
+    "examples": [
+      "Apply the ointment to the affected area twice daily.",
+      "The antibiotic ointment helped the wound heal faster."
+    ],
+    "collocations": [
+      "apply ointment",
+      "antibiotic ointment",
+      "skin ointment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-operate",
+    "word": "operate",
+    "phonetic": "/ˈɒpəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to perform surgery on a patient",
+    "definitionZh": "做手术；动手术",
+    "examples": [
+      "The surgeon operated on the patient for six hours.",
+      "Doctors decided to operate immediately to remove the tumor."
+    ],
+    "collocations": [
+      "operate on a patient",
+      "operate immediately",
+      "emergency operation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-organ",
+    "word": "organ",
+    "phonetic": "/ˈɔːrɡən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a part of the body that has a particular function, such as the heart or lungs",
+    "definitionZh": "器官",
+    "examples": [
+      "The heart is a vital organ that pumps blood throughout the body.",
+      "Organ donation can save the lives of critically ill patients."
+    ],
+    "collocations": [
+      "vital organ",
+      "organ transplant",
+      "organ donation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outpatient",
+    "word": "outpatient",
+    "phonetic": "/ˈaʊtpeɪʃənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a patient who receives medical treatment without being admitted to a hospital",
+    "definitionZh": "门诊病人",
+    "examples": [
+      "The procedure can be performed on an outpatient basis.",
+      "The outpatient clinic handles over 200 appointments per day."
+    ],
+    "collocations": [
+      "outpatient clinic",
+      "outpatient surgery",
+      "outpatient care"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-painkiller",
+    "word": "painkiller",
+    "phonetic": "/ˈpeɪnkɪlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a medicine used to relieve pain",
+    "definitionZh": "止痛药",
+    "examples": [
+      "The doctor prescribed strong painkillers after the surgery.",
+      "Over-the-counter painkillers can help with minor headaches."
+    ],
+    "collocations": [
+      "take painkillers",
+      "strong painkiller",
+      "painkiller medication"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pandemic",
+    "word": "pandemic",
+    "phonetic": "/pænˈdemɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a disease prevalent over a whole country or the world",
+    "definitionZh": "大流行病；全球性流行病",
+    "examples": [
+      "The pandemic disrupted economies and daily life across the globe.",
+      "Governments implemented lockdowns to slow the spread of the pandemic."
+    ],
+    "collocations": [
+      "global pandemic",
+      "pandemic response",
+      "pandemic preparedness"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pathogen",
+    "word": "pathogen",
+    "phonetic": "/ˈpæθədʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a bacterium, virus, or other microorganism that can cause disease",
+    "definitionZh": "病原体",
+    "examples": [
+      "The water treatment plant removes pathogens to make the water safe to drink.",
+      "New pathogens emerge when viruses mutate and cross species barriers."
+    ],
+    "collocations": [
+      "harmful pathogen",
+      "pathogen detection",
+      "waterborne pathogen"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pediatrics",
+    "word": "pediatrics",
+    "phonetic": "/ˌpiːdiˈætrɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of medicine dealing with children and their diseases",
+    "definitionZh": "儿科学",
+    "examples": [
+      "She specialized in pediatrics and now runs a children's clinic.",
+      "Pediatrics covers the health of infants, children, and adolescents."
+    ],
+    "collocations": [
+      "pediatrics department",
+      "pediatrics specialist",
+      "pediatrics ward"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pharmacy",
+    "word": "pharmacy",
+    "phonetic": "/ˈfɑːrməsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a store where medicinal drugs are prepared and sold; the science of preparing medicines",
+    "definitionZh": "药房；药学",
+    "examples": [
+      "She picked up her prescription from the local pharmacy.",
+      "He studied pharmacy at university and now works in a hospital."
+    ],
+    "collocations": [
+      "local pharmacy",
+      "pharmacy degree",
+      "hospital pharmacy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-physician",
+    "word": "physician",
+    "phonetic": "/fɪˈzɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person qualified to practise medicine, especially one who specializes in diagnosis and treatment",
+    "definitionZh": "医生；内科医生",
+    "examples": [
+      "The physician examined the patient and ordered a series of tests.",
+      "She consulted her physician about the recurring stomach pain."
+    ],
+    "collocations": [
+      "family physician",
+      "attending physician",
+      "consult a physician"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pneumonia",
+    "word": "pneumonia",
+    "phonetic": "/njuːˈmoʊniə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a lung infection that causes inflammation and fluid buildup in the air sacs",
+    "definitionZh": "肺炎",
+    "examples": [
+      "The elderly man was hospitalized with severe pneumonia.",
+      "Pneumonia can be caused by bacteria, viruses, or fungi."
+    ],
+    "collocations": [
+      "bacterial pneumonia",
+      "viral pneumonia",
+      "pneumonia vaccine"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prescription",
+    "word": "prescription",
+    "phonetic": "/prɪˈskrɪpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a doctor's written instruction for the preparation and use of a medicine",
+    "definitionZh": "处方；药方",
+    "examples": [
+      "You need a prescription from your doctor to buy this medication.",
+      "The pharmacist filled the prescription and explained the dosage."
+    ],
+    "collocations": [
+      "prescription drug",
+      "write a prescription",
+      "prescription medicine"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prosthesis",
+    "word": "prosthesis",
+    "phonetic": "/prɒsˈθiːsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an artificial body part, such as a limb, tooth, or eye",
+    "definitionZh": "假肢；假体",
+    "examples": [
+      "Modern prostheses allow amputees to walk and run with surprising agility.",
+      "The patient was fitted with a prosthesis after the amputation."
+    ],
+    "collocations": [
+      "limb prosthesis",
+      "prosthesis fitting",
+      "artificial prosthesis"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pulse",
+    "word": "pulse",
+    "phonetic": "/pʌls/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the rhythmic throbbing of the arteries as blood is pumped through them",
+    "definitionZh": "脉搏；脉率",
+    "examples": [
+      "The nurse checked the patient's pulse and blood pressure.",
+      "A resting pulse rate of 60 to 100 beats per minute is considered normal."
+    ],
+    "collocations": [
+      "check pulse",
+      "pulse rate",
+      "rapid pulse"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-quarantine",
+    "word": "quarantine",
+    "phonetic": "/ˈkwɒrəntiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a period of isolation imposed to prevent the spread of disease",
+    "definitionZh": "隔离；检疫",
+    "examples": [
+      "Travelers from affected regions were placed in quarantine for 14 days.",
+      "Quarantine measures helped slow the spread of the virus."
+    ],
+    "collocations": [
+      "quarantine period",
+      "quarantine measures",
+      "self-quarantine"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-radiology",
+    "word": "radiology",
+    "phonetic": "/ˌreɪdiˈɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of medicine that uses imaging technology to diagnose and treat disease",
+    "definitionZh": "放射学；影像学",
+    "examples": [
+      "The radiology department uses MRI and CT scans to diagnose conditions.",
+      "She works as a technician in the hospital's radiology unit."
+    ],
+    "collocations": [
+      "radiology department",
+      "diagnostic radiology",
+      "radiology report"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rash",
+    "word": "rash",
+    "phonetic": "/ræʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of redness and spots on the skin, caused by illness or allergy",
+    "definitionZh": "皮疹；疹子",
+    "examples": [
+      "The medication caused a skin rash as a side effect.",
+      "A rash appeared on her arms after she touched the poison ivy."
+    ],
+    "collocations": [
+      "skin rash",
+      "allergic rash",
+      "develop a rash"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-relapse",
+    "word": "relapse",
+    "phonetic": "/rɪˈlæps/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deterioration in health after a temporary improvement",
+    "definitionZh": "复发；旧病复发",
+    "examples": [
+      "The patient suffered a relapse after stopping medication too early.",
+      "Careful monitoring is needed to prevent a relapse of the disease."
+    ],
+    "collocations": [
+      "suffer a relapse",
+      "prevent relapse",
+      "risk of relapse"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scalpel",
+    "word": "scalpel",
+    "phonetic": "/ˈskælpəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small sharp knife used by a surgeon for making incisions",
+    "definitionZh": "手术刀",
+    "examples": [
+      "The surgeon carefully guided the scalpel along the incision line.",
+      "Precision with a scalpel is one of the most important surgical skills."
+    ],
+    "collocations": [
+      "surgical scalpel",
+      "scalpel blade",
+      "scalpel incision"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spine",
+    "word": "spine",
+    "phonetic": "/spaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the series of vertebrae in the back that encloses the spinal cord; the backbone",
+    "definitionZh": "脊柱；脊椎",
+    "examples": [
+      "A herniated disc in the spine can cause severe back pain.",
+      "Good posture helps protect the spine from damage."
+    ],
+    "collocations": [
+      "spinal cord",
+      "spine injury",
+      "spine surgery"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sterilize",
+    "word": "sterilize",
+    "phonetic": "/ˈsterɪlaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something free from bacteria or other living microorganisms",
+    "definitionZh": "消毒；灭菌",
+    "examples": [
+      "All surgical instruments must be sterilized before use.",
+      "The water was sterilized by boiling before being given to the patients."
+    ],
+    "collocations": [
+      "sterilize equipment",
+      "sterilize instruments",
+      "properly sterilized"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stethoscope",
+    "word": "stethoscope",
+    "phonetic": "/ˈsteθəskoʊp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a medical instrument used for listening to sounds from the heart, lungs, or other organs",
+    "definitionZh": "听诊器",
+    "examples": [
+      "The doctor used a stethoscope to listen to the patient's heartbeat.",
+      "Every medical student learns how to use a stethoscope early in their training."
+    ],
+    "collocations": [
+      "use a stethoscope",
+      "stethoscope examination",
+      "digital stethoscope"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stroke",
+    "word": "stroke",
+    "phonetic": "/stroʊk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden disruption of blood supply to the brain, causing loss of bodily functions",
+    "definitionZh": "中风；脑卒中",
+    "examples": [
+      "Quick treatment is essential when someone has a stroke.",
+      "High blood pressure is a major risk factor for stroke."
+    ],
+    "collocations": [
+      "suffer a stroke",
+      "stroke symptoms",
+      "stroke prevention"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-surgeon",
+    "word": "surgeon",
+    "phonetic": "/ˈsɜːrdʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a doctor who is qualified to perform surgery",
+    "definitionZh": "外科医生",
+    "examples": [
+      "The surgeon performed a successful heart bypass operation.",
+      "She is one of the most skilled brain surgeons in the country."
+    ],
+    "collocations": [
+      "brain surgeon",
+      "heart surgeon",
+      "chief surgeon"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-swelling",
+    "word": "swelling",
+    "phonetic": "/ˈswelɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an abnormal enlargement of a part of the body, typically caused by fluid buildup",
+    "definitionZh": "肿胀；肿块",
+    "examples": [
+      "Apply ice to reduce the swelling in the injured ankle.",
+      "The swelling around the wound indicated a possible infection."
+    ],
+    "collocations": [
+      "reduce swelling",
+      "painful swelling",
+      "swelling and bruising"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syringe",
+    "word": "syringe",
+    "phonetic": "/sɪˈrɪndʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tube with a nozzle and piston used for injecting or withdrawing fluids",
+    "definitionZh": "注射器",
+    "examples": [
+      "The nurse prepared the syringe for the injection.",
+      "Used syringes must be disposed of in a sharps container."
+    ],
+    "collocations": [
+      "disposable syringe",
+      "syringe needle",
+      "fill a syringe"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tissue",
+    "word": "tissue",
+    "phonetic": "/ˈtɪʃuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "any distinct type of material of which animals or plants are made, consisting of specialized cells",
+    "definitionZh": "组织（生物学）",
+    "examples": [
+      "Muscle tissue allows the body to move.",
+      "The surgeon removed the damaged tissue from around the wound."
+    ],
+    "collocations": [
+      "soft tissue",
+      "muscle tissue",
+      "tissue damage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transplant",
+    "word": "transplant",
+    "phonetic": "/ˈtrænsplænt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an operation in which an organ or tissue is transferred from one body to another",
+    "definitionZh": "移植；器官移植",
+    "examples": [
+      "The heart transplant gave the patient a second chance at life.",
+      "There is a long waiting list for organ transplants."
+    ],
+    "collocations": [
+      "organ transplant",
+      "heart transplant",
+      "transplant surgery"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tumor",
+    "word": "tumor",
+    "phonetic": "/ˈtjuːmər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an abnormal growth of tissue that can be benign or malignant",
+    "definitionZh": "肿瘤",
+    "examples": [
+      "The MRI scan detected a small tumor in the patient's brain.",
+      "Not all tumors are cancerous; many are benign."
+    ],
+    "collocations": [
+      "brain tumor",
+      "benign tumor",
+      "malignant tumor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ultrasound",
+    "word": "ultrasound",
+    "phonetic": "/ˈʌltrəsaʊnd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a medical imaging technique using high-frequency sound waves to create images of the inside of the body",
+    "definitionZh": "超声波；超声检查",
+    "examples": [
+      "The ultrasound showed that the baby was developing normally.",
+      "Ultrasound is a safe, non-invasive diagnostic tool."
+    ],
+    "collocations": [
+      "ultrasound scan",
+      "ultrasound image",
+      "undergo ultrasound"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vein",
+    "word": "vein",
+    "phonetic": "/veɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a blood vessel that carries blood towards the heart",
+    "definitionZh": "静脉",
+    "examples": [
+      "The nurse drew blood from a vein in the patient's arm.",
+      "Varicose veins are swollen, twisted veins visible just under the skin."
+    ],
+    "collocations": [
+      "blood vein",
+      "varicose veins",
+      "vein injection"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ward",
+    "word": "ward",
+    "phonetic": "/wɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a room or section in a hospital for patients",
+    "definitionZh": "病房",
+    "examples": [
+      "The patient was moved to the recovery ward after surgery.",
+      "The maternity ward was busy with new arrivals."
+    ],
+    "collocations": [
+      "hospital ward",
+      "maternity ward",
+      "recovery ward"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wheelchair",
+    "word": "wheelchair",
+    "phonetic": "/ˈwiːltʃeər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chair fitted with wheels for use by a person who is unable to walk",
+    "definitionZh": "轮椅",
+    "examples": [
+      "The hospital provided a wheelchair for the patient's mobility.",
+      "Wheelchair accessibility is required in all public buildings."
+    ],
+    "collocations": [
+      "wheelchair access",
+      "electric wheelchair",
+      "wheelchair ramp"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-x-ray",
+    "word": "X-ray",
+    "phonetic": "/ˈeksreɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an electromagnetic wave of short wavelength used to see inside the body",
+    "definitionZh": "X光；X射线",
+    "examples": [
+      "The X-ray revealed a fracture in the patient's left arm.",
+      "Chest X-rays are commonly used to diagnose lung conditions."
+    ],
+    "collocations": [
+      "X-ray scan",
+      "chest X-ray",
+      "X-ray image"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anemia",
+    "word": "anemia",
+    "phonetic": "/əˈniːmiə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a condition in which the blood lacks enough healthy red blood cells",
+    "definitionZh": "贫血",
+    "examples": [
+      "Iron deficiency is the most common cause of anemia worldwide.",
+      "The patient's anemia was treated with iron supplements and dietary changes."
+    ],
+    "collocations": [
+      "iron-deficiency anemia",
+      "severe anemia",
+      "anemia symptoms"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-catheter",
+    "word": "catheter",
+    "phonetic": "/ˈkæθɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thin tube inserted into the body to remove or deliver fluids",
+    "definitionZh": "导管",
+    "examples": [
+      "A catheter was inserted into the patient's vein for intravenous medication.",
+      "The urinary catheter must be kept sterile to prevent infection."
+    ],
+    "collocations": [
+      "urinary catheter",
+      "insert a catheter",
+      "catheter care"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clavicle",
+    "word": "clavicle",
+    "phonetic": "/ˈklævɪkəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the bone connecting the breastbone to the shoulder; the collarbone",
+    "definitionZh": "锁骨",
+    "examples": [
+      "She fractured her clavicle in a skiing accident.",
+      "The clavicle is one of the most commonly broken bones in the human body."
+    ],
+    "collocations": [
+      "fractured clavicle",
+      "clavicle bone",
+      "broken clavicle"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endoscopy",
+    "word": "endoscopy",
+    "phonetic": "/enˈdɒskəpi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a medical procedure using a flexible tube with a camera to examine the inside of the body",
+    "definitionZh": "内窥镜检查",
+    "examples": [
+      "An endoscopy was performed to examine the lining of the stomach.",
+      "The doctor recommended an endoscopy to investigate the cause of the bleeding."
+    ],
+    "collocations": [
+      "upper endoscopy",
+      "endoscopy procedure",
+      "endoscopy results"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hematology",
+    "word": "hematology",
+    "phonetic": "/ˌhiːməˈtɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of medicine concerned with the study and treatment of blood disorders",
+    "definitionZh": "血液学",
+    "examples": [
+      "She specializes in hematology and treats patients with blood cancers.",
+      "The hematology department conducts research on blood clotting disorders."
+    ],
+    "collocations": [
+      "hematology department",
+      "hematology specialist",
+      "clinical hematology"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marrow",
+    "word": "marrow",
+    "phonetic": "/ˈmæroʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the soft tissue inside bones where blood cells are produced",
+    "definitionZh": "骨髓",
+    "examples": [
+      "Bone marrow transplants can be life-saving for patients with leukemia.",
+      "The marrow produces millions of new blood cells every day."
+    ],
+    "collocations": [
+      "bone marrow",
+      "marrow transplant",
+      "marrow donor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pathology",
+    "word": "pathology",
+    "phonetic": "/pəˈθɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of medicine concerned with the causes and effects of diseases",
+    "definitionZh": "病理学",
+    "examples": [
+      "The pathology report confirmed the tumor was benign.",
+      "She studied pathology to understand how diseases develop and spread."
+    ],
+    "collocations": [
+      "pathology report",
+      "clinical pathology",
+      "speech pathology"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pelvis",
+    "word": "pelvis",
+    "phonetic": "/ˈpelvɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the large bony structure at the base of the spine to which the legs are attached",
+    "definitionZh": "骨盆",
+    "examples": [
+      "The X-ray revealed a fracture in the patient's pelvis.",
+      "The pelvis supports the weight of the upper body and protects internal organs."
+    ],
+    "collocations": [
+      "pelvic bone",
+      "pelvic fracture",
+      "pelvis area"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tendon",
+    "word": "tendon",
+    "phonetic": "/ˈtendən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tough band of fibrous tissue connecting muscle to bone",
+    "definitionZh": "肌腱",
+    "examples": [
+      "The athlete tore his Achilles tendon during the race.",
+      "Tendons transmit the force of muscle contractions to move bones."
+    ],
+    "collocations": [
+      "torn tendon",
+      "Achilles tendon",
+      "tendon injury"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ulcer",
+    "word": "ulcer",
+    "phonetic": "/ˈʌlsər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an open sore on an external or internal surface of the body",
+    "definitionZh": "溃疡",
+    "examples": [
+      "Stress and poor diet can contribute to stomach ulcers.",
+      "The doctor prescribed medication to heal the peptic ulcer."
+    ],
+    "collocations": [
+      "stomach ulcer",
+      "peptic ulcer",
+      "mouth ulcer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-urology",
+    "word": "urology",
+    "phonetic": "/jʊˈrɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of medicine dealing with the urinary system and male reproductive organs",
+    "definitionZh": "泌尿科学",
+    "examples": [
+      "He was referred to the urology department for further examination.",
+      "Urology covers conditions affecting the kidneys, bladder, and urinary tract."
+    ],
+    "collocations": [
+      "urology department",
+      "urology specialist",
+      "urology clinic"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vertigo",
+    "word": "vertigo",
+    "phonetic": "/ˈvɜːrtɪɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sensation of dizziness and spinning, often caused by inner ear problems",
+    "definitionZh": "眩晕；头晕",
+    "examples": [
+      "The inner ear infection caused severe vertigo and nausea.",
+      "Vertigo can make it difficult to stand or walk without losing balance."
+    ],
+    "collocations": [
+      "severe vertigo",
+      "vertigo symptoms",
+      "vertigo attack"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "health",
+      "medicine"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "chapters": [
+    {
+      "id": "chapter-07",
+      "number": 7,
+      "title": "Helix's Shadow",
+      "titleZh": "螺旋之影",
+      "requiredSkills": { "grammar": 3 },
+      "characters": ["shenhe", "luyan", "suwan", "jibai", "peizheng"],
+      "nodes": [
+        {
+          "id": "c07-001",
+          "text": "A sharp bell rings through the Academy corridors—three short bursts followed by one long tone. The emergency assembly signal. Students pour from dormitories and study halls, whispering nervously. You haven't heard this bell since the day you arrived.",
+          "background": "academy-hall",
+          "nextNodeId": "c07-002"
+        },
+        {
+          "id": "c07-002",
+          "characterId": "shenhe",
+          "text": "Everyone, please gather in the main hall immediately. This is not a drill. I've received intelligence that demands the attention of every student and faculty member. What I'm about to share will change how we understand the threats facing this Academy.",
+          "expression": "serious",
+          "nextNodeId": "c07-003"
+        },
+        {
+          "id": "c07-003",
+          "characterId": "luyan",
+          "text": "I've never seen ShenHe this rattled. Whatever this is about, it's bigger than the Subjunctive Gate incident. Stay close—I have a bad feeling about this.",
+          "expression": "worried",
+          "nextNodeId": "c07-004"
+        },
+        {
+          "id": "c07-004",
+          "characterId": "suwan",
+          "text": "I've been cross-referencing the old archives since the Gate incident. There are references to an institution called Helix Academy—a rival school founded on the belief that language should be controlled, not shared. I thought they were disbanded centuries ago.",
+          "expression": "thoughtful",
+          "nextNodeId": "c07-005"
+        },
+        {
+          "id": "c07-005",
+          "characterId": "shenhe",
+          "text": "They weren't disbanded. They went underground. And now they've resurfaced. Our scouts detected organized Resonance signatures at the northern border—signatures that don't match any known Academy student. Helix Academy is active, and they're moving toward us.",
+          "expression": "serious",
+          "nextNodeId": "c07-006"
+        },
+        {
+          "id": "c07-006",
+          "characterId": "jibai",
+          "text": "I can confirm what ShenHe says. In fact, I can do more than that. I know exactly what Helix wants, because until six months ago... I was one of them.",
+          "expression": "serious",
+          "nextNodeId": "c07-007"
+        },
+        {
+          "id": "c07-007",
+          "text": "A stunned silence falls over the assembly hall. Students exchange shocked glances. JiBai stands rigid, his jaw set, as dozens of eyes turn toward him with suspicion and disbelief.",
+          "background": "academy-hall",
+          "nextNodeId": "c07-008"
+        },
+        {
+          "id": "c07-008",
+          "characterId": "jibai",
+          "text": "Helix Academy recruited me when I was fourteen. They identified my Resonance ability and trained me to weaponize it—to use grammar as a tool of domination rather than understanding. I transferred here to escape them, but they never truly let anyone leave.",
+          "expression": "sad",
+          "nextNodeId": "c07-009"
+        },
+        {
+          "id": "c07-009",
+          "characterId": "luyan",
+          "text": "You've been lying to us this entire time? Every confrontation, every power play—was that Helix's influence, or just you? How can we trust anything you say now?",
+          "expression": "angry",
+          "nextNodeId": "c07-010"
+        },
+        {
+          "id": "c07-010",
+          "characterId": "jibai",
+          "text": "I deserved that. But think—why would I reveal this now if I were still working for them? Helix intercepted communications about the Subjunctive Gate. They want to seize it and use its power to rewrite the rules of Resonance itself. I have a coded message from their scouts. It details their plan of attack.",
+          "expression": "determined",
+          "nextNodeId": "c07-011"
+        },
+        {
+          "id": "c07-011",
+          "characterId": "peizheng",
+          "text": "Show us the message. If it's encoded in Helix's cipher system, I may be able to verify its authenticity. I encountered their methods during my own... dealings with forces beyond this Academy.",
+          "expression": "thoughtful",
+          "nextNodeId": "c07-012"
+        },
+        {
+          "id": "c07-012",
+          "text": "JiBai produces a folded parchment covered in dense, interlocking grammatical structures—sentences nested within sentences, conditional clauses wrapped around imperatives. The Helix cipher transforms meaning through syntactic complexity. You must parse its grammar to decode the message.",
+          "triggerChallenge": {
+            "type": "grammar",
+            "difficulty": 4
+          },
+          "nextNodeId": "c07-013"
+        },
+        {
+          "id": "c07-013",
+          "characterId": "suwan",
+          "text": "The decoded message confirms it. Helix is sending a strike team—five Resonance operatives, arriving within two days. Their primary objective is the Subjunctive Gate. Secondary objective: recruit or neutralize any students with strong Resonance abilities.",
+          "expression": "worried",
+          "nextNodeId": "c07-014"
+        },
+        {
+          "id": "c07-014",
+          "characterId": "peizheng",
+          "text": "The cipher is genuine. I've seen Helix's encoding methods before. JiBai is telling the truth—at least about this message. The question now is what we do about it.",
+          "expression": "serious",
+          "nextNodeId": "c07-015"
+        },
+        {
+          "id": "c07-015",
+          "characterId": "shenhe",
+          "text": "We have two days to prepare. JiBai knows their tactics. If his knowledge is genuine, an alliance could be our greatest advantage. But if this is a trap, we'd be handing our defenses to the enemy. I want to hear everyone's position.",
+          "expression": "thoughtful",
+          "nextNodeId": "c07-016"
+        },
+        {
+          "id": "c07-016",
+          "characterId": "luyan",
+          "text": "I say we prepare our own defense and keep JiBai under watch. We don't need Helix's tactics when we have our own strength. Trusting a self-confessed spy is reckless, no matter how convincing his story sounds.",
+          "expression": "determined",
+          "nextNodeId": "c07-017"
+        },
+        {
+          "id": "c07-017",
+          "characterId": "suwan",
+          "text": "From a strategic standpoint, JiBai's insider knowledge is invaluable. Helix has operated in secrecy for centuries—we can't counter what we don't understand. I think we should accept his help, but with safeguards.",
+          "expression": "thoughtful",
+          "nextNodeId": "c07-018"
+        },
+        {
+          "id": "c07-018",
+          "text": "The hall buzzes with debate. ShenHe watches you carefully—your voice carries weight after your role in the Subjunctive Gate incident. The decision could shape the Academy's fate.",
+          "choices": [
+            {
+              "text": "Accept JiBai's alliance—his knowledge of Helix is too valuable to refuse. Trust must start somewhere.",
+              "nextNodeId": "c07-019"
+            },
+            {
+              "text": "Refuse the alliance—prepare the Academy's defense independently. JiBai cannot be trusted after hiding his past.",
+              "nextNodeId": "c07-022"
+            },
+            {
+              "text": "Propose a conditional alliance—JiBai shares intelligence but is excluded from the inner defense strategy.",
+              "nextNodeId": "c07-025"
+            }
+          ]
+        },
+        {
+          "id": "c07-019",
+          "characterId": "jibai",
+          "text": "Thank you. I know trust isn't given—it's earned. I'll share everything I know about Helix's formations, their Resonance techniques, their weaknesses. We fight together, or we fall separately.",
+          "expression": "determined",
+          "nextNodeId": "c07-020"
+        },
+        {
+          "id": "c07-020",
+          "characterId": "luyan",
+          "text": "Fine. But I'm watching you, JiBai. One wrong move, one hint of betrayal, and alliance or not, I'll stop you myself. Clear?",
+          "expression": "serious",
+          "nextNodeId": "c07-021"
+        },
+        {
+          "id": "c07-021",
+          "text": "JiBai nods solemnly. The uneasy alliance is forged. ShenHe begins organizing defense teams, integrating JiBai's intelligence into the Academy's preparations. You notice PeiZheng watching from the shadows, his expression unreadable.",
+          "background": "academy-hall",
+          "nextNodeId": "c07-028"
+        },
+        {
+          "id": "c07-022",
+          "characterId": "jibai",
+          "text": "You're making a mistake. Pride won't stop Helix—I've seen what they do to academies that resist alone. But if that's your choice, I won't force my help on anyone.",
+          "expression": "angry",
+          "nextNodeId": "c07-023"
+        },
+        {
+          "id": "c07-023",
+          "characterId": "shenhe",
+          "text": "JiBai will remain under faculty supervision for the duration of the crisis. The rest of us will prepare using our own resources. SuWan, I need you in the archives—find everything we have on defensive Resonance formations.",
+          "expression": "determined",
+          "nextNodeId": "c07-024"
+        },
+        {
+          "id": "c07-024",
+          "text": "JiBai is escorted from the hall by two senior students. He glances back at you once—not with anger, but with something closer to resignation. The Academy must now prepare its defense with limited intelligence about the approaching threat.",
+          "background": "academy-hall",
+          "nextNodeId": "c07-028"
+        },
+        {
+          "id": "c07-025",
+          "characterId": "peizheng",
+          "text": "A measured approach. JiBai provides intelligence, but the core defense remains in trusted hands. This minimizes risk while leveraging his knowledge. I would have suggested the same.",
+          "expression": "neutral",
+          "nextNodeId": "c07-026"
+        },
+        {
+          "id": "c07-026",
+          "characterId": "jibai",
+          "text": "Conditional trust—how fitting for an academy built on subjunctive grammar. Very well. I'll tell you what I know, and you can decide what to do with it. Just don't waste the advantage.",
+          "expression": "thoughtful",
+          "nextNodeId": "c07-027"
+        },
+        {
+          "id": "c07-027",
+          "text": "The compromise satisfies no one completely, but it gives the Academy both intelligence and security. ShenHe divides responsibilities: SuWan handles research, LuYan leads physical preparations, and JiBai briefs the faculty on Helix's known capabilities.",
+          "background": "academy-hall",
+          "nextNodeId": "c07-028"
+        },
+        {
+          "id": "c07-028",
+          "text": "Hours pass in frantic preparation. As dusk settles over the Academy, a patrol returns with alarming news: unfamiliar figures have been spotted near the main gate. Helix's scouts have arrived ahead of schedule. Everyone rushes to the entrance.",
+          "background": "gate-entrance",
+          "nextNodeId": "c07-029"
+        },
+        {
+          "id": "c07-029",
+          "characterId": "luyan",
+          "text": "Three figures in the tree line, just beyond the ward boundary. They're not hiding—they want us to know they're here. It's an intimidation tactic. They're testing our response.",
+          "expression": "serious",
+          "nextNodeId": "c07-030"
+        },
+        {
+          "id": "c07-030",
+          "characterId": "shenhe",
+          "text": "The Academy wards are holding, but Helix operatives are known for their linguistic countermeasures. They'll try to unravel our defensive grammar from the outside. We need to reinforce the ward vocabulary—the protective phrases woven into the gate's framework.",
+          "expression": "worried",
+          "nextNodeId": "c07-031"
+        },
+        {
+          "id": "c07-031",
+          "text": "The gate's protective wards are built from layers of precise vocabulary—each word chosen for its semantic strength and phonetic resonance. To reinforce them against Helix's assault, you must demonstrate mastery of the critical terms.",
+          "triggerChallenge": {
+            "type": "vocabulary",
+            "difficulty": 4
+          },
+          "nextNodeId": "c07-032"
+        },
+        {
+          "id": "c07-032",
+          "text": "The wards flare with renewed energy as your vocabulary strengthens their framework. The gate's inscriptions glow brighter, and the Helix scouts visibly retreat several paces. But they don't leave.",
+          "background": "gate-entrance",
+          "nextNodeId": "c07-033"
+        },
+        {
+          "id": "c07-033",
+          "characterId": "peizheng",
+          "text": "They're probing for weaknesses, cataloguing our defensive patterns. When the main force arrives, they'll know exactly where to strike. We need to do more than defend—we need to send a message that this Academy is not vulnerable.",
+          "expression": "determined",
+          "nextNodeId": "c07-034"
+        },
+        {
+          "id": "c07-034",
+          "text": "One of the Helix scouts steps forward and speaks. Their voice carries an unnatural resonance—words that twist meaning, sentences designed to destabilize your concentration. How do you respond?",
+          "choices": [
+            {
+              "text": "Counter their twisted language with clear, precise English—demonstrate that your Resonance is stronger.",
+              "nextNodeId": "c07-035"
+            },
+            {
+              "text": "Stay silent and observe their technique—understanding the enemy's methods is more valuable than a show of force.",
+              "nextNodeId": "c07-037"
+            }
+          ]
+        },
+        {
+          "id": "c07-035",
+          "characterId": "shenhe",
+          "text": "That's it—match their frequency but with correct grammar. Their power comes from distortion; ours comes from clarity. Show them what true Resonance sounds like!",
+          "expression": "determined",
+          "nextNodeId": "c07-036"
+        },
+        {
+          "id": "c07-036",
+          "text": "Your words ring out across the gate, each syllable precise and powerful. The Helix scout's distorted phrases shatter against your clear constructions like waves against a seawall. The other scouts exchange uneasy glances—they hadn't expected this level of resistance.",
+          "background": "gate-entrance",
+          "nextNodeId": "c07-039"
+        },
+        {
+          "id": "c07-037",
+          "characterId": "suwan",
+          "text": "Smart. I'm recording their speech patterns—the way they bend syntax to create dissonance. If I can analyze the structure, I can build a counter-formula. Their technique has a pattern; every pattern has a weakness.",
+          "expression": "thoughtful",
+          "nextNodeId": "c07-038"
+        },
+        {
+          "id": "c07-038",
+          "text": "You listen intently as the Helix scout's distorted language washes over the gate. SuWan's fingers fly across her notebook, transcribing the corrupted grammar. In the twisted sentences, you begin to see the underlying logic—and its flaws.",
+          "background": "gate-entrance",
+          "nextNodeId": "c07-039"
+        },
+        {
+          "id": "c07-039",
+          "characterId": "luyan",
+          "text": "They're pulling back to the tree line. Whatever they learned, they'll report to the main force. We have maybe twelve hours before the real assault begins. What do we prioritize?",
+          "expression": "serious",
+          "nextNodeId": "c07-040"
+        },
+        {
+          "id": "c07-040",
+          "text": "The scouts melt into the shadows beyond the gate. A tense calm descends over the Academy grounds. PeiZheng approaches you with a grim expression, holding a scroll covered in defensive spell-forms.",
+          "background": "gate-entrance",
+          "nextNodeId": "c07-041"
+        },
+        {
+          "id": "c07-041",
+          "characterId": "peizheng",
+          "text": "There is one defense that could turn the tide—an ancient ward-spell built from interlocking cloze structures. Each blank in the pattern must be filled with the exact right word, or the entire spell collapses. It's the most demanding linguistic challenge you'll face. Are you ready?",
+          "expression": "serious",
+          "nextNodeId": "c07-042"
+        },
+        {
+          "id": "c07-042",
+          "text": "PeiZheng unrolls the ancient scroll. The defensive spell-form is a tapestry of interconnected sentences with critical gaps—each missing word must resonate perfectly with the others to create an impenetrable linguistic barrier around the Academy.",
+          "triggerChallenge": {
+            "type": "cloze",
+            "difficulty": 4
+          },
+          "nextNodeId": "c07-043"
+        },
+        {
+          "id": "c07-043",
+          "text": "As the final word slots into place, the scroll erupts with light. A shimmering dome of interwoven sentences rises from the Academy walls, each clause reinforcing the next in an architecture of pure grammar. The defensive ward settles into place with a deep harmonic hum that resonates in your bones.",
+          "background": "gate-entrance",
+          "nextNodeId": "c07-044"
+        },
+        {
+          "id": "c07-044",
+          "characterId": "shenhe",
+          "text": "Extraordinary. I've read about ward-spells like this in the oldest texts, but I never thought I'd see one activated. This should hold against anything Helix throws at us—at least long enough for us to mount a proper response.",
+          "expression": "happy",
+          "nextNodeId": "c07-045"
+        },
+        {
+          "id": "c07-045",
+          "text": "The night deepens around the Academy. Behind the shimmering ward, students organize into watch shifts. The threat of Helix looms, but the Academy stands united—perhaps for the first time. As you gaze out past the gate, you know this is only the beginning.",
+          "choices": [
+            {
+              "text": "Volunteer for the first watch at the gate—if Helix strikes early, you want to be ready.",
+              "nextNodeId": "c07-046"
+            },
+            {
+              "text": "Return to the library to study Helix's history—knowledge may prove the strongest weapon.",
+              "nextNodeId": "c07-048"
+            }
+          ]
+        },
+        {
+          "id": "c07-046",
+          "characterId": "luyan",
+          "text": "I figured you'd choose the gate. I'll take first watch with you. Whatever comes through that tree line, they'll have to go through both of us. Get some rest when you can—tomorrow changes everything.",
+          "expression": "determined",
+          "nextNodeId": "c07-047"
+        },
+        {
+          "id": "c07-047",
+          "text": "You stand watch beside LuYan as the ward hums softly overhead. In the distance, faint lights flicker among the trees—Helix's main force, gathering in the darkness. The Academy's greatest test is coming, and when dawn breaks, the words you've mastered will be your only shield. The shadow of Helix falls long across the gate, but within these walls, the light of language still burns.",
+          "background": "gate-entrance",
+          "nextNodeId": null
+        },
+        {
+          "id": "c07-048",
+          "characterId": "suwan",
+          "text": "I hoped you'd come. I've been pulling every reference to Helix from the restricted archives. Their founding philosophy, their techniques, their past defeats—it's all here. If there's a weakness, we'll find it together.",
+          "expression": "happy",
+          "nextNodeId": "c07-049"
+        },
+        {
+          "id": "c07-049",
+          "text": "Deep in the library's restricted section, you and SuWan pore over centuries of hidden records. Helix Academy's story unfolds—a mirror image of your own school, twisted by the belief that language should serve power rather than understanding. Somewhere in these pages lies the key to their defeat. Outside, the ward holds strong, and the Academy waits for dawn. The final chapter is yet to be written.",
+          "background": "gate-entrance",
+          "nextNodeId": null
+        }
+      ]
+    }
+  ]
+}

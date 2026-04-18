@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-broadcast-b4",
+    "word": "broadcast",
+    "phonetic": "/ˈbrɔːdkæst/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to transmit a program or information by radio or television",
+    "definitionZh": "广播；播送",
+    "examples": [
+      "The news channel will broadcast the presidential debate live tonight.",
+      "The radio station broadcasts weather updates every hour."
+    ],
+    "collocations": [
+      "broadcast live",
+      "broadcast a message",
+      "nationwide broadcast"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-journalism-b4",
+    "word": "journalism",
+    "phonetic": "/ˈdʒɜːrnəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the activity or profession of writing for newspapers, magazines, or news websites",
+    "definitionZh": "新闻业；新闻工作",
+    "examples": [
+      "She studied journalism at university and now works for a major newspaper.",
+      "Investigative journalism plays a vital role in holding governments accountable."
+    ],
+    "collocations": [
+      "investigative journalism",
+      "citizen journalism",
+      "journalism ethics"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-journalist",
+    "word": "journalist",
+    "phonetic": "/ˈdʒɜːrnəlɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who writes for newspapers, magazines, or prepares news for broadcast",
+    "definitionZh": "记者；新闻工作者",
+    "examples": [
+      "The journalist spent months researching the corruption scandal.",
+      "Several journalists were detained while covering the protests."
+    ],
+    "collocations": [
+      "freelance journalist",
+      "investigative journalist",
+      "war journalist"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-newsroom",
+    "word": "newsroom",
+    "phonetic": "/ˈnjuːzruːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the area in a newspaper office or broadcasting station where news is written and edited",
+    "definitionZh": "新闻编辑室",
+    "examples": [
+      "The newsroom was buzzing with activity as the breaking story developed.",
+      "She walked into the newsroom and immediately noticed the tense atmosphere."
+    ],
+    "collocations": [
+      "busy newsroom",
+      "digital newsroom",
+      "newsroom staff"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-headline-b4",
+    "word": "headline",
+    "phonetic": "/ˈhɛdlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a heading at the top of an article or page in a newspaper or magazine",
+    "definitionZh": "标题；头条新闻",
+    "examples": [
+      "The scandal made headlines in every major newspaper across the country.",
+      "Editors carefully craft headlines to attract readers' attention."
+    ],
+    "collocations": [
+      "make headlines",
+      "front-page headline",
+      "headline news"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-editorial-b4",
+    "word": "editorial",
+    "phonetic": "/ˌɛdɪˈtɔːriəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a newspaper article expressing the editor's opinion on a topical issue",
+    "definitionZh": "社论；评论文章",
+    "examples": [
+      "The newspaper published a strongly worded editorial criticizing the new policy.",
+      "She wrote an editorial urging voters to support education reform."
+    ],
+    "collocations": [
+      "write an editorial",
+      "editorial board",
+      "editorial policy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-editor-b4",
+    "word": "editor",
+    "phonetic": "/ˈɛdɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who is in charge of and determines the final content of a publication",
+    "definitionZh": "编辑；主编",
+    "examples": [
+      "The editor decided to run the controversial story on the front page.",
+      "As editor of the magazine, she reviews every article before publication."
+    ],
+    "collocations": [
+      "chief editor",
+      "managing editor",
+      "editor-in-chief"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-correspondent-b4",
+    "word": "correspondent",
+    "phonetic": "/ˌkɔːrɪˈspɑːndənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a journalist who reports on a particular subject or from a particular country",
+    "definitionZh": "通讯员；驻外记者",
+    "examples": [
+      "Our foreign correspondent in Beijing reported on the trade negotiations.",
+      "The war correspondent risked her life to cover the conflict zone."
+    ],
+    "collocations": [
+      "foreign correspondent",
+      "war correspondent",
+      "special correspondent"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-columnist",
+    "word": "columnist",
+    "phonetic": "/ˈkɑːləmnɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a journalist who regularly writes an article expressing personal opinions for a newspaper or magazine",
+    "definitionZh": "专栏作家",
+    "examples": [
+      "The political columnist predicted the outcome of the election accurately.",
+      "She became a popular columnist known for her witty observations on daily life."
+    ],
+    "collocations": [
+      "newspaper columnist",
+      "syndicated columnist",
+      "opinion columnist"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reporter-b4",
+    "word": "reporter",
+    "phonetic": "/rɪˈpɔːrtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who reports news for a newspaper, radio, or television",
+    "definitionZh": "记者；报道员",
+    "examples": [
+      "The reporter interviewed witnesses at the scene of the accident.",
+      "Several reporters gathered outside the courthouse waiting for the verdict."
+    ],
+    "collocations": [
+      "news reporter",
+      "investigative reporter",
+      "court reporter"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anchorman",
+    "word": "anchorman",
+    "phonetic": "/ˈæŋkərmæn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who presents and coordinates a television or radio news broadcast",
+    "definitionZh": "新闻主播；主持人",
+    "examples": [
+      "The anchorman delivered the breaking news with a calm and steady voice.",
+      "He served as the network's lead anchorman for over twenty years."
+    ],
+    "collocations": [
+      "news anchorman",
+      "lead anchorman",
+      "television anchorman"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-newscast",
+    "word": "newscast",
+    "phonetic": "/ˈnjuːzkæst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a broadcast of news reports on radio or television",
+    "definitionZh": "新闻广播；新闻节目",
+    "examples": [
+      "The evening newscast attracted millions of viewers across the country.",
+      "She tuned in to the morning newscast to catch up on overnight developments."
+    ],
+    "collocations": [
+      "evening newscast",
+      "live newscast",
+      "daily newscast"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bulletin-b4",
+    "word": "bulletin",
+    "phonetic": "/ˈbʊlɪtɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short official statement or broadcast summary of news",
+    "definitionZh": "公告；新闻简报",
+    "examples": [
+      "The police issued a bulletin asking for information about the missing child.",
+      "A news bulletin interrupted the regular programming to report the earthquake."
+    ],
+    "collocations": [
+      "news bulletin",
+      "bulletin board",
+      "issue a bulletin"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tabloid-b4",
+    "word": "tabloid",
+    "phonetic": "/ˈtæblɔɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a newspaper with small pages that typically features sensational stories and photographs",
+    "definitionZh": "小报；通俗报纸",
+    "examples": [
+      "The tabloid published scandalous photos of the celebrity couple.",
+      "Many people criticize tabloids for prioritizing gossip over serious news."
+    ],
+    "collocations": [
+      "tabloid newspaper",
+      "tabloid press",
+      "tabloid journalism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-circulation-b4",
+    "word": "circulation",
+    "phonetic": "/ˌsɜːrkjəˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the number of copies of a newspaper or magazine that are sold or distributed",
+    "definitionZh": "发行量；流通",
+    "examples": [
+      "The newspaper's circulation has declined steadily since the rise of online media.",
+      "The magazine boasts a circulation of over two million copies per month."
+    ],
+    "collocations": [
+      "newspaper circulation",
+      "circulation figures",
+      "wide circulation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-readership",
+    "word": "readership",
+    "phonetic": "/ˈriːdərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the readers of a newspaper, magazine, or book regarded collectively",
+    "definitionZh": "读者群；读者人数",
+    "examples": [
+      "The blog has built a loyal readership of over fifty thousand followers.",
+      "The magazine targets a readership of young professionals aged 25 to 35."
+    ],
+    "collocations": [
+      "loyal readership",
+      "target readership",
+      "growing readership"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subscription",
+    "word": "subscription",
+    "phonetic": "/səbˈskrɪpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an arrangement to receive a publication regularly by paying in advance",
+    "definitionZh": "订阅；订购",
+    "examples": [
+      "I cancelled my newspaper subscription and switched to the digital edition.",
+      "The streaming service offers a monthly subscription for unlimited access."
+    ],
+    "collocations": [
+      "annual subscription",
+      "cancel a subscription",
+      "subscription fee"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syndicate-b4-b4-b4",
+    "word": "syndicate",
+    "phonetic": "/ˈsɪndɪkət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of individuals or organizations combined to promote a common interest, especially in distributing news articles",
+    "definitionZh": "辛迪加；联合组织",
+    "examples": [
+      "The comic strip is distributed by a major syndicate to newspapers worldwide.",
+      "A news syndicate supplies articles to hundreds of regional papers."
+    ],
+    "collocations": [
+      "news syndicate",
+      "press syndicate",
+      "syndicate a column"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-byline-b4",
+    "word": "byline",
+    "phonetic": "/ˈbaɪlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a line in a newspaper naming the writer of an article",
+    "definitionZh": "署名行；作者标注",
+    "examples": [
+      "Her byline appeared on the front page for the first time in her career.",
+      "The article carried the byline of a well-known investigative reporter."
+    ],
+    "collocations": [
+      "carry a byline",
+      "under one's byline",
+      "staff byline"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deadline-b4-b4",
+    "word": "deadline",
+    "phonetic": "/ˈdɛdlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the latest time or date by which something should be completed",
+    "definitionZh": "截止日期；最后期限",
+    "examples": [
+      "The reporter rushed to finish the article before the midnight deadline.",
+      "Missing the printing deadline means the story won't appear until tomorrow."
+    ],
+    "collocations": [
+      "meet a deadline",
+      "miss a deadline",
+      "tight deadline"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scoop-b4",
+    "word": "scoop",
+    "phonetic": "/skuːp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of news published by one newspaper before others know about it",
+    "definitionZh": "独家新闻；抢先报道",
+    "examples": [
+      "The journalist landed a major scoop about the government's secret negotiations.",
+      "Getting the scoop on the scandal boosted the newspaper's credibility enormously."
+    ],
+    "collocations": [
+      "land a scoop",
+      "exclusive scoop",
+      "news scoop"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exclusive-b4",
+    "word": "exclusive",
+    "phonetic": "/ɪkˈskluːsɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not published or broadcast elsewhere; restricted to one source",
+    "definitionZh": "独家的；专有的",
+    "examples": [
+      "The magazine secured an exclusive interview with the reclusive author.",
+      "The network paid millions for exclusive rights to broadcast the event."
+    ],
+    "collocations": [
+      "exclusive interview",
+      "exclusive report",
+      "exclusive rights"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-freelance-b4-b4",
+    "word": "freelance",
+    "phonetic": "/ˈfriːlæns/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "working for different companies at different times rather than being permanently employed by one",
+    "definitionZh": "自由职业的；自由撰稿的",
+    "examples": [
+      "She works as a freelance journalist, contributing articles to several magazines.",
+      "Many photographers start their careers doing freelance work for local newspapers."
+    ],
+    "collocations": [
+      "freelance journalist",
+      "freelance writer",
+      "go freelance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paparazzi-b4",
+    "word": "paparazzi",
+    "phonetic": "/ˌpæpəˈrætsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "photographers who pursue celebrities to take their pictures for publication",
+    "definitionZh": "狗仔队；跟踪摄影师",
+    "examples": [
+      "The actress wore sunglasses to avoid being recognized by the paparazzi.",
+      "Paparazzi camped outside the hotel waiting for the pop star to emerge."
+    ],
+    "collocations": [
+      "swarm of paparazzi",
+      "paparazzi photos",
+      "dodge the paparazzi"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-photojournalism",
+    "word": "photojournalism",
+    "phonetic": "/ˌfoʊtoʊˈdʒɜːrnəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of communicating news by photographs",
+    "definitionZh": "新闻摄影；摄影报道",
+    "examples": [
+      "Her powerful photojournalism from the refugee camps won international awards.",
+      "Photojournalism can convey the impact of events more powerfully than words alone."
+    ],
+    "collocations": [
+      "award-winning photojournalism",
+      "documentary photojournalism",
+      "photojournalism ethics"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-newsprint",
+    "word": "newsprint",
+    "phonetic": "/ˈnjuːzprɪnt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "cheap, low-quality paper used for printing newspapers",
+    "definitionZh": "新闻纸；白报纸",
+    "examples": [
+      "The cost of newsprint has risen sharply due to supply chain disruptions.",
+      "The ink from the newsprint left stains on his fingers."
+    ],
+    "collocations": [
+      "newsprint paper",
+      "newsprint prices",
+      "roll of newsprint"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-masthead-b4",
+    "word": "masthead",
+    "phonetic": "/ˈmæsthɛd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the title of a newspaper or magazine at the head of the front page, including details of ownership and staff",
+    "definitionZh": "报头；刊头",
+    "examples": [
+      "The newspaper's masthead has remained unchanged for over a century.",
+      "Her name was added to the masthead when she was promoted to senior editor."
+    ],
+    "collocations": [
+      "newspaper masthead",
+      "magazine masthead",
+      "appear on the masthead"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gazette",
+    "word": "gazette",
+    "phonetic": "/ɡəˈzɛt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a newspaper, especially the official one of an organization or institution",
+    "definitionZh": "报纸；公报",
+    "examples": [
+      "The new regulations were published in the official government gazette.",
+      "She read the local gazette every morning with her cup of coffee."
+    ],
+    "collocations": [
+      "official gazette",
+      "government gazette",
+      "local gazette"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dispatch",
+    "word": "dispatch",
+    "phonetic": "/dɪˈspætʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a report sent from a journalist in a foreign country or from the scene of an event",
+    "definitionZh": "急件；新闻快报",
+    "examples": [
+      "The correspondent filed a dispatch from the front lines of the conflict.",
+      "Her dispatches from the war zone gave readers a firsthand account of events."
+    ],
+    "collocations": [
+      "file a dispatch",
+      "news dispatch",
+      "dispatch from abroad"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pundit",
+    "word": "pundit",
+    "phonetic": "/ˈpʌndɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an expert in a particular subject who is frequently called upon to give opinions to the public",
+    "definitionZh": "权威人士；评论家",
+    "examples": [
+      "Political pundits predicted a close race between the two candidates.",
+      "The television pundit offered her analysis of the economic crisis."
+    ],
+    "collocations": [
+      "political pundit",
+      "media pundit",
+      "pundit's prediction"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commentator",
+    "word": "commentator",
+    "phonetic": "/ˈkɑːmənteɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who comments on events, especially on television or radio",
+    "definitionZh": "评论员；解说员",
+    "examples": [
+      "The sports commentator described the goal with tremendous excitement.",
+      "As a political commentator, he appears regularly on evening news programs."
+    ],
+    "collocations": [
+      "sports commentator",
+      "political commentator",
+      "television commentator"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-narrate",
+    "word": "narrate",
+    "phonetic": "/ˈnæreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give a spoken or written account of events; to provide commentary for a documentary or film",
+    "definitionZh": "叙述；讲述；解说",
+    "examples": [
+      "The famous actor was invited to narrate the wildlife documentary.",
+      "She narrated the events of the disaster with remarkable composure."
+    ],
+    "collocations": [
+      "narrate a story",
+      "narrate a documentary",
+      "narrate events"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commentary",
+    "word": "commentary",
+    "phonetic": "/ˈkɑːmənteri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a spoken description of an event as it happens, or an expression of opinions about an event",
+    "definitionZh": "评论；解说；实况报道",
+    "examples": [
+      "The live commentary made the football match even more exciting to listen to.",
+      "Her social commentary on modern culture earned widespread praise."
+    ],
+    "collocations": [
+      "live commentary",
+      "social commentary",
+      "running commentary"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sensationalism",
+    "word": "sensationalism",
+    "phonetic": "/sɛnˈseɪʃənəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of exciting or shocking stories at the expense of accuracy to provoke public interest",
+    "definitionZh": "耸人听闻；哗众取宠",
+    "examples": [
+      "Critics accused the newspaper of sensationalism in its coverage of the trial.",
+      "Sensationalism in media can distort public perception of important issues."
+    ],
+    "collocations": [
+      "media sensationalism",
+      "accused of sensationalism",
+      "tabloid sensationalism"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-objectivity",
+    "word": "objectivity",
+    "phonetic": "/ˌɑːbdʒɛkˈtɪvɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of being fair and not influenced by personal feelings or opinions",
+    "definitionZh": "客观性；公正",
+    "examples": [
+      "Journalists are expected to maintain objectivity when reporting the news.",
+      "Complete objectivity in reporting is difficult but remains an important ideal."
+    ],
+    "collocations": [
+      "maintain objectivity",
+      "journalistic objectivity",
+      "lack of objectivity"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-credibility",
+    "word": "credibility",
+    "phonetic": "/ˌkrɛdɪˈbɪlɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of being trusted and believed in",
+    "definitionZh": "可信度；信誉",
+    "examples": [
+      "The scandal severely damaged the newspaper's credibility with its readers.",
+      "Building credibility as a journalist requires years of accurate reporting."
+    ],
+    "collocations": [
+      "lose credibility",
+      "gain credibility",
+      "credibility gap"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impartial",
+    "word": "impartial",
+    "phonetic": "/ɪmˈpɑːrʃəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "treating all rivals or disputants equally; fair and just",
+    "definitionZh": "公正的；不偏不倚的",
+    "examples": [
+      "The judge must remain impartial throughout the entire trial.",
+      "Readers expect news coverage to be impartial and free from political bias."
+    ],
+    "collocations": [
+      "impartial reporting",
+      "impartial observer",
+      "remain impartial"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-misinformation",
+    "word": "misinformation",
+    "phonetic": "/ˌmɪsɪnfərˈmeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "false or inaccurate information, especially that which is deliberately intended to deceive",
+    "definitionZh": "错误信息；误报",
+    "examples": [
+      "The spread of misinformation on social media has become a serious problem.",
+      "Fact-checkers work tirelessly to combat misinformation during elections."
+    ],
+    "collocations": [
+      "spread misinformation",
+      "combat misinformation",
+      "online misinformation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disinformation",
+    "word": "disinformation",
+    "phonetic": "/ˌdɪsɪnfərˈmeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "false information that is deliberately spread to deceive people",
+    "definitionZh": "虚假信息；蓄意散布的假情报",
+    "examples": [
+      "Foreign agents launched a disinformation campaign to influence the election.",
+      "The government accused hostile nations of spreading disinformation online."
+    ],
+    "collocations": [
+      "disinformation campaign",
+      "spread disinformation",
+      "counter disinformation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slander-b4",
+    "word": "slander",
+    "phonetic": "/ˈslændər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of making a false spoken statement damaging to a person's reputation",
+    "definitionZh": "诽谤；中伤（口头的）",
+    "examples": [
+      "The politician filed a lawsuit for slander against the talk show host.",
+      "Spreading slander about colleagues can have serious legal consequences."
+    ],
+    "collocations": [
+      "sue for slander",
+      "slander someone's reputation",
+      "slander lawsuit"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-libel-b4",
+    "word": "libel",
+    "phonetic": "/ˈlaɪbəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a published false statement that is damaging to a person's reputation",
+    "definitionZh": "诽谤；中伤（书面的）",
+    "examples": [
+      "The celebrity won a libel case against the tabloid that printed false claims.",
+      "Newspapers must verify their stories carefully to avoid libel charges."
+    ],
+    "collocations": [
+      "libel suit",
+      "libel law",
+      "guilty of libel"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-defamation",
+    "word": "defamation",
+    "phonetic": "/ˌdɛfəˈmeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of damaging the good reputation of someone through false statements",
+    "definitionZh": "诽谤；损害名誉",
+    "examples": [
+      "The actor filed a defamation lawsuit after the magazine published lies about him.",
+      "Laws against defamation protect individuals from having their reputations unfairly destroyed."
+    ],
+    "collocations": [
+      "defamation lawsuit",
+      "defamation of character",
+      "sue for defamation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-retraction",
+    "word": "retraction",
+    "phonetic": "/rɪˈtrækʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a withdrawal of a statement, accusation, or undertaking, typically a published correction",
+    "definitionZh": "撤回；更正声明",
+    "examples": [
+      "The newspaper published a retraction after discovering the story was based on false information.",
+      "Demanding a retraction is often the first step before pursuing a libel case."
+    ],
+    "collocations": [
+      "publish a retraction",
+      "demand a retraction",
+      "formal retraction"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-whistleblower-b4",
+    "word": "whistleblower",
+    "phonetic": "/ˈwɪsəlˌbloʊər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who informs on a person or organization engaged in illegal or unethical activity",
+    "definitionZh": "举报人；揭发者",
+    "examples": [
+      "The whistleblower revealed that the company had been illegally dumping waste.",
+      "Legal protections exist to shield whistleblowers from retaliation by their employers."
+    ],
+    "collocations": [
+      "whistleblower protection",
+      "anonymous whistleblower",
+      "whistleblower complaint"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-informant",
+    "word": "informant",
+    "phonetic": "/ɪnˈfɔːrmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who gives information to another, especially to the police or a journalist",
+    "definitionZh": "线人；情报提供者",
+    "examples": [
+      "The journalist relied on a confidential informant within the organization.",
+      "Police informants played a key role in breaking up the drug ring."
+    ],
+    "collocations": [
+      "confidential informant",
+      "police informant",
+      "anonymous informant"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-investigative",
+    "word": "investigative",
+    "phonetic": "/ɪnˈvɛstɪɡeɪtɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of or relating to the systematic examination and inquiry into a matter, especially by journalists",
+    "definitionZh": "调查性的；侦查的",
+    "examples": [
+      "The investigative report exposed widespread fraud in the banking industry.",
+      "Investigative journalism requires patience, persistence, and meticulous research."
+    ],
+    "collocations": [
+      "investigative journalism",
+      "investigative reporter",
+      "investigative report"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undercover",
+    "word": "undercover",
+    "phonetic": "/ˌʌndərˈkʌvər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "involving secret work within a community or organization to acquire information",
+    "definitionZh": "秘密的；卧底的",
+    "examples": [
+      "The undercover reporter infiltrated the organization to expose its illegal activities.",
+      "An undercover investigation revealed safety violations in the factory."
+    ],
+    "collocations": [
+      "undercover investigation",
+      "undercover reporter",
+      "go undercover"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-confidential",
+    "word": "confidential",
+    "phonetic": "/ˌkɑːnfɪˈdɛnʃəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "intended to be kept secret; entrusted with private information",
+    "definitionZh": "机密的；保密的",
+    "examples": [
+      "The journalist refused to reveal the identity of her confidential source.",
+      "All documents marked as confidential must be stored in a secure location."
+    ],
+    "collocations": [
+      "confidential source",
+      "confidential information",
+      "strictly confidential"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subscriber",
+    "word": "subscriber",
+    "phonetic": "/səbˈskraɪbər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who receives a publication or service regularly by paying a subscription",
+    "definitionZh": "订户；订阅者",
+    "examples": [
+      "The newspaper lost thousands of subscribers after the price increase.",
+      "Online platforms compete fiercely to attract new subscribers."
+    ],
+    "collocations": [
+      "loyal subscriber",
+      "new subscriber",
+      "subscriber base"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pamphlet-b4",
+    "word": "pamphlet",
+    "phonetic": "/ˈpæmflɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small booklet containing information or arguments about a single subject",
+    "definitionZh": "小册子；宣传册",
+    "examples": [
+      "Volunteers distributed pamphlets about the upcoming community meeting.",
+      "The political pamphlet circulated widely and influenced public opinion."
+    ],
+    "collocations": [
+      "distribute pamphlets",
+      "political pamphlet",
+      "information pamphlet"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brochure-b4-b4",
+    "word": "brochure",
+    "phonetic": "/broʊˈʃʊr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small book or magazine containing pictures and information about a product or service",
+    "definitionZh": "宣传手册；小册子",
+    "examples": [
+      "The travel agency provided brochures with details about holiday packages.",
+      "She picked up a brochure from the university's admissions office."
+    ],
+    "collocations": [
+      "travel brochure",
+      "information brochure",
+      "glossy brochure"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-leaflet",
+    "word": "leaflet",
+    "phonetic": "/ˈliːflɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a printed sheet of paper giving information or advertising something",
+    "definitionZh": "传单；宣传单",
+    "examples": [
+      "Activists handed out leaflets calling for environmental protection.",
+      "The store distributed leaflets advertising its grand opening sale."
+    ],
+    "collocations": [
+      "hand out leaflets",
+      "advertising leaflet",
+      "information leaflet"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-broadsheet",
+    "word": "broadsheet",
+    "phonetic": "/ˈbrɔːdʃiːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large-format newspaper regarded as more serious and intellectual than a tabloid",
+    "definitionZh": "大幅报纸；严肃报纸",
+    "examples": [
+      "He prefers reading a broadsheet for its in-depth analysis of current affairs.",
+      "The broadsheet dedicated three pages to coverage of the climate summit."
+    ],
+    "collocations": [
+      "quality broadsheet",
+      "broadsheet newspaper",
+      "national broadsheet"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-placard",
+    "word": "placard",
+    "phonetic": "/ˈplækɑːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sign or notice for public display, often carried during a demonstration",
+    "definitionZh": "标语牌；海报",
+    "examples": [
+      "Protesters held up placards demanding justice and accountability.",
+      "The demonstrators marched through the streets carrying homemade placards."
+    ],
+    "collocations": [
+      "hold a placard",
+      "protest placard",
+      "carry a placard"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-microphone",
+    "word": "microphone",
+    "phonetic": "/ˈmaɪkrəfoʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an instrument for converting sound waves into electrical signals, used in recording and broadcasting",
+    "definitionZh": "麦克风；话筒",
+    "examples": [
+      "The reporter held the microphone up to the politician and asked a tough question.",
+      "A wireless microphone allows the presenter to move freely on stage."
+    ],
+    "collocations": [
+      "wireless microphone",
+      "hold a microphone",
+      "microphone check"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-telecast",
+    "word": "telecast",
+    "phonetic": "/ˈtɛlɪkæst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a television broadcast of an event",
+    "definitionZh": "电视转播；电视广播",
+    "examples": [
+      "The live telecast of the Olympic opening ceremony attracted a global audience.",
+      "Weather delays forced a postponement of the scheduled telecast."
+    ],
+    "collocations": [
+      "live telecast",
+      "television telecast",
+      "national telecast"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-briefing",
+    "word": "briefing",
+    "phonetic": "/ˈbriːfɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a meeting for giving information or instructions, especially by an official",
+    "definitionZh": "简报；情况介绍会",
+    "examples": [
+      "The press secretary held a daily briefing to update reporters on policy developments.",
+      "Military commanders received a briefing on the latest intelligence reports."
+    ],
+    "collocations": [
+      "press briefing",
+      "daily briefing",
+      "intelligence briefing"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-communique",
+    "word": "communique",
+    "phonetic": "/kəˈmjuːnɪkeɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official announcement or statement, especially one made to the media",
+    "definitionZh": "公报；官方声明",
+    "examples": [
+      "The government issued a communique outlining the new trade agreement.",
+      "A joint communique was released after the summit between the two leaders."
+    ],
+    "collocations": [
+      "joint communique",
+      "official communique",
+      "issue a communique"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-newsworthy",
+    "word": "newsworthy",
+    "phonetic": "/ˈnjuːzwɜːrði/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "sufficiently interesting or important to be reported as news",
+    "definitionZh": "有新闻价值的",
+    "examples": [
+      "The editor decided the event was not newsworthy enough for the front page.",
+      "Celebrity scandals are always considered newsworthy by the tabloid press."
+    ],
+    "collocations": [
+      "deemed newsworthy",
+      "newsworthy event",
+      "newsworthy story"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-documentary-b4",
+    "word": "documentary",
+    "phonetic": "/ˌdɑːkjəˈmɛntəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a film or television program that provides a factual report on a particular subject",
+    "definitionZh": "纪录片",
+    "examples": [
+      "The documentary about ocean pollution won several international film awards.",
+      "She spent three years filming a documentary on endangered species in the Amazon."
+    ],
+    "collocations": [
+      "watch a documentary",
+      "documentary film",
+      "documentary series"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-primetime",
+    "word": "primetime",
+    "phonetic": "/ˈpraɪmtaɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the time at which a television or radio audience is expected to be greatest, usually the evening hours",
+    "definitionZh": "黄金时段",
+    "examples": [
+      "The new drama series was given a primetime slot on the national network.",
+      "Advertising rates during primetime are significantly higher than at other hours."
+    ],
+    "collocations": [
+      "primetime television",
+      "primetime slot",
+      "primetime audience"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-feature-b4",
+    "word": "feature",
+    "phonetic": "/ˈfiːtʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a newspaper or magazine article or broadcast program devoted to a particular topic",
+    "definitionZh": "特写；专题报道",
+    "examples": [
+      "The Sunday edition included a feature on the city's best hidden restaurants.",
+      "The reporter wrote a feature about the lives of immigrant families in the area."
+    ],
+    "collocations": [
+      "feature article",
+      "feature story",
+      "write a feature"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-column-b4",
+    "word": "column",
+    "phonetic": "/ˈkɑːləm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a section of a newspaper or magazine regularly devoted to a particular subject or written by a particular person",
+    "definitionZh": "专栏；栏目",
+    "examples": [
+      "She writes a weekly column on technology trends for the business section.",
+      "His advice column receives hundreds of letters from readers each week."
+    ],
+    "collocations": [
+      "newspaper column",
+      "weekly column",
+      "advice column"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obituary",
+    "word": "obituary",
+    "phonetic": "/oʊˈbɪtʃuˌɛri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a notice of a death published in a newspaper, typically including a brief biography",
+    "definitionZh": "讣告；讣闻",
+    "examples": [
+      "The newspaper published a lengthy obituary honoring the distinguished scientist.",
+      "She reads the obituary section every morning to stay informed about the community."
+    ],
+    "collocations": [
+      "write an obituary",
+      "publish an obituary",
+      "obituary section"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-classified",
+    "word": "classified",
+    "phonetic": "/ˈklæsɪfaɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "officially designated as secret; also refers to small advertisements in a newspaper",
+    "definitionZh": "机密的；分类广告的",
+    "examples": [
+      "The reporter obtained classified government documents from an insider.",
+      "He found a used car through the classified ads in the local newspaper."
+    ],
+    "collocations": [
+      "classified information",
+      "classified ads",
+      "classified documents"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-interviewee",
+    "word": "interviewee",
+    "phonetic": "/ˌɪntərvjuːˈiː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who is being interviewed",
+    "definitionZh": "被采访者；面试者",
+    "examples": [
+      "The interviewee became emotional when describing her experiences during the disaster.",
+      "A good journalist makes the interviewee feel comfortable enough to speak candidly."
+    ],
+    "collocations": [
+      "potential interviewee",
+      "reluctant interviewee",
+      "interviewee's response"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-interviewer",
+    "word": "interviewer",
+    "phonetic": "/ˈɪntərvjuːər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who conducts an interview",
+    "definitionZh": "采访者；面试官",
+    "examples": [
+      "The interviewer pressed the politician on his stance regarding tax reform.",
+      "A skilled interviewer knows when to listen and when to ask follow-up questions."
+    ],
+    "collocations": [
+      "television interviewer",
+      "experienced interviewer",
+      "interviewer's question"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-copyedit",
+    "word": "copyedit",
+    "phonetic": "/ˈkɑːpiˌɛdɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to edit text for grammar, spelling, punctuation, and consistency before publication",
+    "definitionZh": "文字编辑；校稿",
+    "examples": [
+      "She was hired to copyedit the manuscript before it went to print.",
+      "Every article must be carefully copyedited before it appears in the magazine."
+    ],
+    "collocations": [
+      "copyedit a manuscript",
+      "copyedit an article",
+      "copyedit for style"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subheading",
+    "word": "subheading",
+    "phonetic": "/ˈsʌbˌhɛdɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a heading given to a subdivision of a piece of writing",
+    "definitionZh": "副标题；小标题",
+    "examples": [
+      "The article used subheadings to organize its content into clear sections.",
+      "Adding subheadings makes long articles easier for readers to scan."
+    ],
+    "collocations": [
+      "add a subheading",
+      "section subheading",
+      "clear subheading"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-caption-b4",
+    "word": "caption",
+    "phonetic": "/ˈkæpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a title or brief explanation accompanying an illustration, photograph, or video",
+    "definitionZh": "标题；图片说明；字幕",
+    "examples": [
+      "The photograph's caption identified the soldiers in the picture by name.",
+      "She added a witty caption to her social media post."
+    ],
+    "collocations": [
+      "photo caption",
+      "write a caption",
+      "closed caption"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infographic-b4",
+    "word": "infographic",
+    "phonetic": "/ˌɪnfoʊˈɡræfɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a visual image such as a chart or diagram used to represent information or data",
+    "definitionZh": "信息图表；信息图",
+    "examples": [
+      "The newspaper used an infographic to illustrate the rise in housing prices.",
+      "Infographics help readers quickly understand complex data sets."
+    ],
+    "collocations": [
+      "create an infographic",
+      "interactive infographic",
+      "data infographic"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-verbatim",
+    "word": "verbatim",
+    "phonetic": "/vɜːrˈbeɪtɪm/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in exactly the same words as were used originally; word for word",
+    "definitionZh": "逐字逐句地；一字不差地",
+    "examples": [
+      "The court reporter recorded the witness's testimony verbatim.",
+      "She quoted the prime minister's speech verbatim in her article."
+    ],
+    "collocations": [
+      "quote verbatim",
+      "verbatim transcript",
+      "repeat verbatim"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-multimedia",
+    "word": "multimedia",
+    "phonetic": "/ˌmʌltiˈmiːdiə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the use of different forms of media such as text, audio, images, and video",
+    "definitionZh": "多媒体",
+    "examples": [
+      "The news website features multimedia content including videos and interactive graphics.",
+      "Multimedia journalism combines traditional reporting with digital storytelling techniques."
+    ],
+    "collocations": [
+      "multimedia content",
+      "multimedia journalism",
+      "multimedia presentation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-opinionated",
+    "word": "opinionated",
+    "phonetic": "/əˈpɪnjəˌneɪtɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having strong opinions and tending to express them forcefully",
+    "definitionZh": "固执己见的；自以为是的",
+    "examples": [
+      "The opinionated columnist never shied away from controversial topics.",
+      "He is known for being outspoken and opinionated during panel discussions."
+    ],
+    "collocations": [
+      "highly opinionated",
+      "opinionated critic",
+      "opinionated column"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-satirical",
+    "word": "satirical",
+    "phonetic": "/səˈtɪrɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "containing or using satire to criticize people or ideas through humor and irony",
+    "definitionZh": "讽刺的；讥讽的",
+    "examples": [
+      "The satirical newspaper pokes fun at politicians from all parties.",
+      "Her satirical cartoons have become a beloved feature of the weekly magazine."
+    ],
+    "collocations": [
+      "satirical cartoon",
+      "satirical comedy",
+      "satirical magazine"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sensational",
+    "word": "sensational",
+    "phonetic": "/sɛnˈseɪʃənəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "causing great public interest and excitement, often by being exaggerated",
+    "definitionZh": "轰动的；耸人听闻的",
+    "examples": [
+      "The sensational headline grabbed the attention of everyone at the newsstand.",
+      "Critics accused the coverage of being sensational rather than informative."
+    ],
+    "collocations": [
+      "sensational headline",
+      "sensational story",
+      "sensational news"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reportage",
+    "word": "reportage",
+    "phonetic": "/ˌrɛpɔːrˈtɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the reporting of news by the press, especially in a detailed and factual style",
+    "definitionZh": "新闻报道；报告文学",
+    "examples": [
+      "Her vivid reportage from the earthquake zone moved readers to tears.",
+      "The award-winning reportage documented the plight of refugees fleeing the conflict."
+    ],
+    "collocations": [
+      "war reportage",
+      "literary reportage",
+      "photographic reportage"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-muckraking",
+    "word": "muckraking",
+    "phonetic": "/ˈmʌkˌreɪkɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of searching out and publicizing misconduct of prominent individuals or businesses",
+    "definitionZh": "揭丑新闻；搜集丑闻",
+    "examples": [
+      "The era of muckraking journalism in the early 1900s led to significant social reforms.",
+      "Critics dismissed the investigation as mere muckraking with no factual basis."
+    ],
+    "collocations": [
+      "muckraking journalism",
+      "muckraking journalist",
+      "era of muckraking"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-footage",
+    "word": "footage",
+    "phonetic": "/ˈfʊtɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "recorded film or video material",
+    "definitionZh": "影像资料；录像片段",
+    "examples": [
+      "The news station obtained exclusive footage of the rescue operation.",
+      "Security camera footage helped police identify the suspects."
+    ],
+    "collocations": [
+      "video footage",
+      "raw footage",
+      "security footage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-photojournalist",
+    "word": "photojournalist",
+    "phonetic": "/ˌfoʊtoʊˈdʒɜːrnəlɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a journalist who communicates news through photographs",
+    "definitionZh": "摄影记者",
+    "examples": [
+      "The photojournalist captured the devastating aftermath of the hurricane.",
+      "A fearless photojournalist documented the conflict at great personal risk."
+    ],
+    "collocations": [
+      "war photojournalist",
+      "award-winning photojournalist",
+      "freelance photojournalist"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-publicize-b4-b4",
+    "word": "publicize",
+    "phonetic": "/ˈpʌblɪsaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something widely known; to give publicity to",
+    "definitionZh": "宣传；公布",
+    "examples": [
+      "The charity publicized the event through local newspapers and social media.",
+      "The company hired a PR firm to publicize its new product launch."
+    ],
+    "collocations": [
+      "widely publicized",
+      "publicize an event",
+      "publicize a campaign"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disseminate",
+    "word": "disseminate",
+    "phonetic": "/dɪˈsɛmɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to spread information, knowledge, or ideas widely",
+    "definitionZh": "传播；散布",
+    "examples": [
+      "Social media platforms can disseminate news around the world within minutes.",
+      "The organization works to disseminate accurate health information to rural communities."
+    ],
+    "collocations": [
+      "disseminate information",
+      "widely disseminated",
+      "disseminate knowledge"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-circulate-b4",
+    "word": "circulate",
+    "phonetic": "/ˈsɜːrkjəleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to pass from place to place or person to person; to distribute widely",
+    "definitionZh": "流传；传播；散发",
+    "examples": [
+      "Rumors about the merger began to circulate among industry insiders.",
+      "The petition was circulated online and quickly gathered thousands of signatures."
+    ],
+    "collocations": [
+      "circulate a rumor",
+      "circulate widely",
+      "circulate a petition"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-propagate",
+    "word": "propagate",
+    "phonetic": "/ˈprɑːpəɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to spread and promote an idea, theory, or piece of information widely",
+    "definitionZh": "传播；宣传；散布",
+    "examples": [
+      "State media was used to propagate the government's ideology to the masses.",
+      "Social networks can rapidly propagate both accurate news and false claims."
+    ],
+    "collocations": [
+      "propagate ideas",
+      "propagate information",
+      "propagate beliefs"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proponent-b4",
+    "word": "proponent",
+    "phonetic": "/prəˈpoʊnənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who advocates a theory, proposal, or course of action",
+    "definitionZh": "倡导者；支持者",
+    "examples": [
+      "She is a leading proponent of press freedom and independent journalism.",
+      "Proponents of the new media law argue it will protect citizens' privacy."
+    ],
+    "collocations": [
+      "leading proponent",
+      "strong proponent",
+      "proponent of reform"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outspoken",
+    "word": "outspoken",
+    "phonetic": "/aʊtˈspoʊkən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "frank and direct in stating one's opinions, especially when they are controversial",
+    "definitionZh": "直言不讳的；坦率的",
+    "examples": [
+      "The outspoken editor frequently clashed with government officials.",
+      "She has been outspoken in her criticism of media censorship."
+    ],
+    "collocations": [
+      "outspoken critic",
+      "outspoken advocate",
+      "outspoken in opposition"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-polemic",
+    "word": "polemic",
+    "phonetic": "/pəˈlɛmɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong verbal or written attack on someone or something, especially a controversial opinion",
+    "definitionZh": "论战；争辩性文章",
+    "examples": [
+      "The author's latest book is a polemic against corporate media monopolies.",
+      "His editorial was more of a polemic than an objective analysis of the issue."
+    ],
+    "collocations": [
+      "political polemic",
+      "write a polemic",
+      "bitter polemic"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diatribe",
+    "word": "diatribe",
+    "phonetic": "/ˈdaɪətraɪb/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a forceful and bitter verbal attack against someone or something",
+    "definitionZh": "抨击；长篇激烈的批评",
+    "examples": [
+      "The columnist launched a diatribe against the government's handling of the crisis.",
+      "His speech turned into a diatribe that left the audience uncomfortable."
+    ],
+    "collocations": [
+      "launch a diatribe",
+      "angry diatribe",
+      "diatribe against"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-media",
+    "word": "media",
+    "phonetic": "/ˈmiːdiə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the main means of mass communication, such as broadcasting, publishing, and the internet",
+    "definitionZh": "媒体；传媒",
+    "examples": [
+      "The story received widespread coverage across all major media outlets.",
+      "Social media has fundamentally changed the way people consume news."
+    ],
+    "collocations": [
+      "mass media",
+      "social media",
+      "media coverage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-airwave",
+    "word": "airwave",
+    "phonetic": "/ˈɛrweɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the radio frequencies used for broadcasting, especially in the phrase 'over the airwaves'",
+    "definitionZh": "电波；广播频率",
+    "examples": [
+      "The new song dominated the airwaves throughout the summer months.",
+      "Political advertisements flooded the airwaves in the weeks before the election."
+    ],
+    "collocations": [
+      "over the airwaves",
+      "dominate the airwaves",
+      "public airwaves"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transcription",
+    "word": "transcription",
+    "phonetic": "/trænˈskrɪpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a written or printed representation of something spoken or recorded",
+    "definitionZh": "转录；抄写；文字记录",
+    "examples": [
+      "The transcription of the interview took several hours to complete.",
+      "Automated transcription services have made it easier to convert audio to text."
+    ],
+    "collocations": [
+      "audio transcription",
+      "verbatim transcription",
+      "transcription service"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-newsflash",
+    "word": "newsflash",
+    "phonetic": "/ˈnjuːzflæʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short item of important news broadcast separately and often interrupting other programs",
+    "definitionZh": "新闻快讯；突发新闻",
+    "examples": [
+      "A newsflash interrupted the evening program to announce the president's resignation.",
+      "Viewers were startled by the newsflash about the earthquake."
+    ],
+    "collocations": [
+      "breaking newsflash",
+      "urgent newsflash",
+      "newsflash bulletin"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-credential-b4",
+    "word": "credential",
+    "phonetic": "/krɪˈdɛnʃəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a qualification, achievement, or aspect of a person's background that indicates their suitability",
+    "definitionZh": "证书；资质；凭证",
+    "examples": [
+      "Journalists must present their press credentials to gain access to the event.",
+      "Her academic credentials made her a respected voice in the field."
+    ],
+    "collocations": [
+      "press credential",
+      "academic credentials",
+      "present credentials"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dateline",
+    "word": "dateline",
+    "phonetic": "/ˈdeɪtlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a line at the beginning of a news article showing the date and place of writing",
+    "definitionZh": "新闻电头；日期栏",
+    "examples": [
+      "The dateline on the article read 'Washington, March 15.'",
+      "Foreign correspondents always include a dateline indicating their reporting location."
+    ],
+    "collocations": [
+      "dateline story",
+      "foreign dateline",
+      "news dateline"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spotlight-b4",
+    "word": "spotlight",
+    "phonetic": "/ˈspɑːtlaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "intense public attention or scrutiny directed at a particular person or issue",
+    "definitionZh": "聚光灯；公众关注的焦点",
+    "examples": [
+      "The scandal thrust the company into the media spotlight.",
+      "The documentary put the issue of child labor firmly in the spotlight."
+    ],
+    "collocations": [
+      "in the spotlight",
+      "media spotlight",
+      "turn the spotlight on"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-limelight",
+    "word": "limelight",
+    "phonetic": "/ˈlaɪmlaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the focus of public attention",
+    "definitionZh": "公众注意的中心；众目睽睽",
+    "examples": [
+      "The young actress was suddenly thrust into the limelight after her debut film.",
+      "Some politicians actively seek the limelight while others prefer to work behind the scenes."
+    ],
+    "collocations": [
+      "in the limelight",
+      "shun the limelight",
+      "steal the limelight"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blackout",
+    "word": "blackout",
+    "phonetic": "/ˈblækaʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a suppression of information, especially news, or a period when all lights must be turned off",
+    "definitionZh": "新闻封锁；灯火管制；停电",
+    "examples": [
+      "The government imposed a media blackout during the military operation.",
+      "A news blackout prevented reporters from covering the sensitive negotiations."
+    ],
+    "collocations": [
+      "media blackout",
+      "news blackout",
+      "impose a blackout"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-press",
+    "word": "press",
+    "phonetic": "/prɛs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "newspapers, journalists, and reporters collectively; the media",
+    "definitionZh": "新闻界；媒体；出版社",
+    "examples": [
+      "The press gathered outside the courtroom waiting for the verdict to be announced.",
+      "Freedom of the press is considered essential to a functioning democracy."
+    ],
+    "collocations": [
+      "freedom of the press",
+      "press conference",
+      "press release"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-unbiased",
+    "word": "unbiased",
+    "phonetic": "/ʌnˈbaɪəst/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "showing no prejudice for or against something; impartial",
+    "definitionZh": "无偏见的；公正的",
+    "examples": [
+      "Readers expect unbiased reporting from reputable news organizations.",
+      "It is difficult to find a completely unbiased account of the conflict."
+    ],
+    "collocations": [
+      "unbiased reporting",
+      "unbiased opinion",
+      "unbiased analysis"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-typeface-b4",
+    "word": "typeface",
+    "phonetic": "/ˈtaɪpfeɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of fonts that share an overall design, used in printing and typesetting",
+    "definitionZh": "字体；铅字字样",
+    "examples": [
+      "The newspaper changed its typeface to a more modern and readable design.",
+      "Choosing the right typeface is crucial for the visual identity of a publication."
+    ],
+    "collocations": [
+      "serif typeface",
+      "sans-serif typeface",
+      "choose a typeface"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "media",
+      "communication"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

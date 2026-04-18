@@ -95,13 +95,9 @@ async function fetchJson(path: string): Promise<string> {
 
 export function useVocabulary(): ContentState<VocabularyEntry> {
   return useContentLoader(async () => {
-    const files = [
-      '/content/vocabulary/tem4-core-batch1.json',
-      '/content/vocabulary/tem4-core-batch2.json',
-      '/content/vocabulary/tem4-core-batch3.json',
-      '/content/vocabulary/tem4-core-batch4.json',
-      '/content/vocabulary/tem4-core-batch5.json',
-    ];
+    const files = Array.from({ length: 40 }, (_, i) =>
+      `/content/vocabulary/tem4-core-batch${i + 1}.json`,
+    );
 
     const allItems: VocabularyEntry[] = [];
     const allErrors: ContentValidationError[] = [];
@@ -133,6 +129,7 @@ export function useGrammarQuestions(): ContentState<GrammarQuestion> {
     const files = [
       '/content/grammar/questions.json',
       '/content/grammar/advanced-grammar.json',
+      '/content/grammar/grammar-contextual.json',
     ];
 
     const allItems: GrammarQuestion[] = [];
@@ -162,15 +159,65 @@ export function useGrammarQuestions(): ContentState<GrammarQuestion> {
 
 export function useReadingPassages(): ContentState<ReadingPassage> {
   return useContentLoader(async () => {
-    const json = await fetchJson('/content/reading/passages.json');
-    return loadReadingPassages(json, 'reading/passages.json');
+    const files = [
+      '/content/reading/passages.json',
+      '/content/reading/passages-advanced.json',
+    ];
+
+    const allItems: ReadingPassage[] = [];
+    const allErrors: ContentValidationError[] = [];
+
+    const results = await Promise.allSettled(
+      files.map(async (file) => {
+        try {
+          const json = await fetchJson(file);
+          return loadReadingPassages(json, file);
+        } catch {
+          return { items: [] as readonly ReadingPassage[], errors: [] as readonly ContentValidationError[] };
+        }
+      }),
+    );
+
+    for (const result of results) {
+      if (result.status === 'fulfilled') {
+        allItems.push(...result.value.items);
+        allErrors.push(...result.value.errors);
+      }
+    }
+
+    return { items: allItems, errors: allErrors };
   });
 }
 
 export function useReadingQuestions(): ContentState<ReadingQuestion> {
   return useContentLoader(async () => {
-    const json = await fetchJson('/content/reading/questions.json');
-    return loadReadingQuestions(json, 'reading/questions.json');
+    const files = [
+      '/content/reading/questions.json',
+      '/content/reading/questions-advanced.json',
+    ];
+
+    const allItems: ReadingQuestion[] = [];
+    const allErrors: ContentValidationError[] = [];
+
+    const results = await Promise.allSettled(
+      files.map(async (file) => {
+        try {
+          const json = await fetchJson(file);
+          return loadReadingQuestions(json, file);
+        } catch {
+          return { items: [] as readonly ReadingQuestion[], errors: [] as readonly ContentValidationError[] };
+        }
+      }),
+    );
+
+    for (const result of results) {
+      if (result.status === 'fulfilled') {
+        allItems.push(...result.value.items);
+        allErrors.push(...result.value.errors);
+      }
+    }
+
+    return { items: allItems, errors: allErrors };
   });
 }
 
@@ -180,6 +227,7 @@ export function useClozeQuestions(): ContentState<ClozeQuestion> {
       '/content/cloze/cloze-grammar-01.json',
       '/content/cloze/cloze-grammar-02.json',
       '/content/cloze/cloze-grammar-03.json',
+      '/content/cloze/cloze-grammar-04.json',
     ];
 
     const allItems: ClozeQuestion[] = [];
@@ -241,6 +289,10 @@ export function useStoryContent(): StoryContentState {
           '/content/story/chapter-02.json',
           '/content/story/chapter-03.json',
           '/content/story/chapter-04.json',
+          '/content/story/chapter-05.json',
+          '/content/story/chapter-06.json',
+          '/content/story/chapter-07.json',
+          '/content/story/chapter-08.json',
         ];
 
         const [charsJson, ...chapterJsons] = await Promise.all([
@@ -327,7 +379,32 @@ export function useStoryContent(): StoryContentState {
 
 export function useListeningQuestions(): ContentState<ListeningQuestion> {
   return useContentLoader(async () => {
-    const json = await fetchJson('/content/listening/listening-01.json');
-    return loadListeningQuestions(json, 'listening/listening-01.json');
+    const files = [
+      '/content/listening/listening-01.json',
+      '/content/listening/listening-02.json',
+    ];
+
+    const allItems: ListeningQuestion[] = [];
+    const allErrors: ContentValidationError[] = [];
+
+    const results = await Promise.allSettled(
+      files.map(async (file) => {
+        try {
+          const json = await fetchJson(file);
+          return loadListeningQuestions(json, file);
+        } catch {
+          return { items: [] as readonly ListeningQuestion[], errors: [] as readonly ContentValidationError[] };
+        }
+      }),
+    );
+
+    for (const result of results) {
+      if (result.status === 'fulfilled') {
+        allItems.push(...result.value.items);
+        allErrors.push(...result.value.errors);
+      }
+    }
+
+    return { items: allItems, errors: allErrors };
   });
 }

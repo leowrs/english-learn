@@ -35,7 +35,7 @@ export interface SkillGate {
 
 /** Challenge trigger — launches a mini-game mid-dialogue */
 export interface ChallengeTrigger {
-  readonly type: 'grammar' | 'reading' | 'vocabulary' | 'cloze';
+  readonly type: 'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening';
   readonly challengeId?: string;
   readonly difficulty?: number;
 }

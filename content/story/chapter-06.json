@@ -1,0 +1,267 @@
+{
+  "chapters": [
+    {
+      "id": "chapter-06",
+      "number": 6,
+      "title": "The Subjunctive Gate",
+      "titleZh": "虚拟语气之门",
+      "requiredSkills": { "grammar": 3 },
+      "characters": ["shenhe", "luyan", "suwan", "jibai", "peizheng"],
+      "nodes": [
+        {
+          "id": "c06-001",
+          "text": "Deep within the Academy library, dust motes dance in the pale lamplight. Ancient volumes line the shelves—some so old their titles have faded to whispers. You've been searching for hours, following cryptic references from the texts you discovered after the trial.",
+          "background": "library",
+          "nextNodeId": "c06-002"
+        },
+        {
+          "id": "c06-002",
+          "characterId": "shenhe",
+          "text": "Every clue points to something called the 'Subjunctive Gate'—a threshold where language itself becomes possibility. If such a thing truly exists within the Academy grounds, it could explain the Resonance phenomenon.",
+          "expression": "thoughtful",
+          "nextNodeId": "c06-003"
+        },
+        {
+          "id": "c06-003",
+          "characterId": "suwan",
+          "text": "I found them! These scrolls were filed under 'Archaic Conditional Syntax'—no wonder nobody's read them in decades. The handwriting is old, but the grammar... it's extraordinary.",
+          "expression": "happy",
+          "nextNodeId": "c06-004"
+        },
+        {
+          "id": "c06-004",
+          "characterId": "suwan",
+          "text": "Listen to this passage: 'Were the speaker to command the subjunctive with perfect will, the Gate would open unto realms of unrealized possibility.' It's describing a real place—somewhere in the Academy where subjunctive constructions hold literal power.",
+          "expression": "serious",
+          "nextNodeId": "c06-005"
+        },
+        {
+          "id": "c06-005",
+          "text": "The ancient scroll is written in a dense, archaic English filled with conditional clauses and hypothetical constructions. Many passages are damaged, and the remaining text requires careful grammatical analysis to decipher.",
+          "background": "library",
+          "nextNodeId": "c06-006"
+        },
+        {
+          "id": "c06-006",
+          "characterId": "shenhe",
+          "text": "The key passages are encoded in complex subjunctive patterns. If I can parse the grammar correctly, we should be able to extract the Gate's location. Let me concentrate...",
+          "expression": "determined",
+          "nextNodeId": "c06-007"
+        },
+        {
+          "id": "c06-007",
+          "text": "The ancient text swirls before your eyes. Its meaning is locked behind layers of conditional grammar—you must decipher it to proceed.",
+          "triggerChallenge": {
+            "type": "grammar",
+            "difficulty": 4
+          },
+          "nextNodeId": "c06-008"
+        },
+        {
+          "id": "c06-008",
+          "characterId": "suwan",
+          "text": "Brilliant work! The decoded passage describes a hidden alcove in the Academy garden, behind the old stone arch where wisteria grows. 'Should one who hears the Resonance speak the conditional key, the Gate shall manifest.'",
+          "expression": "happy",
+          "nextNodeId": "c06-009"
+        },
+        {
+          "id": "c06-009",
+          "characterId": "shenhe",
+          "text": "The garden—of course. I've always felt something strange near that old stone arch, like the air itself was listening. We need to go there, but we should be careful. If the Gate is as powerful as these texts suggest, we can't afford to be reckless.",
+          "expression": "serious",
+          "nextNodeId": "c06-010"
+        },
+        {
+          "id": "c06-010",
+          "text": "The Academy garden at dusk is a different world from its daytime serenity. Shadows stretch long between the hedgerows, and the ancient stone arch stands wreathed in twilight wisteria. The air here feels thick with potential—every breath carries the faint hum of Resonance.",
+          "background": "garden",
+          "nextNodeId": "c06-011"
+        },
+        {
+          "id": "c06-011",
+          "characterId": "luyan",
+          "text": "I followed you two from the library—don't give me that look. If you're sneaking off to investigate something dangerous after dark, you're not doing it without backup. What exactly are we looking for?",
+          "expression": "determined",
+          "nextNodeId": "c06-012"
+        },
+        {
+          "id": "c06-012",
+          "characterId": "luyan",
+          "text": "Wait—look at these markings on the arch. They're not decorative. These are grammatical structures carved into the stone: conditionals, subjunctives, hypotheticals. Someone built this arch as a linguistic framework.",
+          "expression": "surprised",
+          "nextNodeId": "c06-013"
+        },
+        {
+          "id": "c06-013",
+          "text": "As you trace the carvings with your fingertips, faint light pulses beneath the stone. The grammatical patterns respond to your touch—the Resonance within you resonates with the arch's ancient power. The air between the pillars begins to shimmer.",
+          "background": "garden",
+          "nextNodeId": "c06-014"
+        },
+        {
+          "id": "c06-014",
+          "characterId": "peizheng",
+          "text": "I would advise you to step back from the arch. Immediately.",
+          "expression": "serious",
+          "nextNodeId": "c06-015"
+        },
+        {
+          "id": "c06-015",
+          "characterId": "peizheng",
+          "text": "I suppose there's no point in concealing this any longer. I've known about the Subjunctive Gate since before I joined the Academy. In truth... I came here because of it. Twenty years ago, I stood where you stand now—and I made a choice I've spent two decades trying to undo.",
+          "expression": "sad",
+          "nextNodeId": "c06-016"
+        },
+        {
+          "id": "c06-016",
+          "characterId": "shenhe",
+          "text": "Twenty years? But you look... Professor PeiZheng, who are you really? What happened at this Gate?",
+          "expression": "surprised",
+          "nextNodeId": "c06-017"
+        },
+        {
+          "id": "c06-017",
+          "characterId": "peizheng",
+          "text": "The Subjunctive Gate doesn't just respond to hypothetical language—it creates hypothetical realities. When I was young and foolish, I used it to rewrite a moment in my past. The Gate granted my wish, but the cost... some possibilities, once opened, cannot be closed.",
+          "expression": "worried",
+          "nextNodeId": "c06-018"
+        },
+        {
+          "id": "c06-018",
+          "characterId": "peizheng",
+          "text": "The Gate feeds on subjunctive energy—the gap between what is and what might have been. Every conditional sentence spoken near it makes it stronger. If it opens fully, the boundary between reality and possibility could collapse entirely.",
+          "expression": "serious",
+          "nextNodeId": "c06-019"
+        },
+        {
+          "id": "c06-019",
+          "text": "The stone arch pulses with light. Ancient mechanisms within the Gate are stirring—grammatical patterns etched in stone demand completion. You must fill in the missing words to stabilize the activation sequence.",
+          "triggerChallenge": {
+            "type": "cloze",
+            "difficulty": 4
+          },
+          "nextNodeId": "c06-020"
+        },
+        {
+          "id": "c06-020",
+          "text": "The Gate's carvings blaze with golden light. The wisteria vines tremble as energy courses through the ancient stonework. Between the arch's pillars, the air splits open—revealing a shimmering veil that shows flickering images of places that never were and moments that might yet be.",
+          "background": "garden",
+          "nextNodeId": "c06-021"
+        },
+        {
+          "id": "c06-021",
+          "characterId": "jibai",
+          "text": "Well, well. I knew following PeiZheng would pay off eventually. A gate that rewrites reality? That's far too valuable to leave in the hands of amateurs.",
+          "expression": "happy",
+          "nextNodeId": "c06-022"
+        },
+        {
+          "id": "c06-022",
+          "characterId": "jibai",
+          "text": "Hand over the activation sequence—the grammar patterns you decoded from those scrolls. With that knowledge and my Resonance ability, I could reshape the Academy's power structure entirely. Or would you prefer I simply take it by force?",
+          "expression": "angry",
+          "nextNodeId": "c06-023"
+        },
+        {
+          "id": "c06-023",
+          "characterId": "luyan",
+          "text": "You're not taking anything, JiBai. You have no idea what you're dealing with. This Gate nearly destroyed someone who understood it far better than you ever will.",
+          "expression": "angry",
+          "nextNodeId": "c06-024"
+        },
+        {
+          "id": "c06-024",
+          "characterId": "jibai",
+          "text": "Spare me the lecture. Fine—keep your secrets for now. But this isn't over. When the Gate opens fully, and it will, I'll be ready. The question is: will you?",
+          "expression": "serious",
+          "nextNodeId": "c06-025"
+        },
+        {
+          "id": "c06-025",
+          "text": "JiBai vanishes into the garden shadows. The Gate continues to pulse, its energy growing unstable. PeiZheng says that only someone with sufficient grammatical mastery can safely interact with it now. You must demonstrate your understanding of subjunctive structures to proceed.",
+          "skillGate": {
+            "skill": "grammar",
+            "minLevel": 3,
+            "failNodeId": "c06-026"
+          },
+          "nextNodeId": "c06-027"
+        },
+        {
+          "id": "c06-026",
+          "characterId": "shenhe",
+          "text": "The Gate's patterns are too complex—I can't parse them fast enough. PeiZheng is right; I need to study more before attempting this. We'll have to seal the area and come back when my grammatical understanding is stronger.",
+          "expression": "sad",
+          "nextNodeId": null
+        },
+        {
+          "id": "c06-027",
+          "text": "Your grammatical mastery resonates with the Gate's framework. The shimmering veil steadies, and a low harmonic tone emanates from within—the Gate is speaking in patterns of sound, encoding meaning in pitch and rhythm.",
+          "background": "garden",
+          "nextNodeId": "c06-028"
+        },
+        {
+          "id": "c06-028",
+          "text": "The Gate emits a sequence of spoken phrases—fragments of subjunctive English woven into melody. You must listen carefully and interpret their meaning to maintain the connection.",
+          "triggerChallenge": {
+            "type": "listening",
+            "difficulty": 3
+          },
+          "nextNodeId": "c06-029"
+        },
+        {
+          "id": "c06-029",
+          "characterId": "peizheng",
+          "text": "You've done it—the Gate recognizes your Resonance. It's offering you a choice, the same choice it offered me all those years ago. But unlike me, you have people beside you. Choose wisely.",
+          "expression": "worried",
+          "nextNodeId": "c06-030"
+        },
+        {
+          "id": "c06-030",
+          "text": "The Subjunctive Gate stands fully open, its veil of light casting impossible shadows across the garden. Through it, you glimpse alternate versions of the Academy—worlds shaped by different choices. The Gate awaits your decision.",
+          "choices": [
+            {
+              "text": "Experiment with the Gate—step through and explore the subjunctive realm to understand its true nature.",
+              "nextNodeId": "c06-031"
+            },
+            {
+              "text": "Seal the Gate—use your Resonance to close it before its power grows beyond control.",
+              "nextNodeId": "c06-033"
+            }
+          ]
+        },
+        {
+          "id": "c06-031",
+          "characterId": "shenhe",
+          "text": "If we don't understand it, we can't protect against it. I'm going through—just for a moment. If the Gate holds the answers about Resonance, about why I can do what I do, then I have to know.",
+          "expression": "determined",
+          "nextNodeId": "c06-032"
+        },
+        {
+          "id": "c06-032",
+          "text": "You step through the veil. The world inverts—grammar becomes geometry, tense becomes terrain. You stand in a landscape built from conditional clauses, where every path branches into 'what if.' Behind you, the Gate begins to flicker. PeiZheng's voice echoes from the other side: 'You have sixty seconds before the connection destabilizes! Remember what you see!' The subjunctive realm stretches before you, vast and impossible, and somewhere in its depths, something ancient stirs—something that has been waiting for a Resonance speaker to arrive.",
+          "background": "garden",
+          "nextNodeId": null
+        },
+        {
+          "id": "c06-033",
+          "characterId": "luyan",
+          "text": "PeiZheng already proved what happens when someone tries to use this thing. We seal it—together. SuWan, help me channel the grammatical patterns in reverse.",
+          "expression": "determined",
+          "nextNodeId": "c06-034"
+        },
+        {
+          "id": "c06-034",
+          "characterId": "suwan",
+          "text": "I can invert the activation sequence, but... the energy has to go somewhere. If we force the Gate closed, all that subjunctive power will discharge into the surrounding area. The garden, the Academy—there could be consequences we can't predict.",
+          "expression": "worried",
+          "nextNodeId": "c06-035"
+        },
+        {
+          "id": "c06-035",
+          "text": "Together, you weave a counter-pattern of indicative statements—firm declarations of what IS rather than what might be. The Gate shudders, its light dimming. But as the veil collapses, a shockwave of raw linguistic energy ripples outward. The wisteria crystallizes into glass. The stone arch cracks. And in the sudden silence that follows, you hear it—every student in the Academy, speaking in their sleep, murmuring subjunctive phrases they've never learned. The Gate is sealed, but its power has scattered like seeds in the wind. PeiZheng stares at the cracked arch, his face unreadable. 'It's not over,' he whispers. 'It's only changed form.'",
+          "background": "garden",
+          "nextNodeId": null
+        }
+      ]
+    }
+  ]
+}

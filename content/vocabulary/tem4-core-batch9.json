@@ -1,0 +1,2401 @@
+[
+  {
+    "id": "vocab-academia",
+    "word": "academia",
+    "phonetic": "/ˌækəˈdiːmiə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the environment or community concerned with the pursuit of research, education, and scholarship",
+    "definitionZh": "学术界",
+    "examples": [
+      "She decided to pursue a career in academia after finishing her PhD.",
+      "The gap between academia and industry is narrowing."
+    ],
+    "collocations": [
+      "career in academia",
+      "world of academia",
+      "academia and industry"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-admission",
+    "word": "admission",
+    "phonetic": "/ədˈmɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of being accepted into a school, college, or organization",
+    "definitionZh": "录取；入学许可",
+    "examples": [
+      "She received an admission offer from three universities.",
+      "The admission requirements include a personal statement and test scores."
+    ],
+    "collocations": [
+      "college admission",
+      "admission process",
+      "gain admission"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-annotation-b4",
+    "word": "annotation",
+    "phonetic": "/ˌænəˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a note or comment added to a text to explain or comment on it",
+    "definitionZh": "注释；标注",
+    "examples": [
+      "The professor encouraged students to make annotations in the margins of their textbooks.",
+      "Her annotations helped her review the material before the exam."
+    ],
+    "collocations": [
+      "make annotations",
+      "margin annotations",
+      "text annotation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-assignment",
+    "word": "assignment",
+    "phonetic": "/əˈsaɪnmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a task or piece of work given to someone as part of their studies or job",
+    "definitionZh": "作业；任务",
+    "examples": [
+      "The assignment is due at the end of the week.",
+      "She completed all her assignments before the deadline."
+    ],
+    "collocations": [
+      "homework assignment",
+      "submit an assignment",
+      "assignment deadline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-auditorium",
+    "word": "auditorium",
+    "phonetic": "/ˌɔːdɪˈtɔːriəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large room or hall used for lectures, concerts, or other public events",
+    "definitionZh": "礼堂；报告厅",
+    "examples": [
+      "The lecture was held in the main auditorium on campus.",
+      "The auditorium can seat over five hundred people."
+    ],
+    "collocations": [
+      "main auditorium",
+      "school auditorium",
+      "packed auditorium"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bachelor",
+    "word": "bachelor",
+    "phonetic": "/ˈbætʃələr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who holds a first university degree; also the degree itself",
+    "definitionZh": "学士；学士学位",
+    "examples": [
+      "He earned a bachelor's degree in computer science.",
+      "A bachelor's degree typically takes four years to complete."
+    ],
+    "collocations": [
+      "bachelor's degree",
+      "bachelor of arts",
+      "bachelor of science"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bibliography",
+    "word": "bibliography",
+    "phonetic": "/ˌbɪbliˈɒɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a list of the books and articles referred to in a scholarly work",
+    "definitionZh": "参考书目；文献目录",
+    "examples": [
+      "The bibliography at the end of the paper listed over fifty sources.",
+      "Make sure your bibliography follows the required citation format."
+    ],
+    "collocations": [
+      "annotated bibliography",
+      "include in the bibliography",
+      "bibliography format"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bookworm",
+    "word": "bookworm",
+    "phonetic": "/ˈbʊkwɜːrm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who reads a great deal",
+    "definitionZh": "书虫；书迷",
+    "examples": [
+      "She has always been a bookworm, reading three books a week.",
+      "The library is a paradise for bookworms."
+    ],
+    "collocations": [
+      "avid bookworm",
+      "self-confessed bookworm"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brainstorm",
+    "word": "brainstorm",
+    "phonetic": "/ˈbreɪnstɔːrm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to produce ideas spontaneously, especially in a group discussion",
+    "definitionZh": "头脑风暴；集思广益",
+    "examples": [
+      "The students brainstormed ideas for their group project.",
+      "Let's brainstorm some solutions to this problem."
+    ],
+    "collocations": [
+      "brainstorm ideas",
+      "brainstorming session",
+      "brainstorm solutions"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-campus",
+    "word": "campus",
+    "phonetic": "/ˈkæmpəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the grounds and buildings of a university or college",
+    "definitionZh": "校园",
+    "examples": [
+      "The university campus covers over two hundred acres.",
+      "Students can access the library and gym on campus."
+    ],
+    "collocations": [
+      "on campus",
+      "campus life",
+      "university campus"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-certificate",
+    "word": "certificate",
+    "phonetic": "/sərˈtɪfɪkɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official document confirming that someone has completed a course or achieved a qualification",
+    "definitionZh": "证书；结业证",
+    "examples": [
+      "She received a certificate after completing the online course.",
+      "A teaching certificate is required to work at the school."
+    ],
+    "collocations": [
+      "certificate program",
+      "earn a certificate",
+      "certificate of completion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-citation",
+    "word": "citation",
+    "phonetic": "/saɪˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a reference to a source of information used in a piece of academic writing",
+    "definitionZh": "引用；引文",
+    "examples": [
+      "Every claim in your essay should be supported by a proper citation.",
+      "The paper had over thirty citations from peer-reviewed journals."
+    ],
+    "collocations": [
+      "in-text citation",
+      "citation style",
+      "proper citation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-classmate",
+    "word": "classmate",
+    "phonetic": "/ˈklæsmeɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fellow member of a class at school or college",
+    "definitionZh": "同学",
+    "examples": [
+      "She met her best friend when they were classmates in middle school.",
+      "He asked his classmate for help with the homework."
+    ],
+    "collocations": [
+      "former classmate",
+      "classmate reunion",
+      "fellow classmate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-concentration",
+    "word": "concentration",
+    "phonetic": "/ˌkɒnsənˈtreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action or power of focusing one's attention or mental effort",
+    "definitionZh": "专注；集中注意力",
+    "examples": [
+      "Deep concentration is needed to solve complex math problems.",
+      "Noise in the library can break your concentration."
+    ],
+    "collocations": [
+      "lose concentration",
+      "deep concentration",
+      "concentration span"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conference",
+    "word": "conference",
+    "phonetic": "/ˈkɒnfərəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal meeting for discussion, especially one involving people from different fields",
+    "definitionZh": "会议；学术研讨会",
+    "examples": [
+      "She presented her research at an international conference.",
+      "The annual education conference attracts scholars from around the world."
+    ],
+    "collocations": [
+      "academic conference",
+      "attend a conference",
+      "conference paper"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coursework",
+    "word": "coursework",
+    "phonetic": "/ˈkɔːrswɜːrk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "written or practical work done by a student during a course of study",
+    "definitionZh": "课程作业",
+    "examples": [
+      "Coursework accounts for forty percent of the final grade.",
+      "She spent the entire weekend finishing her coursework."
+    ],
+    "collocations": [
+      "complete coursework",
+      "coursework assessment",
+      "coursework grade"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cram",
+    "word": "cram",
+    "phonetic": "/kræm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to study intensively over a short period of time just before an examination",
+    "definitionZh": "临时抱佛脚；突击复习",
+    "examples": [
+      "He crammed all night before the final exam.",
+      "Cramming is not an effective long-term study strategy."
+    ],
+    "collocations": [
+      "cram for an exam",
+      "cram session",
+      "last-minute cramming"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dean",
+    "word": "dean",
+    "phonetic": "/diːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the head of a department or faculty in a university",
+    "definitionZh": "院长；系主任",
+    "examples": [
+      "The dean of the College of Arts welcomed the new students.",
+      "She was appointed dean of the business school."
+    ],
+    "collocations": [
+      "dean of students",
+      "college dean",
+      "dean's list"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-degree",
+    "word": "degree",
+    "phonetic": "/dɪˈɡriː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an academic title conferred by a college or university after completion of a course of study",
+    "definitionZh": "学位",
+    "examples": [
+      "She holds a master's degree in education.",
+      "A degree in engineering opens many career opportunities."
+    ],
+    "collocations": [
+      "master's degree",
+      "doctoral degree",
+      "earn a degree"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-diploma",
+    "word": "diploma",
+    "phonetic": "/dɪˈploʊmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a certificate awarded by a school or college upon the completion of a course of study",
+    "definitionZh": "文凭；毕业证书",
+    "examples": [
+      "He hung his diploma on the office wall.",
+      "A high school diploma is required for most entry-level jobs."
+    ],
+    "collocations": [
+      "high school diploma",
+      "receive a diploma",
+      "diploma program"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-discipline",
+    "word": "discipline",
+    "phonetic": "/ˈdɪsɪplɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a branch of knowledge studied in higher education; also self-control in studying",
+    "definitionZh": "学科；纪律；自律",
+    "examples": [
+      "History and philosophy are both disciplines within the humanities.",
+      "Academic success requires discipline and consistent effort."
+    ],
+    "collocations": [
+      "academic discipline",
+      "self-discipline",
+      "across disciplines"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation",
+    "word": "dissertation",
+    "phonetic": "/ˌdɪsərˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long essay on a particular subject, especially one written for a university degree",
+    "definitionZh": "学位论文；毕业论文",
+    "examples": [
+      "She is writing her dissertation on climate change policy.",
+      "The dissertation must be submitted by the end of the semester."
+    ],
+    "collocations": [
+      "doctoral dissertation",
+      "write a dissertation",
+      "dissertation advisor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dormitory",
+    "word": "dormitory",
+    "phonetic": "/ˈdɔːrmɪtɔːri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large room or building for sleeping in, especially at a school or university",
+    "definitionZh": "宿舍",
+    "examples": [
+      "First-year students are required to live in the dormitory.",
+      "The dormitory has a common room for studying and socializing."
+    ],
+    "collocations": [
+      "campus dormitory",
+      "dormitory room",
+      "live in a dormitory"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-draft-b4",
+    "word": "draft",
+    "phonetic": "/dræft/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a preliminary version of a piece of writing",
+    "definitionZh": "草稿；初稿",
+    "examples": [
+      "She showed her first draft to the professor for feedback.",
+      "The final paper went through three drafts before submission."
+    ],
+    "collocations": [
+      "first draft",
+      "rough draft",
+      "final draft"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dropout",
+    "word": "dropout",
+    "phonetic": "/ˈdrɒpaʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who has left school or college before finishing their course",
+    "definitionZh": "辍学者；退学者",
+    "examples": [
+      "The high school dropout rate has decreased over the past decade.",
+      "Despite being a college dropout, he became a successful entrepreneur."
+    ],
+    "collocations": [
+      "school dropout",
+      "dropout rate",
+      "college dropout"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-elective",
+    "word": "elective",
+    "phonetic": "/ɪˈlɛktɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a course chosen by a student from a number of optional subjects",
+    "definitionZh": "选修课",
+    "examples": [
+      "She chose photography as her elective this semester.",
+      "Students must take at least two electives in addition to their core courses."
+    ],
+    "collocations": [
+      "elective course",
+      "choose an elective",
+      "free elective"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-enroll",
+    "word": "enroll",
+    "phonetic": "/ɪnˈroʊl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to officially register as a member of an institution or a student on a course",
+    "definitionZh": "注册；入学；报名",
+    "examples": [
+      "She enrolled in a French language course at the community college.",
+      "Students can enroll online before the start of each semester."
+    ],
+    "collocations": [
+      "enroll in a course",
+      "enroll at university",
+      "enrollment period"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-essay",
+    "word": "essay",
+    "phonetic": "/ˈɛseɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short piece of writing on a particular subject, typically forming part of an academic course",
+    "definitionZh": "论文；文章",
+    "examples": [
+      "The teacher asked the students to write a 500-word essay on global warming.",
+      "Her essay on social media was published in a student journal."
+    ],
+    "collocations": [
+      "write an essay",
+      "essay topic",
+      "persuasive essay"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-examination",
+    "word": "examination",
+    "phonetic": "/ɪɡˌzæmɪˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal test of a person's knowledge or ability in a subject",
+    "definitionZh": "考试；测验",
+    "examples": [
+      "The final examination covers all material from the entire semester.",
+      "Students are not allowed to use phones during the examination."
+    ],
+    "collocations": [
+      "final examination",
+      "pass an examination",
+      "entrance examination"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-excerpt-b4",
+    "word": "excerpt",
+    "phonetic": "/ˈɛksɜːrpt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short extract from a piece of writing, music, or film",
+    "definitionZh": "摘录；节选",
+    "examples": [
+      "The professor read an excerpt from the novel during the lecture.",
+      "An excerpt from his speech was published in the newspaper."
+    ],
+    "collocations": [
+      "read an excerpt",
+      "an excerpt from",
+      "short excerpt"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-faculty",
+    "word": "faculty",
+    "phonetic": "/ˈfækəlti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the teaching staff of a university or college; a department within a university",
+    "definitionZh": "教职员工；系；学院",
+    "examples": [
+      "The faculty of the English department organized a writing workshop.",
+      "She is a member of the science faculty."
+    ],
+    "collocations": [
+      "faculty member",
+      "faculty meeting",
+      "faculty of arts"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fellowship",
+    "word": "fellowship",
+    "phonetic": "/ˈfɛloʊʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a grant of money for advanced study or research; also a group of people sharing a common interest",
+    "definitionZh": "奖学金；研究基金",
+    "examples": [
+      "She was awarded a fellowship to study at Oxford.",
+      "The research fellowship provides funding for two years."
+    ],
+    "collocations": [
+      "research fellowship",
+      "doctoral fellowship",
+      "awarded a fellowship"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-footnote",
+    "word": "footnote",
+    "phonetic": "/ˈfʊtnoʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an additional piece of information printed at the bottom of a page in a book or document",
+    "definitionZh": "脚注；注脚",
+    "examples": [
+      "The author included a footnote to explain the historical context.",
+      "Check the footnotes for additional references."
+    ],
+    "collocations": [
+      "add a footnote",
+      "in the footnote",
+      "footnote reference"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-freshman",
+    "word": "freshman",
+    "phonetic": "/ˈfrɛʃmən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a student in the first year of college or high school",
+    "definitionZh": "大一新生；新生",
+    "examples": [
+      "As a freshman, she was excited to explore the campus.",
+      "The freshman orientation helps new students adjust to university life."
+    ],
+    "collocations": [
+      "college freshman",
+      "freshman year",
+      "freshman orientation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grade",
+    "word": "grade",
+    "phonetic": "/ɡreɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mark indicating the quality of a student's work",
+    "definitionZh": "成绩；分数；等级",
+    "examples": [
+      "She received top grades in all her subjects.",
+      "Your final grade depends on exams, essays, and class participation."
+    ],
+    "collocations": [
+      "grade point average",
+      "passing grade",
+      "get good grades"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-graduate",
+    "word": "graduate",
+    "phonetic": "/ˈɡrædʒueɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to successfully complete a course of study at a school or university",
+    "definitionZh": "毕业",
+    "examples": [
+      "She graduated from university with honors.",
+      "He plans to graduate next spring with a degree in biology."
+    ],
+    "collocations": [
+      "graduate from",
+      "graduate school",
+      "graduate student"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-handbook",
+    "word": "handbook",
+    "phonetic": "/ˈhændbʊk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a book giving useful information or instructions on a particular subject",
+    "definitionZh": "手册；指南",
+    "examples": [
+      "The student handbook explains all the university's rules and policies.",
+      "Refer to the course handbook for the reading list."
+    ],
+    "collocations": [
+      "student handbook",
+      "course handbook",
+      "reference handbook"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-internship",
+    "word": "internship",
+    "phonetic": "/ˈɪntɜːrnʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a period of work experience offered by an organization for a limited period of time",
+    "definitionZh": "实习；实习期",
+    "examples": [
+      "She secured an internship at a leading tech company.",
+      "The internship gave him practical skills that helped in his career."
+    ],
+    "collocations": [
+      "summer internship",
+      "paid internship",
+      "internship program"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-journal",
+    "word": "journal",
+    "phonetic": "/ˈdʒɜːrnl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a periodical publication containing scholarly articles on a particular subject",
+    "definitionZh": "学术期刊；杂志",
+    "examples": [
+      "The research paper was published in a peer-reviewed journal.",
+      "She subscribes to several academic journals in her field."
+    ],
+    "collocations": [
+      "academic journal",
+      "peer-reviewed journal",
+      "journal article"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-laboratory",
+    "word": "laboratory",
+    "phonetic": "/ˈlæbrətɔːri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a room or building equipped for scientific experiments, research, or teaching",
+    "definitionZh": "实验室",
+    "examples": [
+      "Students conduct experiments in the chemistry laboratory.",
+      "The new research laboratory is equipped with state-of-the-art technology."
+    ],
+    "collocations": [
+      "science laboratory",
+      "laboratory experiment",
+      "computer laboratory"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lecture",
+    "word": "lecture",
+    "phonetic": "/ˈlɛktʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an educational talk given to a group of students at a university",
+    "definitionZh": "讲座；课",
+    "examples": [
+      "The professor gives a lecture on modern history every Tuesday.",
+      "She took detailed notes during the lecture."
+    ],
+    "collocations": [
+      "attend a lecture",
+      "give a lecture",
+      "lecture hall"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lecturer",
+    "word": "lecturer",
+    "phonetic": "/ˈlɛktʃərər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who gives lectures, especially at a university",
+    "definitionZh": "讲师；授课教师",
+    "examples": [
+      "Dr. Smith is a lecturer in the English department.",
+      "The guest lecturer spoke about artificial intelligence."
+    ],
+    "collocations": [
+      "university lecturer",
+      "senior lecturer",
+      "guest lecturer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-literacy",
+    "word": "literacy",
+    "phonetic": "/ˈlɪtərəsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to read and write; competence in a particular area",
+    "definitionZh": "读写能力；素养",
+    "examples": [
+      "Improving adult literacy is a key educational goal.",
+      "Digital literacy is becoming increasingly important in the modern workplace."
+    ],
+    "collocations": [
+      "digital literacy",
+      "literacy rate",
+      "media literacy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manuscript-b4",
+    "word": "manuscript",
+    "phonetic": "/ˈmænjəskrɪpt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the original text of a book or article before publication",
+    "definitionZh": "手稿；原稿",
+    "examples": [
+      "She submitted the manuscript to the publisher last week.",
+      "The manuscript went through several rounds of revision."
+    ],
+    "collocations": [
+      "submit a manuscript",
+      "manuscript review",
+      "original manuscript"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mentor",
+    "word": "mentor",
+    "phonetic": "/ˈmɛntɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an experienced person who advises and guides a less experienced person",
+    "definitionZh": "导师；指导者",
+    "examples": [
+      "Her mentor helped her navigate the challenges of graduate school.",
+      "Every new student is assigned a mentor from the senior class."
+    ],
+    "collocations": [
+      "academic mentor",
+      "mentor program",
+      "find a mentor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-methodology",
+    "word": "methodology",
+    "phonetic": "/ˌmɛθəˈdɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of methods used in a particular area of study or activity",
+    "definitionZh": "方法论；研究方法",
+    "examples": [
+      "The research methodology section explains how the data was collected.",
+      "Different disciplines use different methodologies."
+    ],
+    "collocations": [
+      "research methodology",
+      "teaching methodology",
+      "methodology section"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-module",
+    "word": "module",
+    "phonetic": "/ˈmɒdjuːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a unit of study forming part of a college or university course",
+    "definitionZh": "模块；课程单元",
+    "examples": [
+      "This semester she is taking four modules in her degree program.",
+      "The module on data analysis is the most challenging."
+    ],
+    "collocations": [
+      "course module",
+      "core module",
+      "optional module"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outline",
+    "word": "outline",
+    "phonetic": "/ˈaʊtlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a general plan or summary showing the essential features of something",
+    "definitionZh": "大纲；提纲；概要",
+    "examples": [
+      "She wrote an outline before starting the essay.",
+      "The course outline is available on the university website."
+    ],
+    "collocations": [
+      "course outline",
+      "essay outline",
+      "write an outline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peer",
+    "word": "peer",
+    "phonetic": "/pɪr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person of the same age, status, or ability as another",
+    "definitionZh": "同龄人；同伴",
+    "examples": [
+      "She discussed her research findings with her peers.",
+      "Peer feedback can be very helpful in improving your writing."
+    ],
+    "collocations": [
+      "peer review",
+      "peer pressure",
+      "peer group"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plagiarism-b4",
+    "word": "plagiarism",
+    "phonetic": "/ˈpleɪdʒərɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of taking someone else's work or ideas and presenting them as your own",
+    "definitionZh": "剽窃；抄袭",
+    "examples": [
+      "Plagiarism is a serious offense in academic writing.",
+      "The university has strict policies against plagiarism."
+    ],
+    "collocations": [
+      "commit plagiarism",
+      "plagiarism detection",
+      "avoid plagiarism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-postgraduate",
+    "word": "postgraduate",
+    "phonetic": "/ˌpoʊstˈɡrædʒuɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a student engaged in a course of study after completing a first degree",
+    "definitionZh": "研究生",
+    "examples": [
+      "She is a postgraduate student in the biology department.",
+      "The university offers many postgraduate programs."
+    ],
+    "collocations": [
+      "postgraduate degree",
+      "postgraduate student",
+      "postgraduate research"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-presentation",
+    "word": "presentation",
+    "phonetic": "/ˌprɛzənˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a talk or demonstration given to an audience, often using visual aids",
+    "definitionZh": "演示；报告；展示",
+    "examples": [
+      "She gave a ten-minute presentation on renewable energy.",
+      "The group presentation is worth twenty percent of the final grade."
+    ],
+    "collocations": [
+      "give a presentation",
+      "PowerPoint presentation",
+      "group presentation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-principal",
+    "word": "principal",
+    "phonetic": "/ˈprɪnsəpəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the person in charge of a school",
+    "definitionZh": "校长",
+    "examples": [
+      "The principal addressed the students during the assembly.",
+      "Parents met with the principal to discuss school policies."
+    ],
+    "collocations": [
+      "school principal",
+      "assistant principal",
+      "principal's office"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proofread-b4",
+    "word": "proofread",
+    "phonetic": "/ˈpruːfriːd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to read and correct written or printed text",
+    "definitionZh": "校对；校读",
+    "examples": [
+      "Always proofread your essay before submitting it.",
+      "She asked a friend to proofread her application letter."
+    ],
+    "collocations": [
+      "proofread carefully",
+      "proofread for errors",
+      "proofread a document"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-publication",
+    "word": "publication",
+    "phonetic": "/ˌpʌblɪˈkeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of preparing and issuing a book or journal; the work itself",
+    "definitionZh": "出版；发表；出版物",
+    "examples": [
+      "The publication of her research paper was a major milestone.",
+      "He has several publications in leading journals."
+    ],
+    "collocations": [
+      "academic publication",
+      "date of publication",
+      "scientific publication"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-quiz",
+    "word": "quiz",
+    "phonetic": "/kwɪz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short test of knowledge, especially one given to students",
+    "definitionZh": "小测验；问答",
+    "examples": [
+      "The teacher gives a short quiz at the beginning of each class.",
+      "She scored perfectly on the vocabulary quiz."
+    ],
+    "collocations": [
+      "pop quiz",
+      "take a quiz",
+      "quiz score"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-registrar",
+    "word": "registrar",
+    "phonetic": "/ˌrɛdʒɪˈstrɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official at a college or university responsible for keeping student records",
+    "definitionZh": "注册主任；教务长",
+    "examples": [
+      "Contact the registrar's office to request your transcript.",
+      "The registrar handles course enrollment and graduation records."
+    ],
+    "collocations": [
+      "registrar's office",
+      "university registrar",
+      "contact the registrar"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-revision",
+    "word": "revision",
+    "phonetic": "/rɪˈvɪʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of re-reading and improving a piece of writing; also studying material again before an exam",
+    "definitionZh": "复习；修订",
+    "examples": [
+      "She spent the entire weekend doing revision for her exams.",
+      "The second revision of the paper addressed the reviewer's comments."
+    ],
+    "collocations": [
+      "exam revision",
+      "revision notes",
+      "make revisions"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scholarship",
+    "word": "scholarship",
+    "phonetic": "/ˈskɒlərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a grant or payment made to support a student's education, awarded on the basis of academic achievement",
+    "definitionZh": "奖学金",
+    "examples": [
+      "She won a full scholarship to study at the university.",
+      "The scholarship covers tuition fees and living expenses."
+    ],
+    "collocations": [
+      "full scholarship",
+      "academic scholarship",
+      "scholarship application"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-semester",
+    "word": "semester",
+    "phonetic": "/sɪˈmɛstər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a half-year term in a school or college, typically lasting fifteen to eighteen weeks",
+    "definitionZh": "学期",
+    "examples": [
+      "The fall semester starts in September.",
+      "She is taking five courses this semester."
+    ],
+    "collocations": [
+      "fall semester",
+      "spring semester",
+      "semester abroad"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-seminar",
+    "word": "seminar",
+    "phonetic": "/ˈsɛmɪnɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a class at a university in which a small group of students discuss a topic with a teacher",
+    "definitionZh": "研讨会；研讨课",
+    "examples": [
+      "The seminar on postcolonial literature was very engaging.",
+      "She leads a weekly seminar for graduate students."
+    ],
+    "collocations": [
+      "attend a seminar",
+      "seminar room",
+      "research seminar"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sophomore",
+    "word": "sophomore",
+    "phonetic": "/ˈsɒfəmɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a second-year student at a university or high school",
+    "definitionZh": "大二学生；二年级学生",
+    "examples": [
+      "As a sophomore, she declared her major in psychology.",
+      "The sophomore class organized a charity event."
+    ],
+    "collocations": [
+      "sophomore year",
+      "college sophomore",
+      "sophomore student"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-studious",
+    "word": "studious",
+    "phonetic": "/ˈstjuːdiəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "spending a lot of time studying or reading",
+    "definitionZh": "好学的；勤奋的",
+    "examples": [
+      "She was a studious child who always completed her homework early.",
+      "The studious atmosphere of the library helps me focus."
+    ],
+    "collocations": [
+      "studious student",
+      "studious nature",
+      "studious effort"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-supervisor",
+    "word": "supervisor",
+    "phonetic": "/ˈsuːpərvaɪzər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who oversees and directs the work of another, especially in an academic or professional context",
+    "definitionZh": "导师；主管；监督者",
+    "examples": [
+      "Her dissertation supervisor provided valuable feedback on each chapter.",
+      "The research supervisor meets with students every two weeks."
+    ],
+    "collocations": [
+      "thesis supervisor",
+      "research supervisor",
+      "academic supervisor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syllabus",
+    "word": "syllabus",
+    "phonetic": "/ˈsɪləbəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an outline of the subjects covered in a course of study",
+    "definitionZh": "教学大纲；课程大纲",
+    "examples": [
+      "The professor distributed the syllabus on the first day of class.",
+      "All readings and assignments are listed in the course syllabus."
+    ],
+    "collocations": [
+      "course syllabus",
+      "follow the syllabus",
+      "syllabus requirements"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-textbook",
+    "word": "textbook",
+    "phonetic": "/ˈtɛkstbʊk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a book used as a standard work for the study of a particular subject",
+    "definitionZh": "教科书；课本",
+    "examples": [
+      "The required textbook for this course costs fifty dollars.",
+      "She highlighted important passages in her textbook."
+    ],
+    "collocations": [
+      "course textbook",
+      "textbook chapter",
+      "textbook example"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-transcript-b4",
+    "word": "transcript",
+    "phonetic": "/ˈtrænskrɪpt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official record of a student's grades and courses taken at a school or university",
+    "definitionZh": "成绩单；学业记录",
+    "examples": [
+      "She requested an official transcript to send to graduate schools.",
+      "Your transcript shows all courses completed and grades received."
+    ],
+    "collocations": [
+      "official transcript",
+      "academic transcript",
+      "request a transcript"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tuition",
+    "word": "tuition",
+    "phonetic": "/tjuːˈɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the fee charged for instruction at a school or university",
+    "definitionZh": "学费",
+    "examples": [
+      "Tuition fees at private universities can be very expensive.",
+      "The scholarship covers tuition and accommodation costs."
+    ],
+    "collocations": [
+      "tuition fees",
+      "pay tuition",
+      "tuition waiver"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tutorial",
+    "word": "tutorial",
+    "phonetic": "/tjuːˈtɔːriəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a period of teaching or instruction given to a student or small group by a tutor",
+    "definitionZh": "辅导课；教程",
+    "examples": [
+      "She attends a weekly tutorial on academic writing.",
+      "The online tutorial explains how to use the software."
+    ],
+    "collocations": [
+      "online tutorial",
+      "attend a tutorial",
+      "tutorial session"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undergraduate",
+    "word": "undergraduate",
+    "phonetic": "/ˌʌndərˈɡrædʒuɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a university student who has not yet taken a first degree",
+    "definitionZh": "本科生",
+    "examples": [
+      "The course is open to both undergraduate and postgraduate students.",
+      "As an undergraduate, she studied history and political science."
+    ],
+    "collocations": [
+      "undergraduate student",
+      "undergraduate degree",
+      "undergraduate program"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-valedictorian",
+    "word": "valedictorian",
+    "phonetic": "/ˌvælɪdɪkˈtɔːriən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the student who has the highest grades in their graduating class and typically gives a speech at commencement",
+    "definitionZh": "毕业生代表（成绩最优者）",
+    "examples": [
+      "She was named valedictorian of her graduating class.",
+      "The valedictorian delivered an inspiring speech at the graduation ceremony."
+    ],
+    "collocations": [
+      "class valedictorian",
+      "valedictorian speech",
+      "named valedictorian"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-workshop",
+    "word": "workshop",
+    "phonetic": "/ˈwɜːrkʃɒp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a meeting at which a group of people engage in intensive discussion or activity on a subject",
+    "definitionZh": "研讨会；工作坊",
+    "examples": [
+      "The writing workshop helped students improve their essay skills.",
+      "She organized a workshop on data visualization techniques."
+    ],
+    "collocations": [
+      "writing workshop",
+      "attend a workshop",
+      "workshop session"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thesis-statement-b4",
+    "word": "thesis statement",
+    "phonetic": "/ˈθiːsɪs ˈsteɪtmənt/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a sentence that expresses the main argument or point of an essay or research paper",
+    "definitionZh": "论文陈述；中心论点",
+    "examples": [
+      "Your thesis statement should appear at the end of the introduction.",
+      "A strong thesis statement clearly states your position on the topic."
+    ],
+    "collocations": [
+      "strong thesis statement",
+      "develop a thesis statement",
+      "clear thesis statement"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-synopsis",
+    "word": "synopsis",
+    "phonetic": "/sɪˈnɒpsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a brief summary or general survey of something, especially a piece of writing",
+    "definitionZh": "概要；梗概",
+    "examples": [
+      "The professor asked for a synopsis of the article before the discussion.",
+      "Write a brief synopsis of each chapter for your study notes."
+    ],
+    "collocations": [
+      "brief synopsis",
+      "plot synopsis",
+      "write a synopsis"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-attendance",
+    "word": "attendance",
+    "phonetic": "/əˈtɛndəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of being present at a place, especially a school or class",
+    "definitionZh": "出勤；出席率",
+    "examples": [
+      "Regular attendance is required for all students.",
+      "Class attendance counts for ten percent of the final grade."
+    ],
+    "collocations": [
+      "class attendance",
+      "attendance record",
+      "perfect attendance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commencement",
+    "word": "commencement",
+    "phonetic": "/kəˈmɛnsmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a ceremony at which degrees or diplomas are given to graduating students",
+    "definitionZh": "毕业典礼",
+    "examples": [
+      "The commencement ceremony was held in the university stadium.",
+      "Families gathered to celebrate the commencement of the graduating class."
+    ],
+    "collocations": [
+      "commencement ceremony",
+      "commencement speech",
+      "commencement day"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-alumnus-b4",
+    "word": "alumnus",
+    "phonetic": "/əˈlʌmnəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a former student or graduate of a particular school, college, or university",
+    "definitionZh": "校友",
+    "examples": [
+      "He is a proud alumnus of Harvard University.",
+      "The alumni association organizes reunions every five years."
+    ],
+    "collocations": [
+      "alumni association",
+      "distinguished alumnus",
+      "alumni network"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-enrollment",
+    "word": "enrollment",
+    "phonetic": "/ɪnˈroʊlmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the number of people registered for a course or at an institution; the act of enrolling",
+    "definitionZh": "入学人数；注册",
+    "examples": [
+      "Enrollment in online courses has increased significantly.",
+      "The enrollment period for next semester begins in March."
+    ],
+    "collocations": [
+      "student enrollment",
+      "enrollment numbers",
+      "enrollment period"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-extracurricular",
+    "word": "extracurricular",
+    "phonetic": "/ˌɛkstrəkəˈrɪkjələr/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to activities performed by students that fall outside the normal curriculum",
+    "definitionZh": "课外的",
+    "examples": [
+      "She participates in several extracurricular activities including debate and drama.",
+      "Extracurricular involvement looks great on a college application."
+    ],
+    "collocations": [
+      "extracurricular activities",
+      "extracurricular program",
+      "extracurricular interests"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation-submit",
+    "word": "viva",
+    "phonetic": "/ˈvaɪvə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an oral examination, typically for an academic qualification",
+    "definitionZh": "口试；口头答辩",
+    "examples": [
+      "She passed her viva and was awarded her doctorate.",
+      "The viva lasted two hours and covered all aspects of her research."
+    ],
+    "collocations": [
+      "viva voce",
+      "pass the viva",
+      "viva examination"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prerequisite",
+    "word": "prerequisite",
+    "phonetic": "/priːˈrɛkwɪzɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a course or condition that must be completed before enrolling in a more advanced course",
+    "definitionZh": "先决条件；前提课程",
+    "examples": [
+      "Introduction to Statistics is a prerequisite for the advanced data analysis course.",
+      "Make sure you have completed all prerequisites before registering."
+    ],
+    "collocations": [
+      "course prerequisite",
+      "prerequisite requirement",
+      "meet the prerequisites"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-procrastinate-b4",
+    "word": "procrastinate",
+    "phonetic": "/prəˈkræstɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to delay or postpone action; to put off doing something",
+    "definitionZh": "拖延；耽搁",
+    "examples": [
+      "Many students procrastinate and leave their essays until the last minute.",
+      "Stop procrastinating and start working on your assignment."
+    ],
+    "collocations": [
+      "stop procrastinating",
+      "tend to procrastinate",
+      "procrastinate on tasks"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-professor",
+    "word": "professor",
+    "phonetic": "/prəˈfɛsər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a teacher of the highest rank in a college or university",
+    "definitionZh": "教授",
+    "examples": [
+      "Professor Wang teaches advanced linguistics at the university.",
+      "She hopes to become a professor after completing her PhD."
+    ],
+    "collocations": [
+      "university professor",
+      "associate professor",
+      "assistant professor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reference",
+    "word": "reference",
+    "phonetic": "/ˈrɛfərəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a source of information cited in a book or article; also a letter from someone describing your abilities",
+    "definitionZh": "参考文献；推荐信",
+    "examples": [
+      "The essay includes a list of references at the end.",
+      "Her professor agreed to write a reference for her graduate school application."
+    ],
+    "collocations": [
+      "reference list",
+      "reference letter",
+      "cross-reference"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-remedial",
+    "word": "remedial",
+    "phonetic": "/rɪˈmiːdiəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "intended to correct or improve deficient skills in a subject",
+    "definitionZh": "补习的；补救的",
+    "examples": [
+      "She enrolled in a remedial English class to improve her writing.",
+      "Remedial courses help students catch up with their peers."
+    ],
+    "collocations": [
+      "remedial class",
+      "remedial education",
+      "remedial instruction"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-accreditation",
+    "word": "accreditation",
+    "phonetic": "/əˌkrɛdɪˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "official recognition that an institution meets certain standards of quality",
+    "definitionZh": "认证；资质认定",
+    "examples": [
+      "The university recently received accreditation from the national board.",
+      "Accreditation ensures that the program meets educational standards."
+    ],
+    "collocations": [
+      "program accreditation",
+      "receive accreditation",
+      "accreditation standards"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-alumni-network",
+    "word": "alumni",
+    "phonetic": "/əˈlʌmnaɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the plural of alumnus; former students collectively",
+    "definitionZh": "校友们（复数）",
+    "examples": [
+      "The alumni donated generously to the university's scholarship fund.",
+      "Alumni events are held every year to reconnect graduates."
+    ],
+    "collocations": [
+      "alumni network",
+      "alumni event",
+      "alumni donation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-audit-course",
+    "word": "audit",
+    "phonetic": "/ˈɔːdɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to attend a course at a university without working for credit",
+    "definitionZh": "旁听（课程）",
+    "examples": [
+      "She decided to audit the philosophy course rather than take it for credit.",
+      "Retirees can audit university classes for free."
+    ],
+    "collocations": [
+      "audit a course",
+      "audit a class",
+      "audit without credit"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dean-list-b4",
+    "word": "dean's list",
+    "phonetic": "/diːnz lɪst/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a list of students recognized for academic excellence during a semester",
+    "definitionZh": "院长荣誉名单",
+    "examples": [
+      "She made the dean's list for three consecutive semesters.",
+      "Being on the dean's list is a significant academic achievement."
+    ],
+    "collocations": [
+      "make the dean's list",
+      "on the dean's list",
+      "dean's list honor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation-defense-b4",
+    "word": "defense",
+    "phonetic": "/dɪˈfɛns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an oral examination in which a student presents and defends their thesis or dissertation",
+    "definitionZh": "答辩；论文答辩",
+    "examples": [
+      "Her dissertation defense lasted over two hours.",
+      "He successfully passed his thesis defense on the first attempt."
+    ],
+    "collocations": [
+      "thesis defense",
+      "dissertation defense",
+      "oral defense"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "research"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-expulsion",
+    "word": "expulsion",
+    "phonetic": "/ɪkˈspʌlʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of officially forcing someone to leave a school or organization",
+    "definitionZh": "开除；驱逐",
+    "examples": [
+      "Cheating on exams can result in expulsion from the university.",
+      "The student faced expulsion for repeated violations of school policy."
+    ],
+    "collocations": [
+      "face expulsion",
+      "risk expulsion",
+      "expulsion from school"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grading",
+    "word": "grading",
+    "phonetic": "/ˈɡreɪdɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of assigning marks or grades to student work",
+    "definitionZh": "评分；打分",
+    "examples": [
+      "The professor spent the weekend grading student papers.",
+      "A clear grading rubric helps ensure fair assessment."
+    ],
+    "collocations": [
+      "grading system",
+      "grading rubric",
+      "grading criteria"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-honors",
+    "word": "honors",
+    "phonetic": "/ˈɒnərz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a program or distinction for students who achieve high academic standards",
+    "definitionZh": "荣誉；优等",
+    "examples": [
+      "She graduated with honors in English literature.",
+      "The honors program offers advanced courses and research opportunities."
+    ],
+    "collocations": [
+      "graduate with honors",
+      "honors program",
+      "honors thesis"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-midterm",
+    "word": "midterm",
+    "phonetic": "/ˈmɪdtɜːrm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an examination given in the middle of an academic term",
+    "definitionZh": "期中考试",
+    "examples": [
+      "The midterm covers the first half of the course material.",
+      "She studied hard for her midterm exams."
+    ],
+    "collocations": [
+      "midterm exam",
+      "midterm grades",
+      "midterm review"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pedagogy",
+    "word": "pedagogy",
+    "phonetic": "/ˈpɛdəɡɒdʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the method and practice of teaching, especially as an academic subject",
+    "definitionZh": "教育学；教学法",
+    "examples": [
+      "She is studying pedagogy to become a better teacher.",
+      "Modern pedagogy emphasizes active learning over passive listening."
+    ],
+    "collocations": [
+      "modern pedagogy",
+      "critical pedagogy",
+      "pedagogy of education"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-recitation",
+    "word": "recitation",
+    "phonetic": "/ˌrɛsɪˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small discussion or practice class supplementing a lecture course",
+    "definitionZh": "背诵课；讨论课",
+    "examples": [
+      "The recitation section meets every Friday afternoon.",
+      "Students practice problem-solving during recitation."
+    ],
+    "collocations": [
+      "recitation section",
+      "attend recitation",
+      "recitation class"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sabbatical",
+    "word": "sabbatical",
+    "phonetic": "/səˈbætɪkəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a period of paid leave granted to a university teacher for study or travel",
+    "definitionZh": "学术休假；公休假",
+    "examples": [
+      "The professor took a sabbatical to conduct research abroad.",
+      "She spent her sabbatical writing a book on modern linguistics."
+    ],
+    "collocations": [
+      "take a sabbatical",
+      "sabbatical leave",
+      "sabbatical year"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tenure",
+    "word": "tenure",
+    "phonetic": "/ˈtɛnjər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the right to hold a permanent position at a university, granted after a probationary period",
+    "definitionZh": "终身教职；任期",
+    "examples": [
+      "She was granted tenure after six years of teaching and research.",
+      "Getting tenure is a major milestone in an academic career."
+    ],
+    "collocations": [
+      "tenure track",
+      "grant tenure",
+      "tenured professor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-truancy",
+    "word": "truancy",
+    "phonetic": "/ˈtruːənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of staying away from school without permission",
+    "definitionZh": "逃学；旷课",
+    "examples": [
+      "The school has strict policies to reduce truancy.",
+      "Persistent truancy can lead to academic failure."
+    ],
+    "collocations": [
+      "truancy rate",
+      "reduce truancy",
+      "truancy officer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tutor",
+    "word": "tutor",
+    "phonetic": "/ˈtjuːtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a private teacher who gives individual or small-group instruction",
+    "definitionZh": "家庭教师；辅导员",
+    "examples": [
+      "She hired a tutor to help her prepare for the entrance exam.",
+      "The writing center has tutors available for free consultations."
+    ],
+    "collocations": [
+      "private tutor",
+      "math tutor",
+      "hire a tutor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

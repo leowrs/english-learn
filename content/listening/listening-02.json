@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "id": "listen-16",
+      "sentence": "The professor emphasized that correlation does not necessarily imply causation in statistical analysis.",
+      "translation": "教授强调，在统计分析中，相关性并不一定意味着因果关系。",
+      "distractors": [
+        "教授强调统计分析必须包含因果关系的证明。",
+        "教授认为相关性和因果关系在统计中是相同的概念。",
+        "教授解释了为什么统计分析总是能揭示因果关系。"
+      ],
+      "difficulty": 3,
+      "tags": ["academic", "statistics", "complex-sentence"]
+    },
+    {
+      "id": "listen-17",
+      "sentence": "The quarterly revenue exceeded expectations, prompting the board to revise its annual forecast upward.",
+      "translation": "季度收入超出预期，促使董事会上调年度预测。",
+      "distractors": [
+        "董事会因季度收入不达标而下调了年度预测。",
+        "季度收入与预期持平，董事会维持了原有预测。",
+        "董事会在季度会议上决定修改收入预期的计算方式。"
+      ],
+      "difficulty": 3,
+      "tags": ["business", "finance", "participle"]
+    },
+    {
+      "id": "listen-18",
+      "sentence": "Witnesses reported that the earthquake struck without warning, leaving thousands displaced overnight.",
+      "translation": "目击者报告说，地震毫无预警地发生了，导致数千人一夜之间流离失所。",
+      "distractors": [
+        "目击者称地震发生前有明确的预警信号。",
+        "数千名目击者在地震前一晚被紧急疏散。",
+        "报告显示地震造成的损失在一夜之间得到了控制。"
+      ],
+      "difficulty": 3,
+      "tags": ["news", "disaster", "reported-speech"]
+    },
+    {
+      "id": "listen-19",
+      "sentence": "The research team hypothesized that prolonged exposure to blue light disrupts circadian rhythms in adolescents.",
+      "translation": "研究团队假设，长时间暴露在蓝光下会打乱青少年的昼夜节律。",
+      "distractors": [
+        "研究团队证实蓝光对青少年的睡眠没有任何影响。",
+        "研究人员建议青少年增加蓝光暴露以改善生物钟。",
+        "该团队发现昼夜节律紊乱是青少年接触蓝光的原因。"
+      ],
+      "difficulty": 3,
+      "tags": ["science", "health", "that-clause"]
+    },
+    {
+      "id": "listen-20",
+      "sentence": "The novel's protagonist grapples with the tension between personal ambition and moral obligation throughout the narrative.",
+      "translation": "小说的主人公在整个叙事中都在个人野心与道德责任之间的矛盾中挣扎。",
+      "distractors": [
+        "小说的主角在故事结尾放弃了个人野心，选择了道德责任。",
+        "小说讲述了一个关于野心与道德完全和谐共存的故事。",
+        "主人公的道德责任感驱使他在叙事中不断追求个人野心。"
+      ],
+      "difficulty": 3,
+      "tags": ["literature", "theme", "complex-noun-phrase"]
+    },
+    {
+      "id": "listen-21",
+      "sentence": "Had the committee been informed earlier, the decision regarding the merger might have been fundamentally different.",
+      "translation": "如果委员会早些被告知，关于合并的决定可能会有根本性的不同。",
+      "distractors": [
+        "委员会决定提前通知所有成员关于合并的最终方案。",
+        "委员会的早期介入使得合并决定变得更加复杂。",
+        "尽管委员会被提前告知了，但合并决定仍然没有改变。"
+      ],
+      "difficulty": 4,
+      "tags": ["business", "subjunctive", "inversion"]
+    },
+    {
+      "id": "listen-22",
+      "sentence": "Not until the peer review process was completed did the researchers fully appreciate the flaws in their methodology.",
+      "translation": "直到同行评审过程完成后，研究人员才充分认识到他们方法论中的缺陷。",
+      "distractors": [
+        "研究人员在同行评审之前就已经发现了方法论中的所有缺陷。",
+        "同行评审过程证实了研究人员的方法论完全正确。",
+        "研究人员拒绝接受同行评审中指出的方法论问题。"
+      ],
+      "difficulty": 4,
+      "tags": ["academic", "negative-inversion", "research"]
+    },
+    {
+      "id": "listen-23",
+      "sentence": "The diplomat argued that unless multilateral sanctions were imposed swiftly, the regime would continue to violate international law.",
+      "translation": "外交官认为，除非迅速实施多边制裁，否则该政权将继续违反国际法。",
+      "distractors": [
+        "外交官主张取消多边制裁以促进与该政权的对话。",
+        "外交官表示多边制裁已经成功阻止了该政权违反国际法。",
+        "外交官建议该政权自行实施制裁以遵守国际法。"
+      ],
+      "difficulty": 4,
+      "tags": ["news", "politics", "conditional", "formal"]
+    },
+    {
+      "id": "listen-24",
+      "sentence": "The gene-editing breakthrough, which had been deemed impossible a decade ago, has profound implications for treating hereditary diseases.",
+      "translation": "这项十年前被认为不可能的基因编辑突破，对治疗遗传性疾病具有深远的意义。",
+      "distractors": [
+        "十年前的基因编辑技术已经成功治愈了所有遗传性疾病。",
+        "科学家们认为基因编辑在未来十年内仍然不可能实现突破。",
+        "这项基因编辑技术被证明对遗传性疾病的治疗没有任何影响。"
+      ],
+      "difficulty": 4,
+      "tags": ["science", "genetics", "non-restrictive-clause"]
+    },
+    {
+      "id": "listen-25",
+      "sentence": "The author's deliberate use of unreliable narration compels readers to question the veracity of every account presented.",
+      "translation": "作者刻意使用不可靠叙述，迫使读者质疑所呈现的每一段描述的真实性。",
+      "distractors": [
+        "作者使用可靠的叙述方式使读者完全相信故事的真实性。",
+        "读者认为作者的叙述不可靠是因为故事本身缺乏逻辑。",
+        "作者无意中的叙述错误导致读者对故事产生了疑问。"
+      ],
+      "difficulty": 4,
+      "tags": ["literature", "narrative-technique", "formal-vocabulary"]
+    },
+    {
+      "id": "listen-26",
+      "sentence": "Were it not for the unprecedented fiscal stimulus, the economy would almost certainly have descended into a prolonged deflationary spiral.",
+      "translation": "要不是史无前例的财政刺激措施，经济几乎肯定会陷入长期的通货紧缩螺旋。",
+      "distractors": [
+        "史无前例的财政刺激导致经济陷入了严重的通货膨胀危机。",
+        "经济在没有任何财政刺激的情况下自行走出了通缩困境。",
+        "财政刺激措施加速了经济的通货紧缩趋势。"
+      ],
+      "difficulty": 5,
+      "tags": ["academic", "economics", "subjunctive", "inversion"]
+    },
+    {
+      "id": "listen-27",
+      "sentence": "The CEO conceded that, notwithstanding the robust third-quarter performance, structural vulnerabilities in the supply chain warranted immediate remediation.",
+      "translation": "首席执行官承认，尽管第三季度表现强劲，但供应链中的结构性脆弱问题需要立即整改。",
+      "distractors": [
+        "首席执行官表示第三季度的强劲表现证明供应链没有任何问题。",
+        "首席执行官认为供应链的问题已经在第三季度得到了彻底解决。",
+        "首席执行官宣布由于供应链问题，公司将停止第三季度的所有运营。"
+      ],
+      "difficulty": 5,
+      "tags": ["business", "formal", "concession", "complex-vocabulary"]
+    },
+    {
+      "id": "listen-28",
+      "sentence": "Intelligence agencies disclosed that the cyberattack, orchestrated by a state-sponsored entity, had compromised classified databases spanning multiple government ministries.",
+      "translation": "情报机构透露，这次由国家支持的实体策划的网络攻击已经入侵了涉及多个政府部门的机密数据库。",
+      "distractors": [
+        "情报机构否认了网络攻击与任何国家支持的实体有关联。",
+        "多个政府部门联合发起了一次网络攻击以测试数据库安全性。",
+        "情报机构宣布机密数据库在网络攻击中未受到任何损害。"
+      ],
+      "difficulty": 5,
+      "tags": ["news", "cybersecurity", "past-perfect", "passive-voice"]
+    },
+    {
+      "id": "listen-29",
+      "sentence": "The quantum entanglement phenomenon, whereby two particles instantaneously influence each other regardless of distance, continues to challenge classical notions of locality.",
+      "translation": "量子纠缠现象——即两个粒子无论距离多远都能瞬间相互影响——继续挑战着经典的局域性概念。",
+      "distractors": [
+        "量子纠缠证明了两个粒子之间的影响必须通过物理接触才能实现。",
+        "科学家已经利用量子纠缠成功实现了超光速通信。",
+        "经典物理学已经完全解释了量子纠缠中粒子瞬间相互影响的机制。"
+      ],
+      "difficulty": 5,
+      "tags": ["science", "physics", "relative-clause", "technical"]
+    },
+    {
+      "id": "listen-30",
+      "sentence": "Whereas the Romantic poets celebrated the sublime power of nature, the Modernists sought to deconstruct conventional literary forms in response to industrialization and disillusionment.",
+      "translation": "浪漫主义诗人颂扬自然的崇高力量，而现代主义者则试图解构传统的文学形式，以回应工业化和幻灭感。",
+      "distractors": [
+        "浪漫主义诗人和现代主义者都致力于颂扬自然的崇高力量。",
+        "现代主义者继承了浪漫主义诗人对传统文学形式的推崇。",
+        "工业化促使浪漫主义诗人和现代主义者共同解构了自然的概念。"
+      ],
+      "difficulty": 5,
+      "tags": ["literature", "contrast", "literary-history", "complex-sentence"]
+    }
+  ]
+}

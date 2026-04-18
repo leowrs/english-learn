@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "vocab-accommodation",
+    "word": "accommodation",
+    "phonetic": "/əˌkɒməˈdeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a room, group of rooms, or building in which someone may live or stay",
+    "definitionZh": "住宿；膳宿",
+    "examples": [
+      "We booked accommodation near the city center.",
+      "The hotel offers luxury accommodation at affordable prices."
+    ],
+    "collocations": [
+      "book accommodation",
+      "luxury accommodation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-itinerary",
+    "word": "itinerary",
+    "phonetic": "/aɪˈtɪnərəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a planned route or journey; a detailed plan for a trip",
+    "definitionZh": "行程；旅行计划",
+    "examples": [
+      "She shared the travel itinerary with all group members.",
+      "The itinerary included visits to three European capitals."
+    ],
+    "collocations": [
+      "travel itinerary",
+      "plan an itinerary"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-excursion",
+    "word": "excursion",
+    "phonetic": "/ɪkˈskɜːrʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short journey or trip, especially one taken for leisure",
+    "definitionZh": "短途旅行；远足",
+    "examples": [
+      "We went on an excursion to the nearby island.",
+      "The tour company offers daily excursions to local attractions."
+    ],
+    "collocations": [
+      "day excursion",
+      "guided excursion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reservation",
+    "word": "reservation",
+    "phonetic": "/ˌrezərˈveɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an arrangement whereby something is kept for the use of a particular person",
+    "definitionZh": "预订；预约",
+    "examples": [
+      "I made a reservation at the restaurant for eight o'clock.",
+      "Please confirm your reservation at least 24 hours in advance."
+    ],
+    "collocations": [
+      "make a reservation",
+      "cancel a reservation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-destination",
+    "word": "destination",
+    "phonetic": "/ˌdestɪˈneɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the place to which someone or something is going or being sent",
+    "definitionZh": "目的地",
+    "examples": [
+      "Paris is one of the world's most popular tourist destinations.",
+      "We arrived at our destination after a long drive."
+    ],
+    "collocations": [
+      "tourist destination",
+      "final destination"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-embark",
+    "word": "embark",
+    "phonetic": "/ɪmˈbɑːrk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to go on board a ship, aircraft, or other vehicle; to begin a course of action",
+    "definitionZh": "上船；着手；开始",
+    "examples": [
+      "Passengers embarked at the port early in the morning.",
+      "She embarked on a journey across South America."
+    ],
+    "collocations": [
+      "embark on a journey",
+      "embark on a voyage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-voyage",
+    "word": "voyage",
+    "phonetic": "/ˈvɔɪɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long journey involving travel by sea or in space",
+    "definitionZh": "航行；旅行",
+    "examples": [
+      "The voyage across the Atlantic took ten days.",
+      "Columbus set out on a voyage to discover new lands."
+    ],
+    "collocations": [
+      "maiden voyage",
+      "ocean voyage"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cruise",
+    "word": "cruise",
+    "phonetic": "/kruːz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a voyage on a ship or boat taken for pleasure, usually visiting several places",
+    "definitionZh": "巡航；乘船游览",
+    "examples": [
+      "They went on a Mediterranean cruise for their honeymoon.",
+      "The cruise ship can carry over three thousand passengers."
+    ],
+    "collocations": [
+      "cruise ship",
+      "go on a cruise"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hostel",
+    "word": "hostel",
+    "phonetic": "/ˈhɒstəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an establishment that provides inexpensive food and lodging for travelers",
+    "definitionZh": "旅舍；青年旅社",
+    "examples": [
+      "Backpackers often stay at hostels to save money.",
+      "The youth hostel was clean and conveniently located."
+    ],
+    "collocations": [
+      "youth hostel",
+      "stay at a hostel"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sightseeing",
+    "word": "sightseeing",
+    "phonetic": "/ˈsaɪtˌsiːɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the activity of visiting places of interest in a particular location",
+    "definitionZh": "观光；游览",
+    "examples": [
+      "We spent the afternoon sightseeing in the old town.",
+      "The sightseeing tour covered all the major landmarks."
+    ],
+    "collocations": [
+      "go sightseeing",
+      "sightseeing tour"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-guidebook",
+    "word": "guidebook",
+    "phonetic": "/ˈɡaɪdbʊk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a book of information about a place, designed for visitors or tourists",
+    "definitionZh": "旅行指南；导游手册",
+    "examples": [
+      "She bought a guidebook before traveling to Japan.",
+      "The guidebook recommended several local restaurants."
+    ],
+    "collocations": [
+      "travel guidebook",
+      "consult a guidebook"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-backpack",
+    "word": "backpack",
+    "phonetic": "/ˈbækpæk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a bag carried on the back, used by hikers and travelers",
+    "definitionZh": "背包；双肩包",
+    "examples": [
+      "He packed his backpack with essentials for the hike.",
+      "Backpack travel is popular among young adventurers."
+    ],
+    "collocations": [
+      "carry a backpack",
+      "backpack travel"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-jetlag",
+    "word": "jetlag",
+    "phonetic": "/ˈdʒetlæɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "extreme tiredness and other effects felt by a person after a long flight across time zones",
+    "definitionZh": "时差反应；飞行时差症",
+    "examples": [
+      "It took her several days to recover from jetlag.",
+      "Drinking water during the flight can help reduce jetlag."
+    ],
+    "collocations": [
+      "suffer from jetlag",
+      "overcome jetlag"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-layover",
+    "word": "layover",
+    "phonetic": "/ˈleɪoʊvər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a period of rest or waiting before a further stage in a journey",
+    "definitionZh": "中途停留；转机等待",
+    "examples": [
+      "We had a six-hour layover in Dubai.",
+      "The airline provided a hotel during the overnight layover."
+    ],
+    "collocations": [
+      "long layover",
+      "overnight layover"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commuter",
+    "word": "commuter",
+    "phonetic": "/kəˈmjuːtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who travels some distance to work on a regular basis",
+    "definitionZh": "通勤者",
+    "examples": [
+      "Commuters crowded the subway during rush hour.",
+      "The new train line benefits thousands of daily commuters."
+    ],
+    "collocations": [
+      "daily commuter",
+      "commuter train"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boulevard",
+    "word": "boulevard",
+    "phonetic": "/ˈbuːləvɑːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a wide street in a town or city, typically one lined with trees",
+    "definitionZh": "林荫大道",
+    "examples": [
+      "The boulevard was lined with cafes and boutique shops.",
+      "We strolled along the tree-lined boulevard at sunset."
+    ],
+    "collocations": [
+      "tree-lined boulevard",
+      "main boulevard"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-harbor",
+    "word": "harbor",
+    "phonetic": "/ˈhɑːrbər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place on the coast where vessels may find shelter",
+    "definitionZh": "港口；海港",
+    "examples": [
+      "Fishing boats filled the harbor at dawn.",
+      "The natural harbor protected ships from the storm."
+    ],
+    "collocations": [
+      "natural harbor",
+      "harbor view"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pier",
+    "word": "pier",
+    "phonetic": "/pɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a structure leading out from the shore into a body of water, used as a landing place for boats",
+    "definitionZh": "码头；栈桥",
+    "examples": [
+      "We walked along the pier and watched the sunset.",
+      "The ferry departs from pier number three."
+    ],
+    "collocations": [
+      "fishing pier",
+      "wooden pier"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wharf",
+    "word": "wharf",
+    "phonetic": "/wɔːrf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a level quayside area to which a ship may be moored to load and unload",
+    "definitionZh": "码头；停泊处",
+    "examples": [
+      "Cargo was unloaded at the wharf every morning.",
+      "The old wharf has been converted into a popular market."
+    ],
+    "collocations": [
+      "fisherman's wharf",
+      "loading wharf"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cabin",
+    "word": "cabin",
+    "phonetic": "/ˈkæbɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small shelter or house made of wood; a private room on a ship or aircraft",
+    "definitionZh": "小木屋；船舱；机舱",
+    "examples": [
+      "They rented a cabin in the mountains for the weekend.",
+      "The cabin crew prepared for takeoff."
+    ],
+    "collocations": [
+      "log cabin",
+      "cabin crew"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bungalow",
+    "word": "bungalow",
+    "phonetic": "/ˈbʌŋɡəloʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a low house having only one story or, in some cases, upper rooms set in the roof",
+    "definitionZh": "平房；小别墅",
+    "examples": [
+      "They stayed in a beachside bungalow during their holiday.",
+      "The bungalow had a beautiful garden and a swimming pool."
+    ],
+    "collocations": [
+      "beach bungalow",
+      "holiday bungalow"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-villa",
+    "word": "villa",
+    "phonetic": "/ˈvɪlə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large and luxurious country residence, especially in a warm climate",
+    "definitionZh": "别墅",
+    "examples": [
+      "We rented a villa overlooking the sea in Italy.",
+      "The villa comes with a private pool and garden."
+    ],
+    "collocations": [
+      "luxury villa",
+      "holiday villa"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-motel",
+    "word": "motel",
+    "phonetic": "/moʊˈtel/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a roadside hotel designed primarily for motorists, with rooms accessible from the parking area",
+    "definitionZh": "汽车旅馆",
+    "examples": [
+      "We stopped at a motel along the highway for the night.",
+      "The motel offered basic but clean rooms."
+    ],
+    "collocations": [
+      "roadside motel",
+      "budget motel"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-campsite",
+    "word": "campsite",
+    "phonetic": "/ˈkæmpsaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place used for camping, especially one equipped for vacationers",
+    "definitionZh": "营地；露营地",
+    "examples": [
+      "We set up our tents at the campsite near the lake.",
+      "The campsite has shower facilities and a small shop."
+    ],
+    "collocations": [
+      "book a campsite",
+      "campsite facilities"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tent",
+    "word": "tent",
+    "phonetic": "/tent/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a portable shelter made of cloth, supported by poles and stretched tight by cords attached to pegs",
+    "definitionZh": "帐篷",
+    "examples": [
+      "We pitched our tent beside the river.",
+      "The tent kept us dry during the overnight rain."
+    ],
+    "collocations": [
+      "pitch a tent",
+      "camping tent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canoe",
+    "word": "canoe",
+    "phonetic": "/kəˈnuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a narrow, lightweight boat pointed at both ends, propelled with a paddle",
+    "definitionZh": "独木舟",
+    "examples": [
+      "We paddled a canoe down the river.",
+      "The lake is perfect for canoe trips in summer."
+    ],
+    "collocations": [
+      "paddle a canoe",
+      "canoe trip"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-kayak",
+    "word": "kayak",
+    "phonetic": "/ˈkaɪæk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a canoe-like boat with a closed top, propelled with a double-bladed paddle",
+    "definitionZh": "皮划艇",
+    "examples": [
+      "He rented a kayak to explore the coastline.",
+      "Sea kayaking is a popular activity in the region."
+    ],
+    "collocations": [
+      "sea kayak",
+      "kayak tour"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-yacht",
+    "word": "yacht",
+    "phonetic": "/jɒt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a medium-sized sailing boat equipped for cruising or racing",
+    "definitionZh": "游艇；快艇",
+    "examples": [
+      "They sailed their yacht across the Mediterranean.",
+      "The yacht club hosts races every weekend."
+    ],
+    "collocations": [
+      "luxury yacht",
+      "yacht club"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gondola",
+    "word": "gondola",
+    "phonetic": "/ˈɡɒndələ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a light flat-bottomed boat used on Venetian canals; a cabin on a ski lift",
+    "definitionZh": "贡多拉；（缆车的）吊舱",
+    "examples": [
+      "A gondola ride through Venice is a must for tourists.",
+      "We took the gondola to the top of the mountain."
+    ],
+    "collocations": [
+      "gondola ride",
+      "gondola lift"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tramway",
+    "word": "tramway",
+    "phonetic": "/ˈtræmweɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of rails that forms the route for a tram; a streetcar system",
+    "definitionZh": "有轨电车道；电车系统",
+    "examples": [
+      "The city's tramway connects the suburbs with downtown.",
+      "An aerial tramway carries visitors up the mountain."
+    ],
+    "collocations": [
+      "aerial tramway",
+      "city tramway"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scooter",
+    "word": "scooter",
+    "phonetic": "/ˈskuːtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a light two-wheeled vehicle, either motor-powered or pushed by foot",
+    "definitionZh": "滑板车；小型摩托车",
+    "examples": [
+      "She rented a scooter to explore the island.",
+      "Electric scooters are a popular mode of transport in cities."
+    ],
+    "collocations": [
+      "electric scooter",
+      "rent a scooter"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rickshaw",
+    "word": "rickshaw",
+    "phonetic": "/ˈrɪkʃɔː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a light two-wheeled passenger vehicle drawn by one or more people",
+    "definitionZh": "人力车；黄包车",
+    "examples": [
+      "Tourists enjoyed a rickshaw ride through the old quarter.",
+      "Cycle rickshaws are a common sight in many Asian cities."
+    ],
+    "collocations": [
+      "cycle rickshaw",
+      "rickshaw ride"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-safari",
+    "word": "safari",
+    "phonetic": "/səˈfɑːri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an expedition to observe or hunt animals in their natural habitat, especially in Africa",
+    "definitionZh": "游猎旅行；野生动物观赏之旅",
+    "examples": [
+      "They went on a safari in Kenya to see the wildlife.",
+      "The safari lodge offered stunning views of the savanna."
+    ],
+    "collocations": [
+      "go on a safari",
+      "safari park"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trek",
+    "word": "trek",
+    "phonetic": "/trek/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long arduous journey, especially one made on foot",
+    "definitionZh": "长途跋涉；艰苦旅程",
+    "examples": [
+      "The trek to the summit took three days.",
+      "Trekking in the Himalayas is a life-changing experience."
+    ],
+    "collocations": [
+      "mountain trek",
+      "go on a trek"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hike",
+    "word": "hike",
+    "phonetic": "/haɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long walk, especially in the country or wilderness",
+    "definitionZh": "远足；徒步旅行",
+    "examples": [
+      "We went on a hike through the national park.",
+      "The hike along the coastal trail offered breathtaking views."
+    ],
+    "collocations": [
+      "go for a hike",
+      "nature hike"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trail",
+    "word": "trail",
+    "phonetic": "/treɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a path or track made through a wild region",
+    "definitionZh": "小径；小路；踪迹",
+    "examples": [
+      "The hiking trail wound through dense forest.",
+      "Follow the trail markers to reach the waterfall."
+    ],
+    "collocations": [
+      "hiking trail",
+      "nature trail"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-panorama-b4",
+    "word": "panorama",
+    "phonetic": "/ˌpænəˈræmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an unbroken view of the whole region surrounding an observer",
+    "definitionZh": "全景；全景画",
+    "examples": [
+      "From the hilltop, we enjoyed a stunning panorama of the valley.",
+      "The observation deck offers a panorama of the city skyline."
+    ],
+    "collocations": [
+      "stunning panorama",
+      "panorama view"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scenic",
+    "word": "scenic",
+    "phonetic": "/ˈsiːnɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "providing or relating to views of impressive or beautiful natural scenery",
+    "definitionZh": "风景优美的；景色宜人的",
+    "examples": [
+      "We took the scenic route along the coastline.",
+      "The region is known for its scenic beauty."
+    ],
+    "collocations": [
+      "scenic route",
+      "scenic beauty"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-picturesque",
+    "word": "picturesque",
+    "phonetic": "/ˌpɪktʃəˈresk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "visually attractive, especially in a quaint or charming way",
+    "definitionZh": "风景如画的；生动的",
+    "examples": [
+      "The picturesque village attracted artists from around the world.",
+      "We stayed in a picturesque cottage by the lake."
+    ],
+    "collocations": [
+      "picturesque village",
+      "picturesque scenery"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-landmark",
+    "word": "landmark",
+    "phonetic": "/ˈlændmɑːrk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an object or feature of a landscape or town that is easily seen and recognized from a distance",
+    "definitionZh": "地标；里程碑",
+    "examples": [
+      "The Eiffel Tower is one of the most famous landmarks in the world.",
+      "The church is an important landmark in the town center."
+    ],
+    "collocations": [
+      "famous landmark",
+      "historical landmark"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monument",
+    "word": "monument",
+    "phonetic": "/ˈmɒnjʊmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a statue, building, or other structure erected to commemorate a notable person or event",
+    "definitionZh": "纪念碑；纪念建筑",
+    "examples": [
+      "The monument was built in honor of the fallen soldiers.",
+      "We visited several ancient monuments during our trip."
+    ],
+    "collocations": [
+      "national monument",
+      "historical monument"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ruins",
+    "word": "ruins",
+    "phonetic": "/ˈruːɪnz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the remains of a building or city that has been destroyed or has decayed",
+    "definitionZh": "废墟；遗迹",
+    "examples": [
+      "We explored the ancient ruins of the Roman temple.",
+      "The ruins attracted thousands of tourists each year."
+    ],
+    "collocations": [
+      "ancient ruins",
+      "explore ruins"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mosque",
+    "word": "mosque",
+    "phonetic": "/mɒsk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a Muslim place of worship",
+    "definitionZh": "清真寺",
+    "examples": [
+      "The Blue Mosque in Istanbul is an architectural masterpiece.",
+      "The mosque's minaret can be seen from miles away."
+    ],
+    "collocations": [
+      "grand mosque",
+      "attend a mosque"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pagoda",
+    "word": "pagoda",
+    "phonetic": "/pəˈɡoʊdə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a Hindu or Buddhist temple or sacred building, typically a many-tiered tower",
+    "definitionZh": "宝塔；佛塔",
+    "examples": [
+      "The ancient pagoda stood at the center of the temple complex.",
+      "Visitors climbed to the top of the pagoda for panoramic views."
+    ],
+    "collocations": [
+      "ancient pagoda",
+      "Buddhist pagoda"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fortress",
+    "word": "fortress",
+    "phonetic": "/ˈfɔːrtrɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a military stronghold; a heavily protected and impenetrable building",
+    "definitionZh": "堡垒；要塞",
+    "examples": [
+      "The medieval fortress overlooked the entire valley.",
+      "Soldiers defended the fortress against repeated attacks."
+    ],
+    "collocations": [
+      "medieval fortress",
+      "mountain fortress"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-castle",
+    "word": "castle",
+    "phonetic": "/ˈkɑːsəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large building or group of buildings fortified against attack, typically built during the medieval period",
+    "definitionZh": "城堡",
+    "examples": [
+      "The castle on the hill dates back to the 12th century.",
+      "We toured the castle's grand halls and towers."
+    ],
+    "collocations": [
+      "medieval castle",
+      "castle ruins"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plaza",
+    "word": "plaza",
+    "phonetic": "/ˈplɑːzə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a public square or open paved area in a town",
+    "definitionZh": "广场；集市",
+    "examples": [
+      "The central plaza was filled with street performers.",
+      "We sat in the plaza and enjoyed the warm evening air."
+    ],
+    "collocations": [
+      "central plaza",
+      "town plaza"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bazaar",
+    "word": "bazaar",
+    "phonetic": "/bəˈzɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a market in a Middle Eastern country; a large shop selling miscellaneous goods",
+    "definitionZh": "集市；市场",
+    "examples": [
+      "The Grand Bazaar in Istanbul sells everything from spices to carpets.",
+      "We wandered through the colorful bazaar for hours."
+    ],
+    "collocations": [
+      "grand bazaar",
+      "local bazaar"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marketplace-b4",
+    "word": "marketplace",
+    "phonetic": "/ˈmɑːrkɪtpleɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an open space where a market is held; the arena of commercial activity",
+    "definitionZh": "市场；集市广场",
+    "examples": [
+      "The village marketplace was bustling with traders.",
+      "Fresh produce is sold daily in the marketplace."
+    ],
+    "collocations": [
+      "local marketplace",
+      "open-air marketplace"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oasis-b4",
+    "word": "oasis",
+    "phonetic": "/oʊˈeɪsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fertile spot in a desert where water is found; a pleasant area in the midst of difficulty",
+    "definitionZh": "绿洲；（困境中的）乐土",
+    "examples": [
+      "The travelers found an oasis after days of crossing the desert.",
+      "The park is an oasis of calm in the busy city."
+    ],
+    "collocations": [
+      "desert oasis",
+      "urban oasis"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-waterfall-b4",
+    "word": "waterfall",
+    "phonetic": "/ˈwɔːtərfɔːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cascade of water falling from a height",
+    "definitionZh": "瀑布",
+    "examples": [
+      "The waterfall plunged over a hundred meters into the pool below.",
+      "Visitors hiked through the jungle to reach the hidden waterfall."
+    ],
+    "collocations": [
+      "spectacular waterfall",
+      "hidden waterfall"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canyon-b4",
+    "word": "canyon",
+    "phonetic": "/ˈkænjən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deep gorge, typically with a river flowing through it",
+    "definitionZh": "峡谷",
+    "examples": [
+      "The Grand Canyon is one of the most visited natural wonders.",
+      "The river has carved a deep canyon through the rock over millennia."
+    ],
+    "collocations": [
+      "deep canyon",
+      "river canyon"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cliff-b4",
+    "word": "cliff",
+    "phonetic": "/klɪf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a steep rock face, especially at the edge of the sea",
+    "definitionZh": "悬崖；峭壁",
+    "examples": [
+      "The cliffs along the coast rise over two hundred feet.",
+      "She stood at the edge of the cliff and looked out at the ocean."
+    ],
+    "collocations": [
+      "sea cliff",
+      "cliff edge"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plateau-b4",
+    "word": "plateau",
+    "phonetic": "/plæˈtoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of relatively level high ground",
+    "definitionZh": "高原；平稳期",
+    "examples": [
+      "The Tibetan Plateau is the highest in the world.",
+      "The road crossed a vast, windswept plateau."
+    ],
+    "collocations": [
+      "high plateau",
+      "reach a plateau"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peninsula-b4",
+    "word": "peninsula",
+    "phonetic": "/pəˈnɪnsjʊlə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of land almost surrounded by water or projecting out into a body of water",
+    "definitionZh": "半岛",
+    "examples": [
+      "Italy is a peninsula extending into the Mediterranean Sea.",
+      "The peninsula is known for its beautiful beaches."
+    ],
+    "collocations": [
+      "Iberian Peninsula",
+      "coastal peninsula"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-archipelago-b4",
+    "word": "archipelago",
+    "phonetic": "/ˌɑːrkɪˈpeləɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of islands",
+    "definitionZh": "群岛",
+    "examples": [
+      "Indonesia is the world's largest archipelago.",
+      "The archipelago consists of over seven thousand islands."
+    ],
+    "collocations": [
+      "island archipelago",
+      "tropical archipelago"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lagoon-b4",
+    "word": "lagoon",
+    "phonetic": "/ləˈɡuːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stretch of salt water separated from the sea by a sandbank or coral reef",
+    "definitionZh": "泻湖；环礁湖",
+    "examples": [
+      "The turquoise lagoon was perfect for swimming.",
+      "A coral reef separates the lagoon from the open ocean."
+    ],
+    "collocations": [
+      "tropical lagoon",
+      "blue lagoon"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reef-b4",
+    "word": "reef",
+    "phonetic": "/riːf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a ridge of jagged rock or coral just above or below the surface of the sea",
+    "definitionZh": "礁；礁石",
+    "examples": [
+      "The Great Barrier Reef is the largest coral structure in the world.",
+      "Divers explored the colorful reef teeming with marine life."
+    ],
+    "collocations": [
+      "coral reef",
+      "barrier reef"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-meadow-b4",
+    "word": "meadow",
+    "phonetic": "/ˈmedoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of grassland, especially one used for hay",
+    "definitionZh": "草地；牧场",
+    "examples": [
+      "Wildflowers bloomed across the meadow in spring.",
+      "Sheep grazed peacefully in the green meadow."
+    ],
+    "collocations": [
+      "alpine meadow",
+      "flower meadow"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prairie-b4",
+    "word": "prairie",
+    "phonetic": "/ˈpreəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large open area of grassland, especially in North America",
+    "definitionZh": "大草原",
+    "examples": [
+      "The prairie stretched endlessly under the wide blue sky.",
+      "Buffalo once roamed the prairies in vast herds."
+    ],
+    "collocations": [
+      "tallgrass prairie",
+      "prairie land"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-savanna-b4",
+    "word": "savanna",
+    "phonetic": "/səˈvænə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a grassy plain in tropical and subtropical regions, with few trees",
+    "definitionZh": "热带草原；稀树大草原",
+    "examples": [
+      "Lions hunt on the African savanna.",
+      "The savanna ecosystem supports a remarkable diversity of wildlife."
+    ],
+    "collocations": [
+      "African savanna",
+      "tropical savanna"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dune-b4",
+    "word": "dune",
+    "phonetic": "/djuːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mound or ridge of sand formed by the wind",
+    "definitionZh": "沙丘",
+    "examples": [
+      "The sand dunes along the coast shift with the wind.",
+      "We climbed the tallest dune to watch the sunset."
+    ],
+    "collocations": [
+      "sand dune",
+      "desert dune"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-geyser-b4",
+    "word": "geyser",
+    "phonetic": "/ˈɡaɪzər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hot spring that intermittently sends up a column of water and steam into the air",
+    "definitionZh": "间歇泉",
+    "examples": [
+      "Old Faithful is the most famous geyser in Yellowstone.",
+      "The geyser erupted every ninety minutes."
+    ],
+    "collocations": [
+      "hot geyser",
+      "geyser eruption"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fjord-b4",
+    "word": "fjord",
+    "phonetic": "/fjɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, narrow, deep inlet of the sea between high cliffs, especially in Norway",
+    "definitionZh": "峡湾",
+    "examples": [
+      "The Norwegian fjords are among the most beautiful landscapes on Earth.",
+      "We took a boat tour through the dramatic fjord."
+    ],
+    "collocations": [
+      "Norwegian fjord",
+      "deep fjord"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-estuary-b4",
+    "word": "estuary",
+    "phonetic": "/ˈestʃʊəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the tidal mouth of a large river, where the tide meets the stream",
+    "definitionZh": "河口；入海口",
+    "examples": [
+      "The estuary is an important habitat for migrating birds.",
+      "Fishermen work in the estuary where the river meets the sea."
+    ],
+    "collocations": [
+      "river estuary",
+      "tidal estuary"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-delta-b4",
+    "word": "delta",
+    "phonetic": "/ˈdeltə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a triangular tract of land at the mouth of a river, formed by deposited sediment",
+    "definitionZh": "三角洲",
+    "examples": [
+      "The Nile Delta is one of the most fertile regions in Africa.",
+      "The river delta supports a rich variety of plant and animal life."
+    ],
+    "collocations": [
+      "river delta",
+      "Nile Delta"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gorge-b4",
+    "word": "gorge",
+    "phonetic": "/ɡɔːrdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a narrow valley between hills or mountains, typically with steep rocky walls and a stream running through it",
+    "definitionZh": "峡谷；山峡",
+    "examples": [
+      "The gorge was carved by the river over millions of years.",
+      "We hiked through the gorge and admired the towering rock walls."
+    ],
+    "collocations": [
+      "narrow gorge",
+      "river gorge"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ravine-b4",
+    "word": "ravine",
+    "phonetic": "/rəˈviːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deep, narrow gorge with steep sides",
+    "definitionZh": "深谷；沟壑",
+    "examples": [
+      "A wooden bridge spanned the ravine.",
+      "The path descended steeply into a dark ravine."
+    ],
+    "collocations": [
+      "deep ravine",
+      "rocky ravine"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coastline",
+    "word": "coastline",
+    "phonetic": "/ˈkoʊstlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the outline of a coast, especially as seen from the sea or air",
+    "definitionZh": "海岸线",
+    "examples": [
+      "The country has a rugged coastline stretching over a thousand kilometers.",
+      "We drove along the scenic coastline."
+    ],
+    "collocations": [
+      "rugged coastline",
+      "along the coastline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shoreline",
+    "word": "shoreline",
+    "phonetic": "/ˈʃɔːrlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the line along which a large body of water meets the land",
+    "definitionZh": "海岸线；湖岸线",
+    "examples": [
+      "Erosion is slowly changing the shape of the shoreline.",
+      "We walked barefoot along the sandy shoreline."
+    ],
+    "collocations": [
+      "sandy shoreline",
+      "eroding shoreline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-beach",
+    "word": "beach",
+    "phonetic": "/biːtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a pebbly or sandy shore, especially by the ocean",
+    "definitionZh": "海滩；沙滩",
+    "examples": [
+      "The beach was crowded with sunbathers and swimmers.",
+      "We collected shells along the quiet beach."
+    ],
+    "collocations": [
+      "sandy beach",
+      "beach resort"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cove",
+    "word": "cove",
+    "phonetic": "/koʊv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small sheltered bay",
+    "definitionZh": "小海湾；小湾",
+    "examples": [
+      "We discovered a hidden cove while kayaking along the coast.",
+      "The cove was ideal for snorkeling because of its calm waters."
+    ],
+    "collocations": [
+      "hidden cove",
+      "sheltered cove"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bay",
+    "word": "bay",
+    "phonetic": "/beɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a broad inlet of the sea where the land curves inward",
+    "definitionZh": "海湾；湾",
+    "examples": [
+      "The bay is known for its calm waters and beautiful sunsets.",
+      "Ships anchored safely in the bay during the storm."
+    ],
+    "collocations": [
+      "bay area",
+      "sheltered bay"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-strait",
+    "word": "strait",
+    "phonetic": "/streɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a narrow passage of water connecting two seas or two large areas of water",
+    "definitionZh": "海峡",
+    "examples": [
+      "The Strait of Gibraltar connects the Atlantic Ocean to the Mediterranean Sea.",
+      "Ships must navigate carefully through the narrow strait."
+    ],
+    "collocations": [
+      "narrow strait",
+      "Strait of Malacca"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lighthouse",
+    "word": "lighthouse",
+    "phonetic": "/ˈlaɪthaʊs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tower or other structure containing a beacon light to warn or guide ships at sea",
+    "definitionZh": "灯塔",
+    "examples": [
+      "The old lighthouse has been guiding ships for over a century.",
+      "We climbed the spiral staircase to the top of the lighthouse."
+    ],
+    "collocations": [
+      "coastal lighthouse",
+      "historic lighthouse"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dock",
+    "word": "dock",
+    "phonetic": "/dɒk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an enclosed area of water in a port for the loading, unloading, and repair of ships",
+    "definitionZh": "码头；船坞",
+    "examples": [
+      "The ship was tied up at the dock.",
+      "Workers loaded cargo onto the vessel at the dock."
+    ],
+    "collocations": [
+      "loading dock",
+      "ship dock"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compass",
+    "word": "compass",
+    "phonetic": "/ˈkʌmpəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an instrument containing a magnetized pointer that shows the direction of magnetic north",
+    "definitionZh": "指南针；罗盘",
+    "examples": [
+      "She used a compass and map to navigate through the forest.",
+      "The compass pointed steadily north."
+    ],
+    "collocations": [
+      "magnetic compass",
+      "compass direction"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-binoculars",
+    "word": "binoculars",
+    "phonetic": "/bɪˈnɒkjʊlərz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an optical instrument with a lens for each eye, used for viewing distant objects",
+    "definitionZh": "双筒望远镜",
+    "examples": [
+      "He used binoculars to watch the birds on the lake.",
+      "Bring binoculars for the whale-watching excursion."
+    ],
+    "collocations": [
+      "pair of binoculars",
+      "look through binoculars"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sunscreen",
+    "word": "sunscreen",
+    "phonetic": "/ˈsʌnskriːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cream or lotion rubbed onto the skin to protect it from the sun's ultraviolet rays",
+    "definitionZh": "防晒霜",
+    "examples": [
+      "Don't forget to apply sunscreen before going to the beach.",
+      "She reapplied sunscreen every two hours during the hike."
+    ],
+    "collocations": [
+      "apply sunscreen",
+      "waterproof sunscreen"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-visa",
+    "word": "visa",
+    "phonetic": "/ˈviːzə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an endorsement on a passport indicating that the holder is allowed to enter, leave, or stay in a country",
+    "definitionZh": "签证",
+    "examples": [
+      "She applied for a tourist visa to visit Japan.",
+      "The visa is valid for ninety days."
+    ],
+    "collocations": [
+      "tourist visa",
+      "apply for a visa"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-customs-b4",
+    "word": "customs",
+    "phonetic": "/ˈkʌstəmz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the place at a port, airport, or frontier where officials check incoming goods and travelers",
+    "definitionZh": "海关",
+    "examples": [
+      "We passed through customs without any problems.",
+      "Customs officials inspected the luggage for prohibited items."
+    ],
+    "collocations": [
+      "customs officer",
+      "pass through customs"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-immigration",
+    "word": "immigration",
+    "phonetic": "/ˌɪmɪˈɡreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of coming to live permanently in a foreign country; the border control process",
+    "definitionZh": "移民；入境",
+    "examples": [
+      "Immigration has shaped the cultural diversity of many nations.",
+      "We waited in line at immigration after landing."
+    ],
+    "collocations": [
+      "immigration control",
+      "immigration policy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tourism",
+    "word": "tourism",
+    "phonetic": "/ˈtʊərɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the commercial organization and operation of vacations and visits to places of interest",
+    "definitionZh": "旅游业",
+    "examples": [
+      "Tourism is the main source of income for the island.",
+      "Sustainable tourism aims to minimize environmental impact."
+    ],
+    "collocations": [
+      "sustainable tourism",
+      "tourism industry"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-traveler",
+    "word": "traveler",
+    "phonetic": "/ˈtrævələr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who is traveling or who often travels",
+    "definitionZh": "旅行者",
+    "examples": [
+      "The seasoned traveler knew exactly what to pack.",
+      "Budget-conscious travelers prefer hostels over hotels."
+    ],
+    "collocations": [
+      "seasoned traveler",
+      "solo traveler"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hemisphere-b4",
+    "word": "hemisphere",
+    "phonetic": "/ˈhemɪsfɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a half of the earth, usually as divided into northern and southern halves by the equator",
+    "definitionZh": "半球",
+    "examples": [
+      "Australia is located in the Southern Hemisphere.",
+      "Seasons are opposite in the Northern and Southern Hemispheres."
+    ],
+    "collocations": [
+      "Northern Hemisphere",
+      "Southern Hemisphere"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-altitude",
+    "word": "altitude",
+    "phonetic": "/ˈæltɪtjuːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the height of an object or point in relation to sea level or ground level",
+    "definitionZh": "海拔；高度",
+    "examples": [
+      "The city sits at an altitude of over two thousand meters.",
+      "Altitude sickness can affect climbers above four thousand meters."
+    ],
+    "collocations": [
+      "high altitude",
+      "altitude sickness"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abroad",
+    "word": "abroad",
+    "phonetic": "/əˈbrɔːd/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in or to a foreign country",
+    "definitionZh": "在国外；到海外",
+    "examples": [
+      "She has lived abroad for most of her adult life.",
+      "Studying abroad broadens your perspective."
+    ],
+    "collocations": [
+      "go abroad",
+      "live abroad"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overseas",
+    "word": "overseas",
+    "phonetic": "/ˌoʊvərˈsiːz/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in or to a foreign country, especially one across the sea",
+    "definitionZh": "在海外；到国外",
+    "examples": [
+      "Many students choose to study overseas.",
+      "The company expanded its operations overseas."
+    ],
+    "collocations": [
+      "travel overseas",
+      "overseas market"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boarding",
+    "word": "boarding",
+    "phonetic": "/ˈbɔːrdɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of getting on a ship, aircraft, or other vehicle",
+    "definitionZh": "登机；登船",
+    "examples": [
+      "Boarding begins thirty minutes before departure.",
+      "Please have your boarding pass ready."
+    ],
+    "collocations": [
+      "boarding pass",
+      "boarding gate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-turbulence",
+    "word": "turbulence",
+    "phonetic": "/ˈtɜːrbjʊləns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "violent or unsteady movement of air or water; a state of conflict or confusion",
+    "definitionZh": "湍流；动荡；颠簸",
+    "examples": [
+      "The plane experienced severe turbulence during the flight.",
+      "Passengers were asked to fasten seatbelts due to turbulence."
+    ],
+    "collocations": [
+      "air turbulence",
+      "severe turbulence"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cockpit",
+    "word": "cockpit",
+    "phonetic": "/ˈkɒkpɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a compartment for the pilot and sometimes the crew in an aircraft or spacecraft",
+    "definitionZh": "驾驶舱；座舱",
+    "examples": [
+      "The captain invited us to see the cockpit before takeoff.",
+      "Modern cockpits are equipped with advanced digital instruments."
+    ],
+    "collocations": [
+      "aircraft cockpit",
+      "cockpit crew"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-snorkel",
+    "word": "snorkel",
+    "phonetic": "/ˈsnɔːrkəl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to swim using a snorkel to breathe while looking at things beneath the surface of the water",
+    "definitionZh": "浮潜",
+    "examples": [
+      "We snorkeled in the crystal-clear waters near the reef.",
+      "Snorkeling is one of the most popular activities on the island."
+    ],
+    "collocations": [
+      "go snorkeling",
+      "snorkel gear"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sojourn",
+    "word": "sojourn",
+    "phonetic": "/ˈsoʊdʒɜːrn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a temporary stay in a place",
+    "definitionZh": "逗留；旅居",
+    "examples": [
+      "Her sojourn in France lasted nearly two years.",
+      "The writer's sojourn in the countryside inspired his novel."
+    ],
+    "collocations": [
+      "brief sojourn",
+      "sojourn abroad"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-caravan",
+    "word": "caravan",
+    "phonetic": "/ˈkærəvæn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of people traveling together across a desert; a large vehicle used as living quarters",
+    "definitionZh": "旅行队；房车",
+    "examples": [
+      "The caravan of merchants crossed the Sahara Desert.",
+      "They traveled across the country in a caravan."
+    ],
+    "collocations": [
+      "desert caravan",
+      "caravan park"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hitchhike",
+    "word": "hitchhike",
+    "phonetic": "/ˈhɪtʃhaɪk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to travel by getting free rides in passing vehicles",
+    "definitionZh": "搭便车旅行",
+    "examples": [
+      "He hitchhiked across Europe during the summer.",
+      "Hitchhiking can be risky but is a common way to travel cheaply."
+    ],
+    "collocations": [
+      "hitchhike across",
+      "go hitchhiking"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-promenade",
+    "word": "promenade",
+    "phonetic": "/ˌprɒməˈnɑːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a paved public walkway, typically along a waterfront",
+    "definitionZh": "散步道；海滨大道",
+    "examples": [
+      "The seaside promenade was perfect for evening strolls.",
+      "Cafes and shops lined the promenade along the harbor."
+    ],
+    "collocations": [
+      "seaside promenade",
+      "walk along the promenade"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chateau",
+    "word": "chateau",
+    "phonetic": "/ʃæˈtoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large French country house or castle",
+    "definitionZh": "城堡；庄园",
+    "examples": [
+      "We visited a magnificent chateau in the Loire Valley.",
+      "The chateau has been converted into a luxury hotel."
+    ],
+    "collocations": [
+      "French chateau",
+      "wine chateau"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-concierge",
+    "word": "concierge",
+    "phonetic": "/ˌkɒnsiˈeərʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hotel employee who assists guests with information and arrangements",
+    "definitionZh": "门房；礼宾员",
+    "examples": [
+      "The concierge recommended an excellent local restaurant.",
+      "Ask the concierge to arrange a taxi to the airport."
+    ],
+    "collocations": [
+      "hotel concierge",
+      "concierge service"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-passerby",
+    "word": "passerby",
+    "phonetic": "/ˈpæsərbaɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who happens to be going past something, especially on foot",
+    "definitionZh": "路人；过路人",
+    "examples": [
+      "A passerby helped the lost tourist find her way.",
+      "Several passersby stopped to watch the street performance."
+    ],
+    "collocations": [
+      "random passerby",
+      "curious passerby"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-itinerant",
+    "word": "itinerant",
+    "phonetic": "/aɪˈtɪnərənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "traveling from place to place",
+    "definitionZh": "巡回的；流动的",
+    "examples": [
+      "The itinerant musician performed in towns across the country.",
+      "Itinerant workers followed the harvest season."
+    ],
+    "collocations": [
+      "itinerant worker",
+      "itinerant trader"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "travel",
+      "geography"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

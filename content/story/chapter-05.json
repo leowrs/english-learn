@@ -1,0 +1,314 @@
+{
+  "chapters": [
+    {
+      "id": "chapter-05",
+      "number": 5,
+      "title": "Bonds and Rivalries",
+      "titleZh": "羁绊与对立",
+      "requiredSkills": { "lexicon": 2 },
+      "characters": ["luyan", "suwan", "peizheng", "jibai"],
+      "nodes": [
+        {
+          "id": "c05-001",
+          "text": "Night settles over the Academy dormitory. The exam results have been posted on the Study Hall notice board since this afternoon, but you only checked them an hour ago — top fifteen in the cohort. Not bad for someone who arrived mid-semester with nothing but raw Resonance.",
+          "background": "dormitory",
+          "nextNodeId": "c05-002"
+        },
+        {
+          "id": "c05-002",
+          "text": "You sit on the edge of your bed, turning the exam debrief sheet over in your hands. The grammar section was strong. Vocabulary held steady. But the practical component — the one where your Resonance flared beyond control — left the examiners with more questions than answers.",
+          "nextNodeId": "c05-003"
+        },
+        {
+          "id": "c05-003",
+          "text": "A familiar knock — rapid, slightly too loud. The door swings open before you can respond.",
+          "nextNodeId": "c05-004"
+        },
+        {
+          "id": "c05-004",
+          "characterId": "luyan",
+          "text": "Top fifteen! We both made it! I honestly thought the vocabulary gauntlet was going to end me, but somehow I scraped through. How are you feeling?",
+          "expression": "happy",
+          "nextNodeId": "c05-005"
+        },
+        {
+          "id": "c05-005",
+          "characterId": "luyan",
+          "text": "Actually, never mind the scores. Did you see Ji Bai's face when the results were posted? He placed third, and he looked furious about it. Like third wasn't good enough. That guy has serious issues.",
+          "expression": "worried",
+          "nextNodeId": "c05-006"
+        },
+        {
+          "id": "c05-006",
+          "text": "Lu Yan drops into the chair by your desk, clearly not planning to leave anytime soon. What do you want to talk about?",
+          "choices": [
+            {
+              "text": "Ask what Ji Bai has been doing since the exam",
+              "nextNodeId": "c05-007a"
+            },
+            {
+              "text": "Bring up the stone circle's strange glow from last night",
+              "nextNodeId": "c05-007b"
+            },
+            {
+              "text": "Share what you learned about the dormitory wards and ask for his take",
+              "nextNodeId": "c05-007c",
+              "requiredSkill": "lexicon",
+              "requiredLevel": 2
+            }
+          ]
+        },
+        {
+          "id": "c05-007a",
+          "characterId": "luyan",
+          "text": "Ji Bai? He's been holed up in the Study Hall every evening. I walked past yesterday and heard him drilling advanced subjunctive constructions — stuff way beyond our syllabus. Whatever he's planning, he's not slowing down.",
+          "expression": "serious",
+          "nextNodeId": "c05-008"
+        },
+        {
+          "id": "c05-007b",
+          "characterId": "luyan",
+          "text": "The glow? Yeah, I saw it too. My window faces the Garden. It pulsed for about ten minutes, then just... stopped. The ward-stones in my wall were humming all night. I barely slept.",
+          "expression": "worried",
+          "nextNodeId": "c05-008"
+        },
+        {
+          "id": "c05-007c",
+          "characterId": "luyan",
+          "text": "Wait — you're saying the wards aren't just protections? They were built to contain something? That's... actually terrifying. No wonder the energy felt different during the exam. The whole building was resonating.",
+          "expression": "surprised",
+          "nextNodeId": "c05-008"
+        },
+        {
+          "id": "c05-008",
+          "text": "You talk late into the night — about the exam, about the Academy's secrets, about what comes next. When Lu Yan finally leaves, the dormitory corridor is silent. Through the window, the Garden lies dark and still.",
+          "nextNodeId": "c05-009"
+        },
+        {
+          "id": "c05-009",
+          "text": "Morning light floods the courtyard. Students mill about between classes, but the post-exam energy is different — lighter, freer. You find an open space near the fountain to practice your Resonance exercises.",
+          "background": "courtyard",
+          "nextNodeId": "c05-010"
+        },
+        {
+          "id": "c05-010",
+          "text": "You extend your awareness outward, feeling the linguistic currents that flow through the Academy's stonework. Each carved inscription hums at a different frequency — grammar rules etched into the architecture itself. Your Resonance is growing sharper.",
+          "nextNodeId": "c05-011"
+        },
+        {
+          "id": "c05-011",
+          "characterId": "suwan",
+          "text": "Your form is sloppy. You're dispersing energy instead of channeling it. Narrow your focus — one grammatical structure at a time, not the entire lexicon.",
+          "expression": "serious",
+          "nextNodeId": "c05-012"
+        },
+        {
+          "id": "c05-012",
+          "text": "Su Wan approaches from the east colonnade, a leather-bound journal tucked under one arm. Her expression is more guarded than usual — which is saying something.",
+          "nextNodeId": "c05-013"
+        },
+        {
+          "id": "c05-013",
+          "characterId": "suwan",
+          "text": "I need to tell you something. I've been tracking Pei Zheng's movements for the past week. He's been accessing the restricted stacks at odd hours — always between midnight and three. And he's not reading. He's copying inscriptions from the oldest volumes.",
+          "expression": "thoughtful",
+          "nextNodeId": "c05-014"
+        },
+        {
+          "id": "c05-014",
+          "characterId": "suwan",
+          "text": "The inscriptions he's copying are all related to one thing: the Subjunctive Gate. I don't know what he's planning, but someone with his linguistic expertise and access to those texts could be extremely dangerous — or extremely useful.",
+          "expression": "serious",
+          "nextNodeId": "c05-015"
+        },
+        {
+          "id": "c05-015",
+          "text": "Su Wan pulls out a set of vocabulary cards from her journal. The words are dense, advanced — drawn from the same linguistic tradition as the restricted texts.",
+          "nextNodeId": "c05-016"
+        },
+        {
+          "id": "c05-016",
+          "text": "She fans the cards across a stone bench. 'If you're going to get involved in this, you need to understand the terminology. Let's review.'",
+          "triggerChallenge": {
+            "type": "vocabulary",
+            "difficulty": 3
+          },
+          "nextNodeId": "c05-017"
+        },
+        {
+          "id": "c05-017",
+          "characterId": "suwan",
+          "text": "Adequate. You grasp the core meanings, but you'll need deeper precision for what's ahead. These aren't just vocabulary words — they're the building blocks of the inscriptions Pei Zheng is collecting.",
+          "expression": "thoughtful",
+          "nextNodeId": "c05-018"
+        },
+        {
+          "id": "c05-018",
+          "text": "A shadow falls across the courtyard. Ji Bai stands at the top of the steps leading from the Academy Hall, arms crossed, eyes locked on you.",
+          "background": "courtyard",
+          "nextNodeId": "c05-019"
+        },
+        {
+          "id": "c05-019",
+          "characterId": "jibai",
+          "text": "Cozy. The Resonance anomaly and the Academy's ice queen, huddled together over flashcards. Tell me — does Shen He know her prized student is conspiring with the senior who tried to access restricted materials without authorization last semester?",
+          "expression": "angry",
+          "nextNodeId": "c05-020"
+        },
+        {
+          "id": "c05-020",
+          "characterId": "suwan",
+          "text": "My access was reinstated, Ji Bai. Unlike some people, I earned it through academic merit, not political connections to Helix Academy.",
+          "expression": "serious",
+          "nextNodeId": "c05-021"
+        },
+        {
+          "id": "c05-021",
+          "characterId": "jibai",
+          "text": "Merit. Right. Keep telling yourself that. But know this — whatever you two are digging into, I'm watching. And I'm faster than you think.",
+          "expression": "determined",
+          "nextNodeId": "c05-022"
+        },
+        {
+          "id": "c05-022",
+          "text": "Ji Bai turns sharply and strides back toward the Academy Hall. The courtyard feels colder in his wake. Su Wan watches him go, then turns to you with an unusual urgency.",
+          "choices": [
+            {
+              "text": "Ask Ji Bai to wait — maybe there's a way to work together",
+              "nextNodeId": "c05-023a"
+            },
+            {
+              "text": "Let him go and focus on what Su Wan was saying about Pei Zheng",
+              "nextNodeId": "c05-023b"
+            }
+          ]
+        },
+        {
+          "id": "c05-023a",
+          "text": "You call out, but Ji Bai doesn't look back. His footsteps echo off the colonnade walls as he disappears into the Hall. Su Wan shakes her head.",
+          "nextNodeId": "c05-024"
+        },
+        {
+          "id": "c05-023b",
+          "characterId": "suwan",
+          "text": "Good. Ji Bai is a distraction we can't afford right now. What matters is Pei Zheng and the Subjunctive Gate. I have a plan, but I need your Resonance ability to execute it.",
+          "expression": "determined",
+          "nextNodeId": "c05-024"
+        },
+        {
+          "id": "c05-024",
+          "characterId": "suwan",
+          "text": "I've traced Pei Zheng's pattern. Tomorrow night, he'll be in the restricted archive again. If we follow him, your Resonance can detect which texts he's drawing power from. But I need to know — are you willing to do this with me?",
+          "expression": "serious",
+          "nextNodeId": "c05-025"
+        },
+        {
+          "id": "c05-025",
+          "text": "This is the moment of decision. Su Wan has never asked for help before. Her willingness to share what she knows — and to rely on someone else — speaks volumes. But the risk is real.",
+          "choices": [
+            {
+              "text": "Trust Su Wan and investigate together — two people are safer than one",
+              "nextNodeId": "c05-026a"
+            },
+            {
+              "text": "Decline — you'll investigate alone, on your own terms",
+              "nextNodeId": "c05-026b"
+            },
+            {
+              "text": "Agree, but insist on telling Lu Yan so he can watch your backs",
+              "nextNodeId": "c05-026c"
+            }
+          ]
+        },
+        {
+          "id": "c05-026a",
+          "characterId": "suwan",
+          "text": "Thank you. I've been carrying this alone for too long. With your Resonance and my research, we might actually get answers. Meet me at the Library entrance tomorrow at midnight.",
+          "expression": "happy",
+          "nextNodeId": "c05-027"
+        },
+        {
+          "id": "c05-026b",
+          "characterId": "suwan",
+          "text": "I see. I can't force you. But know that the Subjunctive Gate won't wait for any of us to be ready. If you change your mind, the Library entrance. Midnight. Tomorrow.",
+          "expression": "sad",
+          "nextNodeId": "c05-027"
+        },
+        {
+          "id": "c05-026c",
+          "characterId": "suwan",
+          "text": "Lu Yan? He's... not the most discreet person. But I suppose an extra pair of eyes couldn't hurt. Fine. Tell him, but make sure he understands the stakes. No jokes, no noise.",
+          "expression": "thoughtful",
+          "nextNodeId": "c05-027"
+        },
+        {
+          "id": "c05-027",
+          "text": "The afternoon fades. You return to the Study Hall to prepare — if tomorrow's investigation goes wrong, you'll need every linguistic tool at your disposal.",
+          "background": "study-hall",
+          "nextNodeId": "c05-028"
+        },
+        {
+          "id": "c05-028",
+          "text": "As you settle into a desk near the window, the Garden visible below, a figure enters the Study Hall. Tall, unhurried, moving between the shelves as if he owns them.",
+          "background": "study-hall",
+          "nextNodeId": "c05-029"
+        },
+        {
+          "id": "c05-029",
+          "characterId": "peizheng",
+          "text": "Burning the midnight oil? Admirable. Most students celebrate after exams. The truly dedicated prepare for what comes after.",
+          "expression": "neutral",
+          "nextNodeId": "c05-030"
+        },
+        {
+          "id": "c05-030",
+          "characterId": "peizheng",
+          "text": "A word of advice, Resonance bearer. The Gate responds to intent, not just skill. When you stand before it — and you will — ask yourself what you truly want to unlock. The answer may not be what you expect.",
+          "expression": "serious",
+          "nextNodeId": "c05-031"
+        },
+        {
+          "id": "c05-031",
+          "text": "Before you can respond, Pei Zheng places a single sheet of paper on your desk. It's covered in cloze exercises — but the sentences are fragments of ancient inscriptions, their missing words drawn from a dialect you've never seen in any textbook.",
+          "nextNodeId": "c05-032"
+        },
+        {
+          "id": "c05-032",
+          "characterId": "peizheng",
+          "text": "Complete these. Consider it a gift — or a test. Either way, you'll need what they teach.",
+          "expression": "thoughtful",
+          "nextNodeId": "c05-033"
+        },
+        {
+          "id": "c05-033",
+          "text": "Pei Zheng turns and walks away without another word. You look down at the exercises — the inscriptions pulse faintly with linguistic energy, as if alive.",
+          "triggerChallenge": {
+            "type": "cloze",
+            "difficulty": 3
+          },
+          "nextNodeId": "c05-034"
+        },
+        {
+          "id": "c05-034",
+          "text": "As you fill in the final blank, the completed inscription glows briefly. For a split second, you see something — a door carved from pure grammar, standing in a space that isn't quite real. The Subjunctive Gate. Then the vision dissolves.",
+          "nextNodeId": "c05-035"
+        },
+        {
+          "id": "c05-035",
+          "text": "Your hands are shaking. The exercises weren't just practice — they were a key, a way to attune your Resonance to the Gate's frequency. Pei Zheng knew exactly what he was giving you.",
+          "nextNodeId": "c05-036"
+        },
+        {
+          "id": "c05-036",
+          "text": "Through the Study Hall window, the Garden stone circle flickers once — a faint pulse of blue light, gone as quickly as it came. The investigation is no longer optional. The Gate is waking, and everyone — you, Su Wan, Lu Yan, Ji Bai, Pei Zheng — is being drawn toward it.",
+          "background": "study-hall",
+          "nextNodeId": "c05-end"
+        },
+        {
+          "id": "c05-end",
+          "text": "You gather your notes and head for the dormitory. Tomorrow night, the Library. Midnight. Whatever answers await in the restricted archive, you'll face them — and the bonds you've forged will be tested against the rivalries that threaten to tear everything apart."
+        }
+      ]
+    }
+  ]
+}

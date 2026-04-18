@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-anxiety",
+    "word": "anxiety",
+    "phonetic": "/æŋˈzaɪəti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a feeling of worry, nervousness, or unease about something with an uncertain outcome",
+    "definitionZh": "焦虑；不安",
+    "examples": [
+      "She suffered from anxiety before exams.",
+      "Social anxiety can make everyday interactions difficult."
+    ],
+    "collocations": [
+      "social anxiety",
+      "anxiety disorder",
+      "cause anxiety"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-empathy",
+    "word": "empathy",
+    "phonetic": "/ˈempəθi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to understand and share the feelings of another person",
+    "definitionZh": "同理心；共情",
+    "examples": [
+      "A good therapist must have a strong sense of empathy.",
+      "Empathy is essential for building meaningful relationships."
+    ],
+    "collocations": [
+      "show empathy",
+      "lack empathy",
+      "emotional empathy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resilience",
+    "word": "resilience",
+    "phonetic": "/rɪˈzɪliəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the capacity to recover quickly from difficulties; mental toughness",
+    "definitionZh": "韧性；心理弹性",
+    "examples": [
+      "Children who experience hardship often develop remarkable resilience.",
+      "Building resilience is an important part of mental health."
+    ],
+    "collocations": [
+      "emotional resilience",
+      "build resilience",
+      "show resilience"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-self-esteem",
+    "word": "self-esteem",
+    "phonetic": "/ˌself ɪˈstiːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "confidence in one's own worth or abilities",
+    "definitionZh": "自尊；自我价值感",
+    "examples": [
+      "Bullying can severely damage a child's self-esteem.",
+      "She has worked hard to build her self-esteem."
+    ],
+    "collocations": [
+      "low self-esteem",
+      "high self-esteem",
+      "boost self-esteem"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trauma",
+    "word": "trauma",
+    "phonetic": "/ˈtraʊmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deeply distressing or disturbing experience; emotional shock",
+    "definitionZh": "创伤；心理创伤",
+    "examples": [
+      "The survivors suffered severe psychological trauma.",
+      "Childhood trauma can have lasting effects on mental health."
+    ],
+    "collocations": [
+      "emotional trauma",
+      "childhood trauma",
+      "trauma recovery"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-instinct-b4",
+    "word": "instinct",
+    "phonetic": "/ˈɪnstɪŋkt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an innate pattern of behavior; a natural intuitive feeling",
+    "definitionZh": "本能；直觉",
+    "examples": [
+      "Animals rely on instinct to survive in the wild.",
+      "Her first instinct was to run away from danger."
+    ],
+    "collocations": [
+      "survival instinct",
+      "natural instinct",
+      "trust your instinct"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-temperament",
+    "word": "temperament",
+    "phonetic": "/ˈtemprəmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person's nature or disposition, especially as it affects their behavior",
+    "definitionZh": "气质；性情",
+    "examples": [
+      "The two sisters have very different temperaments.",
+      "A calm temperament is valued in emergency workers."
+    ],
+    "collocations": [
+      "artistic temperament",
+      "calm temperament",
+      "fiery temperament"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-introvert",
+    "word": "introvert",
+    "phonetic": "/ˈɪntrəvɜːrt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who tends to be inward-turning and prefers solitary activities",
+    "definitionZh": "内向的人",
+    "examples": [
+      "As an introvert, she prefers reading at home to attending parties.",
+      "Introverts often need quiet time to recharge after social events."
+    ],
+    "collocations": [
+      "quiet introvert",
+      "social introvert",
+      "introvert personality"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-extrovert",
+    "word": "extrovert",
+    "phonetic": "/ˈekstrəvɜːrt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who is outgoing and gains energy from social interaction",
+    "definitionZh": "外向的人",
+    "examples": [
+      "He is a natural extrovert who loves meeting new people.",
+      "Extroverts tend to thrive in team-based environments."
+    ],
+    "collocations": [
+      "natural extrovert",
+      "extrovert personality",
+      "social extrovert"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cognition",
+    "word": "cognition",
+    "phonetic": "/kɑːɡˈnɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the mental process of acquiring knowledge through thought, experience, and the senses",
+    "definitionZh": "认知",
+    "examples": [
+      "Research suggests that exercise improves cognition in older adults.",
+      "Language development is closely linked to cognition."
+    ],
+    "collocations": [
+      "cognitive function",
+      "social cognition",
+      "cognition research"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-perception",
+    "word": "perception",
+    "phonetic": "/pərˈsepʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the way in which something is understood or interpreted",
+    "definitionZh": "感知；认知",
+    "examples": [
+      "Public perception of the issue has changed dramatically.",
+      "Our perception of color can be affected by surrounding colors."
+    ],
+    "collocations": [
+      "public perception",
+      "visual perception",
+      "change perception"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stimulus",
+    "word": "stimulus",
+    "phonetic": "/ˈstɪmjələs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "something that evokes a specific functional reaction in an organ or tissue",
+    "definitionZh": "刺激；激励",
+    "examples": [
+      "The loud noise served as a stimulus that startled everyone.",
+      "The brain responds to visual stimuli within milliseconds."
+    ],
+    "collocations": [
+      "external stimulus",
+      "visual stimulus",
+      "respond to a stimulus"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subconscious",
+    "word": "subconscious",
+    "phonetic": "/sʌbˈkɑːnʃəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "of or concerning the part of the mind that one is not fully aware of",
+    "definitionZh": "潜意识的",
+    "examples": [
+      "Our subconscious mind influences many of our daily decisions.",
+      "She had a subconscious fear of being alone."
+    ],
+    "collocations": [
+      "subconscious mind",
+      "subconscious thought",
+      "subconscious desire"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phobia",
+    "word": "phobia",
+    "phonetic": "/ˈfoʊbiə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an extreme or irrational fear of something",
+    "definitionZh": "恐惧症",
+    "examples": [
+      "She has a phobia of spiders that prevents her from going into the garden.",
+      "Claustrophobia is a common phobia of enclosed spaces."
+    ],
+    "collocations": [
+      "social phobia",
+      "overcome a phobia",
+      "develop a phobia"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compulsive",
+    "word": "compulsive",
+    "phonetic": "/kəmˈpʌlsɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "resulting from or relating to an irresistible urge to do something",
+    "definitionZh": "强迫性的；难以抑制的",
+    "examples": [
+      "He is a compulsive liar who cannot stop making things up.",
+      "Compulsive shopping can lead to serious financial problems."
+    ],
+    "collocations": [
+      "compulsive behavior",
+      "compulsive disorder",
+      "compulsive eating"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obsession",
+    "word": "obsession",
+    "phonetic": "/əbˈseʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a persistent preoccupation with an idea or feeling that dominates one's thoughts",
+    "definitionZh": "执念；着迷",
+    "examples": [
+      "His obsession with perfection made him difficult to work with.",
+      "The detective's obsession with the case led him to ignore everything else."
+    ],
+    "collocations": [
+      "unhealthy obsession",
+      "obsession with",
+      "develop an obsession"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inhibition",
+    "word": "inhibition",
+    "phonetic": "/ˌɪnhɪˈbɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a feeling that makes one unable to act in a relaxed and natural way",
+    "definitionZh": "抑制；拘束感",
+    "examples": [
+      "Dancing helped her lose her inhibitions.",
+      "Alcohol can lower social inhibitions."
+    ],
+    "collocations": [
+      "lose inhibitions",
+      "social inhibition",
+      "without inhibition"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nostalgia-b4",
+    "word": "nostalgia",
+    "phonetic": "/nɑːˈstældʒə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sentimental longing for the past, typically for a happy period",
+    "definitionZh": "怀旧；乡愁",
+    "examples": [
+      "The old photographs filled her with nostalgia.",
+      "There is a sense of nostalgia for the simpler times of childhood."
+    ],
+    "collocations": [
+      "sense of nostalgia",
+      "feel nostalgia",
+      "wave of nostalgia"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-euphoria",
+    "word": "euphoria",
+    "phonetic": "/juːˈfɔːriə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a feeling of intense excitement and happiness",
+    "definitionZh": "极度兴奋；欣快感",
+    "examples": [
+      "The team was filled with euphoria after winning the championship.",
+      "The euphoria of graduation soon gave way to the reality of job hunting."
+    ],
+    "collocations": [
+      "sense of euphoria",
+      "initial euphoria",
+      "euphoria fades"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-melancholy",
+    "word": "melancholy",
+    "phonetic": "/ˈmelənkɑːli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deep, persistent sadness or gloom",
+    "definitionZh": "忧郁；愁绪",
+    "examples": [
+      "A sense of melancholy hung over the empty house.",
+      "The music had a beautiful melancholy that moved the audience."
+    ],
+    "collocations": [
+      "deep melancholy",
+      "sense of melancholy",
+      "melancholy mood"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gratitude",
+    "word": "gratitude",
+    "phonetic": "/ˈɡrætɪtuːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the quality of being thankful; readiness to show appreciation",
+    "definitionZh": "感激；感恩",
+    "examples": [
+      "She expressed her gratitude for the support she received.",
+      "Practicing gratitude can improve mental well-being."
+    ],
+    "collocations": [
+      "express gratitude",
+      "deep gratitude",
+      "gratitude journal"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resentment",
+    "word": "resentment",
+    "phonetic": "/rɪˈzentmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "bitter indignation at having been treated unfairly",
+    "definitionZh": "怨恨；愤恨",
+    "examples": [
+      "Years of resentment had built up between the two families.",
+      "He felt deep resentment toward his former employer."
+    ],
+    "collocations": [
+      "feel resentment",
+      "deep resentment",
+      "harbor resentment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contempt",
+    "word": "contempt",
+    "phonetic": "/kənˈtempt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the feeling that a person or thing is worthless or beneath consideration",
+    "definitionZh": "蔑视；轻蔑",
+    "examples": [
+      "She looked at him with undisguised contempt.",
+      "He holds politicians in contempt."
+    ],
+    "collocations": [
+      "show contempt",
+      "hold in contempt",
+      "utter contempt"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compassion-b4",
+    "word": "compassion",
+    "phonetic": "/kəmˈpæʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "sympathetic concern for the sufferings or misfortunes of others",
+    "definitionZh": "同情；怜悯",
+    "examples": [
+      "The nurse showed great compassion toward her patients.",
+      "Compassion for others is a fundamental human quality."
+    ],
+    "collocations": [
+      "show compassion",
+      "feel compassion",
+      "compassion fatigue"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-envy",
+    "word": "envy",
+    "phonetic": "/ˈenvi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a feeling of discontent aroused by someone else's possessions or qualities",
+    "definitionZh": "嫉妒；羡慕",
+    "examples": [
+      "She could not hide her envy of her sister's success.",
+      "His new car was the envy of the neighborhood."
+    ],
+    "collocations": [
+      "green with envy",
+      "feel envy",
+      "object of envy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-guilt",
+    "word": "guilt",
+    "phonetic": "/ɡɪlt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a feeling of having done wrong or failed in an obligation",
+    "definitionZh": "内疚；罪恶感",
+    "examples": [
+      "He was overwhelmed by guilt after lying to his friend.",
+      "Survivor's guilt is common among those who escape disasters."
+    ],
+    "collocations": [
+      "feel guilt",
+      "sense of guilt",
+      "guilt trip"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shame",
+    "word": "shame",
+    "phonetic": "/ʃeɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a painful feeling of humiliation or distress caused by wrong behavior",
+    "definitionZh": "羞耻；羞愧",
+    "examples": [
+      "He hung his head in shame after being caught cheating.",
+      "The shame of the scandal followed him for years."
+    ],
+    "collocations": [
+      "feel shame",
+      "sense of shame",
+      "put to shame"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-frustration",
+    "word": "frustration",
+    "phonetic": "/frʌˈstreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the feeling of being upset or annoyed because of inability to change or achieve something",
+    "definitionZh": "挫败感；沮丧",
+    "examples": [
+      "She expressed her frustration with the slow progress of the project.",
+      "The constant delays caused growing frustration among passengers."
+    ],
+    "collocations": [
+      "express frustration",
+      "growing frustration",
+      "sense of frustration"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-despair",
+    "word": "despair",
+    "phonetic": "/dɪˈsper/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the complete loss or absence of hope",
+    "definitionZh": "绝望",
+    "examples": [
+      "After months of searching, she was filled with despair.",
+      "In his despair, he turned to his closest friends for support."
+    ],
+    "collocations": [
+      "in despair",
+      "utter despair",
+      "sense of despair"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contentment",
+    "word": "contentment",
+    "phonetic": "/kənˈtentmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a state of happiness and satisfaction",
+    "definitionZh": "满足；知足",
+    "examples": [
+      "She found contentment in the simple pleasures of life.",
+      "A smile of contentment spread across his face."
+    ],
+    "collocations": [
+      "sense of contentment",
+      "deep contentment",
+      "find contentment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ambivalence",
+    "word": "ambivalence",
+    "phonetic": "/æmˈbɪvələns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of having mixed or contradictory feelings about something",
+    "definitionZh": "矛盾心理",
+    "examples": [
+      "She felt ambivalence about leaving her hometown.",
+      "His ambivalence about the job offer was evident."
+    ],
+    "collocations": [
+      "feel ambivalence",
+      "emotional ambivalence",
+      "ambivalence toward"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impulse-b4",
+    "word": "impulse",
+    "phonetic": "/ˈɪmpʌls/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden strong and unreflective urge to act",
+    "definitionZh": "冲动；一时兴起",
+    "examples": [
+      "She bought the dress on impulse.",
+      "He had to resist the impulse to tell her the truth."
+    ],
+    "collocations": [
+      "on impulse",
+      "impulse buying",
+      "resist an impulse"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-motivation",
+    "word": "motivation",
+    "phonetic": "/ˌmoʊtɪˈveɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a reason or reasons for acting or behaving in a particular way",
+    "definitionZh": "动机；积极性",
+    "examples": [
+      "Money was his primary motivation for working overtime.",
+      "Students need motivation to succeed in their studies."
+    ],
+    "collocations": [
+      "intrinsic motivation",
+      "lack motivation",
+      "source of motivation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-incentive-b4",
+    "word": "incentive",
+    "phonetic": "/ɪnˈsentɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "something that motivates or encourages someone to do something",
+    "definitionZh": "激励；动力",
+    "examples": [
+      "The company offers financial incentives to attract top talent.",
+      "Good grades serve as an incentive for students to study harder."
+    ],
+    "collocations": [
+      "financial incentive",
+      "provide an incentive",
+      "strong incentive"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aspiration",
+    "word": "aspiration",
+    "phonetic": "/ˌæspəˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hope or ambition of achieving something",
+    "definitionZh": "抱负；渴望",
+    "examples": [
+      "Her aspiration is to become a world-renowned scientist.",
+      "Many young people have aspirations of traveling the world."
+    ],
+    "collocations": [
+      "career aspiration",
+      "personal aspiration",
+      "fulfill aspirations"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-persistence",
+    "word": "persistence",
+    "phonetic": "/pərˈsɪstəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the continued effort to do or achieve something despite difficulties",
+    "definitionZh": "坚持；执着",
+    "examples": [
+      "Her persistence eventually paid off when she got the promotion.",
+      "Success often depends on persistence rather than talent alone."
+    ],
+    "collocations": [
+      "show persistence",
+      "with persistence",
+      "persistence pays off"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-procrastinate",
+    "word": "procrastinate",
+    "phonetic": "/proʊˈkræstɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to delay or postpone action; to put off doing something",
+    "definitionZh": "拖延",
+    "examples": [
+      "He tends to procrastinate when faced with difficult tasks.",
+      "Stop procrastinating and start working on your essay."
+    ],
+    "collocations": [
+      "tend to procrastinate",
+      "stop procrastinating",
+      "procrastinate on"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conscience-b4",
+    "word": "conscience",
+    "phonetic": "/ˈkɑːnʃəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an inner feeling or voice that guides one's sense of right and wrong",
+    "definitionZh": "良心；道德感",
+    "examples": [
+      "His conscience would not let him keep the money he found.",
+      "She acted according to her conscience despite the consequences."
+    ],
+    "collocations": [
+      "guilty conscience",
+      "clear conscience",
+      "follow your conscience"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prejudice",
+    "word": "prejudice",
+    "phonetic": "/ˈpredʒədɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "preconceived opinion that is not based on reason or actual experience",
+    "definitionZh": "偏见；成见",
+    "examples": [
+      "Racial prejudice remains a serious social problem.",
+      "We should challenge our own prejudices and treat everyone fairly."
+    ],
+    "collocations": [
+      "racial prejudice",
+      "without prejudice",
+      "overcome prejudice"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stereotype",
+    "word": "stereotype",
+    "phonetic": "/ˈsteriətaɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a widely held but oversimplified image or idea of a particular type of person or thing",
+    "definitionZh": "刻板印象",
+    "examples": [
+      "The film challenges gender stereotypes.",
+      "We should avoid falling into stereotypes when judging others."
+    ],
+    "collocations": [
+      "gender stereotype",
+      "cultural stereotype",
+      "break stereotypes"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conformity",
+    "word": "conformity",
+    "phonetic": "/kənˈfɔːrməti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "behavior in accordance with socially accepted conventions or standards",
+    "definitionZh": "从众；顺从",
+    "examples": [
+      "There is often pressure for conformity in high school.",
+      "The experiment demonstrated the power of social conformity."
+    ],
+    "collocations": [
+      "social conformity",
+      "pressure for conformity",
+      "conformity to norms"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-attachment",
+    "word": "attachment",
+    "phonetic": "/əˈtætʃmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong emotional bond between people, especially a child and caregiver",
+    "definitionZh": "依恋；依附",
+    "examples": [
+      "Secure attachment in childhood leads to healthier adult relationships.",
+      "She formed a strong attachment to her grandmother."
+    ],
+    "collocations": [
+      "emotional attachment",
+      "secure attachment",
+      "attachment theory"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intimacy",
+    "word": "intimacy",
+    "phonetic": "/ˈɪntɪməsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a close familiarity or friendship; closeness",
+    "definitionZh": "亲密；亲近",
+    "examples": [
+      "Trust is the foundation of emotional intimacy.",
+      "The intimacy between the couple was evident to everyone."
+    ],
+    "collocations": [
+      "emotional intimacy",
+      "physical intimacy",
+      "sense of intimacy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rivalry",
+    "word": "rivalry",
+    "phonetic": "/ˈraɪvəlri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "competition for the same objective or superiority in the same field",
+    "definitionZh": "竞争；对抗",
+    "examples": [
+      "The rivalry between the two teams dates back decades.",
+      "Sibling rivalry is common in families with multiple children."
+    ],
+    "collocations": [
+      "sibling rivalry",
+      "fierce rivalry",
+      "rivalry between"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bond",
+    "word": "bond",
+    "phonetic": "/bɑːnd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong connection or feeling of closeness between people",
+    "definitionZh": "纽带；联结",
+    "examples": [
+      "The shared experience created a strong bond between them.",
+      "The bond between mother and child is formed in the earliest days."
+    ],
+    "collocations": [
+      "emotional bond",
+      "strong bond",
+      "form a bond"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-assertive",
+    "word": "assertive",
+    "phonetic": "/əˈsɜːrtɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having or showing a confident and forceful personality",
+    "definitionZh": "自信的；坚定的",
+    "examples": [
+      "She became more assertive after the leadership training.",
+      "An assertive communication style helps resolve conflicts."
+    ],
+    "collocations": [
+      "assertive behavior",
+      "assertive personality",
+      "become more assertive"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-submissive",
+    "word": "submissive",
+    "phonetic": "/səbˈmɪsɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "ready to conform to the authority or will of others; meekly obedient",
+    "definitionZh": "顺从的；恭顺的",
+    "examples": [
+      "The dog adopted a submissive posture when scolded.",
+      "She was too submissive to stand up for her own rights."
+    ],
+    "collocations": [
+      "submissive behavior",
+      "submissive personality",
+      "overly submissive"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ego",
+    "word": "ego",
+    "phonetic": "/ˈiːɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person's sense of self-importance or self-esteem",
+    "definitionZh": "自我；自尊心",
+    "examples": [
+      "His ego was bruised when he lost the competition.",
+      "A healthy ego is necessary for psychological well-being."
+    ],
+    "collocations": [
+      "big ego",
+      "bruised ego",
+      "ego boost"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-apathy",
+    "word": "apathy",
+    "phonetic": "/ˈæpəθi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "lack of interest, enthusiasm, or concern",
+    "definitionZh": "冷漠；漠不关心",
+    "examples": [
+      "Voter apathy was blamed for the low turnout.",
+      "His apathy toward the project frustrated his colleagues."
+    ],
+    "collocations": [
+      "political apathy",
+      "voter apathy",
+      "sense of apathy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vulnerable",
+    "word": "vulnerable",
+    "phonetic": "/ˈvʌlnərəbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "exposed to the possibility of being emotionally or physically harmed",
+    "definitionZh": "脆弱的；易受伤的",
+    "examples": [
+      "Children are particularly vulnerable to emotional neglect.",
+      "She felt vulnerable after sharing her personal story."
+    ],
+    "collocations": [
+      "emotionally vulnerable",
+      "feel vulnerable",
+      "vulnerable population"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-defensive",
+    "word": "defensive",
+    "phonetic": "/dɪˈfensɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "very anxious to challenge or avoid criticism",
+    "definitionZh": "防御性的；戒备的",
+    "examples": [
+      "He became defensive when asked about the missing money.",
+      "There is no need to be so defensive — I was only asking a question."
+    ],
+    "collocations": [
+      "get defensive",
+      "defensive reaction",
+      "on the defensive"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-denial",
+    "word": "denial",
+    "phonetic": "/dɪˈnaɪəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "refusal to accept that something unpleasant is true",
+    "definitionZh": "否认；拒绝接受",
+    "examples": [
+      "She was in denial about her addiction for years.",
+      "Denial is often the first stage of processing grief."
+    ],
+    "collocations": [
+      "in denial",
+      "state of denial",
+      "denial of reality"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-withdrawal",
+    "word": "withdrawal",
+    "phonetic": "/wɪðˈdrɔːəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of retreating from involvement with others; ceasing to participate",
+    "definitionZh": "退缩；隔离",
+    "examples": [
+      "Social withdrawal is a common symptom of depression.",
+      "His withdrawal from friends and family worried his parents."
+    ],
+    "collocations": [
+      "social withdrawal",
+      "emotional withdrawal",
+      "withdrawal symptoms"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-therapy",
+    "word": "therapy",
+    "phonetic": "/ˈθerəpi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "treatment intended to relieve or heal a disorder, especially psychological treatment",
+    "definitionZh": "治疗；疗法",
+    "examples": [
+      "She started therapy to deal with her anxiety.",
+      "Cognitive behavioral therapy is widely used for treating depression."
+    ],
+    "collocations": [
+      "group therapy",
+      "physical therapy",
+      "therapy session"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-counselor",
+    "word": "counselor",
+    "phonetic": "/ˈkaʊnsələr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person trained to give guidance on personal or psychological problems",
+    "definitionZh": "咨询师；顾问",
+    "examples": [
+      "The school counselor helped students cope with stress.",
+      "She decided to see a counselor after the breakup."
+    ],
+    "collocations": [
+      "school counselor",
+      "grief counselor",
+      "professional counselor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dilemma-b4",
+    "word": "dilemma",
+    "phonetic": "/dɪˈlemə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a situation in which a difficult choice has to be made between two alternatives",
+    "definitionZh": "两难；困境",
+    "examples": [
+      "She faced the dilemma of choosing between her career and her family.",
+      "The ethical dilemma kept him awake at night."
+    ],
+    "collocations": [
+      "moral dilemma",
+      "ethical dilemma",
+      "face a dilemma"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cognitive-b4",
+    "word": "cognitive",
+    "phonetic": "/ˈkɑːɡnɪtɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the mental processes of perception, memory, judgment, and reasoning",
+    "definitionZh": "认知的",
+    "examples": [
+      "Cognitive development in children follows predictable stages.",
+      "The study examined the cognitive effects of sleep deprivation."
+    ],
+    "collocations": [
+      "cognitive development",
+      "cognitive ability",
+      "cognitive behavioral"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neurotic",
+    "word": "neurotic",
+    "phonetic": "/nʊˈrɑːtɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having or relating to excessive anxiety or obsessive behavior",
+    "definitionZh": "神经质的；神经过敏的",
+    "examples": [
+      "He has a neurotic need to check that the door is locked.",
+      "The character in the novel is brilliantly neurotic."
+    ],
+    "collocations": [
+      "neurotic behavior",
+      "neurotic personality",
+      "slightly neurotic"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rational",
+    "word": "rational",
+    "phonetic": "/ˈræʃənəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "based on or in accordance with reason or logic",
+    "definitionZh": "理性的；合理的",
+    "examples": [
+      "She tried to make a rational decision despite her emotions.",
+      "There must be a rational explanation for what happened."
+    ],
+    "collocations": [
+      "rational thinking",
+      "rational decision",
+      "rational approach"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-irrational",
+    "word": "irrational",
+    "phonetic": "/ɪˈræʃənəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not logical or reasonable",
+    "definitionZh": "不理性的；荒谬的",
+    "examples": [
+      "His fear of butterflies seems irrational to most people.",
+      "She knew her anger was irrational but could not control it."
+    ],
+    "collocations": [
+      "irrational fear",
+      "irrational behavior",
+      "seemingly irrational"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-suppress",
+    "word": "suppress",
+    "phonetic": "/səˈpres/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to consciously restrain or prevent the expression of a feeling or response",
+    "definitionZh": "压抑；抑制",
+    "examples": [
+      "She tried to suppress her tears during the meeting.",
+      "Suppressing emotions can lead to long-term health problems."
+    ],
+    "collocations": [
+      "suppress emotions",
+      "suppress feelings",
+      "suppress anger"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cope-b4",
+    "word": "cope",
+    "phonetic": "/koʊp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to deal effectively with something difficult",
+    "definitionZh": "应对；处理",
+    "examples": [
+      "She developed strategies to cope with stress.",
+      "It was difficult to cope with the loss of a loved one."
+    ],
+    "collocations": [
+      "cope with stress",
+      "cope with loss",
+      "coping mechanism"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overwhelm",
+    "word": "overwhelm",
+    "phonetic": "/ˌoʊvərˈwelm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to have a strong emotional effect on someone; to overpower",
+    "definitionZh": "使不知所措；压倒",
+    "examples": [
+      "She was overwhelmed by the kindness of strangers.",
+      "The sheer volume of work overwhelmed the new employee."
+    ],
+    "collocations": [
+      "feel overwhelmed",
+      "overwhelmed with emotion",
+      "overwhelm someone"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nurture",
+    "word": "nurture",
+    "phonetic": "/ˈnɜːrtʃər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to care for and encourage the growth or development of someone or something",
+    "definitionZh": "养育；培养",
+    "examples": [
+      "Parents play a vital role in nurturing their children's talents.",
+      "The debate about nature versus nurture continues in psychology."
+    ],
+    "collocations": [
+      "nature and nurture",
+      "nurture talent",
+      "nurture relationships"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manipulate",
+    "word": "manipulate",
+    "phonetic": "/məˈnɪpjuleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to control or influence someone cleverly or unscrupulously",
+    "definitionZh": "操纵；控制",
+    "examples": [
+      "He tried to manipulate his colleagues into supporting his plan.",
+      "Some advertisers manipulate consumers' emotions to sell products."
+    ],
+    "collocations": [
+      "manipulate someone",
+      "emotionally manipulate",
+      "manipulate data"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-console",
+    "word": "console",
+    "phonetic": "/kənˈsoʊl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to comfort someone at a time of grief or disappointment",
+    "definitionZh": "安慰；慰藉",
+    "examples": [
+      "Friends gathered to console her after the loss.",
+      "Nothing could console him when his dog passed away."
+    ],
+    "collocations": [
+      "console someone",
+      "try to console",
+      "hard to console"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-arrogant",
+    "word": "arrogant",
+    "phonetic": "/ˈærəɡənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having an exaggerated sense of one's own importance or abilities",
+    "definitionZh": "傲慢的；自大的",
+    "examples": [
+      "His arrogant attitude made him unpopular with his classmates.",
+      "She was confident but never arrogant."
+    ],
+    "collocations": [
+      "arrogant behavior",
+      "arrogant attitude",
+      "sound arrogant"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-humble-b4",
+    "word": "humble",
+    "phonetic": "/ˈhʌmbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having or showing a modest estimate of one's own importance",
+    "definitionZh": "谦逊的；谦虚的",
+    "examples": [
+      "Despite her success, she remained humble.",
+      "He gave a humble speech accepting the award."
+    ],
+    "collocations": [
+      "humble beginnings",
+      "stay humble",
+      "humble opinion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stubborn",
+    "word": "stubborn",
+    "phonetic": "/ˈstʌbərn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having or showing dogged determination not to change one's attitude or position",
+    "definitionZh": "固执的；顽固的",
+    "examples": [
+      "He was too stubborn to admit he was wrong.",
+      "Her stubborn refusal to give up eventually led to success."
+    ],
+    "collocations": [
+      "stubborn attitude",
+      "stubborn refusal",
+      "stubborn streak"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-skeptical",
+    "word": "skeptical",
+    "phonetic": "/ˈskeptɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not easily convinced; having doubts or reservations",
+    "definitionZh": "怀疑的；持怀疑态度的",
+    "examples": [
+      "She was skeptical about the claims made in the advertisement.",
+      "Scientists are naturally skeptical and demand evidence."
+    ],
+    "collocations": [
+      "remain skeptical",
+      "skeptical of",
+      "skeptical attitude"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cynical-b4",
+    "word": "cynical",
+    "phonetic": "/ˈsɪnɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "believing that people are motivated purely by self-interest; distrustful of human sincerity",
+    "definitionZh": "愤世嫉俗的；多疑的",
+    "examples": [
+      "Years in politics had made him cynical about human nature.",
+      "She became increasingly cynical about promises of change."
+    ],
+    "collocations": [
+      "cynical view",
+      "cynical attitude",
+      "become cynical"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-optimistic",
+    "word": "optimistic",
+    "phonetic": "/ˌɑːptɪˈmɪstɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "hopeful and confident about the future",
+    "definitionZh": "乐观的",
+    "examples": [
+      "She remained optimistic despite the setbacks.",
+      "Economists are cautiously optimistic about the recovery."
+    ],
+    "collocations": [
+      "cautiously optimistic",
+      "remain optimistic",
+      "optimistic outlook"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pessimistic",
+    "word": "pessimistic",
+    "phonetic": "/ˌpesɪˈmɪstɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "tending to see the worst aspect of things; expecting the worst outcome",
+    "definitionZh": "悲观的",
+    "examples": [
+      "He has a pessimistic view of the economy.",
+      "Try not to be so pessimistic — things may work out."
+    ],
+    "collocations": [
+      "pessimistic outlook",
+      "pessimistic view",
+      "overly pessimistic"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-moody",
+    "word": "moody",
+    "phonetic": "/ˈmuːdi/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "given to unpredictable changes of mood, especially sudden bouts of gloominess",
+    "definitionZh": "情绪化的；喜怒无常的",
+    "examples": [
+      "Teenagers can be very moody during puberty.",
+      "He was moody and difficult to work with that week."
+    ],
+    "collocations": [
+      "moody teenager",
+      "moody behavior",
+      "moody and withdrawn"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-impulsive",
+    "word": "impulsive",
+    "phonetic": "/ɪmˈpʌlsɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "acting or done without forethought",
+    "definitionZh": "冲动的；鲁莽的",
+    "examples": [
+      "She made an impulsive decision to quit her job.",
+      "Impulsive spending can lead to financial trouble."
+    ],
+    "collocations": [
+      "impulsive behavior",
+      "impulsive decision",
+      "impulsive buying"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-obsessive",
+    "word": "obsessive",
+    "phonetic": "/əbˈsesɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "preoccupying the mind excessively; relating to an obsession",
+    "definitionZh": "强迫性的；着迷的",
+    "examples": [
+      "His obsessive attention to detail slowed down the project.",
+      "She developed an obsessive interest in tracking her daily steps."
+    ],
+    "collocations": [
+      "obsessive behavior",
+      "obsessive-compulsive",
+      "obsessive thoughts"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-agitated",
+    "word": "agitated",
+    "phonetic": "/ˈædʒɪteɪtɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "feeling or appearing troubled or nervous",
+    "definitionZh": "焦躁的；激动的",
+    "examples": [
+      "He became increasingly agitated as the waiting continued.",
+      "The agitated crowd demanded answers from the officials."
+    ],
+    "collocations": [
+      "become agitated",
+      "visibly agitated",
+      "agitated state"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-composed",
+    "word": "composed",
+    "phonetic": "/kəmˈpoʊzd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having one's feelings under control; calm",
+    "definitionZh": "镇定的；沉着的",
+    "examples": [
+      "She remained composed throughout the difficult interview.",
+      "He appeared calm and composed despite the pressure."
+    ],
+    "collocations": [
+      "remain composed",
+      "calm and composed",
+      "stay composed"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sentimental",
+    "word": "sentimental",
+    "phonetic": "/ˌsentɪˈmentəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "prompted by feelings of tenderness, sadness, or nostalgia",
+    "definitionZh": "多愁善感的；感伤的",
+    "examples": [
+      "The ring has great sentimental value to her.",
+      "He gets sentimental whenever he hears that old song."
+    ],
+    "collocations": [
+      "sentimental value",
+      "sentimental journey",
+      "get sentimental"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-indifferent-b4",
+    "word": "indifferent",
+    "phonetic": "/ɪnˈdɪfərənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having no particular interest or concern; uncaring",
+    "definitionZh": "漠不关心的；无动于衷的",
+    "examples": [
+      "He seemed indifferent to the suffering around him.",
+      "She was indifferent to what others thought of her."
+    ],
+    "collocations": [
+      "remain indifferent",
+      "indifferent to",
+      "completely indifferent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-envious",
+    "word": "envious",
+    "phonetic": "/ˈenviəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "feeling or showing envy toward someone",
+    "definitionZh": "嫉妒的；羡慕的",
+    "examples": [
+      "She was envious of her colleague's promotion.",
+      "He cast an envious glance at his neighbor's new car."
+    ],
+    "collocations": [
+      "envious of",
+      "feel envious",
+      "envious glance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grateful",
+    "word": "grateful",
+    "phonetic": "/ˈɡreɪtfəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "feeling or showing appreciation for something done or received",
+    "definitionZh": "感激的；感恩的",
+    "examples": [
+      "I am grateful for all the help you have given me.",
+      "She was grateful to have such supportive friends."
+    ],
+    "collocations": [
+      "deeply grateful",
+      "grateful for",
+      "grateful to"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-apprehensive",
+    "word": "apprehensive",
+    "phonetic": "/ˌæprɪˈhensɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "anxious or fearful that something bad will happen",
+    "definitionZh": "忧虑的；不安的",
+    "examples": [
+      "She felt apprehensive about starting at a new school.",
+      "He was apprehensive about the results of the medical test."
+    ],
+    "collocations": [
+      "feel apprehensive",
+      "apprehensive about",
+      "slightly apprehensive"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bewildered",
+    "word": "bewildered",
+    "phonetic": "/bɪˈwɪldərd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "perplexed and confused; very puzzled",
+    "definitionZh": "困惑的；不知所措的",
+    "examples": [
+      "The bewildered tourists could not find their hotel.",
+      "She gave him a bewildered look when he asked the strange question."
+    ],
+    "collocations": [
+      "look bewildered",
+      "feel bewildered",
+      "completely bewildered"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-distressed",
+    "word": "distressed",
+    "phonetic": "/dɪˈstrest/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "suffering from anxiety, sorrow, or pain",
+    "definitionZh": "苦恼的；痛苦的",
+    "examples": [
+      "The distressed mother called for help immediately.",
+      "He was clearly distressed by the news of the accident."
+    ],
+    "collocations": [
+      "visibly distressed",
+      "emotionally distressed",
+      "deeply distressed"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ecstatic",
+    "word": "ecstatic",
+    "phonetic": "/ɪkˈstætɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "feeling or expressing overwhelming happiness or joyful excitement",
+    "definitionZh": "狂喜的；欣喜若狂的",
+    "examples": [
+      "She was ecstatic when she heard she had been accepted into the program.",
+      "The fans were ecstatic after the team's victory."
+    ],
+    "collocations": [
+      "absolutely ecstatic",
+      "ecstatic about",
+      "ecstatic reaction"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-contemplate-b4",
+    "word": "contemplate",
+    "phonetic": "/ˈkɑːntəmpleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to think about something deeply and at length",
+    "definitionZh": "沉思；深思",
+    "examples": [
+      "She sat by the window and contemplated her future.",
+      "He contemplated the meaning of the poem for several hours."
+    ],
+    "collocations": [
+      "contemplate life",
+      "contemplate a decision",
+      "sit and contemplate"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-introspection",
+    "word": "introspection",
+    "phonetic": "/ˌɪntrəˈspekʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the examination of one's own thoughts and feelings",
+    "definitionZh": "内省；自省",
+    "examples": [
+      "A period of introspection helped her understand her priorities.",
+      "The retreat encouraged quiet introspection."
+    ],
+    "collocations": [
+      "deep introspection",
+      "self-introspection",
+      "moment of introspection"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-anguish",
+    "word": "anguish",
+    "phonetic": "/ˈæŋɡwɪʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "severe mental or physical pain or suffering",
+    "definitionZh": "极度痛苦；苦恼",
+    "examples": [
+      "The family endured months of anguish before receiving the news.",
+      "His face was full of anguish when he heard the verdict."
+    ],
+    "collocations": [
+      "mental anguish",
+      "cause anguish",
+      "in anguish"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-solitude-b4",
+    "word": "solitude",
+    "phonetic": "/ˈsɑːlɪtuːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being alone, especially when this is peaceful and pleasant",
+    "definitionZh": "独处；孤独",
+    "examples": [
+      "She enjoyed the solitude of the countryside.",
+      "Writers often seek solitude to concentrate on their work."
+    ],
+    "collocations": [
+      "enjoy solitude",
+      "seek solitude",
+      "in solitude"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hostility",
+    "word": "hostility",
+    "phonetic": "/hɑːˈstɪləti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "unfriendly and aggressive feelings or behavior",
+    "definitionZh": "敌意；敌对",
+    "examples": [
+      "There was open hostility between the two rival groups.",
+      "She sensed the hostility in his voice."
+    ],
+    "collocations": [
+      "open hostility",
+      "show hostility",
+      "hostility toward"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reconcile",
+    "word": "reconcile",
+    "phonetic": "/ˈrekənsaɪl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to restore friendly relations; to make compatible",
+    "definitionZh": "和解；调和",
+    "examples": [
+      "The couple reconciled after a brief separation.",
+      "She struggled to reconcile her beliefs with the new evidence."
+    ],
+    "collocations": [
+      "reconcile differences",
+      "reconcile with someone",
+      "hard to reconcile"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-provoke",
+    "word": "provoke",
+    "phonetic": "/prəˈvoʊk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to stimulate or incite someone to do or feel something, especially anger",
+    "definitionZh": "激怒；挑衅",
+    "examples": [
+      "His rude comments provoked an angry response.",
+      "The article was designed to provoke debate on the issue."
+    ],
+    "collocations": [
+      "provoke a reaction",
+      "provoke anger",
+      "deliberately provoke"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-resent",
+    "word": "resent",
+    "phonetic": "/rɪˈzent/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to feel bitterness or indignation at being treated unfairly",
+    "definitionZh": "怨恨；愤恨",
+    "examples": [
+      "She resented being excluded from the decision-making process.",
+      "He resented his brother for always getting the attention."
+    ],
+    "collocations": [
+      "deeply resent",
+      "resent someone",
+      "resent being"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crave",
+    "word": "crave",
+    "phonetic": "/kreɪv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to feel a powerful desire for something",
+    "definitionZh": "渴望；热望",
+    "examples": [
+      "After weeks of dieting, she craved chocolate.",
+      "Many people crave attention and approval from others."
+    ],
+    "collocations": [
+      "crave attention",
+      "crave affection",
+      "crave excitement"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dread",
+    "word": "dread",
+    "phonetic": "/dred/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to anticipate with great apprehension or fear",
+    "definitionZh": "恐惧；害怕",
+    "examples": [
+      "She dreaded going to the dentist.",
+      "He dreaded the thought of speaking in front of thousands."
+    ],
+    "collocations": [
+      "dread the thought",
+      "dread doing something",
+      "sense of dread"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-confide-b4",
+    "word": "confide",
+    "phonetic": "/kənˈfaɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to tell someone about a secret or private matter while trusting them not to repeat it",
+    "definitionZh": "倾诉；吐露",
+    "examples": [
+      "She confided in her best friend about her problems.",
+      "He confided that he was thinking of leaving the company."
+    ],
+    "collocations": [
+      "confide in someone",
+      "confide a secret",
+      "confide that"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brood",
+    "word": "brood",
+    "phonetic": "/bruːd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to think deeply about something that makes one unhappy",
+    "definitionZh": "沉思；忧虑",
+    "examples": [
+      "He sat alone in his room, brooding over his failures.",
+      "Stop brooding about what happened and focus on the future."
+    ],
+    "collocations": [
+      "brood over",
+      "brood about",
+      "sit and brood"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cherish",
+    "word": "cherish",
+    "phonetic": "/ˈtʃerɪʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to hold something dear; to protect and care for lovingly",
+    "definitionZh": "珍爱；珍视",
+    "examples": [
+      "She cherishes the memories of her childhood.",
+      "He cherished every moment spent with his grandchildren."
+    ],
+    "collocations": [
+      "cherish a memory",
+      "cherish a friendship",
+      "deeply cherish"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-empathize",
+    "word": "empathize",
+    "phonetic": "/ˈempəθaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to understand and share the feelings of another",
+    "definitionZh": "产生共情；感同身受",
+    "examples": [
+      "It is hard to empathize with someone whose experiences are so different.",
+      "Good leaders empathize with the challenges their team faces."
+    ],
+    "collocations": [
+      "empathize with",
+      "able to empathize",
+      "empathize deeply"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "psychology",
+      "emotions"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

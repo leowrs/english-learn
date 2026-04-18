@@ -1,0 +1,2304 @@
+[
+  {
+    "id": "vocab-acquittal",
+    "word": "acquittal",
+    "phonetic": "/əˈkwɪtəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a judgment that a person is not guilty of the crime with which they have been charged",
+    "definitionZh": "无罪释放；宣告无罪",
+    "examples": [
+      "The jury's acquittal came after a lengthy deliberation.",
+      "His acquittal was celebrated by supporters outside the courthouse."
+    ],
+    "collocations": [
+      "jury acquittal",
+      "verdict of acquittal"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-affidavit",
+    "word": "affidavit",
+    "phonetic": "/ˌæfɪˈdeɪvɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a written statement confirmed by oath or affirmation, used as evidence in court",
+    "definitionZh": "宣誓书；书面证词",
+    "examples": [
+      "The witness signed an affidavit attesting to the events.",
+      "An affidavit was submitted as part of the court filing."
+    ],
+    "collocations": [
+      "sign an affidavit",
+      "sworn affidavit"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-allegation",
+    "word": "allegation",
+    "phonetic": "/ˌæləˈɡeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a claim or assertion that someone has done something illegal or wrong, typically without proof",
+    "definitionZh": "指控；指称",
+    "examples": [
+      "The politician denied all allegations of corruption.",
+      "Serious allegations were made against the company."
+    ],
+    "collocations": [
+      "make an allegation",
+      "deny allegations"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-annulment",
+    "word": "annulment",
+    "phonetic": "/əˈnʌlmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of declaring something invalid, especially a legal agreement or marriage",
+    "definitionZh": "废止；宣告无效",
+    "examples": [
+      "She filed for an annulment of the marriage.",
+      "The court ordered the annulment of the fraudulent contract."
+    ],
+    "collocations": [
+      "seek an annulment",
+      "grant an annulment"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-appellate",
+    "word": "appellate",
+    "phonetic": "/əˈpelət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or dealing with appeals, especially in a court of law",
+    "definitionZh": "上诉的；受理上诉的",
+    "examples": [
+      "The case was referred to the appellate court.",
+      "Appellate judges reviewed the lower court's decision."
+    ],
+    "collocations": [
+      "appellate court",
+      "appellate jurisdiction"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-arbitrator",
+    "word": "arbitrator",
+    "phonetic": "/ˈɑːrbɪtreɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an independent person or body officially appointed to settle a dispute",
+    "definitionZh": "仲裁者；仲裁人",
+    "examples": [
+      "Both parties agreed to accept the arbitrator's decision.",
+      "The arbitrator ruled in favor of the employee."
+    ],
+    "collocations": [
+      "independent arbitrator",
+      "appoint an arbitrator"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-arraign",
+    "word": "arraign",
+    "phonetic": "/əˈreɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to call a defendant before a court to answer a criminal charge",
+    "definitionZh": "传讯；提审",
+    "examples": [
+      "The suspect was arraigned on charges of armed robbery.",
+      "She was arraigned in federal court the following morning."
+    ],
+    "collocations": [
+      "arraign a defendant",
+      "arraign on charges"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-atrocity",
+    "word": "atrocity",
+    "phonetic": "/əˈtrɒsɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an extremely wicked or cruel act, typically involving violence",
+    "definitionZh": "暴行；残暴行为",
+    "examples": [
+      "The atrocities committed during the war shocked the world.",
+      "The tribunal investigated atrocities against civilian populations."
+    ],
+    "collocations": [
+      "commit atrocities",
+      "war atrocity"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bail",
+    "word": "bail",
+    "phonetic": "/beɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the temporary release of an accused person awaiting trial, on condition that a sum of money is lodged",
+    "definitionZh": "保释；保释金",
+    "examples": [
+      "The judge set bail at fifty thousand dollars.",
+      "He was released on bail pending his trial."
+    ],
+    "collocations": [
+      "post bail",
+      "release on bail",
+      "deny bail"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-barrister",
+    "word": "barrister",
+    "phonetic": "/ˈbærɪstər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a lawyer entitled to practice as an advocate, particularly in higher courts",
+    "definitionZh": "大律师；出庭律师",
+    "examples": [
+      "The barrister presented a compelling argument to the jury.",
+      "In England, barristers are distinguished from solicitors."
+    ],
+    "collocations": [
+      "defense barrister",
+      "senior barrister"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bylaw",
+    "word": "bylaw",
+    "phonetic": "/ˈbaɪlɔː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a rule made by a company or society to control the actions of its members",
+    "definitionZh": "附则；细则；地方法规",
+    "examples": [
+      "The organization's bylaws require annual elections.",
+      "A local bylaw prohibits parking on this street after midnight."
+    ],
+    "collocations": [
+      "company bylaw",
+      "amend the bylaws"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-claimant-b4",
+    "word": "claimant",
+    "phonetic": "/ˈkleɪmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person making a claim, especially in a lawsuit or for state benefits",
+    "definitionZh": "索赔人；原告",
+    "examples": [
+      "The claimant sought damages for personal injury.",
+      "Insurance claimants must provide supporting documentation."
+    ],
+    "collocations": [
+      "insurance claimant",
+      "legitimate claimant"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-codify",
+    "word": "codify",
+    "phonetic": "/ˈkɒdɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to arrange laws or rules into a systematic code",
+    "definitionZh": "编纂；将…编成法典",
+    "examples": [
+      "The committee sought to codify existing regulations into a single document.",
+      "Napoleon codified French law into the Civil Code."
+    ],
+    "collocations": [
+      "codify laws",
+      "codify regulations"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-complicity",
+    "word": "complicity",
+    "phonetic": "/kəmˈplɪsɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being involved with others in an illegal activity or wrongdoing",
+    "definitionZh": "同谋；共犯关系",
+    "examples": [
+      "His complicity in the fraud was proven by financial records.",
+      "She denied any complicity in the cover-up."
+    ],
+    "collocations": [
+      "prove complicity",
+      "deny complicity"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conciliation",
+    "word": "conciliation",
+    "phonetic": "/kənˌsɪliˈeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of mediating between two disputing parties to resolve a conflict",
+    "definitionZh": "调解；和解",
+    "examples": [
+      "The dispute was resolved through conciliation rather than litigation.",
+      "A conciliation hearing was scheduled for the following week."
+    ],
+    "collocations": [
+      "conciliation process",
+      "seek conciliation"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-confiscate-b4",
+    "word": "confiscate",
+    "phonetic": "/ˈkɒnfɪskeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to take or seize someone's property with authority",
+    "definitionZh": "没收；充公",
+    "examples": [
+      "Police confiscated the illegal weapons during the raid.",
+      "The teacher confiscated the student's mobile phone."
+    ],
+    "collocations": [
+      "confiscate property",
+      "confiscate goods"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-convict",
+    "word": "convict",
+    "phonetic": "/kənˈvɪkt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to declare someone guilty of a criminal offense by the verdict of a jury or court",
+    "definitionZh": "定罪；宣判有罪",
+    "examples": [
+      "The jury convicted him of fraud after a two-week trial.",
+      "She was convicted on three counts of embezzlement."
+    ],
+    "collocations": [
+      "convict of a crime",
+      "wrongly convicted"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coroner",
+    "word": "coroner",
+    "phonetic": "/ˈkɒrənər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official who investigates violent, sudden, or suspicious deaths",
+    "definitionZh": "验尸官；法医",
+    "examples": [
+      "The coroner determined the cause of death was accidental.",
+      "A coroner's inquest was held to examine the circumstances."
+    ],
+    "collocations": [
+      "county coroner",
+      "coroner's report"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-counterfeit",
+    "word": "counterfeit",
+    "phonetic": "/ˈkaʊntərfɪt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "made in exact imitation of something valuable with the intention to deceive or defraud",
+    "definitionZh": "伪造的；假冒的",
+    "examples": [
+      "The police seized a large quantity of counterfeit banknotes.",
+      "Counterfeit goods flood the market and harm legitimate businesses."
+    ],
+    "collocations": [
+      "counterfeit money",
+      "counterfeit goods"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-culpable",
+    "word": "culpable",
+    "phonetic": "/ˈkʌlpəbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "deserving blame; guilty of wrongdoing",
+    "definitionZh": "有罪的；应受谴责的",
+    "examples": [
+      "The manager was found culpable for the safety violations.",
+      "Both parties were culpable in the contract dispute."
+    ],
+    "collocations": [
+      "culpable negligence",
+      "held culpable"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-custodial",
+    "word": "custodial",
+    "phonetic": "/kʌˈstoʊdiəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or requiring imprisonment; relating to the custody of a person",
+    "definitionZh": "监护的；拘留的",
+    "examples": [
+      "He received a custodial sentence of five years.",
+      "The custodial parent has primary responsibility for the child."
+    ],
+    "collocations": [
+      "custodial sentence",
+      "custodial parent"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-defendant",
+    "word": "defendant",
+    "phonetic": "/dɪˈfendənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or group accused in a court of law",
+    "definitionZh": "被告",
+    "examples": [
+      "The defendant pleaded not guilty to all charges.",
+      "The defendant's lawyer requested more time to prepare."
+    ],
+    "collocations": [
+      "criminal defendant",
+      "the defendant's rights"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-delinquent",
+    "word": "delinquent",
+    "phonetic": "/dɪˈlɪŋkwənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "typically of a young person tending to commit crime; failing in one's duty",
+    "definitionZh": "有过失的；违法的",
+    "examples": [
+      "Delinquent behavior often stems from social disadvantage.",
+      "The account was flagged as delinquent after three missed payments."
+    ],
+    "collocations": [
+      "juvenile delinquent",
+      "delinquent account"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deportation",
+    "word": "deportation",
+    "phonetic": "/ˌdiːpɔːrˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of expelling a foreigner from a country, typically on the grounds of illegal status",
+    "definitionZh": "驱逐出境；遣返",
+    "examples": [
+      "He faced deportation after his visa expired.",
+      "Mass deportations were carried out during the conflict."
+    ],
+    "collocations": [
+      "face deportation",
+      "order deportation"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-detention",
+    "word": "detention",
+    "phonetic": "/dɪˈtenʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of detaining someone or the state of being detained in official custody",
+    "definitionZh": "拘留；扣押",
+    "examples": [
+      "The suspect was held in detention for forty-eight hours.",
+      "Human rights groups criticized the conditions of detention."
+    ],
+    "collocations": [
+      "detention center",
+      "preventive detention"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deterrent",
+    "word": "deterrent",
+    "phonetic": "/dɪˈterənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing that discourages or is intended to discourage someone from doing something",
+    "definitionZh": "威慑；制止物",
+    "examples": [
+      "The threat of prison serves as a deterrent against crime.",
+      "Nuclear weapons were considered a deterrent during the Cold War."
+    ],
+    "collocations": [
+      "effective deterrent",
+      "nuclear deterrent"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissident",
+    "word": "dissident",
+    "phonetic": "/ˈdɪsɪdənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who opposes official policy, especially that of an authoritarian state",
+    "definitionZh": "持不同政见者；异见人士",
+    "examples": [
+      "The dissident was imprisoned for speaking out against the government.",
+      "Many dissidents fled the country to avoid persecution."
+    ],
+    "collocations": [
+      "political dissident",
+      "prominent dissident"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-enfranchise",
+    "word": "enfranchise",
+    "phonetic": "/ɪnˈfræntʃaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give the right to vote to someone",
+    "definitionZh": "给予选举权；赋予公民权",
+    "examples": [
+      "The movement fought to enfranchise women across the nation.",
+      "The new law enfranchised millions of previously excluded citizens."
+    ],
+    "collocations": [
+      "enfranchise citizens",
+      "enfranchise women"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exonerate",
+    "word": "exonerate",
+    "phonetic": "/ɪɡˈzɒnəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to absolve someone from blame for a fault or wrongdoing",
+    "definitionZh": "免罪；证明无罪",
+    "examples": [
+      "DNA evidence exonerated the wrongly convicted man.",
+      "The investigation exonerated the officer of any misconduct."
+    ],
+    "collocations": [
+      "exonerate a suspect",
+      "fully exonerated"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-extortion",
+    "word": "extortion",
+    "phonetic": "/ɪkˈstɔːrʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the practice of obtaining something through force, threats, or other unfair means",
+    "definitionZh": "敲诈；勒索",
+    "examples": [
+      "He was charged with extortion after threatening a business owner.",
+      "Extortion is a serious criminal offense in most jurisdictions."
+    ],
+    "collocations": [
+      "commit extortion",
+      "extortion racket"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-felony",
+    "word": "felony",
+    "phonetic": "/ˈfeləni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a crime regarded as more serious than a misdemeanor, usually punishable by imprisonment",
+    "definitionZh": "重罪",
+    "examples": [
+      "Armed robbery is classified as a felony.",
+      "He was convicted of a felony and sentenced to ten years."
+    ],
+    "collocations": [
+      "commit a felony",
+      "felony charge"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-forfeiture",
+    "word": "forfeiture",
+    "phonetic": "/ˈfɔːrfɪtʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the loss or giving up of something as a penalty for wrongdoing",
+    "definitionZh": "没收；丧失",
+    "examples": [
+      "The court ordered the forfeiture of all assets obtained illegally.",
+      "Forfeiture of the deposit occurs if the contract is breached."
+    ],
+    "collocations": [
+      "asset forfeiture",
+      "civil forfeiture"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fraud",
+    "word": "fraud",
+    "phonetic": "/frɔːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "wrongful or criminal deception intended to result in financial or personal gain",
+    "definitionZh": "欺诈；诈骗",
+    "examples": [
+      "She was convicted of tax fraud.",
+      "Online fraud has become increasingly sophisticated."
+    ],
+    "collocations": [
+      "commit fraud",
+      "identity fraud",
+      "fraud investigation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-graft",
+    "word": "graft",
+    "phonetic": "/ɡrɑːft/",
+    "partOfSpeech": "noun",
+    "definitionEn": "practices involving bribery or other corrupt means to gain advantages in politics or business",
+    "definitionZh": "贪污；受贿",
+    "examples": [
+      "The investigation uncovered widespread graft among city officials.",
+      "Political graft undermines public trust in government."
+    ],
+    "collocations": [
+      "political graft",
+      "expose graft"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-homicide",
+    "word": "homicide",
+    "phonetic": "/ˈhɒmɪsaɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the deliberate and unlawful killing of one person by another",
+    "definitionZh": "杀人；杀人罪",
+    "examples": [
+      "The detective was assigned to the homicide division.",
+      "The homicide rate has decreased significantly over the past decade."
+    ],
+    "collocations": [
+      "commit homicide",
+      "homicide investigation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-immunity-b4",
+    "word": "immunity",
+    "phonetic": "/ɪˈmjuːnɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "protection or exemption from something, especially legal prosecution",
+    "definitionZh": "豁免权；免疫力",
+    "examples": [
+      "Diplomats enjoy immunity from prosecution in foreign countries.",
+      "The witness was granted immunity in exchange for testimony."
+    ],
+    "collocations": [
+      "diplomatic immunity",
+      "grant immunity"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-incriminate",
+    "word": "incriminate",
+    "phonetic": "/ɪnˈkrɪmɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make someone appear guilty of a crime or wrongdoing",
+    "definitionZh": "控告；使负罪",
+    "examples": [
+      "The evidence was enough to incriminate the suspect.",
+      "He refused to answer questions that might incriminate him."
+    ],
+    "collocations": [
+      "incriminate oneself",
+      "incriminating evidence"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-indictment",
+    "word": "indictment",
+    "phonetic": "/ɪnˈdaɪtmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal charge or accusation of a serious crime",
+    "definitionZh": "起诉书；控告",
+    "examples": [
+      "The grand jury returned an indictment against the former official.",
+      "The report was seen as an indictment of government policy."
+    ],
+    "collocations": [
+      "formal indictment",
+      "return an indictment"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infringement",
+    "word": "infringement",
+    "phonetic": "/ɪnˈfrɪndʒmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of breaking the terms of a law or agreement; a violation of rights",
+    "definitionZh": "侵犯；违反",
+    "examples": [
+      "The company was sued for patent infringement.",
+      "Any infringement of civil liberties must be challenged."
+    ],
+    "collocations": [
+      "copyright infringement",
+      "patent infringement"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insurgent",
+    "word": "insurgent",
+    "phonetic": "/ɪnˈsɜːrdʒənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person fighting against a government or invading force; a rebel",
+    "definitionZh": "叛乱者；起义者",
+    "examples": [
+      "The army launched an offensive against the insurgents.",
+      "Insurgent groups controlled several rural areas."
+    ],
+    "collocations": [
+      "armed insurgent",
+      "insurgent forces"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-interrogate",
+    "word": "interrogate",
+    "phonetic": "/ɪnˈterəɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to ask questions of someone closely, aggressively, or formally",
+    "definitionZh": "审问；讯问",
+    "examples": [
+      "The police interrogated the suspect for several hours.",
+      "Detectives interrogated witnesses at the scene."
+    ],
+    "collocations": [
+      "interrogate a suspect",
+      "interrogate a witness"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inviolable",
+    "word": "inviolable",
+    "phonetic": "/ɪnˈvaɪələbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "never to be broken, infringed, or dishonored",
+    "definitionZh": "不可侵犯的；不可亵渎的",
+    "examples": [
+      "The constitution declares certain rights as inviolable.",
+      "The inviolable sanctity of the agreement was respected by all parties."
+    ],
+    "collocations": [
+      "inviolable right",
+      "inviolable principle"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-larceny",
+    "word": "larceny",
+    "phonetic": "/ˈlɑːrsəni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "theft of personal property",
+    "definitionZh": "盗窃罪",
+    "examples": [
+      "He was charged with grand larceny for stealing the artwork.",
+      "Petty larceny carries a lighter sentence than grand larceny."
+    ],
+    "collocations": [
+      "grand larceny",
+      "petty larceny"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lawsuit",
+    "word": "lawsuit",
+    "phonetic": "/ˈlɔːsuːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a claim or dispute brought to a court of law for adjudication",
+    "definitionZh": "诉讼；官司",
+    "examples": [
+      "The company faced a lawsuit over environmental damage.",
+      "She filed a lawsuit against her former employer."
+    ],
+    "collocations": [
+      "file a lawsuit",
+      "class-action lawsuit"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-libel",
+    "word": "libel",
+    "phonetic": "/ˈlaɪbəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a published false statement that is damaging to a person's reputation",
+    "definitionZh": "诽谤；诋毁",
+    "examples": [
+      "The newspaper was sued for libel after publishing false claims.",
+      "Libel laws protect individuals from defamatory publications."
+    ],
+    "collocations": [
+      "sue for libel",
+      "libel case"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-litigate-b4",
+    "word": "litigate",
+    "phonetic": "/ˈlɪtɪɡeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to take a claim or dispute to a court of law",
+    "definitionZh": "提起诉讼；打官司",
+    "examples": [
+      "The parties chose to litigate rather than settle.",
+      "The issue has been litigated in courts for years."
+    ],
+    "collocations": [
+      "litigate a case",
+      "litigate a dispute"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-magistrate",
+    "word": "magistrate",
+    "phonetic": "/ˈmædʒɪstreɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a civil officer who administers the law, especially one who conducts a court for minor cases",
+    "definitionZh": "地方法官；治安法官",
+    "examples": [
+      "The magistrate dismissed the case due to insufficient evidence.",
+      "She appeared before the magistrate for a preliminary hearing."
+    ],
+    "collocations": [
+      "district magistrate",
+      "magistrate's court"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manslaughter",
+    "word": "manslaughter",
+    "phonetic": "/ˈmænslɔːtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the crime of killing a human being without malice aforethought, or in circumstances not amounting to murder",
+    "definitionZh": "过失杀人；非预谋杀人",
+    "examples": [
+      "He was convicted of involuntary manslaughter.",
+      "The charge was reduced from murder to manslaughter."
+    ],
+    "collocations": [
+      "involuntary manslaughter",
+      "voluntary manslaughter"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-misdemeanor",
+    "word": "misdemeanor",
+    "phonetic": "/ˌmɪsdɪˈmiːnər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a minor wrongdoing; a crime less serious than a felony",
+    "definitionZh": "轻罪；不端行为",
+    "examples": [
+      "Shoplifting is typically classified as a misdemeanor.",
+      "She was charged with a misdemeanor for trespassing."
+    ],
+    "collocations": [
+      "minor misdemeanor",
+      "misdemeanor charge"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-negligence-b4",
+    "word": "negligence",
+    "phonetic": "/ˈneɡlɪdʒəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "failure to take proper care in doing something, resulting in damage or injury",
+    "definitionZh": "过失；疏忽",
+    "examples": [
+      "The hospital was found guilty of medical negligence.",
+      "Negligence on the part of the driver caused the accident."
+    ],
+    "collocations": [
+      "criminal negligence",
+      "medical negligence"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-notarize-b4-b4",
+    "word": "notarize",
+    "phonetic": "/ˈnoʊtəraɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to have a document officially certified by a notary public",
+    "definitionZh": "公证；对…进行公证",
+    "examples": [
+      "You need to notarize the contract before submitting it.",
+      "The signature was notarized at the local office."
+    ],
+    "collocations": [
+      "notarize a document",
+      "notarize a signature"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-offender",
+    "word": "offender",
+    "phonetic": "/əˈfendər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who commits an illegal act",
+    "definitionZh": "罪犯；违法者",
+    "examples": [
+      "First-time offenders may receive a lighter sentence.",
+      "The program helps rehabilitate young offenders."
+    ],
+    "collocations": [
+      "repeat offender",
+      "juvenile offender"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pardon",
+    "word": "pardon",
+    "phonetic": "/ˈpɑːrdən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of forgiving or being forgiven for an error or offense; an official release from punishment",
+    "definitionZh": "赦免；特赦",
+    "examples": [
+      "The president granted a pardon to the political prisoner.",
+      "He received a full pardon after new evidence emerged."
+    ],
+    "collocations": [
+      "grant a pardon",
+      "presidential pardon"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parole",
+    "word": "parole",
+    "phonetic": "/pəˈroʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the release of a prisoner temporarily or permanently before the completion of a sentence, on conditions",
+    "definitionZh": "假释",
+    "examples": [
+      "He was released on parole after serving five years.",
+      "The parole board denied her request for early release."
+    ],
+    "collocations": [
+      "release on parole",
+      "parole board"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-perjury",
+    "word": "perjury",
+    "phonetic": "/ˈpɜːrdʒəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the offense of willfully telling an untruth in a court after having taken an oath",
+    "definitionZh": "伪证罪；作伪证",
+    "examples": [
+      "The witness was charged with perjury for lying under oath.",
+      "Perjury is a serious crime that can result in imprisonment."
+    ],
+    "collocations": [
+      "commit perjury",
+      "charge of perjury"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plaintiff",
+    "word": "plaintiff",
+    "phonetic": "/ˈpleɪntɪf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who brings a case against another in a court of law",
+    "definitionZh": "原告",
+    "examples": [
+      "The plaintiff alleged that the company had breached the contract.",
+      "The court ruled in favor of the plaintiff."
+    ],
+    "collocations": [
+      "the plaintiff's attorney",
+      "plaintiff in the case"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-probation",
+    "word": "probation",
+    "phonetic": "/proʊˈbeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the release of an offender from detention, subject to a period of good behavior under supervision",
+    "definitionZh": "缓刑；察看期",
+    "examples": [
+      "He was sentenced to two years of probation.",
+      "Violating the terms of probation could lead to imprisonment."
+    ],
+    "collocations": [
+      "on probation",
+      "probation officer"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prosecution",
+    "word": "prosecution",
+    "phonetic": "/ˌprɒsɪˈkjuːʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the institution and conducting of legal proceedings against someone",
+    "definitionZh": "起诉；检控",
+    "examples": [
+      "The prosecution presented its case to the jury.",
+      "He faces prosecution for tax evasion."
+    ],
+    "collocations": [
+      "criminal prosecution",
+      "the prosecution rests"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-punitive",
+    "word": "punitive",
+    "phonetic": "/ˈpjuːnɪtɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "inflicting or intended as punishment",
+    "definitionZh": "惩罚性的；惩戒的",
+    "examples": [
+      "The jury awarded punitive damages to the victim.",
+      "Punitive measures were imposed on the violating country."
+    ],
+    "collocations": [
+      "punitive damages",
+      "punitive measures"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-recidivism",
+    "word": "recidivism",
+    "phonetic": "/rɪˈsɪdɪvɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the tendency of a convicted criminal to reoffend",
+    "definitionZh": "累犯；重新犯罪",
+    "examples": [
+      "Programs aimed at reducing recidivism have shown promising results.",
+      "The recidivism rate among youth offenders remains high."
+    ],
+    "collocations": [
+      "reduce recidivism",
+      "recidivism rate"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-restitution",
+    "word": "restitution",
+    "phonetic": "/ˌrestɪˈtjuːʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the restoration of something lost or stolen to its proper owner; compensation for injury or loss",
+    "definitionZh": "赔偿；归还",
+    "examples": [
+      "The court ordered the company to pay restitution to the victims.",
+      "Full restitution of the stolen property was demanded."
+    ],
+    "collocations": [
+      "pay restitution",
+      "order restitution"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-retroactive",
+    "word": "retroactive",
+    "phonetic": "/ˌretroʊˈæktɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "taking effect from a date in the past",
+    "definitionZh": "有追溯力的；溯及既往的",
+    "examples": [
+      "The pay increase was made retroactive to January.",
+      "Retroactive legislation is generally considered unfair."
+    ],
+    "collocations": [
+      "retroactive effect",
+      "retroactive law"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-revoke",
+    "word": "revoke",
+    "phonetic": "/rɪˈvoʊk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to put an end to the validity or operation of a decree, decision, or promise",
+    "definitionZh": "撤销；废除",
+    "examples": [
+      "The government revoked his passport.",
+      "Her driving license was revoked after the incident."
+    ],
+    "collocations": [
+      "revoke a license",
+      "revoke a decision"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sedition",
+    "word": "sedition",
+    "phonetic": "/sɪˈdɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "conduct or speech inciting people to rebel against the authority of a state",
+    "definitionZh": "煽动叛乱；煽惑",
+    "examples": [
+      "He was arrested on charges of sedition.",
+      "The pamphlet was considered an act of sedition by the authorities."
+    ],
+    "collocations": [
+      "charge of sedition",
+      "commit sedition"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slander",
+    "word": "slander",
+    "phonetic": "/ˈslændər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action or crime of making a false spoken statement damaging to a person's reputation",
+    "definitionZh": "诽谤；中伤",
+    "examples": [
+      "She sued her former colleague for slander.",
+      "Slander differs from libel in that it is spoken rather than written."
+    ],
+    "collocations": [
+      "sue for slander",
+      "commit slander"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-solicitor-b4",
+    "word": "solicitor",
+    "phonetic": "/səˈlɪsɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a member of the legal profession qualified to deal with certain legal matters",
+    "definitionZh": "律师；事务律师",
+    "examples": [
+      "She consulted a solicitor about her property dispute.",
+      "The solicitor prepared the contract for signing."
+    ],
+    "collocations": [
+      "hire a solicitor",
+      "solicitor general"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-statutory-b4",
+    "word": "statutory",
+    "phonetic": "/ˈstætʃʊtɔːri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "required, permitted, or enacted by statute; relating to rules or laws",
+    "definitionZh": "法定的；依照法规的",
+    "examples": [
+      "Employees are entitled to statutory sick pay.",
+      "The company failed to meet its statutory obligations."
+    ],
+    "collocations": [
+      "statutory requirement",
+      "statutory rights"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stipulation-b4",
+    "word": "stipulation",
+    "phonetic": "/ˌstɪpjʊˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a condition or requirement that is specified or demanded as part of an agreement",
+    "definitionZh": "规定；条款",
+    "examples": [
+      "One stipulation of the contract is that work must begin by March.",
+      "The agreement contains several important stipulations."
+    ],
+    "collocations": [
+      "contractual stipulation",
+      "meet a stipulation"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-treason",
+    "word": "treason",
+    "phonetic": "/ˈtriːzən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the crime of betraying one's country, especially by attempting to overthrow the government",
+    "definitionZh": "叛国罪；叛逆",
+    "examples": [
+      "He was executed for treason after conspiring with the enemy.",
+      "Treason is considered the most serious of all criminal offenses."
+    ],
+    "collocations": [
+      "commit treason",
+      "high treason"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-verdict",
+    "word": "verdict",
+    "phonetic": "/ˈvɜːrdɪkt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a decision on a disputed issue in a civil or criminal case, made by a jury",
+    "definitionZh": "裁决；裁定",
+    "examples": [
+      "The jury reached a verdict of not guilty.",
+      "The verdict was announced after three days of deliberation."
+    ],
+    "collocations": [
+      "guilty verdict",
+      "deliver a verdict"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-waiver",
+    "word": "waiver",
+    "phonetic": "/ˈweɪvər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an act or instance of voluntarily giving up a right or claim",
+    "definitionZh": "弃权书；免责声明",
+    "examples": [
+      "Participants must sign a liability waiver before the event.",
+      "The government issued a waiver for the trade restrictions."
+    ],
+    "collocations": [
+      "sign a waiver",
+      "request a waiver"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-whistleblower",
+    "word": "whistleblower",
+    "phonetic": "/ˈwɪsəlˌbloʊər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who informs on a person or organization engaged in illicit activity",
+    "definitionZh": "举报人；揭发者",
+    "examples": [
+      "The whistleblower revealed corporate fraud to the authorities.",
+      "Whistleblower protection laws shield employees from retaliation."
+    ],
+    "collocations": [
+      "whistleblower protection",
+      "corporate whistleblower"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-witness",
+    "word": "witness",
+    "phonetic": "/ˈwɪtnɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who sees an event take place; a person giving sworn testimony in court",
+    "definitionZh": "证人；目击者",
+    "examples": [
+      "The witness identified the suspect in a lineup.",
+      "Several witnesses were called to testify at the trial."
+    ],
+    "collocations": [
+      "key witness",
+      "eyewitness testimony"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abolitionist",
+    "word": "abolitionist",
+    "phonetic": "/ˌæbəˈlɪʃənɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who favors the abolition of a practice or institution, especially slavery",
+    "definitionZh": "废奴主义者；废除主义者",
+    "examples": [
+      "The abolitionist movement gained strength in the 19th century.",
+      "She was a prominent abolitionist who fought tirelessly for freedom."
+    ],
+    "collocations": [
+      "abolitionist movement",
+      "prominent abolitionist"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-affirmative",
+    "word": "affirmative",
+    "phonetic": "/əˈfɜːrmətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "agreeing with a statement or request; positive and constructive",
+    "definitionZh": "肯定的；积极的",
+    "examples": [
+      "The committee gave an affirmative response to the proposal.",
+      "Affirmative action policies aim to promote equality."
+    ],
+    "collocations": [
+      "affirmative action",
+      "affirmative response"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-apartheid",
+    "word": "apartheid",
+    "phonetic": "/əˈpɑːrtaɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a policy or system of segregation or discrimination on grounds of race",
+    "definitionZh": "种族隔离制度",
+    "examples": [
+      "Apartheid in South Africa was officially abolished in 1991.",
+      "The struggle against apartheid inspired civil rights movements worldwide."
+    ],
+    "collocations": [
+      "abolish apartheid",
+      "apartheid era"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-atonement",
+    "word": "atonement",
+    "phonetic": "/əˈtoʊnmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "reparation for a wrong or injury; the making of amends",
+    "definitionZh": "赎罪；补偿",
+    "examples": [
+      "The nation sought atonement for historical injustices.",
+      "He offered atonement for the harm he had caused."
+    ],
+    "collocations": [
+      "seek atonement",
+      "act of atonement"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cessation",
+    "word": "cessation",
+    "phonetic": "/seˈseɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the fact or process of ending or being brought to an end",
+    "definitionZh": "停止；终止",
+    "examples": [
+      "Both sides agreed to an immediate cessation of hostilities.",
+      "The cessation of trade caused economic hardship."
+    ],
+    "collocations": [
+      "cessation of hostilities",
+      "immediate cessation"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-clandestine",
+    "word": "clandestine",
+    "phonetic": "/klænˈdestɪn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "kept secret or done secretively, especially because illicit",
+    "definitionZh": "秘密的；暗中的",
+    "examples": [
+      "The agents conducted a clandestine operation behind enemy lines.",
+      "Clandestine meetings were held to plan the resistance."
+    ],
+    "collocations": [
+      "clandestine operation",
+      "clandestine meeting"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-combatant",
+    "word": "combatant",
+    "phonetic": "/ˈkɒmbətənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or nation engaged in fighting during a war",
+    "definitionZh": "战斗人员；交战方",
+    "examples": [
+      "International law distinguishes between combatants and civilians.",
+      "The combatants agreed to a temporary ceasefire."
+    ],
+    "collocations": [
+      "enemy combatant",
+      "non-combatant"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commissioner",
+    "word": "commissioner",
+    "phonetic": "/kəˈmɪʃənər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person appointed to a role on or by a commission; a senior official",
+    "definitionZh": "专员；委员；局长",
+    "examples": [
+      "The police commissioner held a press conference about public safety.",
+      "She was appointed as the European Commissioner for Trade."
+    ],
+    "collocations": [
+      "police commissioner",
+      "high commissioner"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-concordance",
+    "word": "concordance",
+    "phonetic": "/kənˈkɔːrdəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "agreement or consistency; a formal pact between parties",
+    "definitionZh": "一致；协和；索引",
+    "examples": [
+      "The treaty was signed in concordance with international law.",
+      "There was a general concordance among the committee members."
+    ],
+    "collocations": [
+      "in concordance with",
+      "reach concordance"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conscientious",
+    "word": "conscientious",
+    "phonetic": "/ˌkɒnʃiˈenʃəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "wishing to do what is right; thorough and careful",
+    "definitionZh": "认真的；尽责的",
+    "examples": [
+      "She is a conscientious worker who always meets her deadlines.",
+      "Conscientious objectors refused to serve in the military on moral grounds."
+    ],
+    "collocations": [
+      "conscientious objector",
+      "conscientious effort"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-treaty",
+    "word": "treaty",
+    "phonetic": "/ˈtriːti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formally concluded and ratified agreement between countries",
+    "definitionZh": "条约；协定",
+    "examples": [
+      "The peace treaty was signed at the end of the war.",
+      "Both nations agreed to the terms of the trade treaty."
+    ],
+    "collocations": [
+      "peace treaty",
+      "sign a treaty"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-signatory-b4",
+    "word": "signatory",
+    "phonetic": "/ˈsɪɡnətɔːri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a party that has signed an agreement, especially a country that has signed a treaty",
+    "definitionZh": "签字国；签署者",
+    "examples": [
+      "All signatories to the treaty must comply with its provisions.",
+      "The country became a signatory to the climate accord."
+    ],
+    "collocations": [
+      "treaty signatory",
+      "original signatory"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pact",
+    "word": "pact",
+    "phonetic": "/pækt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal agreement between individuals or parties",
+    "definitionZh": "公约；协定；盟约",
+    "examples": [
+      "The two leaders signed a non-aggression pact.",
+      "A pact was made to share intelligence between the agencies."
+    ],
+    "collocations": [
+      "non-aggression pact",
+      "sign a pact"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-accord",
+    "word": "accord",
+    "phonetic": "/əˈkɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official agreement or treaty between parties",
+    "definitionZh": "协议；协定；一致",
+    "examples": [
+      "The peace accord ended decades of conflict.",
+      "Both sides reached an accord on trade regulations."
+    ],
+    "collocations": [
+      "peace accord",
+      "reach an accord"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-empower",
+    "word": "empower",
+    "phonetic": "/ɪmˈpaʊər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give someone the authority or power to do something; to make someone stronger and more confident",
+    "definitionZh": "授权；赋予权力",
+    "examples": [
+      "The law empowers citizens to challenge government decisions.",
+      "Education empowers communities to break the cycle of poverty."
+    ],
+    "collocations": [
+      "empower citizens",
+      "empower women"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fugitive",
+    "word": "fugitive",
+    "phonetic": "/ˈfjuːdʒɪtɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who has escaped from a place or is in hiding, especially to avoid arrest",
+    "definitionZh": "逃犯；逃亡者",
+    "examples": [
+      "The fugitive was captured after three months on the run.",
+      "International cooperation helped apprehend the fugitive."
+    ],
+    "collocations": [
+      "fugitive from justice",
+      "capture a fugitive"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-habitual",
+    "word": "habitual",
+    "phonetic": "/həˈbɪtʃʊəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "done or doing constantly or as a habit; regular and repeated",
+    "definitionZh": "惯常的；习惯性的",
+    "examples": [
+      "The habitual offender faced a longer sentence.",
+      "His habitual tardiness frustrated his colleagues."
+    ],
+    "collocations": [
+      "habitual offender",
+      "habitual behavior"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-penal",
+    "word": "penal",
+    "phonetic": "/ˈpiːnəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or prescribing the punishment of offenders under the legal system",
+    "definitionZh": "刑罚的；刑事的",
+    "examples": [
+      "The penal code was reformed to reduce harsh sentences.",
+      "He studied the penal system as part of his law degree."
+    ],
+    "collocations": [
+      "penal code",
+      "penal system"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-perpetrator",
+    "word": "perpetrator",
+    "phonetic": "/ˈpɜːrpɪtreɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who carries out a harmful, illegal, or immoral act",
+    "definitionZh": "犯罪者；作恶者",
+    "examples": [
+      "The perpetrator of the crime was identified through DNA evidence.",
+      "Perpetrators of war crimes must be held accountable."
+    ],
+    "collocations": [
+      "identify the perpetrator",
+      "alleged perpetrator"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reprieve",
+    "word": "reprieve",
+    "phonetic": "/rɪˈpriːv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cancellation or postponement of a punishment; temporary relief from danger",
+    "definitionZh": "缓刑；暂缓；暂时缓解",
+    "examples": [
+      "The governor granted a last-minute reprieve to the prisoner.",
+      "The rain provided a welcome reprieve from the heat."
+    ],
+    "collocations": [
+      "grant a reprieve",
+      "temporary reprieve"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-unconstitutional",
+    "word": "unconstitutional",
+    "phonetic": "/ˌʌnˌkɒnstɪˈtjuːʃənəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not in accordance with a political constitution, especially the US Constitution",
+    "definitionZh": "违宪的；不合宪法的",
+    "examples": [
+      "The Supreme Court declared the law unconstitutional.",
+      "Critics argued that the surveillance program was unconstitutional."
+    ],
+    "collocations": [
+      "deemed unconstitutional",
+      "unconstitutional act"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vindicate",
+    "word": "vindicate",
+    "phonetic": "/ˈvɪndɪkeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to clear someone of blame or suspicion; to show to be right or justified",
+    "definitionZh": "证明正当；为…辩护",
+    "examples": [
+      "The new evidence vindicated the wrongly accused man.",
+      "The court ruling vindicated her years of legal struggle."
+    ],
+    "collocations": [
+      "vindicate a claim",
+      "feel vindicated"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disenfranchise",
+    "word": "disenfranchise",
+    "phonetic": "/ˌdɪsɪnˈfræntʃaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to deprive someone of the right to vote or of a privilege or right",
+    "definitionZh": "剥夺选举权；剥夺权利",
+    "examples": [
+      "The policy effectively disenfranchised thousands of minority voters.",
+      "Felons in some states are permanently disenfranchised."
+    ],
+    "collocations": [
+      "disenfranchise voters",
+      "disenfranchised communities"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-litigant",
+    "word": "litigant",
+    "phonetic": "/ˈlɪtɪɡənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person involved in a lawsuit",
+    "definitionZh": "诉讼当事人",
+    "examples": [
+      "Both litigants agreed to settle out of court.",
+      "The litigant hired an experienced attorney to represent her case."
+    ],
+    "collocations": [
+      "civil litigant",
+      "self-representing litigant"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-malfeasance",
+    "word": "malfeasance",
+    "phonetic": "/mælˈfiːzəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "wrongdoing, especially by a public official",
+    "definitionZh": "渎职；不法行为",
+    "examples": [
+      "The mayor was removed from office for malfeasance.",
+      "The audit uncovered financial malfeasance within the department."
+    ],
+    "collocations": [
+      "official malfeasance",
+      "corporate malfeasance"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ombudsman",
+    "word": "ombudsman",
+    "phonetic": "/ˈɒmbʊdzmən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official appointed to investigate complaints against companies or government",
+    "definitionZh": "监察专员；申诉专员",
+    "examples": [
+      "Citizens can file complaints with the ombudsman.",
+      "The ombudsman investigated allegations of unfair treatment."
+    ],
+    "collocations": [
+      "government ombudsman",
+      "appoint an ombudsman"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-recourse",
+    "word": "recourse",
+    "phonetic": "/rɪˈkɔːrs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a source of help in a difficult situation; the legal right to demand compensation",
+    "definitionZh": "追索权；求助；依靠",
+    "examples": [
+      "Citizens have legal recourse if their rights are violated.",
+      "Without recourse to the courts, justice is impossible."
+    ],
+    "collocations": [
+      "legal recourse",
+      "without recourse"
+    ],
+    "difficulty": 5,
+    "tags": [
+      "politics",
+      "law"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

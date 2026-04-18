@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-melody-b4",
+    "word": "melody",
+    "phonetic": "/ˈmelədi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sequence of notes that form a musically satisfying whole",
+    "definitionZh": "旋律；曲调",
+    "examples": [
+      "The melody of the song lingered in her mind all day.",
+      "He hummed a familiar melody while cooking dinner."
+    ],
+    "collocations": [
+      "catchy melody",
+      "haunting melody",
+      "play a melody"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-symphony-b4",
+    "word": "symphony",
+    "phonetic": "/ˈsɪmfəni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an elaborate musical composition for a full orchestra",
+    "definitionZh": "交响乐；交响曲",
+    "examples": [
+      "Beethoven's Fifth Symphony is one of the most famous works in classical music.",
+      "The symphony orchestra performed to a packed audience."
+    ],
+    "collocations": [
+      "symphony orchestra",
+      "compose a symphony",
+      "perform a symphony"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rhythm-b4",
+    "word": "rhythm",
+    "phonetic": "/ˈrɪðəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong regular repeated pattern of sound or movement",
+    "definitionZh": "节奏；韵律",
+    "examples": [
+      "The drummer set a steady rhythm for the band.",
+      "She tapped her foot to the rhythm of the music."
+    ],
+    "collocations": [
+      "sense of rhythm",
+      "steady rhythm",
+      "natural rhythm"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-harmony-b4",
+    "word": "harmony",
+    "phonetic": "/ˈhɑːrməni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the combination of simultaneously sounded musical notes to produce chords",
+    "definitionZh": "和声；和谐",
+    "examples": [
+      "The choir sang in perfect harmony.",
+      "The harmony between the violin and piano was beautiful."
+    ],
+    "collocations": [
+      "in harmony",
+      "perfect harmony",
+      "vocal harmony"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-orchestra",
+    "word": "orchestra",
+    "phonetic": "/ˈɔːrkɪstrə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large group of musicians who play various instruments together",
+    "definitionZh": "管弦乐队；乐团",
+    "examples": [
+      "She plays the flute in the school orchestra.",
+      "The orchestra received a standing ovation after the concert."
+    ],
+    "collocations": [
+      "symphony orchestra",
+      "orchestra pit",
+      "conduct an orchestra"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conductor-b4",
+    "word": "conductor",
+    "phonetic": "/kənˈdʌktər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who directs the performance of an orchestra or choir",
+    "definitionZh": "指挥；指挥家",
+    "examples": [
+      "The conductor raised his baton and the music began.",
+      "She became the youngest conductor of the national orchestra."
+    ],
+    "collocations": [
+      "orchestra conductor",
+      "guest conductor",
+      "music conductor"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rehearsal",
+    "word": "rehearsal",
+    "phonetic": "/rɪˈhɜːrsəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a practice session in preparation for a public performance",
+    "definitionZh": "排练；彩排",
+    "examples": [
+      "The actors had a dress rehearsal the night before the show.",
+      "Rehearsals for the concert will begin next week."
+    ],
+    "collocations": [
+      "dress rehearsal",
+      "rehearsal room",
+      "attend a rehearsal"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-composer",
+    "word": "composer",
+    "phonetic": "/kəmˈpoʊzər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who writes music, especially as a professional occupation",
+    "definitionZh": "作曲家",
+    "examples": [
+      "Mozart was a prolific composer who created over 600 works.",
+      "The film composer won an award for the movie soundtrack."
+    ],
+    "collocations": [
+      "famous composer",
+      "film composer",
+      "classical composer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chord",
+    "word": "chord",
+    "phonetic": "/kɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of notes sounded together in harmony",
+    "definitionZh": "和弦",
+    "examples": [
+      "He strummed a few chords on the guitar.",
+      "The opening chord of the song was immediately recognizable."
+    ],
+    "collocations": [
+      "strike a chord",
+      "major chord",
+      "guitar chord"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lyric-b4",
+    "word": "lyric",
+    "phonetic": "/ˈlɪrɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the words of a song",
+    "definitionZh": "歌词",
+    "examples": [
+      "She wrote the lyrics for the band's new album.",
+      "The lyrics of the song convey a message of hope."
+    ],
+    "collocations": [
+      "song lyrics",
+      "write lyrics",
+      "lyric sheet"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tempo",
+    "word": "tempo",
+    "phonetic": "/ˈtempoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the speed at which a piece of music is played",
+    "definitionZh": "节拍；速度",
+    "examples": [
+      "The conductor increased the tempo during the final movement.",
+      "This piece should be played at a moderate tempo."
+    ],
+    "collocations": [
+      "fast tempo",
+      "slow tempo",
+      "set the tempo"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-acoustic",
+    "word": "acoustic",
+    "phonetic": "/əˈkuːstɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to sound or the sense of hearing; not electronically amplified",
+    "definitionZh": "声学的；原声的",
+    "examples": [
+      "She prefers acoustic guitar to electric.",
+      "The concert hall has excellent acoustic properties."
+    ],
+    "collocations": [
+      "acoustic guitar",
+      "acoustic performance",
+      "acoustic panel"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-encore",
+    "word": "encore",
+    "phonetic": "/ˈɑːnkɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an additional performance at the end of a concert given in response to audience demand",
+    "definitionZh": "安可；加演",
+    "examples": [
+      "The audience cheered for an encore after the pianist finished.",
+      "The band played two encores before leaving the stage."
+    ],
+    "collocations": [
+      "play an encore",
+      "demand an encore",
+      "encore performance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-screenplay",
+    "word": "screenplay",
+    "phonetic": "/ˈskriːnpleɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the script of a movie, including acting instructions and scene directions",
+    "definitionZh": "电影剧本",
+    "examples": [
+      "She wrote the screenplay for the award-winning film.",
+      "The screenplay was adapted from a bestselling novel."
+    ],
+    "collocations": [
+      "write a screenplay",
+      "original screenplay",
+      "adapted screenplay"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-director",
+    "word": "director",
+    "phonetic": "/dɪˈrektər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who supervises the actors and crew in the production of a film or play",
+    "definitionZh": "导演",
+    "examples": [
+      "The director won an Oscar for best picture.",
+      "She is one of the most influential directors of modern cinema."
+    ],
+    "collocations": [
+      "film director",
+      "artistic director",
+      "direct a film"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cinematography",
+    "word": "cinematography",
+    "phonetic": "/ˌsɪnəməˈtɑːɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art or technique of movie photography",
+    "definitionZh": "电影摄影术",
+    "examples": [
+      "The film was praised for its stunning cinematography.",
+      "She studied cinematography at film school."
+    ],
+    "collocations": [
+      "award-winning cinematography",
+      "stunning cinematography",
+      "cinematography technique"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-documentary",
+    "word": "documentary",
+    "phonetic": "/ˌdɑːkjuˈmentəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a nonfiction film that presents factual information about a subject",
+    "definitionZh": "纪录片",
+    "examples": [
+      "The documentary about climate change was very moving.",
+      "He spent three years filming the wildlife documentary."
+    ],
+    "collocations": [
+      "documentary film",
+      "make a documentary",
+      "watch a documentary"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-premiere",
+    "word": "premiere",
+    "phonetic": "/prɪˈmɪr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the first public showing of a movie, play, or other entertainment",
+    "definitionZh": "首映；首演",
+    "examples": [
+      "The movie premiere was attended by all the leading actors.",
+      "The play had its world premiere in London."
+    ],
+    "collocations": [
+      "world premiere",
+      "film premiere",
+      "premiere night"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subtitle",
+    "word": "subtitle",
+    "phonetic": "/ˈsʌbtaɪtəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "captions displayed at the bottom of a screen translating or transcribing dialogue",
+    "definitionZh": "字幕；副标题",
+    "examples": [
+      "I always watch foreign films with English subtitles.",
+      "The subtitles were slightly out of sync with the dialogue."
+    ],
+    "collocations": [
+      "English subtitles",
+      "turn on subtitles",
+      "subtitle translation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sequel",
+    "word": "sequel",
+    "phonetic": "/ˈsiːkwəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a published or filmed work that continues the story of an earlier one",
+    "definitionZh": "续集；续篇",
+    "examples": [
+      "The sequel to the movie was even more successful than the original.",
+      "Fans eagerly awaited the sequel to the bestselling novel."
+    ],
+    "collocations": [
+      "film sequel",
+      "write a sequel",
+      "long-awaited sequel"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-animation",
+    "word": "animation",
+    "phonetic": "/ˌænɪˈmeɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the technique of creating moving images from drawings or models",
+    "definitionZh": "动画；动画制作",
+    "examples": [
+      "The studio is famous for its computer animation.",
+      "Traditional hand-drawn animation requires thousands of individual frames."
+    ],
+    "collocations": [
+      "computer animation",
+      "animation studio",
+      "animation technique"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-soundtrack",
+    "word": "soundtrack",
+    "phonetic": "/ˈsaʊndtræk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the recorded music accompanying a film or video production",
+    "definitionZh": "电影原声；配乐",
+    "examples": [
+      "The film's soundtrack topped the music charts for weeks.",
+      "She bought the soundtrack album after seeing the movie."
+    ],
+    "collocations": [
+      "movie soundtrack",
+      "original soundtrack",
+      "soundtrack album"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-genre-b4",
+    "word": "genre",
+    "phonetic": "/ˈʒɑːnrə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a category of artistic composition characterized by a particular style or form",
+    "definitionZh": "体裁；类型",
+    "examples": [
+      "Science fiction is my favorite genre of film.",
+      "The novel blends elements from several different genres."
+    ],
+    "collocations": [
+      "film genre",
+      "music genre",
+      "literary genre"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-audition",
+    "word": "audition",
+    "phonetic": "/ɔːˈdɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a trial performance to assess a performer's suitability for a role",
+    "definitionZh": "试镜；试演",
+    "examples": [
+      "She went to an audition for the lead role in the play.",
+      "Over a hundred actors auditioned for the part."
+    ],
+    "collocations": [
+      "hold an audition",
+      "attend an audition",
+      "audition for a role"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-costume-b4",
+    "word": "costume",
+    "phonetic": "/ˈkɑːstuːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of clothes worn by an actor or performer for a particular role",
+    "definitionZh": "戏服；服装",
+    "examples": [
+      "The actors wore elaborate costumes for the period drama.",
+      "The costume designer won an award for her work on the film."
+    ],
+    "collocations": [
+      "costume design",
+      "costume party",
+      "wear a costume"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-backstage",
+    "word": "backstage",
+    "phonetic": "/ˌbækˈsteɪdʒ/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in or to the area behind the stage in a theater",
+    "definitionZh": "在后台；到后台",
+    "examples": [
+      "The fans were allowed backstage to meet the band.",
+      "She was extremely nervous backstage before the performance."
+    ],
+    "collocations": [
+      "go backstage",
+      "backstage pass",
+      "backstage area"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-playwright-b4",
+    "word": "playwright",
+    "phonetic": "/ˈpleɪraɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who writes plays for the theater",
+    "definitionZh": "剧作家",
+    "examples": [
+      "Shakespeare is regarded as the greatest English playwright.",
+      "The young playwright's debut work received critical acclaim."
+    ],
+    "collocations": [
+      "famous playwright",
+      "modern playwright",
+      "award-winning playwright"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monologue",
+    "word": "monologue",
+    "phonetic": "/ˈmɑːnəlɔːɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long speech by one actor in a play or movie",
+    "definitionZh": "独白",
+    "examples": [
+      "The actor delivered a powerful monologue in the final scene.",
+      "She performed a five-minute monologue at the audition."
+    ],
+    "collocations": [
+      "dramatic monologue",
+      "opening monologue",
+      "deliver a monologue"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-intermission",
+    "word": "intermission",
+    "phonetic": "/ˌɪntərˈmɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a pause or break between the parts of a performance",
+    "definitionZh": "幕间休息；中场休息",
+    "examples": [
+      "We bought drinks during the intermission.",
+      "The play has one intermission after the second act."
+    ],
+    "collocations": [
+      "during intermission",
+      "short intermission",
+      "intermission break"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-troupe",
+    "word": "troupe",
+    "phonetic": "/truːp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of dancers, actors, or other entertainers who tour to different venues",
+    "definitionZh": "剧团；演出团",
+    "examples": [
+      "The dance troupe performed across Europe last summer.",
+      "She joined a traveling theater troupe after college."
+    ],
+    "collocations": [
+      "dance troupe",
+      "theater troupe",
+      "traveling troupe"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-curtain",
+    "word": "curtain",
+    "phonetic": "/ˈkɜːrtən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hanging cloth used to conceal the stage in a theater",
+    "definitionZh": "幕布；帷幕",
+    "examples": [
+      "The curtain rose to reveal an elaborate stage set.",
+      "The audience applauded as the curtain fell."
+    ],
+    "collocations": [
+      "curtain call",
+      "raise the curtain",
+      "behind the curtain"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ovation",
+    "word": "ovation",
+    "phonetic": "/oʊˈveɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sustained and enthusiastic show of appreciation from an audience",
+    "definitionZh": "热烈鼓掌；喝彩",
+    "examples": [
+      "The singer received a standing ovation from the crowd.",
+      "The performance was so moving that it earned a five-minute ovation."
+    ],
+    "collocations": [
+      "standing ovation",
+      "receive an ovation",
+      "thunderous ovation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-easel",
+    "word": "easel",
+    "phonetic": "/ˈiːzəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a wooden frame used to hold a canvas for painting",
+    "definitionZh": "画架",
+    "examples": [
+      "The artist set up her easel in the garden.",
+      "A half-finished painting stood on the easel in his studio."
+    ],
+    "collocations": [
+      "set up an easel",
+      "wooden easel",
+      "artist's easel"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canvas",
+    "word": "canvas",
+    "phonetic": "/ˈkænvəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong cloth surface on which an oil painting is done",
+    "definitionZh": "画布；油画",
+    "examples": [
+      "She stretched a fresh canvas over the wooden frame.",
+      "The gallery displayed twenty canvases by the young artist."
+    ],
+    "collocations": [
+      "oil on canvas",
+      "blank canvas",
+      "stretch a canvas"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-palette",
+    "word": "palette",
+    "phonetic": "/ˈpælɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a board on which an artist mixes colors; the range of colors used",
+    "definitionZh": "调色板；色彩范围",
+    "examples": [
+      "The painter squeezed fresh colors onto her palette.",
+      "The film uses a muted color palette to create a somber mood."
+    ],
+    "collocations": [
+      "color palette",
+      "artist's palette",
+      "warm palette"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-portrait-b4",
+    "word": "portrait",
+    "phonetic": "/ˈpɔːrtrɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a painting, drawing, or photograph of a person",
+    "definitionZh": "肖像；画像",
+    "examples": [
+      "The museum has a famous portrait of Queen Elizabeth.",
+      "She sat for a portrait painted by a renowned artist."
+    ],
+    "collocations": [
+      "portrait painting",
+      "self-portrait",
+      "family portrait"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-landscape",
+    "word": "landscape",
+    "phonetic": "/ˈlændskeɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a painting or photograph depicting natural scenery",
+    "definitionZh": "风景画；景观",
+    "examples": [
+      "The gallery exhibited a series of landscape paintings.",
+      "Turner is famous for his dramatic seascape and landscape works."
+    ],
+    "collocations": [
+      "landscape painting",
+      "urban landscape",
+      "landscape artist"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mural-b4",
+    "word": "mural",
+    "phonetic": "/ˈmjʊrəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large painting applied directly to a wall or ceiling",
+    "definitionZh": "壁画",
+    "examples": [
+      "The school commissioned a mural for the main hallway.",
+      "Diego Rivera was famous for his large-scale murals."
+    ],
+    "collocations": [
+      "paint a mural",
+      "wall mural",
+      "mural artist"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sketch",
+    "word": "sketch",
+    "phonetic": "/sketʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a rough or unfinished drawing, often made to assist in making a more finished picture",
+    "definitionZh": "素描；草图",
+    "examples": [
+      "She made a quick sketch of the building before painting it.",
+      "His notebook was filled with pencil sketches of everyday scenes."
+    ],
+    "collocations": [
+      "pencil sketch",
+      "rough sketch",
+      "sketch pad"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-watercolor",
+    "word": "watercolor",
+    "phonetic": "/ˈwɔːtərkʌlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "paint made with water-soluble pigments; a painting done with such paint",
+    "definitionZh": "水彩画；水彩颜料",
+    "examples": [
+      "She specializes in watercolor landscapes.",
+      "The delicate watercolor captured the light beautifully."
+    ],
+    "collocations": [
+      "watercolor painting",
+      "watercolor technique",
+      "watercolor paper"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sculpture-b4",
+    "word": "sculpture",
+    "phonetic": "/ˈskʌlptʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a three-dimensional work of art made by carving or molding material",
+    "definitionZh": "雕塑；雕刻品",
+    "examples": [
+      "The marble sculpture stood in the center of the gallery.",
+      "Modern sculpture often uses unconventional materials."
+    ],
+    "collocations": [
+      "bronze sculpture",
+      "modern sculpture",
+      "sculpture exhibition"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ceramic",
+    "word": "ceramic",
+    "phonetic": "/səˈræmɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "made of clay that has been hardened by heat",
+    "definitionZh": "陶瓷的",
+    "examples": [
+      "The museum has an impressive collection of ceramic vases.",
+      "She took a ceramic art class to learn pottery."
+    ],
+    "collocations": [
+      "ceramic tile",
+      "ceramic art",
+      "ceramic vase"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carve-b4",
+    "word": "carve",
+    "phonetic": "/kɑːrv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cut a hard material to produce an object or design",
+    "definitionZh": "雕刻；刻",
+    "examples": [
+      "The artist carved an intricate figure from a block of wood.",
+      "Ancient craftsmen carved beautiful patterns into the stone."
+    ],
+    "collocations": [
+      "carve a statue",
+      "carve out",
+      "hand-carved"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mold",
+    "word": "mold",
+    "phonetic": "/moʊld/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to shape a soft substance into a particular form",
+    "definitionZh": "塑造；铸模",
+    "examples": [
+      "She molded the clay into a small figurine.",
+      "The sculptor molded the wax model before casting it in bronze."
+    ],
+    "collocations": [
+      "mold clay",
+      "mold into shape",
+      "plaster mold"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mosaic-b4",
+    "word": "mosaic",
+    "phonetic": "/moʊˈzeɪɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a picture or pattern produced by arranging small colored pieces of stone or glass",
+    "definitionZh": "马赛克；镶嵌画",
+    "examples": [
+      "The Roman mosaic floor was discovered during the excavation.",
+      "She created a beautiful mosaic from broken tiles."
+    ],
+    "collocations": [
+      "mosaic art",
+      "mosaic pattern",
+      "mosaic tile"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ballet-b4",
+    "word": "ballet",
+    "phonetic": "/bæˈleɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an artistic form of dance performed to music using precise and formalized steps",
+    "definitionZh": "芭蕾舞",
+    "examples": [
+      "She has been training in ballet since she was five.",
+      "Swan Lake is one of the most famous ballet performances."
+    ],
+    "collocations": [
+      "ballet dancer",
+      "classical ballet",
+      "ballet company"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-choreography-b4",
+    "word": "choreography",
+    "phonetic": "/ˌkɔːriˈɑːɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sequence of steps and movements designed for a dance performance",
+    "definitionZh": "编舞；舞蹈设计",
+    "examples": [
+      "The choreography for the musical number took months to perfect.",
+      "She is responsible for all the choreography in the show."
+    ],
+    "collocations": [
+      "dance choreography",
+      "original choreography",
+      "choreography routine"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-recital",
+    "word": "recital",
+    "phonetic": "/rɪˈsaɪtəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a performance of music or dance by a soloist or small group",
+    "definitionZh": "独奏会；独唱会",
+    "examples": [
+      "She gave a piano recital at the local concert hall.",
+      "The dance recital showcased students of all ages."
+    ],
+    "collocations": [
+      "piano recital",
+      "dance recital",
+      "solo recital"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-waltz",
+    "word": "waltz",
+    "phonetic": "/wɔːlts/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dance in triple time performed by a couple turning in circles",
+    "definitionZh": "华尔兹舞",
+    "examples": [
+      "They danced a slow waltz at the wedding reception.",
+      "Strauss composed many famous Viennese waltzes."
+    ],
+    "collocations": [
+      "Viennese waltz",
+      "dance a waltz",
+      "waltz music"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spotlight",
+    "word": "spotlight",
+    "phonetic": "/ˈspɑːtlaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a lamp projecting a narrow intense beam of light onto a performer on stage",
+    "definitionZh": "聚光灯；关注焦点",
+    "examples": [
+      "The spotlight followed the lead dancer across the stage.",
+      "The scandal put the politician in the spotlight."
+    ],
+    "collocations": [
+      "in the spotlight",
+      "under the spotlight",
+      "spotlight attention"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lens",
+    "word": "lens",
+    "phonetic": "/lenz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of glass or other transparent material used in a camera to focus light",
+    "definitionZh": "镜头；透镜",
+    "examples": [
+      "He bought a new wide-angle lens for his camera.",
+      "The photographer adjusted the lens to capture the perfect shot."
+    ],
+    "collocations": [
+      "camera lens",
+      "wide-angle lens",
+      "zoom lens"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shutter",
+    "word": "shutter",
+    "phonetic": "/ˈʃʌtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device in a camera that opens and closes to expose the film or sensor to light",
+    "definitionZh": "快门",
+    "examples": [
+      "She pressed the shutter button at the perfect moment.",
+      "A fast shutter speed is needed to capture moving objects."
+    ],
+    "collocations": [
+      "shutter speed",
+      "press the shutter",
+      "shutter release"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exposure",
+    "word": "exposure",
+    "phonetic": "/ɪkˈspoʊʒər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the amount of light reaching a photographic film or sensor",
+    "definitionZh": "曝光；暴露",
+    "examples": [
+      "The photo was overexposed due to too much exposure.",
+      "Long exposure photography creates beautiful light trails."
+    ],
+    "collocations": [
+      "long exposure",
+      "exposure time",
+      "double exposure"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-composition",
+    "word": "composition",
+    "phonetic": "/ˌkɑːmpəˈzɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the arrangement of elements within a photograph or artwork",
+    "definitionZh": "构图；作品",
+    "examples": [
+      "Good composition is essential for a striking photograph.",
+      "The artist carefully planned the composition of the painting."
+    ],
+    "collocations": [
+      "artistic composition",
+      "musical composition",
+      "composition technique"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gallery-b4",
+    "word": "gallery",
+    "phonetic": "/ˈɡæləri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a room or building for the display of works of art",
+    "definitionZh": "美术馆；画廊",
+    "examples": [
+      "We visited the art gallery to see the new exhibition.",
+      "Her photographs are displayed in galleries around the world."
+    ],
+    "collocations": [
+      "art gallery",
+      "gallery exhibition",
+      "photo gallery"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exhibit-b4",
+    "word": "exhibit",
+    "phonetic": "/ɪɡˈzɪbɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an object or collection of objects on public display in a museum or gallery",
+    "definitionZh": "展品；展览",
+    "examples": [
+      "The museum's new exhibit features ancient Egyptian artifacts.",
+      "The photography exhibit will run until the end of the month."
+    ],
+    "collocations": [
+      "museum exhibit",
+      "permanent exhibit",
+      "exhibit hall"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-curator",
+    "word": "curator",
+    "phonetic": "/kjʊˈreɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who manages and organizes a collection in a museum or gallery",
+    "definitionZh": "馆长；策展人",
+    "examples": [
+      "The curator selected fifty paintings for the exhibition.",
+      "She works as a curator at the national museum."
+    ],
+    "collocations": [
+      "museum curator",
+      "art curator",
+      "chief curator"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-artifact-b4",
+    "word": "artifact",
+    "phonetic": "/ˈɑːrtɪfækt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an object made by a human, typically of cultural or historical interest",
+    "definitionZh": "文物；人工制品",
+    "examples": [
+      "The museum houses thousands of ancient artifacts.",
+      "The artifact was carefully preserved behind glass."
+    ],
+    "collocations": [
+      "ancient artifact",
+      "cultural artifact",
+      "historical artifact"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-masterpiece-b4",
+    "word": "masterpiece",
+    "phonetic": "/ˈmæstərpiːs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a work of outstanding artistry or skill",
+    "definitionZh": "杰作；名著",
+    "examples": [
+      "The Mona Lisa is considered a masterpiece of Renaissance art.",
+      "Critics praised the film as a cinematic masterpiece."
+    ],
+    "collocations": [
+      "artistic masterpiece",
+      "literary masterpiece",
+      "create a masterpiece"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-restoration",
+    "word": "restoration",
+    "phonetic": "/ˌrestəˈreɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of returning something to its original condition",
+    "definitionZh": "修复；复原",
+    "examples": [
+      "The restoration of the old painting took three years.",
+      "The building underwent extensive restoration after the fire."
+    ],
+    "collocations": [
+      "art restoration",
+      "restoration work",
+      "restoration project"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aesthetic",
+    "word": "aesthetic",
+    "phonetic": "/esˈθetɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "concerned with beauty or the appreciation of beauty",
+    "definitionZh": "审美的；美学的",
+    "examples": [
+      "The building has great aesthetic appeal.",
+      "She has a strong aesthetic sense when it comes to interior design."
+    ],
+    "collocations": [
+      "aesthetic value",
+      "aesthetic appeal",
+      "aesthetic sense"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abstract-b4",
+    "word": "abstract",
+    "phonetic": "/ˈæbstrækt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to art that does not represent external reality but expresses the artist's ideas",
+    "definitionZh": "抽象的",
+    "examples": [
+      "Kandinsky is known as a pioneer of abstract art.",
+      "The abstract painting used bold colors and geometric shapes."
+    ],
+    "collocations": [
+      "abstract art",
+      "abstract concept",
+      "abstract painting"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vibrant",
+    "word": "vibrant",
+    "phonetic": "/ˈvaɪbrənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "full of energy and life; bright and strong in color",
+    "definitionZh": "充满活力的；鲜艳的",
+    "examples": [
+      "The mural features vibrant colors that brighten the whole street.",
+      "The city has a vibrant arts scene."
+    ],
+    "collocations": [
+      "vibrant colors",
+      "vibrant culture",
+      "vibrant community"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exquisite",
+    "word": "exquisite",
+    "phonetic": "/ɪkˈskwɪzɪt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "extremely beautiful and delicate",
+    "definitionZh": "精美的；精致的",
+    "examples": [
+      "The museum displayed exquisite porcelain from the Ming Dynasty.",
+      "The craftsmanship on the jewelry was truly exquisite."
+    ],
+    "collocations": [
+      "exquisite beauty",
+      "exquisite detail",
+      "exquisite craftsmanship"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-depict-b4",
+    "word": "depict",
+    "phonetic": "/dɪˈpɪkt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to represent or show something in a painting, drawing, or photograph",
+    "definitionZh": "描绘；描写",
+    "examples": [
+      "The painting depicts a rural scene in autumn.",
+      "The film accurately depicts life in wartime."
+    ],
+    "collocations": [
+      "depict a scene",
+      "accurately depict",
+      "vividly depict"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-portray",
+    "word": "portray",
+    "phonetic": "/pɔːrˈtreɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to describe or represent someone or something in a work of art",
+    "definitionZh": "刻画；扮演",
+    "examples": [
+      "The actress portrayed the queen with great dignity.",
+      "The novel portrays the lives of ordinary people during the war."
+    ],
+    "collocations": [
+      "portray a character",
+      "accurately portray",
+      "portray as"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-captivate",
+    "word": "captivate",
+    "phonetic": "/ˈkæptɪveɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to attract and hold the attention or interest of someone",
+    "definitionZh": "迷住；吸引",
+    "examples": [
+      "The magician captivated the audience with his tricks.",
+      "Her performance captivated critics and audiences alike."
+    ],
+    "collocations": [
+      "captivate an audience",
+      "captivate attention",
+      "truly captivating"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-improvise",
+    "word": "improvise",
+    "phonetic": "/ˈɪmprəvaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to create and perform music, speech, or drama spontaneously without preparation",
+    "definitionZh": "即兴创作；即兴表演",
+    "examples": [
+      "Jazz musicians often improvise during live performances.",
+      "The actor had to improvise when he forgot his lines."
+    ],
+    "collocations": [
+      "improvise a solo",
+      "improvise on stage",
+      "learn to improvise"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-interpret-b4",
+    "word": "interpret",
+    "phonetic": "/ɪnˈtɜːrprɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to explain the meaning of something or perform a creative work in a particular way",
+    "definitionZh": "诠释；解读",
+    "examples": [
+      "Each musician interprets the piece differently.",
+      "Critics interpreted the painting as a commentary on modern society."
+    ],
+    "collocations": [
+      "interpret a role",
+      "interpret art",
+      "freely interpret"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-illuminate-b4",
+    "word": "illuminate",
+    "phonetic": "/ɪˈluːmɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to light up; to make something clear or understandable",
+    "definitionZh": "照亮；阐明",
+    "examples": [
+      "Spotlights illuminated the stage for the evening performance.",
+      "The documentary illuminates an important but overlooked topic."
+    ],
+    "collocations": [
+      "illuminate a stage",
+      "illuminate a subject",
+      "beautifully illuminated"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rehearse",
+    "word": "rehearse",
+    "phonetic": "/rɪˈhɜːrs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to practice a play, piece of music, or other work for public performance",
+    "definitionZh": "排练；排演",
+    "examples": [
+      "The cast rehearsed every evening for two weeks before opening night.",
+      "We need to rehearse the dance routine one more time."
+    ],
+    "collocations": [
+      "rehearse a play",
+      "rehearse lines",
+      "rehearse for a show"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-applause",
+    "word": "applause",
+    "phonetic": "/əˈplɔːz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "approval or praise expressed by clapping",
+    "definitionZh": "掌声；喝彩",
+    "examples": [
+      "The audience burst into applause at the end of the performance.",
+      "Her speech was met with thunderous applause."
+    ],
+    "collocations": [
+      "round of applause",
+      "thunderous applause",
+      "receive applause"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-venue",
+    "word": "venue",
+    "phonetic": "/ˈvenjuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the place where an event or performance is held",
+    "definitionZh": "场馆；举办地",
+    "examples": [
+      "The concert venue holds up to three thousand people.",
+      "They are still looking for a suitable venue for the exhibition."
+    ],
+    "collocations": [
+      "concert venue",
+      "event venue",
+      "outdoor venue"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-debut",
+    "word": "debut",
+    "phonetic": "/deɪˈbjuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person's first appearance or performance in a particular role or capacity",
+    "definitionZh": "首次亮相；处女作",
+    "examples": [
+      "The singer made her debut at the age of sixteen.",
+      "His debut novel became an instant bestseller."
+    ],
+    "collocations": [
+      "make a debut",
+      "debut album",
+      "debut performance"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ensemble",
+    "word": "ensemble",
+    "phonetic": "/ɑːnˈsɑːmbəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of musicians, actors, or dancers who perform together",
+    "definitionZh": "合奏团；全体演员",
+    "examples": [
+      "The jazz ensemble performed at the festival.",
+      "The ensemble cast delivered outstanding performances."
+    ],
+    "collocations": [
+      "musical ensemble",
+      "ensemble cast",
+      "ensemble performance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-virtuoso",
+    "word": "virtuoso",
+    "phonetic": "/ˌvɜːrtʃuˈoʊsoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person highly skilled in music or another artistic pursuit",
+    "definitionZh": "演奏大师；艺术大师",
+    "examples": [
+      "The young pianist was hailed as a virtuoso.",
+      "Her virtuoso performance left the audience speechless."
+    ],
+    "collocations": [
+      "piano virtuoso",
+      "violin virtuoso",
+      "virtuoso performance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-repertoire-b4",
+    "word": "repertoire",
+    "phonetic": "/ˈrepərtwɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the complete list of works that a performer or company can perform",
+    "definitionZh": "全部节目；保留曲目",
+    "examples": [
+      "The orchestra's repertoire includes works by Mozart and Brahms.",
+      "She added several new songs to her repertoire."
+    ],
+    "collocations": [
+      "wide repertoire",
+      "musical repertoire",
+      "expand one's repertoire"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fresco-b4",
+    "word": "fresco",
+    "phonetic": "/ˈfreskoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a painting done on wet plaster on a wall or ceiling",
+    "definitionZh": "湿壁画",
+    "examples": [
+      "Michelangelo's fresco on the Sistine Chapel ceiling is world-famous.",
+      "The church contains beautiful frescoes from the medieval period."
+    ],
+    "collocations": [
+      "ceiling fresco",
+      "Renaissance fresco",
+      "paint a fresco"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inscription-b4",
+    "word": "inscription",
+    "phonetic": "/ɪnˈskrɪpʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "words written or carved on a surface, such as a monument or coin",
+    "definitionZh": "铭文；题词",
+    "examples": [
+      "The inscription on the statue read 'In Memory of the Fallen.'",
+      "Ancient inscriptions were found on the temple walls."
+    ],
+    "collocations": [
+      "ancient inscription",
+      "stone inscription",
+      "read an inscription"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ornament",
+    "word": "ornament",
+    "phonetic": "/ˈɔːrnəmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing used to make something look more attractive; decoration",
+    "definitionZh": "装饰品；饰物",
+    "examples": [
+      "The Christmas tree was covered with colorful ornaments.",
+      "The building features elaborate stone ornaments on its facade."
+    ],
+    "collocations": [
+      "decorative ornament",
+      "Christmas ornament",
+      "ornament design"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-engrave",
+    "word": "engrave",
+    "phonetic": "/ɪnˈɡreɪv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cut or carve a design or text on a hard surface",
+    "definitionZh": "雕刻；铭记",
+    "examples": [
+      "The jeweler engraved their names on the wedding rings.",
+      "The trophy was engraved with the winner's name."
+    ],
+    "collocations": [
+      "engrave a name",
+      "finely engraved",
+      "engraved invitation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pigment",
+    "word": "pigment",
+    "phonetic": "/ˈpɪɡmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance used for coloring; the natural coloring matter of animal or plant tissue",
+    "definitionZh": "颜料；色素",
+    "examples": [
+      "Artists in ancient times made pigments from natural minerals.",
+      "The painting uses rich pigments that have lasted for centuries."
+    ],
+    "collocations": [
+      "natural pigment",
+      "color pigment",
+      "pigment powder"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-collage",
+    "word": "collage",
+    "phonetic": "/kəˈlɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of art made by sticking various materials such as photographs and fabric onto a surface",
+    "definitionZh": "拼贴画",
+    "examples": [
+      "The students made a collage from magazine clippings.",
+      "The artist is known for her mixed-media collages."
+    ],
+    "collocations": [
+      "photo collage",
+      "make a collage",
+      "art collage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-baroque-b4",
+    "word": "baroque",
+    "phonetic": "/bəˈroʊk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to an ornate artistic style prevalent in the 17th and 18th centuries",
+    "definitionZh": "巴洛克风格的",
+    "examples": [
+      "The church features stunning baroque architecture.",
+      "Bach and Vivaldi are among the most famous baroque composers."
+    ],
+    "collocations": [
+      "baroque style",
+      "baroque music",
+      "baroque architecture"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-renaissance",
+    "word": "renaissance",
+    "phonetic": "/ˈrenəsɑːns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a revival of art and learning; the period of European cultural rebirth from the 14th to 17th century",
+    "definitionZh": "文艺复兴；复兴",
+    "examples": [
+      "The Renaissance produced some of the greatest art in history.",
+      "The city is experiencing a cultural renaissance."
+    ],
+    "collocations": [
+      "Renaissance art",
+      "cultural renaissance",
+      "Renaissance period"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-patron-b4",
+    "word": "patron",
+    "phonetic": "/ˈpeɪtrən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who gives financial or other support to an artist or cause",
+    "definitionZh": "赞助人；资助者",
+    "examples": [
+      "The wealthy patron funded the construction of the new art wing.",
+      "She became a patron of the local theater company."
+    ],
+    "collocations": [
+      "art patron",
+      "generous patron",
+      "patron of the arts"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-matinee",
+    "word": "matinee",
+    "phonetic": "/ˌmætɪˈneɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an afternoon performance of a play, movie, or concert",
+    "definitionZh": "午后场；日场",
+    "examples": [
+      "We went to the Saturday matinee to avoid the evening crowds.",
+      "Matinee tickets are usually cheaper than evening ones."
+    ],
+    "collocations": [
+      "matinee performance",
+      "matinee show",
+      "Sunday matinee"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prologue",
+    "word": "prologue",
+    "phonetic": "/ˈproʊlɔːɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an introductory section of a literary or musical work",
+    "definitionZh": "序幕；开场白",
+    "examples": [
+      "The play begins with a prologue set twenty years earlier.",
+      "The prologue gives background information about the main character."
+    ],
+    "collocations": [
+      "opening prologue",
+      "write a prologue",
+      "prologue scene"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-epilogue",
+    "word": "epilogue",
+    "phonetic": "/ˈepɪlɔːɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a concluding section at the end of a literary work or play",
+    "definitionZh": "尾声；后记",
+    "examples": [
+      "The epilogue reveals what happened to each character years later.",
+      "The book ends with a short epilogue by the author."
+    ],
+    "collocations": [
+      "final epilogue",
+      "book epilogue",
+      "epilogue chapter"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-soprano",
+    "word": "soprano",
+    "phonetic": "/səˈprænoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the highest singing voice, typically of a woman or boy",
+    "definitionZh": "女高音",
+    "examples": [
+      "The soprano sang a beautiful aria from La Traviata.",
+      "She has a naturally high soprano voice."
+    ],
+    "collocations": [
+      "soprano voice",
+      "soprano singer",
+      "soprano solo"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-aria",
+    "word": "aria",
+    "phonetic": "/ˈɑːriə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long accompanied song for a solo voice in an opera",
+    "definitionZh": "咏叹调",
+    "examples": [
+      "The tenor performed a stirring aria in the second act.",
+      "This aria is one of the most difficult in the opera."
+    ],
+    "collocations": [
+      "opera aria",
+      "famous aria",
+      "sing an aria"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-figurine-b4",
+    "word": "figurine",
+    "phonetic": "/ˌfɪɡjəˈriːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small ornamental figure, especially of a person or animal",
+    "definitionZh": "小雕像；小塑像",
+    "examples": [
+      "The shelf was lined with porcelain figurines.",
+      "Archaeologists discovered a bronze figurine at the site."
+    ],
+    "collocations": [
+      "porcelain figurine",
+      "bronze figurine",
+      "collect figurines"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vignette",
+    "word": "vignette",
+    "phonetic": "/vɪnˈjet/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a brief evocative scene or account; a small illustrative sketch",
+    "definitionZh": "短文；小插图",
+    "examples": [
+      "The book is a collection of vignettes about life in a small town.",
+      "Each chapter opens with a charming vignette."
+    ],
+    "collocations": [
+      "short vignette",
+      "literary vignette",
+      "personal vignette"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rendition",
+    "word": "rendition",
+    "phonetic": "/renˈdɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a performance or interpretation of a piece of music or a role",
+    "definitionZh": "演绎；表演版本",
+    "examples": [
+      "Her rendition of the national anthem moved the audience to tears.",
+      "The pianist gave a brilliant rendition of Chopin's Nocturne."
+    ],
+    "collocations": [
+      "beautiful rendition",
+      "unique rendition",
+      "live rendition"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cameo",
+    "word": "cameo",
+    "phonetic": "/ˈkæmioʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a brief but notable appearance by a well-known person in a film or play",
+    "definitionZh": "客串；浮雕",
+    "examples": [
+      "The director made a cameo appearance in his own movie.",
+      "The famous actress had a brief cameo in the television series."
+    ],
+    "collocations": [
+      "cameo appearance",
+      "cameo role",
+      "make a cameo"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overture",
+    "word": "overture",
+    "phonetic": "/ˈoʊvərtʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an orchestral piece at the beginning of an opera or musical; an introduction",
+    "definitionZh": "序曲；前奏",
+    "examples": [
+      "The orchestra played the overture before the curtain rose.",
+      "His speech served as an overture to the main event."
+    ],
+    "collocations": [
+      "opening overture",
+      "orchestral overture",
+      "overture to"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-libretto",
+    "word": "libretto",
+    "phonetic": "/lɪˈbretoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the text of an opera or other long vocal work",
+    "definitionZh": "歌剧脚本；唱词",
+    "examples": [
+      "The libretto was written in Italian by a renowned poet.",
+      "He spent two years writing the libretto for the new musical."
+    ],
+    "collocations": [
+      "opera libretto",
+      "write a libretto",
+      "original libretto"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-choreograph",
+    "word": "choreograph",
+    "phonetic": "/ˈkɔːriəɡræf/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to compose the sequence of steps and moves for a dance or performance",
+    "definitionZh": "编排舞蹈；编导",
+    "examples": [
+      "She choreographed the opening number for the musical.",
+      "The fight scenes were carefully choreographed by a stunt coordinator."
+    ],
+    "collocations": [
+      "choreograph a dance",
+      "carefully choreographed",
+      "choreograph a routine"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-baritone",
+    "word": "baritone",
+    "phonetic": "/ˈbærɪtoʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an adult male singing voice between tenor and bass",
+    "definitionZh": "男中音",
+    "examples": [
+      "The baritone delivered a powerful performance of the aria.",
+      "His deep baritone voice was perfect for the role."
+    ],
+    "collocations": [
+      "baritone voice",
+      "baritone singer",
+      "rich baritone"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tableau",
+    "word": "tableau",
+    "phonetic": "/tæˈbloʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of models or motionless figures representing a scene; a vivid description",
+    "definitionZh": "活人画；生动场景",
+    "examples": [
+      "The performers created a stunning tableau at the end of the play.",
+      "The painting depicts a pastoral tableau of village life."
+    ],
+    "collocations": [
+      "living tableau",
+      "vivid tableau",
+      "dramatic tableau"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "arts",
+      "entertainment"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

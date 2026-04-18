@@ -1,0 +1,2081 @@
+[
+  {
+    "id": "vocab-apartment",
+    "word": "apartment",
+    "phonetic": "/əˈpɑːrtmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of rooms for living in, usually on one floor of a building",
+    "definitionZh": "公寓；套房",
+    "examples": [
+      "They rented a two-bedroom apartment near the city center.",
+      "The apartment building has a gym and a swimming pool."
+    ],
+    "collocations": [
+      "rent an apartment",
+      "apartment building",
+      "one-bedroom apartment"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-attic",
+    "word": "attic",
+    "phonetic": "/ˈætɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a space or room at the top of a building, under the roof",
+    "definitionZh": "阁楼；顶楼",
+    "examples": [
+      "We stored old furniture and boxes in the attic.",
+      "The attic was converted into a cozy bedroom."
+    ],
+    "collocations": [
+      "in the attic",
+      "attic room",
+      "attic space"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-balcony",
+    "word": "balcony",
+    "phonetic": "/ˈbælkəni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a platform enclosed by a wall or railing on the outside of a building",
+    "definitionZh": "阳台；露台",
+    "examples": [
+      "She grows flowers in pots on her balcony.",
+      "We enjoyed our morning coffee on the balcony overlooking the garden."
+    ],
+    "collocations": [
+      "on the balcony",
+      "balcony view",
+      "small balcony"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-basement",
+    "word": "basement",
+    "phonetic": "/ˈbeɪsmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the lowest floor of a building, partly or entirely below ground level",
+    "definitionZh": "地下室",
+    "examples": [
+      "The laundry machines are located in the basement.",
+      "They turned the basement into a home theater."
+    ],
+    "collocations": [
+      "in the basement",
+      "basement floor",
+      "basement apartment"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blanket",
+    "word": "blanket",
+    "phonetic": "/ˈblæŋkɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large piece of soft cloth used as a covering on a bed or for warmth",
+    "definitionZh": "毯子；毛毯",
+    "examples": [
+      "She wrapped herself in a warm blanket on the sofa.",
+      "The extra blankets are stored in the hall closet."
+    ],
+    "collocations": [
+      "warm blanket",
+      "wool blanket",
+      "electric blanket"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bookshelf",
+    "word": "bookshelf",
+    "phonetic": "/ˈbʊkʃɛlf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a shelf or a piece of furniture with shelves for holding books",
+    "definitionZh": "书架",
+    "examples": [
+      "She arranged her novels alphabetically on the bookshelf.",
+      "The bookshelf in the living room was filled with travel guides."
+    ],
+    "collocations": [
+      "wooden bookshelf",
+      "on the bookshelf",
+      "bookshelf unit"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-broom",
+    "word": "broom",
+    "phonetic": "/bruːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a brush with a long handle, used for sweeping floors",
+    "definitionZh": "扫帚",
+    "examples": [
+      "He grabbed the broom and swept the kitchen floor.",
+      "The broom is kept in the closet next to the front door."
+    ],
+    "collocations": [
+      "sweep with a broom",
+      "grab a broom",
+      "broom closet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cabinet",
+    "word": "cabinet",
+    "phonetic": "/ˈkæbɪnɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of furniture with doors and shelves used for storage",
+    "definitionZh": "柜子；橱柜",
+    "examples": [
+      "The medicine cabinet is in the bathroom above the sink.",
+      "She put the plates back in the kitchen cabinet."
+    ],
+    "collocations": [
+      "kitchen cabinet",
+      "medicine cabinet",
+      "filing cabinet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carpet",
+    "word": "carpet",
+    "phonetic": "/ˈkɑːrpɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thick covering for the floor, typically made of woven fabric",
+    "definitionZh": "地毯",
+    "examples": [
+      "The living room has a soft beige carpet.",
+      "Please take off your shoes before walking on the carpet."
+    ],
+    "collocations": [
+      "wall-to-wall carpet",
+      "carpet cleaner",
+      "lay a carpet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ceiling",
+    "word": "ceiling",
+    "phonetic": "/ˈsiːlɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the upper interior surface of a room",
+    "definitionZh": "天花板",
+    "examples": [
+      "The ceiling in the old house was decorated with ornate molding.",
+      "A ceiling fan helps keep the room cool in summer."
+    ],
+    "collocations": [
+      "ceiling fan",
+      "high ceiling",
+      "ceiling light"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cellar",
+    "word": "cellar",
+    "phonetic": "/ˈsɛlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an underground room used for storage, often for wine",
+    "definitionZh": "地窖；酒窖",
+    "examples": [
+      "The house has a wine cellar stocked with fine vintages.",
+      "We keep preserves and canned goods in the cellar."
+    ],
+    "collocations": [
+      "wine cellar",
+      "root cellar",
+      "in the cellar"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chimney",
+    "word": "chimney",
+    "phonetic": "/ˈtʃɪmni/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a vertical structure that allows smoke from a fire to escape from a building",
+    "definitionZh": "烟囱",
+    "examples": [
+      "Smoke rose from the chimney on the cold winter evening.",
+      "The chimney needs to be cleaned before we light the fireplace."
+    ],
+    "collocations": [
+      "chimney sweep",
+      "up the chimney",
+      "brick chimney"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-closet",
+    "word": "closet",
+    "phonetic": "/ˈklɒzɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small room or cupboard used for storing clothes or other items",
+    "definitionZh": "壁橱；衣柜",
+    "examples": [
+      "She organized all her clothes in the bedroom closet.",
+      "The hall closet is full of coats and umbrellas."
+    ],
+    "collocations": [
+      "walk-in closet",
+      "closet space",
+      "bedroom closet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-couch",
+    "word": "couch",
+    "phonetic": "/kaʊtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long comfortable seat for two or more people; a sofa",
+    "definitionZh": "沙发；长沙发",
+    "examples": [
+      "He fell asleep on the couch watching television.",
+      "The new leather couch looks great in the living room."
+    ],
+    "collocations": [
+      "sit on the couch",
+      "leather couch",
+      "couch cushion"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-courtyard",
+    "word": "courtyard",
+    "phonetic": "/ˈkɔːrtjɑːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an open area surrounded by walls or buildings, usually inside a building complex",
+    "definitionZh": "庭院；院子",
+    "examples": [
+      "The hotel has a beautiful courtyard with a fountain in the center.",
+      "Children were playing in the courtyard after school."
+    ],
+    "collocations": [
+      "inner courtyard",
+      "courtyard garden",
+      "in the courtyard"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing",
+      "neighborhood"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cupboard",
+    "word": "cupboard",
+    "phonetic": "/ˈkʌbərd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of furniture with a door, used for storing food, dishes, etc.",
+    "definitionZh": "碗柜；橱柜",
+    "examples": [
+      "She put the clean dishes back in the cupboard.",
+      "The cupboard was bare, so we needed to go shopping."
+    ],
+    "collocations": [
+      "kitchen cupboard",
+      "open the cupboard",
+      "cupboard door"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-curtain-b4",
+    "word": "curtain",
+    "phonetic": "/ˈkɜːrtn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of cloth hung at a window to block light or for privacy",
+    "definitionZh": "窗帘；帘子",
+    "examples": [
+      "She drew the curtains to block the afternoon sun.",
+      "The living room curtains match the color of the sofa."
+    ],
+    "collocations": [
+      "draw the curtains",
+      "curtain rod",
+      "shower curtain"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cushion",
+    "word": "cushion",
+    "phonetic": "/ˈkʊʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft bag filled with material, used for sitting on or leaning against",
+    "definitionZh": "靠垫；坐垫",
+    "examples": [
+      "She placed a few decorative cushions on the sofa.",
+      "The chair is more comfortable with a seat cushion."
+    ],
+    "collocations": [
+      "sofa cushion",
+      "seat cushion",
+      "throw cushion"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-doorbell",
+    "word": "doorbell",
+    "phonetic": "/ˈdɔːrbɛl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a bell or buzzer at a door that visitors ring to announce their arrival",
+    "definitionZh": "门铃",
+    "examples": [
+      "The doorbell rang just as we were sitting down to dinner.",
+      "She installed a smart doorbell with a built-in camera."
+    ],
+    "collocations": [
+      "ring the doorbell",
+      "answer the doorbell",
+      "doorbell camera"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-doorstep",
+    "word": "doorstep",
+    "phonetic": "/ˈdɔːrstɛp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a step leading up to the outer door of a house",
+    "definitionZh": "门阶；门前台阶",
+    "examples": [
+      "She found a parcel on the doorstep when she got home.",
+      "He sat on the doorstep reading the newspaper."
+    ],
+    "collocations": [
+      "on the doorstep",
+      "front doorstep",
+      "leave at the doorstep"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-drawer",
+    "word": "drawer",
+    "phonetic": "/drɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a box-shaped container that slides in and out of a piece of furniture, used for storage",
+    "definitionZh": "抽屉",
+    "examples": [
+      "She kept her important documents in the desk drawer.",
+      "The kitchen drawer is full of various utensils."
+    ],
+    "collocations": [
+      "top drawer",
+      "desk drawer",
+      "open a drawer"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-driveway",
+    "word": "driveway",
+    "phonetic": "/ˈdraɪvweɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short road leading from a public road to a house or garage",
+    "definitionZh": "车道；私家车道",
+    "examples": [
+      "He parked his car in the driveway.",
+      "The children were playing basketball in the driveway."
+    ],
+    "collocations": [
+      "in the driveway",
+      "paved driveway",
+      "park in the driveway"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "neighborhood"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dryer",
+    "word": "dryer",
+    "phonetic": "/ˈdraɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a machine used for drying clothes or hair",
+    "definitionZh": "烘干机；干衣机",
+    "examples": [
+      "Put the wet clothes in the dryer after washing them.",
+      "The dryer takes about forty minutes to finish a load."
+    ],
+    "collocations": [
+      "clothes dryer",
+      "hair dryer",
+      "tumble dryer"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dustpan",
+    "word": "dustpan",
+    "phonetic": "/ˈdʌstpæn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat container into which dust and waste can be swept from the floor",
+    "definitionZh": "簸箕；垃圾铲",
+    "examples": [
+      "She swept the broken glass into a dustpan.",
+      "The broom and dustpan are kept behind the kitchen door."
+    ],
+    "collocations": [
+      "broom and dustpan",
+      "sweep into a dustpan",
+      "hand dustpan"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fence",
+    "word": "fence",
+    "phonetic": "/fɛns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a barrier made of wood or wire, enclosing an area of ground",
+    "definitionZh": "栅栏；围栏",
+    "examples": [
+      "They built a wooden fence around the garden to keep the dog in.",
+      "The fence between the two properties needs repairing."
+    ],
+    "collocations": [
+      "wooden fence",
+      "garden fence",
+      "fence post"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "neighborhood"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fireplace",
+    "word": "fireplace",
+    "phonetic": "/ˈfaɪərpleɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place at the base of a chimney where a fire can be lit",
+    "definitionZh": "壁炉",
+    "examples": [
+      "They gathered around the fireplace on the cold evening.",
+      "The old house has a beautiful stone fireplace in the living room."
+    ],
+    "collocations": [
+      "light the fireplace",
+      "stone fireplace",
+      "by the fireplace"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-furnished",
+    "word": "furnished",
+    "phonetic": "/ˈfɜːrnɪʃt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "containing furniture; equipped with furniture",
+    "definitionZh": "带家具的；配备家具的",
+    "examples": [
+      "The apartment is fully furnished and ready to move into.",
+      "She rented a furnished room near the university."
+    ],
+    "collocations": [
+      "fully furnished",
+      "furnished apartment",
+      "well furnished"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-garage",
+    "word": "garage",
+    "phonetic": "/ɡəˈrɑːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a building or covered area for parking a car",
+    "definitionZh": "车库",
+    "examples": [
+      "He keeps his bicycle in the garage.",
+      "The house comes with a two-car garage."
+    ],
+    "collocations": [
+      "parking garage",
+      "garage door",
+      "in the garage"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hallway",
+    "word": "hallway",
+    "phonetic": "/ˈhɔːlweɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long passage inside a building with doors leading to rooms",
+    "definitionZh": "走廊；过道",
+    "examples": [
+      "The hallway was decorated with family photographs.",
+      "She hung her coat on the rack in the hallway."
+    ],
+    "collocations": [
+      "long hallway",
+      "in the hallway",
+      "hallway closet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hanger",
+    "word": "hanger",
+    "phonetic": "/ˈhæŋər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a shaped piece of wood, plastic, or wire with a hook, used for hanging clothes",
+    "definitionZh": "衣架",
+    "examples": [
+      "She put the shirt on a hanger and placed it in the closet.",
+      "We need to buy more hangers for the guest room."
+    ],
+    "collocations": [
+      "coat hanger",
+      "clothes hanger",
+      "wooden hanger"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-housework",
+    "word": "housework",
+    "phonetic": "/ˈhaʊswɜːrk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "regular work done in a house, such as cleaning and washing",
+    "definitionZh": "家务；家务劳动",
+    "examples": [
+      "They share the housework equally between them.",
+      "She spends several hours on housework every weekend."
+    ],
+    "collocations": [
+      "do housework",
+      "share the housework",
+      "housework chores"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-iron",
+    "word": "iron",
+    "phonetic": "/ˈaɪərn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to smooth clothes using a heated tool to remove wrinkles",
+    "definitionZh": "熨烫；熨平",
+    "examples": [
+      "She ironed his shirt before the interview.",
+      "I need to iron my dress for the party tonight."
+    ],
+    "collocations": [
+      "iron clothes",
+      "iron a shirt",
+      "ironing board"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-landlord",
+    "word": "landlord",
+    "phonetic": "/ˈlændlɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who rents out a building, apartment, or room to a tenant",
+    "definitionZh": "房东；业主",
+    "examples": [
+      "The landlord agreed to fix the broken heating system.",
+      "She pays rent to her landlord on the first of every month."
+    ],
+    "collocations": [
+      "meet the landlord",
+      "landlord and tenant",
+      "ask the landlord"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-laundry",
+    "word": "laundry",
+    "phonetic": "/ˈlɔːndri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "clothes and linen that need to be washed; the act of washing clothes",
+    "definitionZh": "待洗衣物；洗衣",
+    "examples": [
+      "She does the laundry every Saturday morning.",
+      "The laundry basket is overflowing with dirty clothes."
+    ],
+    "collocations": [
+      "do the laundry",
+      "laundry basket",
+      "laundry room"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lawn",
+    "word": "lawn",
+    "phonetic": "/lɔːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of short, mowed grass in a yard or garden",
+    "definitionZh": "草坪；草地",
+    "examples": [
+      "He mows the lawn every Sunday morning.",
+      "The children played on the front lawn after school."
+    ],
+    "collocations": [
+      "mow the lawn",
+      "front lawn",
+      "lawn mower"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "neighborhood"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-leak",
+    "word": "leak",
+    "phonetic": "/liːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hole or crack that allows liquid or gas to escape",
+    "definitionZh": "漏洞；渗漏",
+    "examples": [
+      "There is a leak in the roof that lets rainwater in.",
+      "The plumber came to fix the leak under the kitchen sink."
+    ],
+    "collocations": [
+      "water leak",
+      "fix a leak",
+      "gas leak"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mattress",
+    "word": "mattress",
+    "phonetic": "/ˈmætrɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large, thick pad used on a bed for sleeping on",
+    "definitionZh": "床垫",
+    "examples": [
+      "We bought a new mattress because the old one was too soft.",
+      "A firm mattress is better for your back."
+    ],
+    "collocations": [
+      "firm mattress",
+      "spring mattress",
+      "mattress pad"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mop",
+    "word": "mop",
+    "phonetic": "/mɒp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to wash a floor using a special tool with a long handle and absorbent material",
+    "definitionZh": "拖地；用拖把擦",
+    "examples": [
+      "She mopped the kitchen floor after cooking dinner.",
+      "The janitor mops the hallways every evening."
+    ],
+    "collocations": [
+      "mop the floor",
+      "mop up",
+      "mop and bucket"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mortgage",
+    "word": "mortgage",
+    "phonetic": "/ˈmɔːrɡɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a legal agreement to borrow money from a bank to buy a house, repaid over many years",
+    "definitionZh": "抵押贷款；按揭",
+    "examples": [
+      "They took out a 30-year mortgage to buy their first home.",
+      "Paying off the mortgage is their biggest monthly expense."
+    ],
+    "collocations": [
+      "pay the mortgage",
+      "mortgage rate",
+      "mortgage loan"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neighbor",
+    "word": "neighbor",
+    "phonetic": "/ˈneɪbər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person living next to or very near another",
+    "definitionZh": "邻居",
+    "examples": [
+      "Our neighbors invited us over for a barbecue.",
+      "She borrowed a cup of sugar from her neighbor."
+    ],
+    "collocations": [
+      "next-door neighbor",
+      "friendly neighbor",
+      "neighbor's house"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "neighborhood"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-neighborhood",
+    "word": "neighborhood",
+    "phonetic": "/ˈneɪbərhʊd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a district or area within a town or city",
+    "definitionZh": "社区；街区；居民区",
+    "examples": [
+      "They live in a quiet neighborhood near the park.",
+      "The neighborhood has several good restaurants and shops."
+    ],
+    "collocations": [
+      "quiet neighborhood",
+      "friendly neighborhood",
+      "in the neighborhood"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "neighborhood"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pillow",
+    "word": "pillow",
+    "phonetic": "/ˈpɪloʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft support for the head, used in bed for sleeping",
+    "definitionZh": "枕头",
+    "examples": [
+      "She fluffed up the pillows before going to bed.",
+      "He prefers a firm pillow for sleeping."
+    ],
+    "collocations": [
+      "soft pillow",
+      "pillow case",
+      "throw pillow"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plumber",
+    "word": "plumber",
+    "phonetic": "/ˈplʌmər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person whose job is to fit and repair pipes, faucets, and toilets",
+    "definitionZh": "水管工",
+    "examples": [
+      "We called a plumber to fix the leaking pipe.",
+      "The plumber replaced the old faucet in the bathroom."
+    ],
+    "collocations": [
+      "call the plumber",
+      "licensed plumber",
+      "plumber's tools"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-polish",
+    "word": "polish",
+    "phonetic": "/ˈpɒlɪʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a surface smooth and shiny by rubbing it",
+    "definitionZh": "擦亮；抛光",
+    "examples": [
+      "She polished the silver candlesticks until they gleamed.",
+      "He polishes his shoes every morning before work."
+    ],
+    "collocations": [
+      "polish shoes",
+      "furniture polish",
+      "polish the floor"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-porch",
+    "word": "porch",
+    "phonetic": "/pɔːrtʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a covered area at the entrance of a building",
+    "definitionZh": "门廊；走廊",
+    "examples": [
+      "They sat on the front porch watching the sunset.",
+      "The porch is a great place to relax with a cup of tea."
+    ],
+    "collocations": [
+      "front porch",
+      "back porch",
+      "porch swing"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-radiator",
+    "word": "radiator",
+    "phonetic": "/ˈreɪdieɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a metal device used for heating a room, connected to a central heating system",
+    "definitionZh": "暖气片；散热器",
+    "examples": [
+      "Turn on the radiator if the room feels too cold.",
+      "She dried her gloves on the radiator."
+    ],
+    "collocations": [
+      "central heating radiator",
+      "turn on the radiator",
+      "radiator cover"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-relocate",
+    "word": "relocate",
+    "phonetic": "/ˌriːloʊˈkeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to move to a new place to live or work",
+    "definitionZh": "搬迁；迁移",
+    "examples": [
+      "The company asked him to relocate to their London office.",
+      "They decided to relocate to a smaller town for a quieter life."
+    ],
+    "collocations": [
+      "relocate to",
+      "relocate for work",
+      "plan to relocate"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-renovation",
+    "word": "renovation",
+    "phonetic": "/ˌrɛnəˈveɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of repairing and improving a building so that it is in good condition",
+    "definitionZh": "翻新；装修",
+    "examples": [
+      "The kitchen renovation took three months to complete.",
+      "They spent a lot of money on the renovation of their old house."
+    ],
+    "collocations": [
+      "home renovation",
+      "major renovation",
+      "renovation project"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rent",
+    "word": "rent",
+    "phonetic": "/rɛnt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a regular payment made for the use of a property or land",
+    "definitionZh": "租金；房租",
+    "examples": [
+      "The monthly rent for the apartment is eight hundred dollars.",
+      "She pays her rent on the first day of every month."
+    ],
+    "collocations": [
+      "pay rent",
+      "monthly rent",
+      "rent increase"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rug",
+    "word": "rug",
+    "phonetic": "/rʌɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a floor covering, smaller than a carpet, typically placed in one area of a room",
+    "definitionZh": "小地毯；地毯",
+    "examples": [
+      "She placed a colorful rug in front of the fireplace.",
+      "The rug in the hallway helps keep the floor clean."
+    ],
+    "collocations": [
+      "area rug",
+      "throw rug",
+      "rug on the floor"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scrub",
+    "word": "scrub",
+    "phonetic": "/skrʌb/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to rub something hard to clean it, especially using a brush",
+    "definitionZh": "擦洗；刷洗",
+    "examples": [
+      "She scrubbed the bathroom tiles until they were sparkling clean.",
+      "He scrubbed the pots and pans after dinner."
+    ],
+    "collocations": [
+      "scrub clean",
+      "scrub the floor",
+      "scrub with a brush"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shelf",
+    "word": "shelf",
+    "phonetic": "/ʃɛlf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat piece of wood or other material fixed to a wall or forming part of a piece of furniture, used to hold things",
+    "definitionZh": "架子；搁板",
+    "examples": [
+      "She put the books back on the shelf.",
+      "The top shelf is too high for the children to reach."
+    ],
+    "collocations": [
+      "top shelf",
+      "on the shelf",
+      "book shelf"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shutter-b4",
+    "word": "shutter",
+    "phonetic": "/ˈʃʌtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a pair of hinged panels fixed to the outside of a window that can be closed for security or to keep out light",
+    "definitionZh": "百叶窗；窗板",
+    "examples": [
+      "She closed the shutters to block the strong sunlight.",
+      "The old house had green wooden shutters on every window."
+    ],
+    "collocations": [
+      "window shutters",
+      "close the shutters",
+      "wooden shutters"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sink",
+    "word": "sink",
+    "phonetic": "/sɪŋk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a basin with a water supply and a drain, used for washing",
+    "definitionZh": "水槽；洗涤槽",
+    "examples": [
+      "She washed the dishes in the kitchen sink.",
+      "The bathroom sink was clogged and needed cleaning."
+    ],
+    "collocations": [
+      "kitchen sink",
+      "bathroom sink",
+      "sink drain"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-staircase",
+    "word": "staircase",
+    "phonetic": "/ˈstɛrkeɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of stairs and its surrounding structure in a building",
+    "definitionZh": "楼梯；楼梯间",
+    "examples": [
+      "A grand staircase led up to the second floor.",
+      "Be careful on the staircase; the steps can be slippery."
+    ],
+    "collocations": [
+      "spiral staircase",
+      "main staircase",
+      "up the staircase"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-suburb",
+    "word": "suburb",
+    "phonetic": "/ˈsʌbɜːrb/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a residential area outside the central part of a city",
+    "definitionZh": "郊区；近郊",
+    "examples": [
+      "They moved to the suburbs for more space and quieter streets.",
+      "Many families prefer living in the suburbs to the city center."
+    ],
+    "collocations": [
+      "in the suburbs",
+      "suburban area",
+      "suburb of the city"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "neighborhood"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sweep",
+    "word": "sweep",
+    "phonetic": "/swiːp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to clean a floor or area using a broom",
+    "definitionZh": "扫；打扫",
+    "examples": [
+      "He sweeps the kitchen floor every evening after dinner.",
+      "She swept the fallen leaves off the front porch."
+    ],
+    "collocations": [
+      "sweep the floor",
+      "sweep up",
+      "sweep away"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tenant",
+    "word": "tenant",
+    "phonetic": "/ˈtɛnənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who pays rent to use a room, building, or land",
+    "definitionZh": "租户；房客",
+    "examples": [
+      "The tenant signed a one-year lease for the apartment.",
+      "The building has five tenants on each floor."
+    ],
+    "collocations": [
+      "current tenant",
+      "new tenant",
+      "tenant agreement"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-terrace",
+    "word": "terrace",
+    "phonetic": "/ˈtɛrɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat paved area next to a building used for sitting or relaxing outdoors",
+    "definitionZh": "露台；平台",
+    "examples": [
+      "We had dinner on the terrace overlooking the garden.",
+      "The apartment has a spacious terrace with potted plants."
+    ],
+    "collocations": [
+      "rooftop terrace",
+      "garden terrace",
+      "on the terrace"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tile",
+    "word": "tile",
+    "phonetic": "/taɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat thin piece of material such as ceramic used to cover floors, walls, or roofs",
+    "definitionZh": "瓷砖；地砖",
+    "examples": [
+      "The bathroom floor is covered with white ceramic tiles.",
+      "She chose blue tiles for the kitchen backsplash."
+    ],
+    "collocations": [
+      "ceramic tile",
+      "floor tile",
+      "roof tile"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tidy",
+    "word": "tidy",
+    "phonetic": "/ˈtaɪdi/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "arranged neatly and in order",
+    "definitionZh": "整洁的；整齐的",
+    "examples": [
+      "She always keeps her desk neat and tidy.",
+      "Please tidy up your room before the guests arrive."
+    ],
+    "collocations": [
+      "tidy up",
+      "neat and tidy",
+      "tidy room"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vacuum",
+    "word": "vacuum",
+    "phonetic": "/ˈvækjuːm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to clean a surface using a machine that sucks up dust and dirt",
+    "definitionZh": "用吸尘器打扫",
+    "examples": [
+      "She vacuums the carpets twice a week.",
+      "Don't forget to vacuum under the sofa."
+    ],
+    "collocations": [
+      "vacuum the carpet",
+      "vacuum cleaner",
+      "vacuum the floor"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wallpaper",
+    "word": "wallpaper",
+    "phonetic": "/ˈwɔːlpeɪpər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "paper that is pasted in strips on walls as decoration",
+    "definitionZh": "壁纸；墙纸",
+    "examples": [
+      "They chose a floral wallpaper for the bedroom.",
+      "The old wallpaper in the hallway was starting to peel."
+    ],
+    "collocations": [
+      "floral wallpaper",
+      "peel off wallpaper",
+      "hang wallpaper"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wardrobe",
+    "word": "wardrobe",
+    "phonetic": "/ˈwɔːrdroʊb/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large tall cupboard where clothes are stored",
+    "definitionZh": "衣柜；衣橱",
+    "examples": [
+      "She organized her wardrobe by season and color.",
+      "The bedroom has a built-in wardrobe with sliding doors."
+    ],
+    "collocations": [
+      "built-in wardrobe",
+      "open the wardrobe",
+      "wardrobe door"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wipe",
+    "word": "wipe",
+    "phonetic": "/waɪp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to clean or dry a surface by rubbing it with a cloth",
+    "definitionZh": "擦；抹",
+    "examples": [
+      "She wiped the kitchen counter after cooking.",
+      "Wipe your feet on the mat before coming inside."
+    ],
+    "collocations": [
+      "wipe clean",
+      "wipe down",
+      "wipe the table"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-windowsill",
+    "word": "windowsill",
+    "phonetic": "/ˈwɪndoʊsɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a ledge or sill at the bottom of a window",
+    "definitionZh": "窗台",
+    "examples": [
+      "She placed a row of small plants on the windowsill.",
+      "The cat likes to sit on the windowsill and watch the birds."
+    ],
+    "collocations": [
+      "on the windowsill",
+      "kitchen windowsill",
+      "wide windowsill"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plunger",
+    "word": "plunger",
+    "phonetic": "/ˈplʌndʒər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tool with a rubber cup on a handle, used to clear blocked pipes",
+    "definitionZh": "马桶吸盘；疏通器",
+    "examples": [
+      "He used a plunger to unclog the toilet.",
+      "Every household should have a plunger for emergencies."
+    ],
+    "collocations": [
+      "use a plunger",
+      "toilet plunger",
+      "sink plunger"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-detergent",
+    "word": "detergent",
+    "phonetic": "/dɪˈtɜːrdʒənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a chemical substance used for cleaning, especially clothes or dishes",
+    "definitionZh": "洗涤剂；清洁剂",
+    "examples": [
+      "Add a capful of detergent to the washing machine.",
+      "She switched to a plant-based detergent to be more eco-friendly."
+    ],
+    "collocations": [
+      "laundry detergent",
+      "dish detergent",
+      "liquid detergent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-duvet",
+    "word": "duvet",
+    "phonetic": "/duːˈveɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft thick quilt used as a bed covering instead of an upper sheet and blankets",
+    "definitionZh": "羽绒被；被子",
+    "examples": [
+      "She snuggled under the warm duvet on the cold night.",
+      "This duvet is filled with goose down for extra warmth."
+    ],
+    "collocations": [
+      "duvet cover",
+      "warm duvet",
+      "under the duvet"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-faucet",
+    "word": "faucet",
+    "phonetic": "/ˈfɔːsɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device by which a flow of water from a pipe can be controlled; a tap",
+    "definitionZh": "水龙头",
+    "examples": [
+      "The kitchen faucet is dripping and needs to be repaired.",
+      "She turned off the faucet to save water."
+    ],
+    "collocations": [
+      "turn on the faucet",
+      "dripping faucet",
+      "kitchen faucet"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fixture",
+    "word": "fixture",
+    "phonetic": "/ˈfɪkstʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "equipment or furniture that is fixed in position in a building",
+    "definitionZh": "固定装置；设备",
+    "examples": [
+      "The bathroom fixtures include a new shower head and faucet.",
+      "Light fixtures were installed throughout the renovated house."
+    ],
+    "collocations": [
+      "light fixture",
+      "bathroom fixture",
+      "plumbing fixture"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-furniture",
+    "word": "furniture",
+    "phonetic": "/ˈfɜːrnɪtʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the movable articles in a room, such as tables, chairs, and beds",
+    "definitionZh": "家具",
+    "examples": [
+      "They bought new furniture for the living room.",
+      "The furniture store has a sale on dining sets this weekend."
+    ],
+    "collocations": [
+      "piece of furniture",
+      "furniture store",
+      "office furniture"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing",
+      "furniture"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gutter",
+    "word": "gutter",
+    "phonetic": "/ˈɡʌtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a channel at the edge of a roof for carrying away rainwater",
+    "definitionZh": "排水沟；檐槽",
+    "examples": [
+      "The gutters need to be cleaned before the rainy season.",
+      "Leaves had blocked the gutter, causing water to overflow."
+    ],
+    "collocations": [
+      "rain gutter",
+      "clean the gutter",
+      "gutter drain"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insulation",
+    "word": "insulation",
+    "phonetic": "/ˌɪnsəˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "material used to prevent heat, sound, or electricity from escaping or entering",
+    "definitionZh": "隔热材料；绝缘",
+    "examples": [
+      "Good insulation can reduce heating costs in winter.",
+      "They added extra insulation to the attic to save energy."
+    ],
+    "collocations": [
+      "thermal insulation",
+      "wall insulation",
+      "insulation material"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lampshade",
+    "word": "lampshade",
+    "phonetic": "/ˈlæmpʃeɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cover placed over a light bulb or lamp to soften or direct the light",
+    "definitionZh": "灯罩",
+    "examples": [
+      "She replaced the old lampshade with a modern one.",
+      "The fabric lampshade gives the room a warm, soft glow."
+    ],
+    "collocations": [
+      "fabric lampshade",
+      "new lampshade",
+      "decorative lampshade"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pavement",
+    "word": "pavement",
+    "phonetic": "/ˈpeɪvmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the hard surface of a road or path, or a paved walkway beside a road",
+    "definitionZh": "人行道；路面",
+    "examples": [
+      "Children were drawing with chalk on the pavement.",
+      "The pavement was wet and slippery after the rain."
+    ],
+    "collocations": [
+      "on the pavement",
+      "pavement cafe",
+      "cracked pavement"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "neighborhood"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plug",
+    "word": "plug",
+    "phonetic": "/plʌɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device with metal pins that connects electrical equipment to a power supply",
+    "definitionZh": "插头；插座",
+    "examples": [
+      "Plug the charger into the wall socket.",
+      "The plug on the lamp is damaged and needs replacing."
+    ],
+    "collocations": [
+      "power plug",
+      "plug in",
+      "plug socket"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-residential",
+    "word": "residential",
+    "phonetic": "/ˌrɛzɪˈdɛnʃəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "designed for people to live in; relating to a place where people live",
+    "definitionZh": "住宅的；居住的",
+    "examples": [
+      "This is a quiet residential area with mostly family homes.",
+      "Building a factory in a residential neighborhood is not allowed."
+    ],
+    "collocations": [
+      "residential area",
+      "residential building",
+      "residential district"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing",
+      "neighborhood"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-socket",
+    "word": "socket",
+    "phonetic": "/ˈsɒkɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device in a wall that you put a plug into to connect equipment to the electricity supply",
+    "definitionZh": "插座；电源插口",
+    "examples": [
+      "There is a power socket behind the desk for your laptop.",
+      "Make sure the socket is switched off before plugging in the device."
+    ],
+    "collocations": [
+      "power socket",
+      "wall socket",
+      "plug into the socket"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spare-room",
+    "word": "spare room",
+    "phonetic": "/spɛr ruːm/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "an extra bedroom in a house, often used for guests",
+    "definitionZh": "客房；空余房间",
+    "examples": [
+      "You can stay in the spare room when you visit us.",
+      "She turned the spare room into a home office."
+    ],
+    "collocations": [
+      "stay in the spare room",
+      "spare room available",
+      "convert the spare room"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thermostat",
+    "word": "thermostat",
+    "phonetic": "/ˈθɜːrməstæt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a device that automatically controls the temperature in a building",
+    "definitionZh": "恒温器；温控器",
+    "examples": [
+      "Set the thermostat to 22 degrees for a comfortable temperature.",
+      "The smart thermostat can be controlled from your phone."
+    ],
+    "collocations": [
+      "adjust the thermostat",
+      "smart thermostat",
+      "set the thermostat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-towel",
+    "word": "towel",
+    "phonetic": "/ˈtaʊəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of absorbent cloth or paper used for drying",
+    "definitionZh": "毛巾；浴巾",
+    "examples": [
+      "She hung the wet towel on the rack to dry.",
+      "Please bring your own towel to the swimming pool."
+    ],
+    "collocations": [
+      "bath towel",
+      "hand towel",
+      "towel rack"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "household"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-upstairs",
+    "word": "upstairs",
+    "phonetic": "/ˌʌpˈstɛrz/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "on or to a higher floor of a building",
+    "definitionZh": "在楼上；往楼上",
+    "examples": [
+      "The bedrooms are upstairs and the living area is downstairs.",
+      "She went upstairs to take a shower."
+    ],
+    "collocations": [
+      "go upstairs",
+      "upstairs bedroom",
+      "upstairs neighbor"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-utility",
+    "word": "utility",
+    "phonetic": "/juːˈtɪlɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a service such as electricity, water, or gas supplied to a home",
+    "definitionZh": "公用事业；水电费",
+    "examples": [
+      "The monthly utility bills include electricity, gas, and water.",
+      "Utility costs tend to increase during the winter months."
+    ],
+    "collocations": [
+      "utility bill",
+      "utility company",
+      "pay utilities"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ventilation",
+    "word": "ventilation",
+    "phonetic": "/ˌvɛntɪˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the provision of fresh air to a room or building",
+    "definitionZh": "通风；换气",
+    "examples": [
+      "Good ventilation is essential in a kitchen to remove cooking odors.",
+      "The building has a modern ventilation system."
+    ],
+    "collocations": [
+      "proper ventilation",
+      "ventilation system",
+      "natural ventilation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-veranda",
+    "word": "veranda",
+    "phonetic": "/vəˈrændə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a roofed platform along the outside of a house",
+    "definitionZh": "走廊；阳台",
+    "examples": [
+      "They sat on the veranda sipping iced tea on a summer evening.",
+      "The veranda runs along the entire front of the house."
+    ],
+    "collocations": [
+      "on the veranda",
+      "front veranda",
+      "covered veranda"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "housing"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

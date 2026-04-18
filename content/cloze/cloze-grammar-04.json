@@ -1,0 +1,147 @@
+[
+  {
+    "id": "cloze-056",
+    "sentence": "She {{blank}} to school every day by bus.",
+    "blanks": [{ "index": 0, "answer": "goes", "distractors": ["go", "going", "gone"] }],
+    "explanation": "主语 she 是第三人称单数，一般现在时动词需加 -es：goes。",
+    "difficulty": 1,
+    "tags": ["simple-present", "third-person"]
+  },
+  {
+    "id": "cloze-057",
+    "sentence": "I left {{blank}} umbrella on {{blank}} bus this morning.",
+    "blanks": [
+      { "index": 0, "answer": "my", "distractors": ["a", "an", "the"] },
+      { "index": 1, "answer": "the", "distractors": ["a", "an", "my"] }
+    ],
+    "explanation": "第一个空用 my 表示所属关系；第二个空用 the 指代特定的那辆公交车。",
+    "difficulty": 1,
+    "tags": ["articles", "possessives"]
+  },
+  {
+    "id": "cloze-058",
+    "sentence": "The cat is sitting {{blank}} the table.",
+    "blanks": [{ "index": 0, "answer": "on", "distractors": ["at", "in", "by"] }],
+    "explanation": "猫在桌子上面用介词 on 表示在某个表面之上。",
+    "difficulty": 1,
+    "tags": ["prepositions", "location"]
+  },
+  {
+    "id": "cloze-059",
+    "sentence": "They {{blank}} football in the park when it started to rain.",
+    "blanks": [{ "index": 0, "answer": "were playing", "distractors": ["played", "are playing", "have played"] }],
+    "explanation": "过去进行时 were playing 表示过去某一时刻正在进行的动作，被另一个事件打断。",
+    "difficulty": 1,
+    "tags": ["past-continuous", "basic-tenses"]
+  },
+  {
+    "id": "cloze-060",
+    "sentence": "There {{blank}} {{blank}} apple on the kitchen counter.",
+    "blanks": [
+      { "index": 0, "answer": "is", "distractors": ["are", "was", "were"] },
+      { "index": 1, "answer": "an", "distractors": ["a", "the", "one"] }
+    ],
+    "explanation": "apple 是以元音开头的单数可数名词，用 an；there is 搭配单数名词。",
+    "difficulty": 1,
+    "tags": ["articles", "there-is"]
+  },
+  {
+    "id": "cloze-061",
+    "sentence": "I {{blank}} never {{blank}} sushi before last night.",
+    "blanks": [
+      { "index": 0, "answer": "had", "distractors": ["have", "was", "did"] },
+      { "index": 1, "answer": "tried", "distractors": ["try", "trying", "tries"] }
+    ],
+    "explanation": "过去完成时 had never tried 表示在过去某个时间点之前从未有过的经历。",
+    "difficulty": 2,
+    "tags": ["past-perfect", "present-perfect-vs-past-perfect"]
+  },
+  {
+    "id": "cloze-062",
+    "sentence": "The bridge {{blank}} built in 1920 and has been used ever since.",
+    "blanks": [{ "index": 0, "answer": "was", "distractors": ["is", "has been", "had been"] }],
+    "explanation": "一般过去时被动语态 was built 表示过去某个确定时间发生的动作。",
+    "difficulty": 2,
+    "tags": ["passive-voice", "simple-past"]
+  },
+  {
+    "id": "cloze-063",
+    "sentence": "This painting is {{blank}} than the one we saw yesterday.",
+    "blanks": [{ "index": 0, "answer": "more beautiful", "distractors": ["beautifuler", "most beautiful", "beautiful"] }],
+    "explanation": "多音节形容词 beautiful 的比较级用 more beautiful，不加 -er。",
+    "difficulty": 2,
+    "tags": ["comparatives", "adjectives"]
+  },
+  {
+    "id": "cloze-064",
+    "sentence": "She {{blank}} living in London {{blank}} three years.",
+    "blanks": [
+      { "index": 0, "answer": "has been", "distractors": ["is", "was", "had been"] },
+      { "index": 1, "answer": "for", "distractors": ["since", "during", "from"] }
+    ],
+    "explanation": "现在完成进行时 has been living 表示持续到现在的动作；for 搭配时间段。",
+    "difficulty": 2,
+    "tags": ["present-perfect-continuous", "for-vs-since"]
+  },
+  {
+    "id": "cloze-065",
+    "sentence": "The letter {{blank}} already {{blank}} to the wrong address.",
+    "blanks": [
+      { "index": 0, "answer": "has", "distractors": ["had", "was", "is"] },
+      { "index": 1, "answer": "been sent", "distractors": ["sent", "been sending", "being sent"] }
+    ],
+    "explanation": "现在完成时被动语态 has been sent 表示动作已经完成且与现在相关。",
+    "difficulty": 2,
+    "tags": ["passive-voice", "present-perfect"]
+  },
+  {
+    "id": "cloze-066",
+    "sentence": "The woman {{blank}} lives next door is a famous scientist.",
+    "blanks": [{ "index": 0, "answer": "who", "distractors": ["which", "whose", "whom"] }],
+    "explanation": "关系代词 who 引导定语从句，修饰人（the woman）。",
+    "difficulty": 3,
+    "tags": ["relative-clauses", "who"]
+  },
+  {
+    "id": "cloze-067",
+    "sentence": "He said that he {{blank}} finish the project by Friday.",
+    "blanks": [{ "index": 0, "answer": "would", "distractors": ["will", "can", "shall"] }],
+    "explanation": "间接引语中 will 变为 would，这是时态后移规则。",
+    "difficulty": 3,
+    "tags": ["reported-speech", "tense-shift"]
+  },
+  {
+    "id": "cloze-068",
+    "sentence": "If it {{blank}} tomorrow, we {{blank}} stay home and watch movies.",
+    "blanks": [
+      { "index": 0, "answer": "rains", "distractors": ["will rain", "rained", "would rain"] },
+      { "index": 1, "answer": "will", "distractors": ["would", "can", "shall"] }
+    ],
+    "explanation": "第一条件句：if 从句用一般现在时 rains，主句用 will + 动词原形。",
+    "difficulty": 3,
+    "tags": ["first-conditional", "if-clauses"]
+  },
+  {
+    "id": "cloze-069",
+    "sentence": "She told me {{blank}} she {{blank}} already finished her homework.",
+    "blanks": [
+      { "index": 0, "answer": "that", "distractors": ["what", "which", "if"] },
+      { "index": 1, "answer": "had", "distractors": ["has", "was", "have"] }
+    ],
+    "explanation": "间接引语中用 that 引导宾语从句；has finished 变为 had finished（时态后移）。",
+    "difficulty": 3,
+    "tags": ["reported-speech", "past-perfect"]
+  },
+  {
+    "id": "cloze-070",
+    "sentence": "If I {{blank}} harder last semester, I {{blank}} {{blank}} better grades.",
+    "blanks": [
+      { "index": 0, "answer": "had studied", "distractors": ["studied", "have studied", "would study"] },
+      { "index": 1, "answer": "would", "distractors": ["will", "could", "should"] },
+      { "index": 2, "answer": "have gotten", "distractors": ["get", "got", "be getting"] }
+    ],
+    "explanation": "第三条件句：if 从句用过去完成时 had studied，主句用 would have + 过去分词，表示与过去事实相反的假设。",
+    "difficulty": 3,
+    "tags": ["third-conditional", "past-perfect", "if-clauses"]
+  }
+]

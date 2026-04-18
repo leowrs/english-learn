@@ -1,0 +1,2611 @@
+[
+  {
+    "id": "vocab-appetite",
+    "word": "appetite",
+    "phonetic": "/ˈæpɪtaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a natural desire to satisfy a bodily need, especially for food",
+    "definitionZh": "食欲；胃口",
+    "examples": [
+      "The long hike gave me a huge appetite for dinner.",
+      "She lost her appetite after hearing the bad news."
+    ],
+    "collocations": [
+      "lose one's appetite",
+      "have a good appetite",
+      "whet the appetite"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bakery",
+    "word": "bakery",
+    "phonetic": "/ˈbeɪkəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place where bread and cakes are made or sold",
+    "definitionZh": "面包店；烘焙坊",
+    "examples": [
+      "We stopped at the bakery to buy some fresh bread.",
+      "The bakery on the corner makes the best croissants in town."
+    ],
+    "collocations": [
+      "local bakery",
+      "bakery shop",
+      "visit the bakery"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-beverage",
+    "word": "beverage",
+    "phonetic": "/ˈbevərɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a drink of any type",
+    "definitionZh": "饮料；饮品",
+    "examples": [
+      "Hot beverages such as tea and coffee are served all day.",
+      "Would you like a beverage with your meal?"
+    ],
+    "collocations": [
+      "hot beverage",
+      "alcoholic beverage",
+      "beverage menu"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boil",
+    "word": "boil",
+    "phonetic": "/bɔɪl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to heat a liquid until it reaches the temperature at which it bubbles and turns to vapor",
+    "definitionZh": "煮沸；烧开",
+    "examples": [
+      "Please boil the water before adding the pasta.",
+      "The soup has been boiling on the stove for an hour."
+    ],
+    "collocations": [
+      "boil water",
+      "bring to a boil",
+      "boil over"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brunch",
+    "word": "brunch",
+    "phonetic": "/brʌntʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a meal eaten in the late morning that combines breakfast and lunch",
+    "definitionZh": "早午餐",
+    "examples": [
+      "We usually have brunch on Sunday mornings.",
+      "The hotel offers a lavish brunch buffet on weekends."
+    ],
+    "collocations": [
+      "Sunday brunch",
+      "brunch buffet",
+      "have brunch"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cafeteria",
+    "word": "cafeteria",
+    "phonetic": "/ˌkæfəˈtɪriə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a restaurant where you choose and pay for your meal at a counter and carry it to a table",
+    "definitionZh": "自助餐厅；食堂",
+    "examples": [
+      "The school cafeteria serves lunch from noon to one o'clock.",
+      "I grabbed a sandwich from the cafeteria before class."
+    ],
+    "collocations": [
+      "school cafeteria",
+      "cafeteria food",
+      "eat in the cafeteria"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carbohydrate",
+    "word": "carbohydrate",
+    "phonetic": "/ˌkɑːrboʊˈhaɪdreɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance such as sugar or starch that provides the body with energy",
+    "definitionZh": "碳水化合物",
+    "examples": [
+      "Rice and bread are rich in carbohydrates.",
+      "Athletes need plenty of carbohydrates for energy during training."
+    ],
+    "collocations": [
+      "complex carbohydrate",
+      "high in carbohydrates",
+      "carbohydrate intake"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-chop",
+    "word": "chop",
+    "phonetic": "/tʃɒp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cut something into pieces with a sharp tool such as a knife",
+    "definitionZh": "切碎；剁",
+    "examples": [
+      "Chop the onions finely before adding them to the pan.",
+      "He chopped the wood into small pieces for the fire."
+    ],
+    "collocations": [
+      "chop vegetables",
+      "finely chopped",
+      "chop up"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cinnamon",
+    "word": "cinnamon",
+    "phonetic": "/ˈsɪnəmən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a spice made from the bark of a tropical tree, used in cooking",
+    "definitionZh": "肉桂；桂皮",
+    "examples": [
+      "She sprinkled cinnamon on top of the apple pie.",
+      "This recipe calls for a teaspoon of ground cinnamon."
+    ],
+    "collocations": [
+      "ground cinnamon",
+      "cinnamon stick",
+      "cinnamon roll"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cuisine",
+    "word": "cuisine",
+    "phonetic": "/kwɪˈziːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a style of cooking, especially one associated with a particular country or region",
+    "definitionZh": "烹饪风格；菜系",
+    "examples": [
+      "Italian cuisine is famous for its pasta and pizza.",
+      "The restaurant specializes in traditional French cuisine."
+    ],
+    "collocations": [
+      "local cuisine",
+      "traditional cuisine",
+      "fine cuisine"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dairy",
+    "word": "dairy",
+    "phonetic": "/ˈdɛri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "food products made from milk, such as cheese and butter",
+    "definitionZh": "乳制品；奶制品",
+    "examples": [
+      "She avoids dairy because she is lactose intolerant.",
+      "The dairy section in the supermarket has a wide range of cheeses."
+    ],
+    "collocations": [
+      "dairy products",
+      "dairy-free",
+      "dairy farm"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-delicious",
+    "word": "delicious",
+    "phonetic": "/dɪˈlɪʃəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a very pleasant taste or smell",
+    "definitionZh": "美味的；可口的",
+    "examples": [
+      "The homemade cake was absolutely delicious.",
+      "This restaurant serves the most delicious seafood in the city."
+    ],
+    "collocations": [
+      "absolutely delicious",
+      "delicious meal",
+      "delicious flavor"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dessert",
+    "word": "dessert",
+    "phonetic": "/dɪˈzɜːrt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sweet dish served at the end of a meal",
+    "definitionZh": "甜点；餐后甜食",
+    "examples": [
+      "We had chocolate mousse for dessert.",
+      "Would you like to see the dessert menu?"
+    ],
+    "collocations": [
+      "have dessert",
+      "dessert menu",
+      "for dessert"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dice",
+    "word": "dice",
+    "phonetic": "/daɪs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cut food into small cubes",
+    "definitionZh": "将…切成小方块",
+    "examples": [
+      "Dice the carrots and potatoes into even pieces.",
+      "She diced the tomatoes for the salsa."
+    ],
+    "collocations": [
+      "dice vegetables",
+      "finely diced",
+      "dice into cubes"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-digest",
+    "word": "digest",
+    "phonetic": "/daɪˈdʒɛst/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to change food in the stomach into substances the body can use",
+    "definitionZh": "消化；吸收",
+    "examples": [
+      "It takes several hours to digest a heavy meal.",
+      "Some people find it difficult to digest fatty foods."
+    ],
+    "collocations": [
+      "easy to digest",
+      "hard to digest",
+      "digest food"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dine",
+    "word": "dine",
+    "phonetic": "/daɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to eat dinner, especially in a formal way or at a restaurant",
+    "definitionZh": "进餐；用餐",
+    "examples": [
+      "We dined at an elegant restaurant to celebrate our anniversary.",
+      "They often dine out on Friday evenings."
+    ],
+    "collocations": [
+      "dine out",
+      "dine in",
+      "fine dining"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dough",
+    "word": "dough",
+    "phonetic": "/doʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thick mixture of flour, water, and other ingredients used for baking",
+    "definitionZh": "面团；生面",
+    "examples": [
+      "She kneaded the dough for ten minutes before shaping it.",
+      "Let the dough rise for an hour in a warm place."
+    ],
+    "collocations": [
+      "knead the dough",
+      "bread dough",
+      "pizza dough"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-feast",
+    "word": "feast",
+    "phonetic": "/fiːst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large or special meal, especially for a lot of people to celebrate something",
+    "definitionZh": "盛宴；宴会",
+    "examples": [
+      "The family prepared a feast to celebrate the holiday.",
+      "The wedding feast included dishes from many different countries."
+    ],
+    "collocations": [
+      "wedding feast",
+      "prepare a feast",
+      "a feast for the eyes"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-flavor",
+    "word": "flavor",
+    "phonetic": "/ˈfleɪvər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the particular taste of a food or drink",
+    "definitionZh": "味道；风味",
+    "examples": [
+      "This ice cream comes in many different flavors.",
+      "The herbs add a wonderful flavor to the soup."
+    ],
+    "collocations": [
+      "rich flavor",
+      "natural flavor",
+      "add flavor"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-flour",
+    "word": "flour",
+    "phonetic": "/flaʊər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fine white or brown powder made from grain, used for making bread, cakes, etc.",
+    "definitionZh": "面粉",
+    "examples": [
+      "Mix the flour and sugar together in a large bowl.",
+      "This bread is made from whole wheat flour."
+    ],
+    "collocations": [
+      "wheat flour",
+      "plain flour",
+      "cup of flour"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fridge",
+    "word": "fridge",
+    "phonetic": "/frɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of kitchen equipment used for keeping food and drink cool",
+    "definitionZh": "冰箱",
+    "examples": [
+      "Put the milk back in the fridge when you are done.",
+      "There is nothing left in the fridge; we need to go shopping."
+    ],
+    "collocations": [
+      "in the fridge",
+      "fridge door",
+      "empty fridge"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fry",
+    "word": "fry",
+    "phonetic": "/fraɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cook food in hot oil or fat",
+    "definitionZh": "油炸；煎",
+    "examples": [
+      "She fried the eggs in a little butter.",
+      "Deep-frying makes the chicken crispy on the outside."
+    ],
+    "collocations": [
+      "fry in oil",
+      "deep fry",
+      "stir fry"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-garlic",
+    "word": "garlic",
+    "phonetic": "/ˈɡɑːrlɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a plant with a strong taste and smell, used in cooking",
+    "definitionZh": "大蒜",
+    "examples": [
+      "Add two cloves of garlic to the sauce.",
+      "Garlic bread is a popular side dish with Italian food."
+    ],
+    "collocations": [
+      "clove of garlic",
+      "garlic bread",
+      "minced garlic"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grill",
+    "word": "grill",
+    "phonetic": "/ɡrɪl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cook food on a metal frame over a fire or hot coals",
+    "definitionZh": "烧烤；烤",
+    "examples": [
+      "We grilled burgers and hot dogs at the picnic.",
+      "Grill the fish for about five minutes on each side."
+    ],
+    "collocations": [
+      "grill meat",
+      "grilled chicken",
+      "grill over charcoal"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grocery",
+    "word": "grocery",
+    "phonetic": "/ˈɡroʊsəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a store that sells food and household items",
+    "definitionZh": "杂货店；食品杂货",
+    "examples": [
+      "I need to stop at the grocery store on the way home.",
+      "She made a grocery list before heading out to shop."
+    ],
+    "collocations": [
+      "grocery store",
+      "grocery shopping",
+      "grocery list"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "shopping"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-herb",
+    "word": "herb",
+    "phonetic": "/hɜːrb/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a plant whose leaves are used to add flavor to food or to make medicine",
+    "definitionZh": "草本植物；香草",
+    "examples": [
+      "Fresh herbs like basil and parsley make any dish taste better.",
+      "She grows herbs in small pots on her kitchen windowsill."
+    ],
+    "collocations": [
+      "fresh herbs",
+      "dried herbs",
+      "herb garden"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ingredient",
+    "word": "ingredient",
+    "phonetic": "/ɪnˈɡriːdiənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "one of the things from which something is made, especially food",
+    "definitionZh": "成分；原料；食材",
+    "examples": [
+      "The recipe requires only five simple ingredients.",
+      "Always check the list of ingredients before buying packaged food."
+    ],
+    "collocations": [
+      "key ingredient",
+      "main ingredient",
+      "list of ingredients"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-kettle",
+    "word": "kettle",
+    "phonetic": "/ˈkɛtl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a container with a lid, spout, and handle, used for boiling water",
+    "definitionZh": "水壶",
+    "examples": [
+      "She filled the kettle and switched it on to make tea.",
+      "The kettle whistled loudly when the water was ready."
+    ],
+    "collocations": [
+      "electric kettle",
+      "boil the kettle",
+      "put the kettle on"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-leftovers",
+    "word": "leftovers",
+    "phonetic": "/ˈlɛftoʊvərz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "food remaining after a meal",
+    "definitionZh": "剩饭；剩菜",
+    "examples": [
+      "We had leftovers from last night's dinner for lunch.",
+      "She stored the leftovers in the fridge for tomorrow."
+    ],
+    "collocations": [
+      "eat leftovers",
+      "store leftovers",
+      "heat up leftovers"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lettuce",
+    "word": "lettuce",
+    "phonetic": "/ˈlɛtɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a plant with large green leaves that is eaten raw in salads",
+    "definitionZh": "生菜；莴苣",
+    "examples": [
+      "Add some fresh lettuce to the sandwich.",
+      "She washed the lettuce thoroughly before making the salad."
+    ],
+    "collocations": [
+      "fresh lettuce",
+      "lettuce leaf",
+      "head of lettuce"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marinate",
+    "word": "marinate",
+    "phonetic": "/ˈmærɪneɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to soak food in a seasoned liquid before cooking to add flavor",
+    "definitionZh": "腌制；浸泡",
+    "examples": [
+      "Marinate the chicken in soy sauce and ginger for at least two hours.",
+      "The steak was marinated overnight to enhance its flavor."
+    ],
+    "collocations": [
+      "marinate overnight",
+      "marinate in sauce",
+      "marinate the meat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-menu",
+    "word": "menu",
+    "phonetic": "/ˈmɛnjuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a list of dishes available in a restaurant",
+    "definitionZh": "菜单",
+    "examples": [
+      "Could I see the menu, please?",
+      "The restaurant changes its menu with the seasons."
+    ],
+    "collocations": [
+      "lunch menu",
+      "menu item",
+      "on the menu"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-microwave",
+    "word": "microwave",
+    "phonetic": "/ˈmaɪkroʊweɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an electric oven that heats food quickly using electromagnetic waves",
+    "definitionZh": "微波炉",
+    "examples": [
+      "Heat the soup in the microwave for two minutes.",
+      "The microwave makes reheating leftovers quick and easy."
+    ],
+    "collocations": [
+      "microwave oven",
+      "in the microwave",
+      "microwave safe"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mince",
+    "word": "mince",
+    "phonetic": "/mɪns/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cut food into very small pieces",
+    "definitionZh": "切碎；剁碎",
+    "examples": [
+      "Mince the garlic and add it to the hot oil.",
+      "The recipe says to mince the herbs finely."
+    ],
+    "collocations": [
+      "mince garlic",
+      "finely minced",
+      "minced meat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-noodle",
+    "word": "noodle",
+    "phonetic": "/ˈnuːdl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thin strip of pasta or a similar dough, typically made with egg and usually eaten with a sauce or in a soup",
+    "definitionZh": "面条",
+    "examples": [
+      "She ordered a bowl of chicken noodle soup.",
+      "These noodles need to cook for about eight minutes."
+    ],
+    "collocations": [
+      "noodle soup",
+      "instant noodles",
+      "egg noodles"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nutrition",
+    "word": "nutrition",
+    "phonetic": "/njuːˈtrɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of providing or obtaining the food necessary for health and growth",
+    "definitionZh": "营养；营养学",
+    "examples": [
+      "Good nutrition is essential for children's development.",
+      "The label on the package provides detailed nutrition information."
+    ],
+    "collocations": [
+      "good nutrition",
+      "nutrition facts",
+      "nutrition label"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-organic-b4",
+    "word": "organic",
+    "phonetic": "/ɔːrˈɡænɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "produced or involving production without the use of chemical fertilizers or pesticides",
+    "definitionZh": "有机的；天然的",
+    "examples": [
+      "She prefers to buy organic vegetables from the farmers' market.",
+      "Organic food is often more expensive than conventionally grown food."
+    ],
+    "collocations": [
+      "organic food",
+      "organic farming",
+      "organic produce"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oven",
+    "word": "oven",
+    "phonetic": "/ˈʌvən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an enclosed compartment used for cooking or heating food",
+    "definitionZh": "烤箱；炉",
+    "examples": [
+      "Preheat the oven to 180 degrees Celsius.",
+      "She took the freshly baked cookies out of the oven."
+    ],
+    "collocations": [
+      "preheat the oven",
+      "oven temperature",
+      "in the oven"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pancake",
+    "word": "pancake",
+    "phonetic": "/ˈpænkeɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thin, flat cake made from batter and cooked in a pan",
+    "definitionZh": "煎饼；薄饼",
+    "examples": [
+      "He made pancakes with maple syrup for breakfast.",
+      "The children love helping to flip the pancakes."
+    ],
+    "collocations": [
+      "make pancakes",
+      "pancake batter",
+      "stack of pancakes"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pantry",
+    "word": "pantry",
+    "phonetic": "/ˈpæntri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small room or cupboard used for storing food",
+    "definitionZh": "食品储藏室",
+    "examples": [
+      "We keep canned goods and dry pasta in the pantry.",
+      "The pantry was well stocked with all the essentials."
+    ],
+    "collocations": [
+      "kitchen pantry",
+      "well-stocked pantry",
+      "pantry shelves"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pastry",
+    "word": "pastry",
+    "phonetic": "/ˈpeɪstri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dough of flour, fat, and water, used as a base for baked products; also a baked product made from this",
+    "definitionZh": "糕点；酥皮",
+    "examples": [
+      "The French pastry chef made beautiful croissants.",
+      "She bought some pastries from the bakery for afternoon tea."
+    ],
+    "collocations": [
+      "pastry chef",
+      "puff pastry",
+      "pastry shop"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peel",
+    "word": "peel",
+    "phonetic": "/piːl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to remove the skin from a fruit or vegetable",
+    "definitionZh": "削皮；剥皮",
+    "examples": [
+      "Please peel the potatoes before boiling them.",
+      "She peeled an orange and shared it with her friend."
+    ],
+    "collocations": [
+      "peel off",
+      "peel the skin",
+      "peel potatoes"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pepper",
+    "word": "pepper",
+    "phonetic": "/ˈpɛpər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a spice made from dried berries, used to season food; also a vegetable",
+    "definitionZh": "胡椒；辣椒",
+    "examples": [
+      "Add salt and pepper to taste.",
+      "She sliced the red pepper and added it to the salad."
+    ],
+    "collocations": [
+      "salt and pepper",
+      "black pepper",
+      "bell pepper"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-portion",
+    "word": "portion",
+    "phonetic": "/ˈpɔːrʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an amount of food served to one person",
+    "definitionZh": "一份（食物）；份量",
+    "examples": [
+      "The portions at this restaurant are very generous.",
+      "She ate a small portion of rice with her meal."
+    ],
+    "collocations": [
+      "large portion",
+      "portion size",
+      "generous portion"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-poultry",
+    "word": "poultry",
+    "phonetic": "/ˈpoʊltri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "birds such as chickens and turkeys that are kept for their eggs or meat",
+    "definitionZh": "家禽；禽肉",
+    "examples": [
+      "Poultry should be cooked thoroughly to avoid food poisoning.",
+      "The farm raises poultry and sells fresh eggs at the market."
+    ],
+    "collocations": [
+      "poultry farm",
+      "fresh poultry",
+      "poultry meat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-recipe",
+    "word": "recipe",
+    "phonetic": "/ˈrɛsɪpi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of instructions for preparing a particular dish",
+    "definitionZh": "食谱；烹饪方法",
+    "examples": [
+      "She followed the recipe carefully to make the cake.",
+      "My grandmother's recipe for chicken soup is the best."
+    ],
+    "collocations": [
+      "follow a recipe",
+      "recipe book",
+      "family recipe"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-refrigerator",
+    "word": "refrigerator",
+    "phonetic": "/rɪˈfrɪdʒəreɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large piece of electrical equipment used for keeping food fresh at a low temperature",
+    "definitionZh": "冰箱；冷藏柜",
+    "examples": [
+      "Store the butter in the refrigerator to keep it fresh.",
+      "The new refrigerator has a built-in ice maker."
+    ],
+    "collocations": [
+      "in the refrigerator",
+      "refrigerator door",
+      "open the refrigerator"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-roast",
+    "word": "roast",
+    "phonetic": "/roʊst/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cook food in an oven or over a fire",
+    "definitionZh": "烤；烘烤",
+    "examples": [
+      "We roast a turkey every Thanksgiving.",
+      "Roast the vegetables at 200 degrees for 30 minutes."
+    ],
+    "collocations": [
+      "roast chicken",
+      "roast beef",
+      "slow roast"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-salad",
+    "word": "salad",
+    "phonetic": "/ˈsæləd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cold dish of various mixtures of raw or cooked vegetables, usually served with a dressing",
+    "definitionZh": "沙拉；凉拌菜",
+    "examples": [
+      "She ordered a fresh green salad with vinaigrette dressing.",
+      "A fruit salad is a healthy option for dessert."
+    ],
+    "collocations": [
+      "green salad",
+      "salad dressing",
+      "toss a salad"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sauce",
+    "word": "sauce",
+    "phonetic": "/sɔːs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thick liquid served with food to add flavor and moisture",
+    "definitionZh": "酱汁；调味汁",
+    "examples": [
+      "This pasta is served with a rich tomato sauce.",
+      "He poured some soy sauce over his rice."
+    ],
+    "collocations": [
+      "tomato sauce",
+      "soy sauce",
+      "dipping sauce"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-saucer",
+    "word": "saucer",
+    "phonetic": "/ˈsɔːsər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small shallow dish, especially one for a cup to stand on",
+    "definitionZh": "茶碟；小碟",
+    "examples": [
+      "She placed the cup back on its saucer.",
+      "The cat drank milk from a small saucer."
+    ],
+    "collocations": [
+      "cup and saucer",
+      "flying saucer",
+      "place on a saucer"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sausage",
+    "word": "sausage",
+    "phonetic": "/ˈsɒsɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tube of meat mixed with spices, eaten cooked or cold",
+    "definitionZh": "香肠；腊肠",
+    "examples": [
+      "He had sausages and eggs for breakfast.",
+      "The street vendor was selling grilled sausages."
+    ],
+    "collocations": [
+      "pork sausage",
+      "sausage roll",
+      "grilled sausage"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-seafood",
+    "word": "seafood",
+    "phonetic": "/ˈsiːfuːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "shellfish and sea fish served as food",
+    "definitionZh": "海鲜；海产食品",
+    "examples": [
+      "This coastal town is famous for its fresh seafood.",
+      "She is allergic to seafood, so she avoids shrimp and crab."
+    ],
+    "collocations": [
+      "fresh seafood",
+      "seafood restaurant",
+      "seafood platter"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-seasoning",
+    "word": "seasoning",
+    "phonetic": "/ˈsiːzənɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "salt, herbs, or spices added to food to enhance its flavor",
+    "definitionZh": "调味料；佐料",
+    "examples": [
+      "The chef used a special blend of seasonings for the dish.",
+      "Add seasoning gradually and taste as you go."
+    ],
+    "collocations": [
+      "add seasoning",
+      "seasoning mix",
+      "Italian seasoning"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-simmer",
+    "word": "simmer",
+    "phonetic": "/ˈsɪmər/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cook something by keeping it almost at the boiling point",
+    "definitionZh": "炖；煨；用文火煮",
+    "examples": [
+      "Let the sauce simmer on low heat for twenty minutes.",
+      "The stew has been simmering all afternoon."
+    ],
+    "collocations": [
+      "simmer gently",
+      "let it simmer",
+      "simmer on low heat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slice",
+    "word": "slice",
+    "phonetic": "/slaɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thin, flat piece cut from something, especially food",
+    "definitionZh": "薄片；一片",
+    "examples": [
+      "Would you like a slice of cake?",
+      "He cut the bread into thin slices."
+    ],
+    "collocations": [
+      "a slice of",
+      "thin slice",
+      "slice of bread"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-snack",
+    "word": "snack",
+    "phonetic": "/snæk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small amount of food eaten between meals",
+    "definitionZh": "零食；小吃",
+    "examples": [
+      "She packed some healthy snacks for the road trip.",
+      "I usually have a snack in the afternoon when I feel hungry."
+    ],
+    "collocations": [
+      "have a snack",
+      "snack bar",
+      "healthy snack"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sour",
+    "word": "sour",
+    "phonetic": "/saʊər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a sharp, sometimes unpleasant, taste like a lemon",
+    "definitionZh": "酸的；酸味的",
+    "examples": [
+      "The lemon juice was too sour for her taste.",
+      "These green apples have a pleasantly sour flavor."
+    ],
+    "collocations": [
+      "sour taste",
+      "sour cream",
+      "sweet and sour"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spatula",
+    "word": "spatula",
+    "phonetic": "/ˈspætʃələ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat tool used for lifting and turning food while cooking",
+    "definitionZh": "锅铲；抹刀",
+    "examples": [
+      "Use a spatula to flip the pancakes.",
+      "She spread the icing evenly with a spatula."
+    ],
+    "collocations": [
+      "rubber spatula",
+      "kitchen spatula",
+      "flip with a spatula"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "kitchen",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spice",
+    "word": "spice",
+    "phonetic": "/spaɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance used to add flavor to food, obtained from plants",
+    "definitionZh": "香料；调味品",
+    "examples": [
+      "Indian cooking uses many different spices.",
+      "She keeps her spices organized on a special rack."
+    ],
+    "collocations": [
+      "spice rack",
+      "add spices",
+      "blend of spices"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-spoon",
+    "word": "spoon",
+    "phonetic": "/spuːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a utensil with a round shallow bowl and a handle, used for eating, stirring, and serving food",
+    "definitionZh": "勺子；汤匙",
+    "examples": [
+      "She stirred her coffee with a small spoon.",
+      "Use a wooden spoon to mix the batter."
+    ],
+    "collocations": [
+      "wooden spoon",
+      "dessert spoon",
+      "tablespoon"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-steak",
+    "word": "steak",
+    "phonetic": "/steɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thick slice of meat, especially beef",
+    "definitionZh": "牛排；肉排",
+    "examples": [
+      "He ordered a medium-rare steak with mashed potatoes.",
+      "The restaurant is known for its perfectly grilled steaks."
+    ],
+    "collocations": [
+      "grilled steak",
+      "rare steak",
+      "steak dinner"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-steam",
+    "word": "steam",
+    "phonetic": "/stiːm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cook food using the heat from boiling water",
+    "definitionZh": "蒸；蒸煮",
+    "examples": [
+      "Steam the broccoli for five minutes until it is tender.",
+      "Steaming is a healthy way to cook vegetables."
+    ],
+    "collocations": [
+      "steam vegetables",
+      "steamed rice",
+      "steam fish"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stew",
+    "word": "stew",
+    "phonetic": "/stjuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dish of meat and vegetables cooked slowly in liquid in a closed container",
+    "definitionZh": "炖菜；炖肉",
+    "examples": [
+      "My mother makes the best beef stew on cold winter days.",
+      "The lamb stew had been cooking for three hours."
+    ],
+    "collocations": [
+      "beef stew",
+      "lamb stew",
+      "hearty stew"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stir",
+    "word": "stir",
+    "phonetic": "/stɜːr/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to move food or a liquid around with a spoon or similar utensil",
+    "definitionZh": "搅拌；搅动",
+    "examples": [
+      "Stir the soup occasionally to prevent it from sticking.",
+      "She stirred the sugar into her tea."
+    ],
+    "collocations": [
+      "stir well",
+      "stir constantly",
+      "stir fry"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stove",
+    "word": "stove",
+    "phonetic": "/stoʊv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of kitchen equipment with a flat top for cooking on",
+    "definitionZh": "炉灶；灶台",
+    "examples": [
+      "She heated the pot of water on the stove.",
+      "Be careful not to leave the stove on when you leave the kitchen."
+    ],
+    "collocations": [
+      "gas stove",
+      "electric stove",
+      "on the stove"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-supper",
+    "word": "supper",
+    "phonetic": "/ˈsʌpər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an evening meal, typically a lighter or less formal one",
+    "definitionZh": "晚餐；晚饭",
+    "examples": [
+      "We had a simple supper of bread and cheese.",
+      "The children need to wash their hands before supper."
+    ],
+    "collocations": [
+      "have supper",
+      "supper time",
+      "light supper"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tablecloth",
+    "word": "tablecloth",
+    "phonetic": "/ˈteɪblklɒθ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cloth spread over a table, especially during meals",
+    "definitionZh": "桌布；台布",
+    "examples": [
+      "She spread a white tablecloth over the dining table.",
+      "The tablecloth was stained with red wine."
+    ],
+    "collocations": [
+      "white tablecloth",
+      "spread the tablecloth",
+      "linen tablecloth"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-teaspoon",
+    "word": "teaspoon",
+    "phonetic": "/ˈtiːspuːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small spoon used for stirring drinks; also a unit of measurement in cooking",
+    "definitionZh": "茶匙；小勺",
+    "examples": [
+      "Add one teaspoon of sugar to the mixture.",
+      "She measured the salt with a teaspoon."
+    ],
+    "collocations": [
+      "a teaspoon of",
+      "measuring teaspoon",
+      "level teaspoon"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-toast",
+    "word": "toast",
+    "phonetic": "/toʊst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "sliced bread that has been browned by exposure to heat",
+    "definitionZh": "吐司；烤面包片",
+    "examples": [
+      "I had toast with butter and jam for breakfast.",
+      "He made some toast while the eggs were frying."
+    ],
+    "collocations": [
+      "piece of toast",
+      "buttered toast",
+      "toast and jam"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tofu",
+    "word": "tofu",
+    "phonetic": "/ˈtoʊfuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a soft, white food made from soybean milk, used in Asian cooking",
+    "definitionZh": "豆腐",
+    "examples": [
+      "Tofu is a good source of protein for vegetarians.",
+      "She stir-fried the tofu with vegetables and soy sauce."
+    ],
+    "collocations": [
+      "firm tofu",
+      "silken tofu",
+      "fried tofu"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-utensil",
+    "word": "utensil",
+    "phonetic": "/juːˈtɛnsəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tool or container used in a household, especially in the kitchen",
+    "definitionZh": "器具；用具",
+    "examples": [
+      "Kitchen utensils such as knives and forks should be kept clean.",
+      "She organized all the cooking utensils in a drawer."
+    ],
+    "collocations": [
+      "kitchen utensil",
+      "cooking utensil",
+      "set of utensils"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vanilla",
+    "word": "vanilla",
+    "phonetic": "/vəˈnɪlə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flavoring obtained from the pods of a tropical orchid, used in sweet foods",
+    "definitionZh": "香草；香草味",
+    "examples": [
+      "She added a drop of vanilla extract to the cake batter.",
+      "Vanilla ice cream is the most popular flavor in the world."
+    ],
+    "collocations": [
+      "vanilla extract",
+      "vanilla ice cream",
+      "vanilla flavor"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vegetarian",
+    "word": "vegetarian",
+    "phonetic": "/ˌvɛdʒɪˈtɛriən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who does not eat meat or fish",
+    "definitionZh": "素食者",
+    "examples": [
+      "As a vegetarian, she avoids all types of meat.",
+      "The restaurant has a special menu for vegetarians."
+    ],
+    "collocations": [
+      "strict vegetarian",
+      "vegetarian diet",
+      "vegetarian option"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vinegar",
+    "word": "vinegar",
+    "phonetic": "/ˈvɪnɪɡər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sour liquid made from fermented alcohol, used in cooking and for preserving food",
+    "definitionZh": "醋",
+    "examples": [
+      "She added a splash of vinegar to the salad dressing.",
+      "White vinegar is useful for cleaning as well as cooking."
+    ],
+    "collocations": [
+      "rice vinegar",
+      "balsamic vinegar",
+      "apple cider vinegar"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-waiter",
+    "word": "waiter",
+    "phonetic": "/ˈweɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who serves food and drinks in a restaurant",
+    "definitionZh": "服务员；侍者",
+    "examples": [
+      "The waiter brought us the bill after our meal.",
+      "She asked the waiter for a glass of water."
+    ],
+    "collocations": [
+      "call the waiter",
+      "tip the waiter",
+      "head waiter"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-whisk",
+    "word": "whisk",
+    "phonetic": "/wɪsk/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to beat eggs, cream, etc. quickly with a fork or special tool",
+    "definitionZh": "搅打；搅拌",
+    "examples": [
+      "Whisk the eggs and sugar together until light and fluffy.",
+      "She whisked the batter until there were no lumps."
+    ],
+    "collocations": [
+      "whisk together",
+      "whisk until smooth",
+      "egg whisk"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wok",
+    "word": "wok",
+    "phonetic": "/wɒk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large, deep, round pan used for stir-frying, especially in Chinese cooking",
+    "definitionZh": "炒锅",
+    "examples": [
+      "Heat some oil in the wok before adding the vegetables.",
+      "A good wok is essential for making authentic stir-fry dishes."
+    ],
+    "collocations": [
+      "stir fry in a wok",
+      "hot wok",
+      "wok cooking"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-yeast",
+    "word": "yeast",
+    "phonetic": "/jiːst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance used in baking to make bread rise",
+    "definitionZh": "酵母",
+    "examples": [
+      "Add the yeast to warm water and let it activate for ten minutes.",
+      "Without yeast, the bread would not rise properly."
+    ],
+    "collocations": [
+      "active yeast",
+      "dry yeast",
+      "yeast dough"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-zest",
+    "word": "zest",
+    "phonetic": "/zɛst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the outer colored part of the peel of a citrus fruit, used for flavoring",
+    "definitionZh": "（柑橘类的）皮；热情",
+    "examples": [
+      "Add the zest of one lemon to the cake batter.",
+      "The recipe calls for orange zest to enhance the flavor."
+    ],
+    "collocations": [
+      "lemon zest",
+      "orange zest",
+      "zest for life"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-apron",
+    "word": "apron",
+    "phonetic": "/ˈeɪprən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a protective garment worn over the front of one's clothes while cooking",
+    "definitionZh": "围裙",
+    "examples": [
+      "She tied on an apron before starting to cook.",
+      "The chef's apron was covered in flour and sauce."
+    ],
+    "collocations": [
+      "kitchen apron",
+      "wear an apron",
+      "tie an apron"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bland-b4",
+    "word": "bland",
+    "phonetic": "/blænd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "lacking strong flavor; not spicy or interesting in taste",
+    "definitionZh": "淡而无味的；清淡的",
+    "examples": [
+      "The hospital food tasted bland and unappealing.",
+      "Add more spices if the soup tastes too bland."
+    ],
+    "collocations": [
+      "bland food",
+      "bland taste",
+      "bland diet"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bitter",
+    "word": "bitter",
+    "phonetic": "/ˈbɪtər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a sharp, unpleasant taste that is not sweet",
+    "definitionZh": "苦的；苦味的",
+    "examples": [
+      "The coffee was too bitter without sugar.",
+      "Dark chocolate has a slightly bitter taste."
+    ],
+    "collocations": [
+      "bitter taste",
+      "bitter coffee",
+      "bitter cold"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crispy",
+    "word": "crispy",
+    "phonetic": "/ˈkrɪspi/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a firm, crunchy texture",
+    "definitionZh": "酥脆的；脆的",
+    "examples": [
+      "The fried chicken was golden brown and crispy.",
+      "She likes her bacon extra crispy in the morning."
+    ],
+    "collocations": [
+      "crispy skin",
+      "crispy bacon",
+      "golden and crispy"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crumb",
+    "word": "crumb",
+    "phonetic": "/krʌm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tiny piece of bread, cake, or biscuit",
+    "definitionZh": "碎屑；面包屑",
+    "examples": [
+      "She brushed the crumbs off the table after lunch.",
+      "Bread crumbs are used as a coating for fried foods."
+    ],
+    "collocations": [
+      "bread crumbs",
+      "cake crumbs",
+      "brush off crumbs"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cutlery",
+    "word": "cutlery",
+    "phonetic": "/ˈkʌtləri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "knives, forks, and spoons used for eating",
+    "definitionZh": "餐具（刀叉勺）",
+    "examples": [
+      "Please set the cutlery on the table before dinner.",
+      "The restaurant uses silver cutlery for formal dining."
+    ],
+    "collocations": [
+      "set of cutlery",
+      "silver cutlery",
+      "plastic cutlery"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-defrost",
+    "word": "defrost",
+    "phonetic": "/diːˈfrɒst/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to thaw frozen food before cooking; to remove ice from something",
+    "definitionZh": "解冻；除霜",
+    "examples": [
+      "Remember to defrost the chicken before cooking it.",
+      "It takes several hours to defrost a frozen turkey."
+    ],
+    "collocations": [
+      "defrost food",
+      "defrost the freezer",
+      "defrost overnight"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-drain",
+    "word": "drain",
+    "phonetic": "/dreɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to cause the water or liquid in something to run out",
+    "definitionZh": "沥干；排水",
+    "examples": [
+      "Drain the pasta and add the sauce immediately.",
+      "She drained the water from the boiled potatoes."
+    ],
+    "collocations": [
+      "drain the water",
+      "drain the pasta",
+      "drain well"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fibre",
+    "word": "fibre",
+    "phonetic": "/ˈfaɪbər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the parts of plants that you eat but cannot digest, important for health",
+    "definitionZh": "纤维；膳食纤维",
+    "examples": [
+      "Whole grains are an excellent source of dietary fibre.",
+      "Eating enough fibre helps keep your digestive system healthy."
+    ],
+    "collocations": [
+      "dietary fibre",
+      "high in fibre",
+      "fibre content"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gravy",
+    "word": "gravy",
+    "phonetic": "/ˈɡreɪvi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sauce made from the juices that come out of meat during cooking",
+    "definitionZh": "肉汁；肉汤",
+    "examples": [
+      "Pour some gravy over the mashed potatoes.",
+      "She made a thick gravy to serve with the roast dinner."
+    ],
+    "collocations": [
+      "gravy boat",
+      "pour gravy",
+      "thick gravy"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grater",
+    "word": "grater",
+    "phonetic": "/ˈɡreɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a kitchen tool with a rough surface for shredding food into small pieces",
+    "definitionZh": "擦菜器；磨碎器",
+    "examples": [
+      "She used a grater to shred the cheese for the pizza.",
+      "A fine grater works best for zesting lemons."
+    ],
+    "collocations": [
+      "cheese grater",
+      "fine grater",
+      "box grater"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "kitchen",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ladle",
+    "word": "ladle",
+    "phonetic": "/ˈleɪdl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large deep spoon with a long handle, used for serving soup or stew",
+    "definitionZh": "长柄勺；汤勺",
+    "examples": [
+      "She used a ladle to serve the soup into bowls.",
+      "The soup ladle hung on a hook beside the stove."
+    ],
+    "collocations": [
+      "soup ladle",
+      "serve with a ladle",
+      "ladle out"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lemonade",
+    "word": "lemonade",
+    "phonetic": "/ˌlɛməˈneɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a drink made from lemon juice, water, and sugar",
+    "definitionZh": "柠檬水",
+    "examples": [
+      "She made fresh lemonade for the garden party.",
+      "On hot summer days, there is nothing better than a cold glass of lemonade."
+    ],
+    "collocations": [
+      "fresh lemonade",
+      "glass of lemonade",
+      "homemade lemonade"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mustard",
+    "word": "mustard",
+    "phonetic": "/ˈmʌstərd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a yellow or brown paste made from the seeds of the mustard plant, used as a condiment",
+    "definitionZh": "芥末；芥末酱",
+    "examples": [
+      "He spread mustard on his hot dog before eating it.",
+      "This salad dressing is made with honey and mustard."
+    ],
+    "collocations": [
+      "yellow mustard",
+      "Dijon mustard",
+      "mustard sauce"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-napkin",
+    "word": "napkin",
+    "phonetic": "/ˈnæpkɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of cloth or paper used at a meal to wipe the fingers or lips",
+    "definitionZh": "餐巾；纸巾",
+    "examples": [
+      "She placed a napkin on her lap before starting to eat.",
+      "Could you pass me a napkin, please?"
+    ],
+    "collocations": [
+      "paper napkin",
+      "cloth napkin",
+      "napkin ring"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oatmeal",
+    "word": "oatmeal",
+    "phonetic": "/ˈoʊtmiːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a food made from oats boiled in water or milk, eaten as porridge",
+    "definitionZh": "燕麦片；燕麦粥",
+    "examples": [
+      "She has a bowl of oatmeal with berries for breakfast every morning.",
+      "Oatmeal is a nutritious and filling way to start the day."
+    ],
+    "collocations": [
+      "bowl of oatmeal",
+      "instant oatmeal",
+      "oatmeal cookies"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-olive",
+    "word": "olive",
+    "phonetic": "/ˈɒlɪv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small oval fruit used as food and for making oil",
+    "definitionZh": "橄榄",
+    "examples": [
+      "She added some olives to the pasta salad.",
+      "Olive oil is widely used in Mediterranean cooking."
+    ],
+    "collocations": [
+      "olive oil",
+      "black olives",
+      "green olives"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parsley",
+    "word": "parsley",
+    "phonetic": "/ˈpɑːrsli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a plant with curly green leaves, used as a herb in cooking",
+    "definitionZh": "欧芹；香菜",
+    "examples": [
+      "She garnished the dish with freshly chopped parsley.",
+      "Parsley adds color and flavor to many different dishes."
+    ],
+    "collocations": [
+      "fresh parsley",
+      "chopped parsley",
+      "flat-leaf parsley"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-protein",
+    "word": "protein",
+    "phonetic": "/ˈproʊtiːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance found in food such as meat, eggs, and beans, necessary for the body to grow",
+    "definitionZh": "蛋白质",
+    "examples": [
+      "Chicken and fish are excellent sources of protein.",
+      "Athletes need extra protein to build and repair muscle."
+    ],
+    "collocations": [
+      "high in protein",
+      "protein shake",
+      "lean protein"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-refreshment",
+    "word": "refreshment",
+    "phonetic": "/rɪˈfrɛʃmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a light snack or drink",
+    "definitionZh": "茶点；饮料点心",
+    "examples": [
+      "Refreshments will be served during the intermission.",
+      "The meeting room had a table of refreshments for the guests."
+    ],
+    "collocations": [
+      "light refreshments",
+      "serve refreshments",
+      "refreshment stand"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ripe",
+    "word": "ripe",
+    "phonetic": "/raɪp/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "fully developed and ready to be eaten, said of fruit or grain",
+    "definitionZh": "成熟的；熟透的",
+    "examples": [
+      "These bananas are perfectly ripe and ready to eat.",
+      "Wait until the tomatoes are ripe before picking them."
+    ],
+    "collocations": [
+      "ripe fruit",
+      "fully ripe",
+      "ripe banana"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sip",
+    "word": "sip",
+    "phonetic": "/sɪp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to drink something slowly, taking very small amounts at a time",
+    "definitionZh": "小口喝；抿",
+    "examples": [
+      "She sipped her hot tea carefully so as not to burn her tongue.",
+      "He sat on the porch, sipping lemonade and reading a book."
+    ],
+    "collocations": [
+      "sip tea",
+      "sip coffee",
+      "take a sip"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stuffing",
+    "word": "stuffing",
+    "phonetic": "/ˈstʌfɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mixture of bread, herbs, and other ingredients used to fill meat or vegetables before cooking",
+    "definitionZh": "馅料；填料",
+    "examples": [
+      "The turkey was served with traditional bread stuffing.",
+      "She made a delicious mushroom stuffing for the chicken."
+    ],
+    "collocations": [
+      "bread stuffing",
+      "turkey stuffing",
+      "make stuffing"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tender",
+    "word": "tender",
+    "phonetic": "/ˈtɛndər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "easy to cut or chew; soft and not tough",
+    "definitionZh": "嫩的；柔软的",
+    "examples": [
+      "The slow-cooked beef was incredibly tender.",
+      "Cook the vegetables until they are just tender."
+    ],
+    "collocations": [
+      "tender meat",
+      "tender and juicy",
+      "fork-tender"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thaw",
+    "word": "thaw",
+    "phonetic": "/θɔː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to change from a frozen to a liquid or soft state",
+    "definitionZh": "解冻；融化",
+    "examples": [
+      "Let the frozen fish thaw in the refrigerator overnight.",
+      "The ice cream began to thaw as soon as we left the store."
+    ],
+    "collocations": [
+      "thaw overnight",
+      "thaw in the fridge",
+      "thaw completely"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food",
+      "cooking"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tray",
+    "word": "tray",
+    "phonetic": "/treɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat container with raised edges, used for carrying food or drinks",
+    "definitionZh": "托盘；盘子",
+    "examples": [
+      "She carried a tray of drinks to the table.",
+      "Place the cookies on a baking tray and put them in the oven."
+    ],
+    "collocations": [
+      "baking tray",
+      "serving tray",
+      "carry a tray"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "daily-life",
+      "kitchen"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-calorie",
+    "word": "calorie",
+    "phonetic": "/ˈkæləri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a unit of energy in food used to measure how much energy a food provides",
+    "definitionZh": "卡路里；热量单位",
+    "examples": [
+      "This salad has fewer calories than a burger.",
+      "She counts calories to maintain a healthy weight."
+    ],
+    "collocations": [
+      "count calories",
+      "low calorie",
+      "calorie intake"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "daily-life",
+      "food"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

@@ -1,0 +1,2399 @@
+[
+  {
+    "id": "vocab-asset-b4",
+    "word": "asset",
+    "phonetic": "/ˈæset/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a valuable item owned by a person or company, regarded as having value",
+    "definitionZh": "资产；有价值的东西",
+    "examples": [
+      "The company's total assets exceeded ten million dollars last quarter.",
+      "Real estate is often considered a safe long-term asset."
+    ],
+    "collocations": [
+      "fixed asset",
+      "current asset",
+      "asset management"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-debit-b4",
+    "word": "debit",
+    "phonetic": "/ˈdebɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an entry recording a sum owed, or a payment made from a bank account",
+    "definitionZh": "借记；借方",
+    "examples": [
+      "The accountant recorded a debit of five hundred dollars for office supplies.",
+      "Please use your debit card instead of writing a check."
+    ],
+    "collocations": [
+      "debit card",
+      "direct debit",
+      "debit entry"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-payroll-b4-b4",
+    "word": "payroll",
+    "phonetic": "/ˈpeɪroʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a list of employees and the amount of money they are to be paid",
+    "definitionZh": "工资单；工资总额",
+    "examples": [
+      "The company has over two thousand employees on its payroll.",
+      "Payroll taxes must be submitted to the government each quarter."
+    ],
+    "collocations": [
+      "payroll tax",
+      "payroll department",
+      "on the payroll"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-breakeven",
+    "word": "breakeven",
+    "phonetic": "/ˌbreɪkˈiːvən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the point at which total cost and total revenue are equal",
+    "definitionZh": "盈亏平衡点",
+    "examples": [
+      "The startup expects to reach breakeven within two years of operation.",
+      "Calculating the breakeven helps managers decide whether to launch a new product."
+    ],
+    "collocations": [
+      "breakeven point",
+      "breakeven analysis",
+      "reach breakeven"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inflow",
+    "word": "inflow",
+    "phonetic": "/ˈɪnfloʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the movement of money or resources into a place or organization",
+    "definitionZh": "流入；资金流入",
+    "examples": [
+      "The country experienced a significant inflow of foreign investment last year.",
+      "Cash inflow from operations improved dramatically in the third quarter."
+    ],
+    "collocations": [
+      "cash inflow",
+      "capital inflow",
+      "inflow of funds"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outflow",
+    "word": "outflow",
+    "phonetic": "/ˈaʊtfloʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the movement of money or resources out of a place or organization",
+    "definitionZh": "流出；资金外流",
+    "examples": [
+      "The outflow of capital has weakened the national currency considerably.",
+      "Management must control cash outflow to maintain healthy liquidity."
+    ],
+    "collocations": [
+      "cash outflow",
+      "capital outflow",
+      "net outflow"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-write-off",
+    "word": "write-off",
+    "phonetic": "/ˈraɪtɔːf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cancellation of a bad debt or worthless asset from an account",
+    "definitionZh": "注销；坏账冲销",
+    "examples": [
+      "The bank announced a massive write-off of non-performing loans.",
+      "Business expenses can sometimes qualify as a tax write-off."
+    ],
+    "collocations": [
+      "tax write-off",
+      "debt write-off",
+      "asset write-off"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-receivership-b4",
+    "word": "receivership",
+    "phonetic": "/rɪˈsiːvərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being managed by a court-appointed receiver, typically due to insolvency",
+    "definitionZh": "破产管理；接管状态",
+    "examples": [
+      "The struggling retailer was placed into receivership after failing to repay its debts.",
+      "During receivership, the court appoints someone to manage the company's affairs."
+    ],
+    "collocations": [
+      "go into receivership",
+      "place in receivership"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-comptroller",
+    "word": "comptroller",
+    "phonetic": "/kənˈtroʊlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who manages the financial affairs of an organization or government body",
+    "definitionZh": "审计官；主计长",
+    "examples": [
+      "The state comptroller released an audit report on public spending.",
+      "As comptroller, she oversees all financial transactions within the department."
+    ],
+    "collocations": [
+      "state comptroller",
+      "comptroller general",
+      "city comptroller"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-apportionment",
+    "word": "apportionment",
+    "phonetic": "/əˈpɔːrʃənmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the distribution or allocation of something among different parties",
+    "definitionZh": "分摊；分配",
+    "examples": [
+      "The apportionment of costs between departments is reviewed annually.",
+      "Tax apportionment determines how much each state can collect from a multistate business."
+    ],
+    "collocations": [
+      "cost apportionment",
+      "tax apportionment",
+      "fair apportionment"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-remit",
+    "word": "remit",
+    "phonetic": "/rɪˈmɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to send money in payment, especially by mail or electronic transfer",
+    "definitionZh": "汇款；汇寄",
+    "examples": [
+      "Please remit payment within thirty days of receiving the invoice.",
+      "Migrant workers often remit a portion of their earnings to family members abroad."
+    ],
+    "collocations": [
+      "remit payment",
+      "remit funds",
+      "remit a fee"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-forfeit-b4",
+    "word": "forfeit",
+    "phonetic": "/ˈfɔːrfɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to lose or give up something as a penalty for wrongdoing or failure",
+    "definitionZh": "丧失；被没收",
+    "examples": [
+      "If you breach the contract, you may forfeit your security deposit.",
+      "The company had to forfeit its license after repeated regulatory violations."
+    ],
+    "collocations": [
+      "forfeit a deposit",
+      "forfeit the right",
+      "forfeit bail"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-embezzle",
+    "word": "embezzle",
+    "phonetic": "/ɪmˈbezəl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to steal money placed in one's trust or belonging to the organization one works for",
+    "definitionZh": "挪用；贪污",
+    "examples": [
+      "The treasurer was convicted of embezzling funds from the charity.",
+      "Internal audits help prevent employees from embezzling company money."
+    ],
+    "collocations": [
+      "embezzle funds",
+      "embezzle money",
+      "convicted of embezzling"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overdue-b4-b4",
+    "word": "overdue",
+    "phonetic": "/ˌoʊvərˈduː/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not paid or completed by the expected or required time",
+    "definitionZh": "逾期的；过期未付的",
+    "examples": [
+      "The company sent a reminder for the overdue invoice.",
+      "Interest charges apply to all overdue payments after a thirty-day grace period."
+    ],
+    "collocations": [
+      "overdue payment",
+      "overdue account",
+      "long overdue"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insurer-b4",
+    "word": "insurer",
+    "phonetic": "/ɪnˈʃʊrər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a company or person that provides insurance coverage",
+    "definitionZh": "保险公司；承保人",
+    "examples": [
+      "The insurer agreed to cover the full cost of the water damage.",
+      "Choosing a reputable insurer is essential for reliable coverage."
+    ],
+    "collocations": [
+      "health insurer",
+      "primary insurer",
+      "insurer liability"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-costing",
+    "word": "costing",
+    "phonetic": "/ˈkɔːstɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of estimating or determining the cost of producing something",
+    "definitionZh": "成本核算；成本估算",
+    "examples": [
+      "Accurate costing is essential before setting the retail price of a product.",
+      "The factory adopted activity-based costing to improve efficiency."
+    ],
+    "collocations": [
+      "job costing",
+      "activity-based costing",
+      "product costing"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proprietorship-b4-b4",
+    "word": "proprietorship",
+    "phonetic": "/prəˈpraɪətərʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being an owner, or a business owned and run by one person",
+    "definitionZh": "所有权；独资企业",
+    "examples": [
+      "A sole proprietorship is the simplest form of business organization.",
+      "Under proprietorship, the owner bears unlimited personal liability."
+    ],
+    "collocations": [
+      "sole proprietorship",
+      "individual proprietorship"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-auditor-b4",
+    "word": "auditor",
+    "phonetic": "/ˈɔːdɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who officially examines the financial accounts of a company",
+    "definitionZh": "审计员；审计师",
+    "examples": [
+      "The external auditor found several discrepancies in the financial statements.",
+      "An independent auditor must verify the accounts before they are published."
+    ],
+    "collocations": [
+      "external auditor",
+      "internal auditor",
+      "independent auditor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-taxable",
+    "word": "taxable",
+    "phonetic": "/ˈtæksəbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "subject to taxation; liable to be taxed",
+    "definitionZh": "应纳税的；可征税的",
+    "examples": [
+      "Investment gains above the annual threshold are considered taxable income.",
+      "Not all fringe benefits provided by employers are taxable."
+    ],
+    "collocations": [
+      "taxable income",
+      "taxable goods",
+      "taxable event"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-taxpayer",
+    "word": "taxpayer",
+    "phonetic": "/ˈtækspeɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or organization that pays taxes to the government",
+    "definitionZh": "纳税人",
+    "examples": [
+      "Taxpayers are entitled to claim deductions for certain business expenses.",
+      "The new policy aims to reduce the burden on low-income taxpayers."
+    ],
+    "collocations": [
+      "individual taxpayer",
+      "corporate taxpayer",
+      "taxpayer money"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-surcharge",
+    "word": "surcharge",
+    "phonetic": "/ˈsɜːrtʃɑːrdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an additional charge or fee added to the usual cost",
+    "definitionZh": "附加费；额外费用",
+    "examples": [
+      "Airlines often impose a fuel surcharge on top of the base ticket price.",
+      "A ten-percent surcharge applies to all late tax filings."
+    ],
+    "collocations": [
+      "fuel surcharge",
+      "late surcharge",
+      "impose a surcharge"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bracket",
+    "word": "bracket",
+    "phonetic": "/ˈbrækɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a category or range, especially of income levels for tax purposes",
+    "definitionZh": "等级；档次；税级",
+    "examples": [
+      "Moving into a higher tax bracket does not mean all your income is taxed at that rate.",
+      "The government adjusted the income brackets to account for inflation."
+    ],
+    "collocations": [
+      "tax bracket",
+      "income bracket",
+      "price bracket"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-assessor",
+    "word": "assessor",
+    "phonetic": "/əˈsesər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official who evaluates property or assets for taxation purposes",
+    "definitionZh": "评估员；估价员",
+    "examples": [
+      "The county assessor determined the market value of each residential property.",
+      "If you disagree with the assessor's valuation, you may file an appeal."
+    ],
+    "collocations": [
+      "tax assessor",
+      "property assessor",
+      "county assessor"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-evasion",
+    "word": "evasion",
+    "phonetic": "/ɪˈveɪʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the illegal act of not paying taxes that are owed",
+    "definitionZh": "逃避；逃税",
+    "examples": [
+      "Tax evasion carries severe penalties including fines and imprisonment.",
+      "The investigation uncovered a network involved in large-scale tax evasion."
+    ],
+    "collocations": [
+      "tax evasion",
+      "evasion scheme",
+      "guilty of evasion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-avoidance",
+    "word": "avoidance",
+    "phonetic": "/əˈvɔɪdəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the legal practice of arranging affairs to minimize tax liability",
+    "definitionZh": "避免；（合法）避税",
+    "examples": [
+      "Tax avoidance, unlike evasion, uses legal methods to reduce tax liability.",
+      "Many corporations employ sophisticated strategies for tax avoidance."
+    ],
+    "collocations": [
+      "tax avoidance",
+      "avoidance strategy",
+      "avoidance scheme"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-allowance",
+    "word": "allowance",
+    "phonetic": "/əˈlaʊəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a permitted deduction or amount of income not subject to tax",
+    "definitionZh": "津贴；免税额；补贴",
+    "examples": [
+      "Every taxpayer receives a personal allowance before income tax is applied.",
+      "The travel allowance covers accommodation and daily expenses."
+    ],
+    "collocations": [
+      "personal allowance",
+      "tax-free allowance",
+      "capital allowance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abatement",
+    "word": "abatement",
+    "phonetic": "/əˈbeɪtmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a reduction or decrease, especially in the amount of tax or a nuisance",
+    "definitionZh": "减免；减轻；消除",
+    "examples": [
+      "The city council offered a tax abatement to attract new businesses to the district.",
+      "Property owners may apply for an abatement if they believe their assessment is too high."
+    ],
+    "collocations": [
+      "tax abatement",
+      "noise abatement",
+      "abatement program"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-taxation",
+    "word": "taxation",
+    "phonetic": "/tækˈseɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the system of imposing compulsory levies on individuals or entities by governments",
+    "definitionZh": "税收；征税制度",
+    "examples": [
+      "Double taxation occurs when the same income is taxed in two different countries.",
+      "The professor specializes in international taxation law."
+    ],
+    "collocations": [
+      "double taxation",
+      "corporate taxation",
+      "taxation policy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-duty",
+    "word": "duty",
+    "phonetic": "/ˈduːti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tax levied on certain goods, imports, or transactions",
+    "definitionZh": "关税；税",
+    "examples": [
+      "Import duty on electronic goods has been reduced to encourage trade.",
+      "Stamp duty must be paid when purchasing a property above a certain value."
+    ],
+    "collocations": [
+      "import duty",
+      "stamp duty",
+      "customs duty"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-customs",
+    "word": "customs",
+    "phonetic": "/ˈkʌstəmz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the government department that administers and collects duties on imported goods",
+    "definitionZh": "海关；关税",
+    "examples": [
+      "All passengers must declare goods exceeding the limit at customs.",
+      "The shipment was held at customs for inspection before being released."
+    ],
+    "collocations": [
+      "customs officer",
+      "customs declaration",
+      "clear customs"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-policyholder",
+    "word": "policyholder",
+    "phonetic": "/ˈpɑːlɪsihoʊldər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or entity who owns an insurance policy",
+    "definitionZh": "投保人；保单持有人",
+    "examples": [
+      "The policyholder must notify the insurer within forty-eight hours of an incident.",
+      "As a policyholder, you have the right to review your coverage at any time."
+    ],
+    "collocations": [
+      "insurance policyholder",
+      "policyholder rights",
+      "policyholder benefits"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insurable",
+    "word": "insurable",
+    "phonetic": "/ɪnˈʃʊrəbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "eligible or suitable for insurance coverage",
+    "definitionZh": "可保险的；符合投保条件的",
+    "examples": [
+      "The applicant must demonstrate an insurable interest in the property.",
+      "Pre-existing conditions may affect whether a risk is considered insurable."
+    ],
+    "collocations": [
+      "insurable interest",
+      "insurable risk",
+      "insurable value"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-claimant",
+    "word": "claimant",
+    "phonetic": "/ˈkleɪmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who makes a claim, especially in an insurance or legal context",
+    "definitionZh": "索赔人；申请人",
+    "examples": [
+      "The claimant submitted evidence of the accident to support her insurance claim.",
+      "Each claimant must fill out the standard application form."
+    ],
+    "collocations": [
+      "insurance claimant",
+      "legitimate claimant",
+      "claimant rights"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reinsurance",
+    "word": "reinsurance",
+    "phonetic": "/ˌriːɪnˈʃʊrəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "insurance purchased by an insurance company to transfer risk to another insurer",
+    "definitionZh": "再保险；分保",
+    "examples": [
+      "Reinsurance helps primary insurers manage exposure to catastrophic losses.",
+      "The firm specializes in providing reinsurance for natural disaster risks."
+    ],
+    "collocations": [
+      "reinsurance treaty",
+      "reinsurance market",
+      "reinsurance premium"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-adjuster",
+    "word": "adjuster",
+    "phonetic": "/əˈdʒʌstər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who assesses the amount of compensation for an insurance claim",
+    "definitionZh": "理赔员；保险公估人",
+    "examples": [
+      "The insurance adjuster inspected the damaged property before approving the claim.",
+      "An independent adjuster was hired to evaluate the extent of the flood damage."
+    ],
+    "collocations": [
+      "claims adjuster",
+      "insurance adjuster",
+      "independent adjuster"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-catastrophe",
+    "word": "catastrophe",
+    "phonetic": "/kəˈtæstrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden disaster causing great damage or suffering",
+    "definitionZh": "灾难；大祸",
+    "examples": [
+      "The earthquake was a catastrophe that left thousands of people homeless.",
+      "Insurance companies must maintain reserves to cover potential catastrophe losses."
+    ],
+    "collocations": [
+      "natural catastrophe",
+      "catastrophe bond",
+      "catastrophe insurance"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peril",
+    "word": "peril",
+    "phonetic": "/ˈperəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "serious and immediate danger; a specific risk covered by an insurance policy",
+    "definitionZh": "危险；风险；保险事故",
+    "examples": [
+      "Fire, flood, and theft are common perils covered by homeowner's insurance.",
+      "The sailors faced great peril during the violent storm."
+    ],
+    "collocations": [
+      "insured peril",
+      "named peril",
+      "at one's peril"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exclusion",
+    "word": "exclusion",
+    "phonetic": "/ɪkˈskluːʒən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a provision in an insurance policy that eliminates coverage for certain risks",
+    "definitionZh": "排除；除外条款",
+    "examples": [
+      "The policy contains an exclusion for damage caused by acts of war.",
+      "Read the exclusion clauses carefully before signing any insurance contract."
+    ],
+    "collocations": [
+      "policy exclusion",
+      "exclusion clause",
+      "general exclusion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-annuitant",
+    "word": "annuitant",
+    "phonetic": "/əˈnjuːɪtənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who receives payments from an annuity",
+    "definitionZh": "年金领取人",
+    "examples": [
+      "The annuitant receives monthly payments for the remainder of her life.",
+      "Upon the death of the annuitant, benefits may pass to a designated beneficiary."
+    ],
+    "collocations": [
+      "surviving annuitant",
+      "joint annuitant"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rider",
+    "word": "rider",
+    "phonetic": "/ˈraɪdər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an amendment or addition attached to an insurance policy or contract",
+    "definitionZh": "附加条款；附件",
+    "examples": [
+      "She added a rider to her life insurance policy to include critical illness coverage.",
+      "The contract rider specified additional terms regarding payment schedules."
+    ],
+    "collocations": [
+      "policy rider",
+      "insurance rider",
+      "contract rider"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-copayment",
+    "word": "copayment",
+    "phonetic": "/ˈkoʊpeɪmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fixed amount that an insured person pays for a covered health care service",
+    "definitionZh": "共付额；自付费用",
+    "examples": [
+      "The copayment for a specialist visit is higher than for a general practitioner.",
+      "With this plan, your copayment for prescription drugs is twenty dollars."
+    ],
+    "collocations": [
+      "copayment amount",
+      "fixed copayment",
+      "medical copayment"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-condominium",
+    "word": "condominium",
+    "phonetic": "/ˌkɑːndəˈmɪniəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a building or complex in which units are individually owned",
+    "definitionZh": "产权公寓；公寓大楼",
+    "examples": [
+      "They purchased a condominium in the city center for investment purposes.",
+      "The condominium association sets rules for maintenance and shared expenses."
+    ],
+    "collocations": [
+      "condominium unit",
+      "condominium association",
+      "luxury condominium"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conveyance",
+    "word": "conveyance",
+    "phonetic": "/kənˈveɪəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the legal process of transferring property from one owner to another",
+    "definitionZh": "产权转让；过户",
+    "examples": [
+      "The conveyance of the property was completed after all documents were signed.",
+      "A solicitor typically handles the conveyance to ensure the transaction is lawful."
+    ],
+    "collocations": [
+      "conveyance deed",
+      "property conveyance",
+      "conveyance tax"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lessee",
+    "word": "lessee",
+    "phonetic": "/leˈsiː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who holds the lease of a property; a tenant",
+    "definitionZh": "承租人；租户",
+    "examples": [
+      "The lessee is responsible for maintaining the interior of the rented premises.",
+      "Under the agreement, the lessee must pay rent on the first day of each month."
+    ],
+    "collocations": [
+      "lessee obligations",
+      "lessee rights",
+      "commercial lessee"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lessor",
+    "word": "lessor",
+    "phonetic": "/leˈsɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who leases or lets a property to another; a landlord",
+    "definitionZh": "出租人；出租方",
+    "examples": [
+      "The lessor retains ownership of the property throughout the lease period.",
+      "Any major repairs are the responsibility of the lessor unless stated otherwise."
+    ],
+    "collocations": [
+      "lessor obligations",
+      "lessor rights",
+      "original lessor"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-realtor",
+    "word": "realtor",
+    "phonetic": "/ˈriːəltər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who acts as an agent in the buying and selling of real estate",
+    "definitionZh": "房地产经纪人",
+    "examples": [
+      "We hired a realtor to help us find a suitable house in the suburbs.",
+      "A good realtor understands the local market and can negotiate a fair price."
+    ],
+    "collocations": [
+      "licensed realtor",
+      "commercial realtor",
+      "realtor commission"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deed",
+    "word": "deed",
+    "phonetic": "/diːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a legal document that transfers ownership of property from one party to another",
+    "definitionZh": "契约；房产证书",
+    "examples": [
+      "The deed to the house was transferred to the new owner at the closing.",
+      "Always verify the deed before purchasing any piece of real estate."
+    ],
+    "collocations": [
+      "title deed",
+      "deed of trust",
+      "property deed"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-encumbrance",
+    "word": "encumbrance",
+    "phonetic": "/ɪnˈkʌmbrəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a claim or liability attached to property that may reduce its value or restrict its transfer",
+    "definitionZh": "产权负担；障碍",
+    "examples": [
+      "A mortgage is one of the most common forms of encumbrance on real property.",
+      "The title search revealed no encumbrances, so the sale could proceed."
+    ],
+    "collocations": [
+      "financial encumbrance",
+      "legal encumbrance",
+      "free of encumbrance"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-easement",
+    "word": "easement",
+    "phonetic": "/ˈiːzmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a right to use another person's land for a specific purpose",
+    "definitionZh": "地役权；通行权",
+    "examples": [
+      "The utility company has an easement to run power lines across the property.",
+      "An easement was granted to allow neighbors access to the shared driveway."
+    ],
+    "collocations": [
+      "easement agreement",
+      "utility easement",
+      "right of easement"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sublease",
+    "word": "sublease",
+    "phonetic": "/ˈsʌbliːs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a lease of a property by a tenant to a third party",
+    "definitionZh": "转租；分租",
+    "examples": [
+      "The original tenant arranged a sublease for the remaining six months of the contract.",
+      "Some landlords prohibit sublease arrangements without prior written consent."
+    ],
+    "collocations": [
+      "sublease agreement",
+      "sublease arrangement",
+      "commercial sublease"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-homeowner",
+    "word": "homeowner",
+    "phonetic": "/ˈhoʊmoʊnər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who owns the house or apartment they live in",
+    "definitionZh": "房主；房屋所有人",
+    "examples": [
+      "Homeowners must carry adequate insurance to protect against natural disasters.",
+      "The new tax credit benefits first-time homeowners purchasing affordable housing."
+    ],
+    "collocations": [
+      "homeowner insurance",
+      "first-time homeowner",
+      "homeowner association"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-occupancy",
+    "word": "occupancy",
+    "phonetic": "/ˈɑːkjəpənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of occupying a property, or the proportion of available space that is occupied",
+    "definitionZh": "占用；入住率",
+    "examples": [
+      "Hotel occupancy rates typically peak during the summer holiday season.",
+      "The building reached full occupancy within three months of completion."
+    ],
+    "collocations": [
+      "occupancy rate",
+      "full occupancy",
+      "certificate of occupancy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vacancy",
+    "word": "vacancy",
+    "phonetic": "/ˈveɪkənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an unoccupied position or available property for rent",
+    "definitionZh": "空缺；空房",
+    "examples": [
+      "The apartment complex has a low vacancy rate due to its central location.",
+      "High vacancy in commercial buildings often signals an economic downturn."
+    ],
+    "collocations": [
+      "vacancy rate",
+      "job vacancy",
+      "fill a vacancy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tenancy",
+    "word": "tenancy",
+    "phonetic": "/ˈtenənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the possession or occupation of land or property as a tenant",
+    "definitionZh": "租赁期；租赁权",
+    "examples": [
+      "The tenancy agreement specifies a minimum period of twelve months.",
+      "Joint tenancy allows multiple people to co-own a property with equal rights."
+    ],
+    "collocations": [
+      "tenancy agreement",
+      "joint tenancy",
+      "secure tenancy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-leasehold",
+    "word": "leasehold",
+    "phonetic": "/ˈliːshoʊld/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the holding of property by lease for a fixed term",
+    "definitionZh": "租赁权；租赁产权",
+    "examples": [
+      "A leasehold property reverts to the freeholder when the lease expires.",
+      "Buyers should check the remaining term of a leasehold before making an offer."
+    ],
+    "collocations": [
+      "leasehold property",
+      "leasehold interest",
+      "leasehold reform"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-freehold",
+    "word": "freehold",
+    "phonetic": "/ˈfriːhoʊld/",
+    "partOfSpeech": "noun",
+    "definitionEn": "permanent and absolute ownership of land or property with freedom to dispose of it",
+    "definitionZh": "永久产权；自由保有地产",
+    "examples": [
+      "Owning a freehold means you own the property and the land it stands on indefinitely.",
+      "Freehold properties tend to be more expensive than leasehold ones."
+    ],
+    "collocations": [
+      "freehold property",
+      "freehold estate",
+      "freehold ownership"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-macroeconomic",
+    "word": "macroeconomic",
+    "phonetic": "/ˌmækroʊˌiːkəˈnɑːmɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the branch of economics concerned with large-scale economic factors",
+    "definitionZh": "宏观经济的",
+    "examples": [
+      "Macroeconomic indicators such as GDP and unemployment guide government policy.",
+      "The central bank adjusts interest rates based on macroeconomic conditions."
+    ],
+    "collocations": [
+      "macroeconomic policy",
+      "macroeconomic stability",
+      "macroeconomic indicator"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-microeconomic",
+    "word": "microeconomic",
+    "phonetic": "/ˌmaɪkroʊˌiːkəˈnɑːmɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the branch of economics that studies individual consumers and firms",
+    "definitionZh": "微观经济的",
+    "examples": [
+      "Microeconomic analysis focuses on how individual households allocate their budgets.",
+      "Supply and demand curves are fundamental concepts in microeconomic theory."
+    ],
+    "collocations": [
+      "microeconomic theory",
+      "microeconomic analysis",
+      "microeconomic factors"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stagflation",
+    "word": "stagflation",
+    "phonetic": "/stæɡˈfleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a condition of slow economic growth combined with high inflation and high unemployment",
+    "definitionZh": "滞胀（经济停滞与通货膨胀并存）",
+    "examples": [
+      "The economy experienced stagflation during the oil crisis of the 1970s.",
+      "Stagflation poses a dilemma because policies to fix inflation can worsen unemployment."
+    ],
+    "collocations": [
+      "risk of stagflation",
+      "stagflation period",
+      "combat stagflation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monetarist",
+    "word": "monetarist",
+    "phonetic": "/ˈmɑːnɪtərɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an economist who advocates controlling the supply of money as the chief method of stabilizing the economy",
+    "definitionZh": "货币主义者",
+    "examples": [
+      "Monetarists argue that inflation is primarily caused by excessive growth in the money supply.",
+      "The government adopted a monetarist approach to bring inflation under control."
+    ],
+    "collocations": [
+      "monetarist policy",
+      "monetarist theory",
+      "strict monetarist"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-disinflation",
+    "word": "disinflation",
+    "phonetic": "/ˌdɪsɪnˈfleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a decrease in the rate of inflation, though prices continue to rise",
+    "definitionZh": "通胀放缓；反通胀",
+    "examples": [
+      "Disinflation is different from deflation because prices are still rising, just more slowly.",
+      "The central bank's policies led to a period of sustained disinflation."
+    ],
+    "collocations": [
+      "period of disinflation",
+      "disinflation trend",
+      "gradual disinflation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hyperinflation",
+    "word": "hyperinflation",
+    "phonetic": "/ˌhaɪpərɪnˈfleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "extremely rapid or out-of-control inflation, often exceeding 50% per month",
+    "definitionZh": "恶性通货膨胀",
+    "examples": [
+      "Hyperinflation destroyed the value of the national currency almost overnight.",
+      "Historical cases of hyperinflation often resulted from governments printing excessive money."
+    ],
+    "collocations": [
+      "hyperinflation crisis",
+      "runaway hyperinflation",
+      "period of hyperinflation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-expansionary",
+    "word": "expansionary",
+    "phonetic": "/ɪkˈspænʃəneri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to policies intended to increase economic activity and growth",
+    "definitionZh": "扩张性的（经济政策）",
+    "examples": [
+      "The government adopted an expansionary fiscal policy to stimulate the economy.",
+      "Expansionary monetary policy involves lowering interest rates to encourage borrowing."
+    ],
+    "collocations": [
+      "expansionary policy",
+      "expansionary fiscal",
+      "expansionary measures"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commission-b4",
+    "word": "commission",
+    "phonetic": "/kəˈmɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fee paid to an agent for a service, especially a percentage of the total amount of a transaction",
+    "definitionZh": "佣金；手续费",
+    "examples": [
+      "The sales agent earns a five-percent commission on every deal she closes.",
+      "Real estate commissions are typically split between the buyer's and seller's agents."
+    ],
+    "collocations": [
+      "sales commission",
+      "commission rate",
+      "earn a commission"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brokerage-b4",
+    "word": "brokerage",
+    "phonetic": "/ˈbroʊkərɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the business or service of a broker, or the fee charged by a broker",
+    "definitionZh": "经纪业务；经纪费",
+    "examples": [
+      "She opened a brokerage account to start investing in the stock market.",
+      "The brokerage charges a flat fee per trade rather than a percentage."
+    ],
+    "collocations": [
+      "brokerage firm",
+      "brokerage account",
+      "brokerage fee"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-flotation",
+    "word": "flotation",
+    "phonetic": "/floʊˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of offering shares of a company on the stock exchange for the first time",
+    "definitionZh": "上市；股票发行",
+    "examples": [
+      "The company's flotation raised over two billion dollars in fresh capital.",
+      "A successful flotation requires strong financial performance and investor confidence."
+    ],
+    "collocations": [
+      "stock flotation",
+      "initial flotation",
+      "flotation price"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stockholder-b4",
+    "word": "stockholder",
+    "phonetic": "/ˈstɑːkhoʊldər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who owns shares in a company",
+    "definitionZh": "股东；股票持有人",
+    "examples": [
+      "Stockholders have the right to vote on important corporate decisions.",
+      "The company distributed dividends to all stockholders at the end of the fiscal year."
+    ],
+    "collocations": [
+      "majority stockholder",
+      "minority stockholder",
+      "stockholder meeting"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bondholder",
+    "word": "bondholder",
+    "phonetic": "/ˈbɑːndhoʊldər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who holds a government or corporate bond",
+    "definitionZh": "债券持有人",
+    "examples": [
+      "Bondholders receive fixed interest payments at regular intervals.",
+      "In the event of bankruptcy, bondholders are typically paid before stockholders."
+    ],
+    "collocations": [
+      "corporate bondholder",
+      "senior bondholder",
+      "bondholder rights"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-financier",
+    "word": "financier",
+    "phonetic": "/ˌfɪnænˈsɪr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who manages or provides large amounts of money for business ventures",
+    "definitionZh": "金融家；资本家",
+    "examples": [
+      "The renowned financier invested heavily in renewable energy projects.",
+      "As a skilled financier, he orchestrated several high-profile mergers."
+    ],
+    "collocations": [
+      "prominent financier",
+      "international financier",
+      "financier and investor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-amass",
+    "word": "amass",
+    "phonetic": "/əˈmæs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to gather together a large amount of something, especially wealth or possessions",
+    "definitionZh": "积累；聚集（大量财富等）",
+    "examples": [
+      "The billionaire amassed his fortune through decades of shrewd investment.",
+      "The company amassed considerable debt during its rapid expansion phase."
+    ],
+    "collocations": [
+      "amass wealth",
+      "amass a fortune",
+      "amass capital"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-consignment-b4",
+    "word": "consignment",
+    "phonetic": "/kənˈsaɪnmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a batch of goods sent or delivered to someone for sale or safekeeping",
+    "definitionZh": "寄售；托运货物",
+    "examples": [
+      "The store operates on a consignment basis, paying suppliers only when items sell.",
+      "A large consignment of electronics arrived at the warehouse this morning."
+    ],
+    "collocations": [
+      "on consignment",
+      "consignment sale",
+      "consignment goods"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vendor-b4-b4",
+    "word": "vendor",
+    "phonetic": "/ˈvendər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or company offering something for sale, especially a supplier",
+    "definitionZh": "供应商；卖方",
+    "examples": [
+      "The company selected three vendors to supply raw materials for production.",
+      "Each vendor must meet strict quality standards before being approved."
+    ],
+    "collocations": [
+      "vendor management",
+      "preferred vendor",
+      "vendor contract"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wholesaler",
+    "word": "wholesaler",
+    "phonetic": "/ˈhoʊlseɪlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or company that sells goods in large quantities to retailers",
+    "definitionZh": "批发商",
+    "examples": [
+      "The wholesaler offers a discount of fifteen percent on orders above a thousand units.",
+      "Retailers depend on wholesalers to keep their shelves stocked with merchandise."
+    ],
+    "collocations": [
+      "food wholesaler",
+      "wholesale distributor",
+      "licensed wholesaler"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-retailer",
+    "word": "retailer",
+    "phonetic": "/ˈriːteɪlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or business that sells goods directly to consumers",
+    "definitionZh": "零售商",
+    "examples": [
+      "Online retailers have transformed the way consumers shop for everyday goods.",
+      "The retailer launched a loyalty program to attract repeat customers."
+    ],
+    "collocations": [
+      "online retailer",
+      "major retailer",
+      "retailer chain"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-acreage",
+    "word": "acreage",
+    "phonetic": "/ˈeɪkərɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of land measured in acres, or the total amount of land available",
+    "definitionZh": "英亩数；土地面积",
+    "examples": [
+      "The developer purchased fifty acres of acreage on the outskirts of the city.",
+      "Farmland acreage in the region has declined due to urban expansion."
+    ],
+    "collocations": [
+      "total acreage",
+      "agricultural acreage",
+      "acreage under cultivation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-solicit-b4",
+    "word": "solicit",
+    "phonetic": "/səˈlɪsɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to seek to obtain something by persuasion or formal request",
+    "definitionZh": "招揽；恳求；征求",
+    "examples": [
+      "The company solicited bids from several construction firms for the new office.",
+      "It is illegal to solicit clients through misleading advertising."
+    ],
+    "collocations": [
+      "solicit business",
+      "solicit feedback",
+      "solicit bids"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undervalue-b4",
+    "word": "undervalue",
+    "phonetic": "/ˌʌndərˈvæljuː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to rate or estimate something as being worth less than its true value",
+    "definitionZh": "低估；低估价值",
+    "examples": [
+      "Analysts believe the stock is significantly undervalued compared to its peers.",
+      "Buyers often try to undervalue a property to negotiate a lower purchase price."
+    ],
+    "collocations": [
+      "undervalue assets",
+      "undervalue a property",
+      "grossly undervalued"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overvalue-b4",
+    "word": "overvalue",
+    "phonetic": "/ˌoʊvərˈvæljuː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to assign too high a value or price to something",
+    "definitionZh": "高估；估价过高",
+    "examples": [
+      "Critics argue the currency is overvalued relative to the country's economic output.",
+      "Investors who overvalue speculative assets risk significant financial losses."
+    ],
+    "collocations": [
+      "overvalue a currency",
+      "overvalue assets",
+      "overvalued market"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outbid-b4",
+    "word": "outbid",
+    "phonetic": "/ˌaʊtˈbɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to offer a higher price than someone else in a competition or auction",
+    "definitionZh": "出价高于；竞价胜过",
+    "examples": [
+      "A rival company outbid us for the contract at the last minute.",
+      "She outbid every other buyer to secure the waterfront property."
+    ],
+    "collocations": [
+      "outbid a competitor",
+      "outbid at auction",
+      "narrowly outbid"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-treasury-b4",
+    "word": "treasury",
+    "phonetic": "/ˈtreʒəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the government department responsible for the economy and public finances",
+    "definitionZh": "国库；财政部",
+    "examples": [
+      "The Treasury announced a new bond issue to finance infrastructure spending.",
+      "Corporate treasury teams manage cash flow and minimize financial risk."
+    ],
+    "collocations": [
+      "treasury bond",
+      "treasury department",
+      "treasury bill"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proceeds",
+    "word": "proceeds",
+    "phonetic": "/ˈproʊsiːdz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the money obtained from an event, sale, or transaction",
+    "definitionZh": "收入；收益；所得款项",
+    "examples": [
+      "All proceeds from the charity auction will be donated to the local hospital.",
+      "The proceeds of the sale were used to pay off the company's outstanding debts."
+    ],
+    "collocations": [
+      "net proceeds",
+      "sale proceeds",
+      "proceeds from"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undercut-b4",
+    "word": "undercut",
+    "phonetic": "/ˌʌndərˈkʌt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to offer goods or services at a lower price than a competitor",
+    "definitionZh": "削价竞争；以低价抢走生意",
+    "examples": [
+      "The new entrant undercut established firms by offering rock-bottom prices.",
+      "Undercutting competitors on price alone is not a sustainable long-term strategy."
+    ],
+    "collocations": [
+      "undercut prices",
+      "undercut the competition",
+      "undercut rivals"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outsell",
+    "word": "outsell",
+    "phonetic": "/ˌaʊtˈsel/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to sell more of something than a competitor",
+    "definitionZh": "销量超过；卖得比……多",
+    "examples": [
+      "Electric vehicles are beginning to outsell traditional gasoline cars in several markets.",
+      "The brand outsold its nearest rival by a margin of two to one last quarter."
+    ],
+    "collocations": [
+      "outsell competitors",
+      "outsell rivals",
+      "consistently outsell"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-payout",
+    "word": "payout",
+    "phonetic": "/ˈpeɪaʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large payment of money, especially as compensation or dividends",
+    "definitionZh": "支出；赔付金；分红",
+    "examples": [
+      "The insurance payout helped the family rebuild their home after the fire.",
+      "Shareholders expect a generous payout from the record profits this year."
+    ],
+    "collocations": [
+      "insurance payout",
+      "dividend payout",
+      "payout ratio"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-markdown-b4",
+    "word": "markdown",
+    "phonetic": "/ˈmɑːrkdaʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a reduction in the selling price of goods",
+    "definitionZh": "降价；减价",
+    "examples": [
+      "The store applied a thirty-percent markdown on all winter clothing.",
+      "Seasonal markdowns help retailers clear unsold inventory quickly."
+    ],
+    "collocations": [
+      "price markdown",
+      "seasonal markdown",
+      "markdown sale"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-revalue",
+    "word": "revalue",
+    "phonetic": "/ˌriːˈvæljuː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to assess the value of something again, or to increase the value of a currency",
+    "definitionZh": "重新估价；使货币升值",
+    "examples": [
+      "The central bank decided to revalue the national currency against the dollar.",
+      "Companies must revalue their assets periodically to reflect current market conditions."
+    ],
+    "collocations": [
+      "revalue assets",
+      "revalue a currency",
+      "revalue upward"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cutback",
+    "word": "cutback",
+    "phonetic": "/ˈkʌtbæk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a reduction in something, especially spending or staff numbers",
+    "definitionZh": "削减；缩减",
+    "examples": [
+      "Budget cutbacks forced the department to postpone several planned projects.",
+      "The firm announced cutbacks in production due to declining demand."
+    ],
+    "collocations": [
+      "budget cutback",
+      "spending cutback",
+      "staff cutback"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-downsizing-b4",
+    "word": "downsizing",
+    "phonetic": "/ˈdaʊnsaɪzɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of reducing the number of employees or the scale of operations",
+    "definitionZh": "裁员；缩减规模",
+    "examples": [
+      "Corporate downsizing led to the loss of hundreds of jobs in the region.",
+      "The company pursued downsizing as part of its restructuring plan."
+    ],
+    "collocations": [
+      "corporate downsizing",
+      "workforce downsizing",
+      "downsizing strategy"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-negligence",
+    "word": "negligence",
+    "phonetic": "/ˈneɡlɪdʒəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "failure to take proper care in doing something, resulting in damage or injury",
+    "definitionZh": "疏忽；过失；玩忽职守",
+    "examples": [
+      "The lawsuit alleged negligence on the part of the construction company.",
+      "Professional negligence by an accountant can result in significant financial losses."
+    ],
+    "collocations": [
+      "gross negligence",
+      "professional negligence",
+      "negligence claim"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-malpractice",
+    "word": "malpractice",
+    "phonetic": "/ˌmælˈpræktɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "improper, illegal, or negligent professional activity, especially by a medical or legal practitioner",
+    "definitionZh": "渎职；医疗事故；失职行为",
+    "examples": [
+      "The doctor faced a malpractice lawsuit after a surgical error caused lasting harm.",
+      "Malpractice insurance protects professionals from claims of negligence."
+    ],
+    "collocations": [
+      "medical malpractice",
+      "malpractice insurance",
+      "malpractice suit"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "insurance"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-repossess",
+    "word": "repossess",
+    "phonetic": "/ˌriːpəˈzes/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to take back property or goods from a buyer who has failed to make payments",
+    "definitionZh": "收回（财产）；取回",
+    "examples": [
+      "The bank will repossess the house if the borrower defaults on the mortgage.",
+      "Hundreds of vehicles were repossessed after their owners fell behind on loan payments."
+    ],
+    "collocations": [
+      "repossess property",
+      "repossess a vehicle",
+      "right to repossess"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-notarize-b4",
+    "word": "notarize",
+    "phonetic": "/ˈnoʊtəraɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to have a document officially certified by a notary public",
+    "definitionZh": "公证；对……进行公证",
+    "examples": [
+      "You need to notarize the power of attorney before it becomes legally binding.",
+      "The real estate contract must be notarized to be valid in this jurisdiction."
+    ],
+    "collocations": [
+      "notarize a document",
+      "notarize a signature",
+      "legally notarized"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "real-estate"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-takeover",
+    "word": "takeover",
+    "phonetic": "/ˈteɪkoʊvər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the acquisition of one company by another, especially by purchasing a majority of shares",
+    "definitionZh": "收购；接管",
+    "examples": [
+      "The hostile takeover bid caught the board of directors completely off guard.",
+      "After the takeover, the new management restructured the entire organization."
+    ],
+    "collocations": [
+      "hostile takeover",
+      "takeover bid",
+      "corporate takeover"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-defraud",
+    "word": "defraud",
+    "phonetic": "/dɪˈfrɔːd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to illegally obtain money from someone by deception",
+    "definitionZh": "欺诈；骗取",
+    "examples": [
+      "He was charged with conspiracy to defraud investors of millions of dollars.",
+      "The accounting scandal defrauded thousands of shareholders."
+    ],
+    "collocations": [
+      "defraud investors",
+      "defraud the government",
+      "intent to defraud"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-confiscate",
+    "word": "confiscate",
+    "phonetic": "/ˈkɑːnfɪskeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to officially take away private property, especially as a penalty",
+    "definitionZh": "没收；充公",
+    "examples": [
+      "Customs officers confiscated the undeclared goods at the border.",
+      "The court ordered the government to confiscate assets obtained through fraud."
+    ],
+    "collocations": [
+      "confiscate property",
+      "confiscate goods",
+      "confiscate assets"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-expropriate",
+    "word": "expropriate",
+    "phonetic": "/ɪkˈsproʊprieɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to take property from its owner for public use, with or without compensation",
+    "definitionZh": "征用；征收；没收",
+    "examples": [
+      "The government expropriated farmland to build a new highway.",
+      "Investors fear the regime may expropriate foreign-owned businesses."
+    ],
+    "collocations": [
+      "expropriate land",
+      "expropriate property",
+      "expropriate without compensation"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-underperform-b4",
+    "word": "underperform",
+    "phonetic": "/ˌʌndərpərˈfɔːrm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to perform less well than expected or compared to others",
+    "definitionZh": "表现不佳；低于预期",
+    "examples": [
+      "The stock has underperformed the market index for three consecutive quarters.",
+      "Divisions that consistently underperform may face budget cuts or restructuring."
+    ],
+    "collocations": [
+      "underperform the market",
+      "underperform expectations",
+      "significantly underperform"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outlay",
+    "word": "outlay",
+    "phonetic": "/ˈaʊtleɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an amount of money spent on something, especially as an investment",
+    "definitionZh": "支出；费用；经费",
+    "examples": [
+      "The initial capital outlay for the factory was around twenty million dollars.",
+      "Companies must carefully evaluate the outlay required before launching new projects."
+    ],
+    "collocations": [
+      "capital outlay",
+      "initial outlay",
+      "financial outlay"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "accounting"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-garnish",
+    "word": "garnish",
+    "phonetic": "/ˈɡɑːrnɪʃ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to seize money, especially part of a person's salary, to settle a debt by legal authority",
+    "definitionZh": "扣押（工资等以偿债）",
+    "examples": [
+      "The court ordered the employer to garnish the debtor's wages until the loan is repaid.",
+      "Creditors may garnish a portion of your income if you fail to meet payment obligations."
+    ],
+    "collocations": [
+      "garnish wages",
+      "garnish earnings",
+      "court order to garnish"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "business",
+      "taxation"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-benefactor",
+    "word": "benefactor",
+    "phonetic": "/ˈbenɪfæktər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who gives money or other help to a person or cause",
+    "definitionZh": "捐助者；恩人",
+    "examples": [
+      "A generous benefactor donated five million dollars to the university's scholarship fund.",
+      "The museum was built thanks to the vision and support of a single benefactor."
+    ],
+    "collocations": [
+      "generous benefactor",
+      "anonymous benefactor",
+      "wealthy benefactor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "business",
+      "economics"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

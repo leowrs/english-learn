@@ -1,0 +1,296 @@
+{
+  "chapters": [
+    {
+      "id": "chapter-08",
+      "number": 8,
+      "title": "The Final Word",
+      "titleZh": "终焉之言",
+      "requiredSkills": { "grammar": 3 },
+      "characters": ["shenhe", "luyan", "suwan", "jibai", "peizheng"],
+      "nodes": [
+        {
+          "id": "c08-001",
+          "text": "Thunder rolls beyond the library windows. The lamps flicker as if the Academy itself is holding its breath. Books and scrolls cover every surface—weeks of research distilled into a single desperate plan. Tonight, the Subjunctive Gate must be dealt with once and for all.",
+          "background": "library",
+          "nextNodeId": "c08-002"
+        },
+        {
+          "id": "c08-002",
+          "characterId": "shenhe",
+          "text": "I've cross-referenced every subjunctive pattern we found in the archives. The Gate's energy has been growing since we first activated it—PeiZheng was right. If we don't act tonight, the boundary between what is and what might be will collapse entirely.",
+          "expression": "determined",
+          "nextNodeId": "c08-003"
+        },
+        {
+          "id": "c08-003",
+          "characterId": "suwan",
+          "text": "My analysis confirms it. The Gate's resonance frequency has doubled every three days since Chapter Six. At this rate, by dawn tomorrow, every conditional sentence spoken within a mile of the Academy will become literally true. Imagine the chaos.",
+          "expression": "worried",
+          "nextNodeId": "c08-004"
+        },
+        {
+          "id": "c08-004",
+          "text": "The library door opens without a sound. Professor PeiZheng steps inside, his face drawn and pale. He carries a leather-bound journal—old, cracked, and covered in handwriting you recognize as his own from decades past.",
+          "background": "library",
+          "nextNodeId": "c08-005"
+        },
+        {
+          "id": "c08-005",
+          "characterId": "peizheng",
+          "text": "I owe you the full truth—all of it. Twenty-three years ago, I didn't just use the Gate. I built it. The Subjunctive Gate was my doctoral thesis made manifest: a device to bridge the gap between indicative reality and subjunctive possibility. I thought I could control language itself.",
+          "expression": "sad",
+          "nextNodeId": "c08-006"
+        },
+        {
+          "id": "c08-006",
+          "characterId": "peizheng",
+          "text": "There are three possible fates for the Gate tonight. It can be sealed—every subjunctive pathway collapsed and locked. It can be mastered—brought under the will of someone whose lexical command is absolute. Or it can be stabilized—left open but contained, a fragile equilibrium. Each path carries a price.",
+          "expression": "serious",
+          "nextNodeId": "c08-007"
+        },
+        {
+          "id": "c08-007",
+          "characterId": "luyan",
+          "text": "A price. Of course there's a price. There's always a price with this thing. But we don't have a choice anymore, do we? The Gate won't wait for us to be ready.",
+          "expression": "worried",
+          "nextNodeId": "c08-008"
+        },
+        {
+          "id": "c08-008",
+          "text": "PeiZheng's journal contains a final entry—an inscription written in a grammatical cipher so dense that it makes the earlier scrolls look like children's primers. The key to tonight's confrontation lies within these lines, but the syntax is almost impossibly complex.",
+          "background": "library",
+          "nextNodeId": "c08-009"
+        },
+        {
+          "id": "c08-009",
+          "text": "The inscription demands mastery of the most advanced grammatical structures in the English language. Inverted conditionals, mixed subjunctives, elliptical clauses—every sentence is a puzzle within a puzzle. You must decipher it to proceed.",
+          "triggerChallenge": {
+            "type": "grammar",
+            "difficulty": 5
+          },
+          "nextNodeId": "c08-010"
+        },
+        {
+          "id": "c08-010",
+          "characterId": "shenhe",
+          "text": "The inscription describes the Gate's core architecture—three concentric rings of grammatical power. The outer ring governs tense, the middle ring governs mood, and the inner ring governs voice. To seal the Gate, you collapse all three. To master it, you align all three to your will. To stabilize it, you balance them against each other.",
+          "expression": "serious",
+          "nextNodeId": "c08-011"
+        },
+        {
+          "id": "c08-011",
+          "text": "A figure emerges from the shadows between the bookshelves. Ji Bai stands with his arms crossed, but his expression is not the sneer you expected. Something has changed.",
+          "background": "library",
+          "nextNodeId": "c08-012"
+        },
+        {
+          "id": "c08-012",
+          "characterId": "jibai",
+          "text": "Before you say anything—I'm not here to steal the Gate's power. I felt the resonance spike from the dormitory. Every student with even a trace of Resonance felt it. If that Gate tears open, it takes the Academy with it. Whatever you're planning, you need every strong Resonance user you can get. That includes me.",
+          "expression": "determined",
+          "nextNodeId": "c08-013"
+        },
+        {
+          "id": "c08-013",
+          "text": "The five of you leave the library together. Outside, the Academy garden is transformed. The wisteria on the ancient stone arch blazes with cold white light, and the air between the pillars ripples like the surface of a vertical lake. The Subjunctive Gate is no longer hidden—it pulses openly, visible to anyone who looks, its energy warping the garden into something half-real.",
+          "background": "garden",
+          "nextNodeId": "c08-014"
+        },
+        {
+          "id": "c08-014",
+          "text": "You stand before the Gate with your four companions. ShenHe on your left, her eyes reflecting the Gate's impossible light. LuYan at your right, fists clenched. SuWan behind you, whispering calculations. JiBai flanking wide, his Resonance crackling at his fingertips. And PeiZheng, standing apart, watching the Gate with the haunted eyes of its creator.",
+          "background": "garden",
+          "nextNodeId": "c08-015"
+        },
+        {
+          "id": "c08-015",
+          "characterId": "shenhe",
+          "text": "It's different from last time. The veil between the pillars—it's thinner. I can see through it now. There are worlds on the other side, dozens of them, layered on top of each other like pages in a book. Each one a different possibility. Each one trying to become real.",
+          "expression": "worried",
+          "nextNodeId": "c08-016"
+        },
+        {
+          "id": "c08-016",
+          "characterId": "peizheng",
+          "text": "The inscriptions on the arch have changed since I last saw them. New patterns have emerged—the Gate is rewriting its own grammar. If you can read these new markings, you'll understand how its mechanism has evolved. That knowledge is essential for whatever path you choose.",
+          "expression": "serious",
+          "nextNodeId": "c08-017"
+        },
+        {
+          "id": "c08-017",
+          "text": "The arch's surface is covered in dense English text that shifts and rearranges as you watch. Passages describing the Gate's function are interwoven with fragments of poetry, philosophy, and linguistic theory. You must read carefully and extract the critical information.",
+          "background": "garden",
+          "nextNodeId": "c08-018"
+        },
+        {
+          "id": "c08-018",
+          "text": "The Gate's evolving inscriptions demand careful reading comprehension. Each passage contains layers of meaning—literal, metaphorical, and grammatical—that you must untangle to understand the Gate's true mechanism.",
+          "triggerChallenge": {
+            "type": "reading",
+            "difficulty": 4
+          },
+          "nextNodeId": "c08-019"
+        },
+        {
+          "id": "c08-019",
+          "characterId": "suwan",
+          "text": "Remarkable. The Gate isn't just a portal—it's a living grammar engine. It parses reality the way we parse sentences: subject, verb, object. The subjunctive mood lets it generate hypothetical realities as easily as we generate hypothetical sentences. To change what the Gate does, we have to change how it conjugates existence itself.",
+          "expression": "surprised",
+          "nextNodeId": "c08-020"
+        },
+        {
+          "id": "c08-020",
+          "text": "The Gate begins to vibrate. A low harmonic tone fills the garden—not a sound exactly, but a sensation, as if the air itself is speaking in frequencies below human hearing. Words form at the edge of perception: conditional phrases, subjunctive pleas, voices from realities that almost existed. The Gate is calling out.",
+          "background": "garden",
+          "nextNodeId": "c08-021"
+        },
+        {
+          "id": "c08-021",
+          "text": "The Gate's voice rises in complexity. It speaks in layered English—overlapping sentences, nested clauses, voices from parallel possibilities all demanding to be heard. You must listen through the cacophony and identify the core message hidden within.",
+          "triggerChallenge": {
+            "type": "listening",
+            "difficulty": 4
+          },
+          "nextNodeId": "c08-022"
+        },
+        {
+          "id": "c08-022",
+          "text": "The Gate's message is clear now. It is neither malevolent nor benign—it is a mechanism, a grammatical engine that does exactly what it was built to do. It generates possibilities. And it will continue to generate them, endlessly, until someone decides its fate. The five of you stand in a circle of white light, the Gate's energy pressing against your skin like a living wind.",
+          "background": "garden",
+          "nextNodeId": "c08-023"
+        },
+        {
+          "id": "c08-023",
+          "characterId": "peizheng",
+          "text": "You've heard its voice. You've read its grammar. You understand what it is. Now the choice falls to you—not because you're the strongest, but because the Gate has chosen your Resonance as its interlocutor. I built this thing, but I cannot unmake it. Only you can decide what happens next.",
+          "expression": "serious",
+          "nextNodeId": "c08-024"
+        },
+        {
+          "id": "c08-024",
+          "text": "The Gate pulses once, twice, three times—each pulse a question mark hanging in the luminous air. Three paths lie before you. Three words that will reshape the Academy forever. The moment of decision has arrived.",
+          "choices": [
+            {
+              "text": "Seal the Gate — Collapse its grammar and lock the subjunctive pathways forever, protecting the Academy from its power.",
+              "nextNodeId": "c08-025"
+            },
+            {
+              "text": "Master the Gate — Align its three rings to your will and become the living key to the boundary between real and possible.",
+              "nextNodeId": "c08-031"
+            },
+            {
+              "text": "Stabilize the Gate — Balance its energies without sealing or controlling it, creating a fragile but sustainable equilibrium.",
+              "nextNodeId": "c08-036"
+            }
+          ]
+        },
+        {
+          "id": "c08-025",
+          "text": "You choose to seal the Gate. The inscription described the sealing process—a cascade of indicative declarations powerful enough to override the Gate's subjunctive core. But PeiZheng warned that only someone with deep grammatical mastery can sustain the paradox of using language to silence language.",
+          "skillGate": {
+            "skill": "grammar",
+            "minLevel": 4,
+            "failNodeId": "c08-036"
+          },
+          "nextNodeId": "c08-026"
+        },
+        {
+          "id": "c08-026",
+          "characterId": "shenhe",
+          "text": "Your Resonance is strong enough. I can feel it—the Gate recognizes your grammatical authority. Speak the indicative declarations. I'll channel my Resonance alongside yours to reinforce the seal. SuWan, anchor the tense ring. LuYan, hold the mood ring steady. JiBai—keep the voice ring from collapsing inward.",
+          "expression": "determined",
+          "nextNodeId": "c08-027"
+        },
+        {
+          "id": "c08-027",
+          "text": "You raise your voice against the Gate's howling subjunctive wind. 'This Gate IS closed. This boundary IS firm. These possibilities ARE ended.' Each indicative statement strikes the arch like a hammer blow. The outer ring—tense—cracks and goes dark. SuWan gasps as the energy backlash hits her, but she holds. The middle ring—mood—fractures next, its subjunctive glow replaced by cold stone. LuYan grits his teeth, channeling everything he has. The inner ring—voice—resists longest, screaming in passive constructions that try to rewrite your declarations. But JiBai is there, his Resonance burning fierce, forcing the ring to collapse.",
+          "background": "garden",
+          "nextNodeId": "c08-028"
+        },
+        {
+          "id": "c08-028",
+          "characterId": "peizheng",
+          "text": "It's done. Twenty-three years of guilt, and a student half my age did what I never could. The Gate is sealed—truly sealed, this time. The subjunctive pathways are collapsed. No more hypothetical realities bleeding through. The Academy is safe... and I am finally free of the worst mistake I ever made. Thank you.",
+          "expression": "happy",
+          "nextNodeId": "c08-029"
+        },
+        {
+          "id": "c08-029",
+          "text": "Dawn breaks over the Academy. The ancient stone arch in the garden is just an arch now—beautiful, weathered, draped in wisteria that no longer glows. You stand at the gate-entrance with your companions, watching the first light paint the courtyard in gold. Students are waking, unaware of how close they came to losing everything. The Academy endures.",
+          "background": "gate-entrance",
+          "nextNodeId": "c08-030"
+        },
+        {
+          "id": "c08-030",
+          "text": "THE END — The Guardian's Oath. You sealed the Subjunctive Gate forever, collapsing the boundary between what is and what might have been. The Academy stands protected by your grammatical mastery, and the words you spoke that night—firm, indicative, unyielding—echo in the stone arch as a permanent ward against the hypothetical. PeiZheng retired from teaching that spring. SuWan published the first academic paper on Resonance theory. LuYan became head of campus security. JiBai, to everyone's surprise, stayed—humbled and determined to earn the trust he once scorned. And you, the Guardian of Grammar, watch over the Academy's gates, ensuring that the power of language is used to illuminate reality, never to unmake it.",
+          "nextNodeId": null
+        },
+        {
+          "id": "c08-031",
+          "text": "You choose to master the Gate. The inscription described the alignment process—a feat of lexical precision so demanding that every word must carry exactly the right meaning, connotation, and force. Only someone with an extraordinary vocabulary and absolute command of nuance can bend the Gate's three rings into harmony.",
+          "skillGate": {
+            "skill": "lexicon",
+            "minLevel": 4,
+            "failNodeId": "c08-036"
+          },
+          "nextNodeId": "c08-032"
+        },
+        {
+          "id": "c08-032",
+          "text": "Your lexical mastery resonates with the Gate's inner workings. You reach out—not with hands, but with words. Each ring responds to a different register of language. The outer ring of tense yields to precise temporal vocabulary. The middle ring of mood bends under the weight of your subjunctive fluency. The inner ring of voice aligns as you shift seamlessly between active and passive constructions, commanding both with equal authority.",
+          "background": "garden",
+          "nextNodeId": "c08-033"
+        },
+        {
+          "id": "c08-033",
+          "characterId": "jibai",
+          "text": "I wanted this power for myself—I won't pretend otherwise. But watching you take hold of it... you're not controlling the Gate. You're speaking with it. A conversation, not a conquest. I was wrong about what power means. True mastery isn't domination. It's understanding.",
+          "expression": "thoughtful",
+          "nextNodeId": "c08-034"
+        },
+        {
+          "id": "c08-034",
+          "text": "The Gate's light softens from blinding white to a steady, warm gold. Its three rings spin in perfect alignment, responding to your will as naturally as your tongue forms syllables. You stand at the gate-entrance at dawn, no longer just a student. You are the Word Master—the living bridge between the real and the possible, the keeper of every sentence that was, is, and might yet be.",
+          "background": "gate-entrance",
+          "nextNodeId": "c08-035"
+        },
+        {
+          "id": "c08-035",
+          "text": "THE END — The Word Master. You mastered the Subjunctive Gate, aligning its three rings of grammatical power to your will. The boundary between reality and possibility remains open—but it answers to you. PeiZheng became your advisor, sharing everything he knew about the Gate's deeper mechanics. SuWan worked alongside you to map the subjunctive realms visible through the arch. LuYan kept you grounded, reminding you daily that power without friendship is just loneliness with better vocabulary. JiBai became your unlikely apprentice, channeling his fierce ambition into disciplined study. And ShenHe stood beside you as the Academy entered a new era—one where the power of language was not feared, but understood, respected, and wielded with wisdom.",
+          "nextNodeId": null
+        },
+        {
+          "id": "c08-036",
+          "text": "The full power of sealing or mastering the Gate lies beyond your current reach—but that does not mean you are powerless. There is a third way: balance. SuWan's research and PeiZheng's experience together suggest a stabilization pattern—imperfect, demanding constant vigilance, but achievable with the combined Resonance of all five of you.",
+          "background": "garden",
+          "nextNodeId": "c08-037"
+        },
+        {
+          "id": "c08-037",
+          "characterId": "suwan",
+          "text": "If we each take one aspect of the Gate's grammar and hold it steady, we can create a standing equilibrium. It won't last forever—someone will need to renew the balance periodically. But it will hold long enough for us to grow stronger. Long enough to find a permanent solution.",
+          "expression": "thoughtful",
+          "nextNodeId": "c08-038"
+        },
+        {
+          "id": "c08-038",
+          "characterId": "luyan",
+          "text": "Then we do it together. Five voices, five Resonances, one purpose. We've come this far as a team—we finish it as one. No one carries this alone.",
+          "expression": "determined",
+          "nextNodeId": "c08-039"
+        },
+        {
+          "id": "c08-039",
+          "text": "The five of you form a circle around the Gate. Each voice rises in turn—PeiZheng anchoring tense, SuWan modulating mood, JiBai driving voice, LuYan sustaining register, and you conducting the harmony. The Gate shudders, flickers, and settles into a slow, steady pulse. Not sealed. Not mastered. But stable. You walk together to the gate-entrance as dawn arrives, exhausted but united. Behind you, the arch glows faintly—a reminder that the work is not finished, only paused.",
+          "background": "gate-entrance",
+          "nextNodeId": "c08-040"
+        },
+        {
+          "id": "c08-040",
+          "text": "THE END — The Fragile Balance. The Gate remains—neither sealed nor mastered, but held in equilibrium by the combined will of five Resonance speakers who chose unity over absolute power. The vigil is imperfect. Some nights the Gate flickers, and one of you must rush to the garden to speak it calm. But you face each crisis together. PeiZheng found peace in mentoring rather than atoning. SuWan's theories on linguistic equilibrium earned Academy-wide recognition. LuYan never missed a single watch shift. JiBai surprised everyone by volunteering for the most difficult rotations. ShenHe kept the records—every fluctuation, every stabilization, every word spoken to the Gate—building a body of knowledge that would one day allow a future student to finish what you started. The story does not end. But the words hold.",
+          "nextNodeId": null
+        }
+      ]
+    }
+  ]
+}

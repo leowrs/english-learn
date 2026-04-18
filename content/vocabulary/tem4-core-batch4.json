@@ -48,7 +48,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-rational",
+    "id": "vocab-rational-b4",
     "word": "rational",
     "phonetic": "/ˈræʃənl/",
     "partOfSpeech": "adjective",
@@ -72,7 +72,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-reconcile",
+    "id": "vocab-reconcile-b4",
     "word": "reconcile",
     "phonetic": "/ˈrekənsaɪl/",
     "partOfSpeech": "verb",
@@ -240,7 +240,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-render",
+    "id": "vocab-render-b4",
     "word": "render",
     "phonetic": "/ˈrendər/",
     "partOfSpeech": "verb",
@@ -528,7 +528,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-saturate",
+    "id": "vocab-saturate-b4",
     "word": "saturate",
     "phonetic": "/ˈsætʃəreɪt/",
     "partOfSpeech": "verb",
@@ -672,7 +672,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-skeptical",
+    "id": "vocab-skeptical-b4",
     "word": "skeptical",
     "phonetic": "/ˈskeptɪkl/",
     "partOfSpeech": "adjective",
@@ -768,7 +768,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-stereotype",
+    "id": "vocab-stereotype-b4",
     "word": "stereotype",
     "phonetic": "/ˈsteriətaɪp/",
     "partOfSpeech": "noun",
@@ -984,7 +984,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-suppress",
+    "id": "vocab-suppress-b4",
     "word": "suppress",
     "phonetic": "/səˈpres/",
     "partOfSpeech": "verb",
@@ -1272,7 +1272,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-renaissance",
+    "id": "vocab-renaissance-b4",
     "word": "renaissance",
     "phonetic": "/ˌrenəˈsɑːns/",
     "partOfSpeech": "noun",
@@ -1320,7 +1320,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-resent",
+    "id": "vocab-resent-b4",
     "word": "resent",
     "phonetic": "/rɪˈzent/",
     "partOfSpeech": "verb",
@@ -1896,7 +1896,7 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-demographic",
+    "id": "vocab-demographic-b4",
     "word": "demographic",
     "phonetic": "/ˌdeməˈɡræfɪk/",
     "partOfSpeech": "adjective",

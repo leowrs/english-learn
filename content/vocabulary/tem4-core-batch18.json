@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "vocab-profit",
+    "word": "profit",
+    "phonetic": "/ˈprɒfɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a financial gain, especially the difference between the amount earned and the amount spent",
+    "definitionZh": "利润；收益",
+    "examples": [
+      "The company reported a net profit of $5 million last quarter.",
+      "They sold the property at a considerable profit."
+    ],
+    "collocations": ["net profit", "profit margin", "make a profit"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-budget",
+    "word": "budget",
+    "phonetic": "/ˈbʌdʒɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an estimate of income and expenditure for a set period of time",
+    "definitionZh": "预算",
+    "examples": [
+      "The government announced a new budget for the fiscal year.",
+      "We need to stick to our budget if we want to avoid debt."
+    ],
+    "collocations": ["budget deficit", "within budget", "budget allocation"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-asset",
+    "word": "asset",
+    "phonetic": "/ˈæset/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a useful or valuable thing, person, or quality; property owned by a person or company regarded as having value",
+    "definitionZh": "资产；财产",
+    "examples": [
+      "Real estate is considered a tangible asset.",
+      "The company's total assets exceeded $2 billion."
+    ],
+    "collocations": ["fixed asset", "asset management", "intangible asset"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-expense",
+    "word": "expense",
+    "phonetic": "/ɪkˈspens/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the cost required for something; the money spent on something",
+    "definitionZh": "费用；开支",
+    "examples": [
+      "Travel expenses are reimbursed by the company.",
+      "They cut expenses to improve the bottom line."
+    ],
+    "collocations": ["operating expense", "at the expense of", "expense report"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-debt",
+    "word": "debt",
+    "phonetic": "/det/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sum of money that is owed or due",
+    "definitionZh": "债务；欠款",
+    "examples": [
+      "The country's national debt has reached an all-time high.",
+      "She worked two jobs to pay off her student debt."
+    ],
+    "collocations": ["in debt", "debt repayment", "debt relief"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-credit",
+    "word": "credit",
+    "phonetic": "/ˈkredɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability of a customer to obtain goods or services before payment, based on trust that payment will be made in the future",
+    "definitionZh": "信用；信贷；贷方",
+    "examples": [
+      "The bank extended a line of credit to the small business.",
+      "He bought the car on credit rather than paying cash."
+    ],
+    "collocations": ["credit rating", "credit limit", "on credit"],
+    "difficulty": 3,
+    "tags": ["business", "banking"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-investment",
+    "word": "investment",
+    "phonetic": "/ɪnˈvestmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action or process of investing money for profit or material result",
+    "definitionZh": "投资",
+    "examples": [
+      "Foreign investment has boosted the country's economic growth.",
+      "Education is the best investment you can make in yourself."
+    ],
+    "collocations": ["return on investment", "investment portfolio", "long-term investment"],
+    "difficulty": 3,
+    "tags": ["business", "finance", "investment"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stock",
+    "word": "stock",
+    "phonetic": "/stɒk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a share of ownership in a corporation; also, the goods or merchandise kept on the premises of a business",
+    "definitionZh": "股票；库存",
+    "examples": [
+      "She invested heavily in technology stocks.",
+      "The store is running low on stock before the holiday season."
+    ],
+    "collocations": ["stock market", "stock exchange", "in stock"],
+    "difficulty": 3,
+    "tags": ["business", "stock-market"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-capital",
+    "word": "capital",
+    "phonetic": "/ˈkæpɪtl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "wealth in the form of money or other assets owned by a person or organization, available for a purpose such as starting a company or investing",
+    "definitionZh": "资本；资金",
+    "examples": [
+      "The startup raised $10 million in venture capital.",
+      "They lack the capital to expand their operations overseas."
+    ],
+    "collocations": ["capital investment", "working capital", "capital gains"],
+    "difficulty": 3,
+    "tags": ["business", "finance", "investment"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deposit",
+    "word": "deposit",
+    "phonetic": "/dɪˈpɒzɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sum of money placed or kept in a bank account; a sum payable as a first installment or as a pledge",
+    "definitionZh": "存款；押金；定金",
+    "examples": [
+      "She made a deposit of $500 into her savings account.",
+      "The landlord requires a security deposit before you move in."
+    ],
+    "collocations": ["security deposit", "bank deposit", "deposit account"],
+    "difficulty": 3,
+    "tags": ["business", "banking"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-loan",
+    "word": "loan",
+    "phonetic": "/ləʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thing that is borrowed, especially a sum of money that is expected to be paid back with interest",
+    "definitionZh": "贷款；借款",
+    "examples": [
+      "He applied for a bank loan to start his own business.",
+      "Student loans can take decades to repay in full."
+    ],
+    "collocations": ["bank loan", "loan repayment", "take out a loan"],
+    "difficulty": 3,
+    "tags": ["business", "banking", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insurance",
+    "word": "insurance",
+    "phonetic": "/ɪnˈʃʊərəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an arrangement by which a company provides a guarantee of compensation for specified loss, damage, or illness in return for payment of a premium",
+    "definitionZh": "保险",
+    "examples": [
+      "Health insurance is essential for covering medical expenses.",
+      "The insurance company paid out the claim within two weeks."
+    ],
+    "collocations": ["insurance policy", "insurance premium", "life insurance"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trader",
+    "word": "trader",
+    "phonetic": "/ˈtreɪdə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who buys and sells goods, currency, or stocks",
+    "definitionZh": "交易员；商人",
+    "examples": [
+      "The trader made a fortune by buying stocks at low prices.",
+      "Currency traders closely watch central bank announcements."
+    ],
+    "collocations": ["stock trader", "day trader", "trader on the floor"],
+    "difficulty": 3,
+    "tags": ["business", "stock-market", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-investor",
+    "word": "investor",
+    "phonetic": "/ɪnˈvestə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or organization that puts money into financial schemes, property, or a commercial venture with the expectation of achieving a profit",
+    "definitionZh": "投资者",
+    "examples": [
+      "Angel investors provided the seed funding for the tech startup.",
+      "Foreign investors are showing increasing interest in the local market."
+    ],
+    "collocations": ["institutional investor", "private investor", "investor confidence"],
+    "difficulty": 3,
+    "tags": ["business", "investment"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-corporation",
+    "word": "corporation",
+    "phonetic": "/ˌkɔːpəˈreɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large company or group of companies authorized to act as a single entity and recognized as such in law",
+    "definitionZh": "公司；企业集团；法人",
+    "examples": [
+      "The multinational corporation operates in over 50 countries.",
+      "She rose to become the CEO of a major corporation."
+    ],
+    "collocations": ["multinational corporation", "corporation tax", "public corporation"],
+    "difficulty": 3,
+    "tags": ["business", "corporate"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-enterprise",
+    "word": "enterprise",
+    "phonetic": "/ˈentəpraɪz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a project or undertaking, especially a bold or complex one; a business or company",
+    "definitionZh": "企业；事业；进取心",
+    "examples": [
+      "The government supports small and medium enterprises with tax breaks.",
+      "Starting a business requires both enterprise and determination."
+    ],
+    "collocations": ["free enterprise", "private enterprise", "enterprise zone"],
+    "difficulty": 3,
+    "tags": ["business", "economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commerce",
+    "word": "commerce",
+    "phonetic": "/ˈkɒmɜːs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the activity of buying and selling, especially on a large scale",
+    "definitionZh": "商业；贸易",
+    "examples": [
+      "International commerce has been disrupted by the trade war.",
+      "E-commerce has revolutionized the way people shop."
+    ],
+    "collocations": ["electronic commerce", "chamber of commerce", "interstate commerce"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marketplace",
+    "word": "marketplace",
+    "phonetic": "/ˈmɑːkɪtpleɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an open space where a market is held; a competitive environment for commercial dealings",
+    "definitionZh": "市场；交易场所",
+    "examples": [
+      "The online marketplace connects buyers and sellers worldwide.",
+      "New competitors are entering the marketplace every year."
+    ],
+    "collocations": ["global marketplace", "online marketplace", "competitive marketplace"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trade",
+    "word": "trade",
+    "phonetic": "/treɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the action of buying and selling goods and services; a particular area of commercial activity",
+    "definitionZh": "贸易；交易；行业",
+    "examples": [
+      "International trade has grown significantly in the last decade.",
+      "The trade deficit widened as imports exceeded exports."
+    ],
+    "collocations": ["trade agreement", "trade barrier", "free trade"],
+    "difficulty": 3,
+    "tags": ["business", "trade", "economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-import",
+    "word": "import",
+    "phonetic": "/ˈɪmpɔːt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to bring goods or services into a country from abroad for sale",
+    "definitionZh": "进口；输入",
+    "examples": [
+      "The country imports most of its oil from the Middle East.",
+      "Import duties were raised to protect domestic industries."
+    ],
+    "collocations": ["import duty", "import quota", "import goods"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-export",
+    "word": "export",
+    "phonetic": "/ˈekspɔːt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to send goods or services to another country for sale",
+    "definitionZh": "出口；输出",
+    "examples": [
+      "China exports a wide range of manufactured goods.",
+      "The government encourages companies to export more products."
+    ],
+    "collocations": ["export market", "export revenue", "export license"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-consumer",
+    "word": "consumer",
+    "phonetic": "/kənˈsjuːmə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who purchases goods and services for personal use",
+    "definitionZh": "消费者",
+    "examples": [
+      "Consumer spending drives more than two-thirds of the economy.",
+      "The new regulation aims to protect consumer rights."
+    ],
+    "collocations": ["consumer goods", "consumer confidence", "consumer protection"],
+    "difficulty": 3,
+    "tags": ["business", "economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vendor",
+    "word": "vendor",
+    "phonetic": "/ˈvendə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or company offering something for sale, especially a trader in the street",
+    "definitionZh": "供应商；卖主",
+    "examples": [
+      "The company selected three vendors for the supply contract.",
+      "Street vendors sell fresh produce near the market square."
+    ],
+    "collocations": ["software vendor", "vendor management", "preferred vendor"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-auction",
+    "word": "auction",
+    "phonetic": "/ˈɔːkʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a public sale in which goods or property are sold to the highest bidder",
+    "definitionZh": "拍卖",
+    "examples": [
+      "The painting was sold at auction for over a million dollars.",
+      "Government bonds are typically sold through auction."
+    ],
+    "collocations": ["auction house", "put up for auction", "online auction"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bid",
+    "word": "bid",
+    "phonetic": "/bɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an offer of a price, especially at an auction; a formal attempt to get or achieve something",
+    "definitionZh": "出价；投标",
+    "examples": [
+      "The highest bid for the antique vase was $50,000.",
+      "Several companies submitted bids for the construction project."
+    ],
+    "collocations": ["place a bid", "highest bid", "bid price"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-accounting",
+    "word": "accounting",
+    "phonetic": "/əˈkaʊntɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process or work of keeping financial accounts; the system of recording and summarizing business and financial transactions",
+    "definitionZh": "会计；会计学",
+    "examples": [
+      "She studied accounting at university and became a certified accountant.",
+      "The accounting department discovered several discrepancies in the records."
+    ],
+    "collocations": ["accounting firm", "accounting standards", "management accounting"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-financial",
+    "word": "financial",
+    "phonetic": "/faɪˈnænʃl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to finance or money matters",
+    "definitionZh": "财务的；金融的",
+    "examples": [
+      "The company released its annual financial report yesterday.",
+      "Financial markets reacted positively to the interest rate cut."
+    ],
+    "collocations": ["financial crisis", "financial institution", "financial statement"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-economic",
+    "word": "economic",
+    "phonetic": "/ˌiːkəˈnɒmɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to economics or the economy of a country or region",
+    "definitionZh": "经济的；经济学的",
+    "examples": [
+      "Economic growth slowed to 2% in the third quarter.",
+      "The government implemented several economic reforms to boost productivity."
+    ],
+    "collocations": ["economic growth", "economic policy", "economic recession"],
+    "difficulty": 3,
+    "tags": ["economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-banking",
+    "word": "banking",
+    "phonetic": "/ˈbæŋkɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the business conducted or services offered by a bank",
+    "definitionZh": "银行业；银行业务",
+    "examples": [
+      "Online banking has made financial transactions much more convenient.",
+      "He has spent his entire career in the banking industry."
+    ],
+    "collocations": ["investment banking", "online banking", "banking sector"],
+    "difficulty": 3,
+    "tags": ["business", "banking"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brokerage",
+    "word": "brokerage",
+    "phonetic": "/ˈbrəʊkərɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the business or service of acting as a broker; a fee charged by a broker",
+    "definitionZh": "经纪业务；佣金",
+    "examples": [
+      "She opened an account with an online brokerage to trade stocks.",
+      "The brokerage firm charges a 1% commission on each transaction."
+    ],
+    "collocations": ["brokerage firm", "brokerage account", "brokerage fee"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "stock-market"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-treasury",
+    "word": "treasury",
+    "phonetic": "/ˈtreʒəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the funds or revenue of a government, corporation, or institution; a government department responsible for financial matters",
+    "definitionZh": "国库；财政部；金库",
+    "examples": [
+      "The Treasury Department announced new regulations on foreign investments.",
+      "Treasury bonds are considered one of the safest investments."
+    ],
+    "collocations": ["treasury bond", "treasury bill", "treasury department"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-exchange",
+    "word": "exchange",
+    "phonetic": "/ɪksˈtʃeɪndʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an act of giving one thing and receiving another in return; a place where securities or commodities are traded",
+    "definitionZh": "交换；交易所；汇率",
+    "examples": [
+      "The New York Stock Exchange is the largest in the world.",
+      "The exchange rate between the dollar and the euro fluctuates daily."
+    ],
+    "collocations": ["stock exchange", "exchange rate", "foreign exchange"],
+    "difficulty": 3,
+    "tags": ["business", "finance", "stock-market"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-corporate",
+    "word": "corporate",
+    "phonetic": "/ˈkɔːpərət/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a large company or group; shared by all members of a group",
+    "definitionZh": "公司的；企业的；法人的",
+    "examples": [
+      "The corporate headquarters are located in downtown Manhattan.",
+      "Corporate governance ensures transparency and accountability."
+    ],
+    "collocations": ["corporate culture", "corporate governance", "corporate social responsibility"],
+    "difficulty": 3,
+    "tags": ["business", "corporate"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-payroll",
+    "word": "payroll",
+    "phonetic": "/ˈpeɪrəʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a list of a company's employees and the amount of money they are to be paid; the total amount of wages paid by a company",
+    "definitionZh": "工资单；工资总额",
+    "examples": [
+      "The company has over 2,000 employees on its payroll.",
+      "Payroll taxes are automatically deducted from your salary each month."
+    ],
+    "collocations": ["payroll tax", "on the payroll", "payroll department"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prosperity",
+    "word": "prosperity",
+    "phonetic": "/prɒˈsperɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being prosperous; wealth and success",
+    "definitionZh": "繁荣；兴旺",
+    "examples": [
+      "The nation enjoyed a period of unprecedented prosperity after the reforms.",
+      "Economic prosperity depends on sound fiscal policies."
+    ],
+    "collocations": ["economic prosperity", "national prosperity", "prosperity and growth"],
+    "difficulty": 3,
+    "tags": ["economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boom",
+    "word": "boom",
+    "phonetic": "/buːm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a period of rapid economic growth and increased business activity",
+    "definitionZh": "繁荣；景气；激增",
+    "examples": [
+      "The housing boom of the early 2000s led to inflated property prices.",
+      "The tech boom created thousands of new jobs in Silicon Valley."
+    ],
+    "collocations": ["economic boom", "boom and bust", "housing boom"],
+    "difficulty": 3,
+    "tags": ["economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-speculator",
+    "word": "speculator",
+    "phonetic": "/ˈspekjʊleɪtə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who invests in stocks, property, or other ventures in the hope of making a profit from market fluctuations",
+    "definitionZh": "投机者",
+    "examples": [
+      "Speculators drove up the price of oil by buying futures contracts.",
+      "The housing market attracted many speculators seeking quick profits."
+    ],
+    "collocations": ["market speculator", "property speculator", "currency speculator"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "stock-market"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stockholder",
+    "word": "stockholder",
+    "phonetic": "/ˈstɒkhəʊldə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who owns shares in a company",
+    "definitionZh": "股东",
+    "examples": [
+      "Stockholders voted to approve the merger at the annual meeting.",
+      "The company is obligated to act in the best interest of its stockholders."
+    ],
+    "collocations": ["majority stockholder", "stockholder meeting", "stockholder equity"],
+    "difficulty": 4,
+    "tags": ["business", "stock-market", "corporate"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overdue",
+    "word": "overdue",
+    "phonetic": "/ˌəʊvəˈdjuː/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not having arrived, happened, or been done by the expected time; past the due date for payment",
+    "definitionZh": "逾期的；过期未付的",
+    "examples": [
+      "The payment is two months overdue and interest is accruing.",
+      "An overdue reform of the tax system is finally being considered."
+    ],
+    "collocations": ["overdue payment", "long overdue", "overdue account"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-margin",
+    "word": "margin",
+    "phonetic": "/ˈmɑːdʒɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the difference between the cost of buying or producing something and its selling price; an amount beyond what is needed",
+    "definitionZh": "利润率；差额；边际",
+    "examples": [
+      "The company operates on very thin profit margins.",
+      "They won the contract by a narrow margin over their competitors."
+    ],
+    "collocations": ["profit margin", "margin of error", "operating margin"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-merchandise",
+    "word": "merchandise",
+    "phonetic": "/ˈmɜːtʃəndaɪz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "goods to be bought and sold; commercial products",
+    "definitionZh": "商品；货物",
+    "examples": [
+      "The store displays its merchandise attractively to encourage sales.",
+      "Counterfeit merchandise costs legitimate businesses billions each year."
+    ],
+    "collocations": ["general merchandise", "branded merchandise", "merchandise display"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undervalue",
+    "word": "undervalue",
+    "phonetic": "/ˌʌndəˈvæljuː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to rate something as having a lower value than its true worth",
+    "definitionZh": "低估；对……估价过低",
+    "examples": [
+      "Analysts believe the stock is significantly undervalued by the market.",
+      "It is common for companies to undervalue their intangible assets."
+    ],
+    "collocations": ["undervalue a currency", "undervalued stock", "grossly undervalued"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "investment"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overvalue",
+    "word": "overvalue",
+    "phonetic": "/ˌəʊvəˈvæljuː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to rate something as having a higher value than its true worth",
+    "definitionZh": "高估；对……估价过高",
+    "examples": [
+      "The market has overvalued these tech companies relative to their actual earnings.",
+      "An overvalued currency can harm a country's export competitiveness."
+    ],
+    "collocations": ["overvalued stock", "overvalue a company", "significantly overvalued"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "investment"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-liquidation",
+    "word": "liquidation",
+    "phonetic": "/ˌlɪkwɪˈdeɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of winding up a company by selling off its assets to pay its debts",
+    "definitionZh": "清算；清盘",
+    "examples": [
+      "The company went into liquidation after failing to secure new funding.",
+      "Creditors may receive only a fraction of what they are owed during liquidation."
+    ],
+    "collocations": ["go into liquidation", "forced liquidation", "liquidation sale"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-markdown",
+    "word": "markdown",
+    "phonetic": "/ˈmɑːkdaʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a reduction in the selling price of an item",
+    "definitionZh": "降价；减价",
+    "examples": [
+      "The store offered a 30% markdown on all winter clothing.",
+      "Heavy markdowns were needed to clear the remaining inventory."
+    ],
+    "collocations": ["price markdown", "seasonal markdown", "markdown sale"],
+    "difficulty": 4,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-debit",
+    "word": "debit",
+    "phonetic": "/ˈdebɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an entry recording an amount owed, listed on the left side of an account; a payment made or owed",
+    "definitionZh": "借方；借记",
+    "examples": [
+      "The debit of $200 appeared on his bank statement the next day.",
+      "Please use your debit card for this transaction."
+    ],
+    "collocations": ["debit card", "direct debit", "debit entry"],
+    "difficulty": 3,
+    "tags": ["business", "banking", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-income",
+    "word": "income",
+    "phonetic": "/ˈɪnkʌm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "money received, especially on a regular basis, for work or through investments",
+    "definitionZh": "收入；所得",
+    "examples": [
+      "Her annual income has doubled since she changed jobs.",
+      "Investment income is subject to capital gains tax."
+    ],
+    "collocations": ["disposable income", "income tax", "fixed income"],
+    "difficulty": 3,
+    "tags": ["business", "finance", "economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-salary",
+    "word": "salary",
+    "phonetic": "/ˈsæləri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fixed regular payment made by an employer to an employee, typically paid on a monthly basis",
+    "definitionZh": "薪水；薪金",
+    "examples": [
+      "She negotiated a higher salary before accepting the job offer.",
+      "The average salary for software engineers has risen sharply."
+    ],
+    "collocations": ["annual salary", "salary increase", "starting salary"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compensation",
+    "word": "compensation",
+    "phonetic": "/ˌkɒmpenˈseɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "something, typically money, awarded to someone in recognition of loss, suffering, or injury; remuneration for work",
+    "definitionZh": "补偿；赔偿；薪酬",
+    "examples": [
+      "The total compensation package includes salary, bonuses, and stock options.",
+      "Workers filed claims for compensation after the factory accident."
+    ],
+    "collocations": ["compensation package", "financial compensation", "executive compensation"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bonus",
+    "word": "bonus",
+    "phonetic": "/ˈbəʊnəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an amount of money added to wages on a seasonal basis, especially as a reward for good performance",
+    "definitionZh": "奖金；红利；额外津贴",
+    "examples": [
+      "Employees received a year-end bonus based on the company's performance.",
+      "The sales team earned a generous bonus for exceeding their targets."
+    ],
+    "collocations": ["performance bonus", "annual bonus", "bonus payment"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commission",
+    "word": "commission",
+    "phonetic": "/kəˈmɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an amount of money, typically a percentage of the value involved, paid to an agent in a commercial transaction",
+    "definitionZh": "佣金；委托；委员会",
+    "examples": [
+      "Real estate agents typically earn a 5% commission on each sale.",
+      "The salesperson works on a commission basis rather than a fixed salary."
+    ],
+    "collocations": ["sales commission", "commission rate", "on commission"],
+    "difficulty": 3,
+    "tags": ["business", "finance", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trustee",
+    "word": "trustee",
+    "phonetic": "/trʌˈstiː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or member of a board given control or powers of administration of property in trust",
+    "definitionZh": "受托人；托管人",
+    "examples": [
+      "The trustee is responsible for managing the estate until the heir turns 21.",
+      "A board of trustees oversees the university's financial decisions."
+    ],
+    "collocations": ["board of trustees", "trustee duties", "appointed trustee"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-insurer",
+    "word": "insurer",
+    "phonetic": "/ɪnˈʃʊərə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or company that underwrites an insurance risk; an insurance company",
+    "definitionZh": "保险人；保险公司；承保人",
+    "examples": [
+      "The insurer denied the claim due to a pre-existing condition.",
+      "Major insurers have raised their premiums in response to rising costs."
+    ],
+    "collocations": ["health insurer", "life insurer", "insurer liability"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-futures",
+    "word": "futures",
+    "phonetic": "/ˈfjuːtʃəz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "contracts to buy or sell a commodity or financial instrument at a predetermined price at a specified time in the future",
+    "definitionZh": "期货",
+    "examples": [
+      "Oil futures rose sharply after the supply disruption was announced.",
+      "Trading in futures allows investors to hedge against price fluctuations."
+    ],
+    "collocations": ["futures contract", "futures market", "commodity futures"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "stock-market"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-savings",
+    "word": "savings",
+    "phonetic": "/ˈseɪvɪŋz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "money that has been saved, especially through a bank or official scheme",
+    "definitionZh": "储蓄；存款",
+    "examples": [
+      "She put all her savings into a high-interest deposit account.",
+      "Many families have seen their savings eroded by inflation."
+    ],
+    "collocations": ["savings account", "personal savings", "retirement savings"],
+    "difficulty": 3,
+    "tags": ["business", "banking", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-overdraft",
+    "word": "overdraft",
+    "phonetic": "/ˈəʊvədrɑːft/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deficit in a bank account caused by drawing more money than the account holds",
+    "definitionZh": "透支；透支额",
+    "examples": [
+      "The bank charged him a fee for exceeding his overdraft limit.",
+      "She arranged an overdraft facility to cover unexpected expenses."
+    ],
+    "collocations": ["overdraft facility", "overdraft limit", "bank overdraft"],
+    "difficulty": 4,
+    "tags": ["business", "banking"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-earnings",
+    "word": "earnings",
+    "phonetic": "/ˈɜːnɪŋz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "money obtained in return for labor or services; the income of a business after expenses",
+    "definitionZh": "收益；收入；利润",
+    "examples": [
+      "The company's quarterly earnings exceeded analysts' expectations.",
+      "Average earnings have not kept pace with the cost of living."
+    ],
+    "collocations": ["earnings per share", "earnings report", "net earnings"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slump",
+    "word": "slump",
+    "phonetic": "/slʌmp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden severe or prolonged fall in the price, value, or amount of something; a period of economic decline",
+    "definitionZh": "暴跌；衰退；萧条",
+    "examples": [
+      "The housing market experienced a severe slump after the financial crisis.",
+      "Sales have been in a slump since the new competitor entered the market."
+    ],
+    "collocations": ["economic slump", "market slump", "slump in sales"],
+    "difficulty": 4,
+    "tags": ["economics", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-capitalization",
+    "word": "capitalization",
+    "phonetic": "/ˌkæpɪtəlaɪˈzeɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the total market value of a company's outstanding shares of stock; the provision of capital for a company",
+    "definitionZh": "资本化；市值",
+    "examples": [
+      "The company's market capitalization exceeded $100 billion.",
+      "Small-cap stocks have a capitalization of less than $2 billion."
+    ],
+    "collocations": ["market capitalization", "small capitalization", "capitalization rate"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "stock-market"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-revaluation",
+    "word": "revaluation",
+    "phonetic": "/ˌriːvæljʊˈeɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an assessment of the value of something again, especially an official increase in the value of a country's currency",
+    "definitionZh": "重新估价；货币升值",
+    "examples": [
+      "The revaluation of the yuan strengthened its purchasing power abroad.",
+      "A revaluation of company assets revealed hidden value on the balance sheet."
+    ],
+    "collocations": ["currency revaluation", "asset revaluation", "revaluation surplus"],
+    "difficulty": 4,
+    "tags": ["economics", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-devaluation",
+    "word": "devaluation",
+    "phonetic": "/ˌdiːvæljʊˈeɪʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the reduction of the official value of a currency in relation to other currencies",
+    "definitionZh": "贬值（尤指货币）",
+    "examples": [
+      "The devaluation of the peso made imports significantly more expensive.",
+      "Currency devaluation can boost exports but increase the cost of foreign debt."
+    ],
+    "collocations": ["currency devaluation", "competitive devaluation", "devaluation of the pound"],
+    "difficulty": 4,
+    "tags": ["economics", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monetize",
+    "word": "monetize",
+    "phonetic": "/ˈmʌnɪtaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to earn revenue from something; to convert into or express in the form of currency",
+    "definitionZh": "货币化；使变现；从……中获利",
+    "examples": [
+      "The company is looking for ways to monetize its large user base.",
+      "Content creators monetize their videos through advertising and sponsorships."
+    ],
+    "collocations": ["monetize data", "monetize content", "monetize a platform"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subsidize",
+    "word": "subsidize",
+    "phonetic": "/ˈsʌbsɪdaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to support an organization or activity financially, typically by a government",
+    "definitionZh": "补贴；资助",
+    "examples": [
+      "The government subsidizes renewable energy projects to reduce carbon emissions.",
+      "Farmers are heavily subsidized to keep food prices affordable."
+    ],
+    "collocations": ["heavily subsidized", "subsidize industry", "government-subsidized"],
+    "difficulty": 4,
+    "tags": ["economics", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-merge",
+    "word": "merge",
+    "phonetic": "/mɜːdʒ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to combine or cause to combine to form a single entity, especially of companies",
+    "definitionZh": "合并；融合",
+    "examples": [
+      "The two banks decided to merge to create a stronger financial institution.",
+      "The companies merged their operations to reduce costs."
+    ],
+    "collocations": ["merge with", "merge operations", "merge companies"],
+    "difficulty": 3,
+    "tags": ["business", "corporate"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-invest",
+    "word": "invest",
+    "phonetic": "/ɪnˈvest/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to put money into financial schemes, shares, or property with the expectation of achieving a profit",
+    "definitionZh": "投资",
+    "examples": [
+      "She decided to invest her inheritance in the stock market.",
+      "The company plans to invest heavily in research and development."
+    ],
+    "collocations": ["invest in", "invest heavily", "invest capital"],
+    "difficulty": 3,
+    "tags": ["business", "finance", "investment"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fund",
+    "word": "fund",
+    "phonetic": "/fʌnd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sum of money saved or made available for a particular purpose; an investment vehicle that pools money from multiple investors",
+    "definitionZh": "基金；资金；专款",
+    "examples": [
+      "The pension fund manages assets worth over $500 billion.",
+      "They set up a fund to support local community projects."
+    ],
+    "collocations": ["mutual fund", "hedge fund", "fund manager"],
+    "difficulty": 3,
+    "tags": ["business", "finance", "investment"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-finance",
+    "word": "finance",
+    "phonetic": "/ˈfaɪnæns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the management of large amounts of money, especially by governments or large companies",
+    "definitionZh": "金融；财政；财务",
+    "examples": [
+      "He works in corporate finance at a major investment bank.",
+      "Public finance deals with government revenue and expenditure."
+    ],
+    "collocations": ["corporate finance", "personal finance", "finance department"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-divest",
+    "word": "divest",
+    "phonetic": "/daɪˈvest/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to sell off subsidiary business interests or investments",
+    "definitionZh": "剥离；撤资；出售（资产）",
+    "examples": [
+      "The company decided to divest its non-core business units.",
+      "Many universities have chosen to divest from fossil fuel companies."
+    ],
+    "collocations": ["divest from", "divest assets", "divest holdings"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "investment"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-supply",
+    "word": "supply",
+    "phonetic": "/səˈplaɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stock or amount of something available for use; the action of providing what is needed",
+    "definitionZh": "供给；供应；供应量",
+    "examples": [
+      "The supply of affordable housing remains critically low in major cities.",
+      "When supply exceeds demand, prices tend to fall."
+    ],
+    "collocations": ["supply chain", "supply and demand", "money supply"],
+    "difficulty": 3,
+    "tags": ["economics", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-demand",
+    "word": "demand",
+    "phonetic": "/dɪˈmɑːnd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the desire of consumers to purchase goods or services; an insistent and peremptory request",
+    "definitionZh": "需求；要求",
+    "examples": [
+      "Consumer demand for electric vehicles has surged in recent years.",
+      "The law of demand states that higher prices lead to lower quantity demanded."
+    ],
+    "collocations": ["supply and demand", "consumer demand", "in demand"],
+    "difficulty": 3,
+    "tags": ["economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-depression",
+    "word": "depression",
+    "phonetic": "/dɪˈpreʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long and severe economic decline characterized by high unemployment and low business activity",
+    "definitionZh": "经济萧条；大萧条；抑郁症",
+    "examples": [
+      "The Great Depression of the 1930s devastated economies worldwide.",
+      "Economists warn that prolonged recessions can turn into full-scale depressions."
+    ],
+    "collocations": ["economic depression", "Great Depression", "deep depression"],
+    "difficulty": 4,
+    "tags": ["economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monopolize",
+    "word": "monopolize",
+    "phonetic": "/məˈnɒpəlaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to obtain exclusive possession or control of a trade, commodity, or service",
+    "definitionZh": "垄断；独占",
+    "examples": [
+      "The company was accused of trying to monopolize the search engine market.",
+      "A few large corporations monopolize the global food supply chain."
+    ],
+    "collocations": ["monopolize the market", "monopolize trade", "monopolize an industry"],
+    "difficulty": 4,
+    "tags": ["business", "economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syndicate",
+    "word": "syndicate",
+    "phonetic": "/ˈsɪndɪkət/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of individuals or organizations combined to promote a common interest, especially a group of financial institutions underwriting a large loan or investment",
+    "definitionZh": "辛迪加；银团；财团",
+    "examples": [
+      "A syndicate of banks provided the financing for the infrastructure project.",
+      "The underwriting syndicate shared the risk of issuing new corporate bonds."
+    ],
+    "collocations": ["banking syndicate", "syndicate loan", "underwriting syndicate"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "banking"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-quarterly",
+    "word": "quarterly",
+    "phonetic": "/ˈkwɔːtəli/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "done, produced, or occurring once every quarter of a year",
+    "definitionZh": "季度的；每季度一次的",
+    "examples": [
+      "The company publishes quarterly earnings reports for its investors.",
+      "Board meetings are held on a quarterly basis."
+    ],
+    "collocations": ["quarterly report", "quarterly earnings", "quarterly review"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-auditor",
+    "word": "auditor",
+    "phonetic": "/ˈɔːdɪtə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who conducts an audit; an official who examines the accounts of a business",
+    "definitionZh": "审计员；审计师",
+    "examples": [
+      "The external auditor found no irregularities in the financial statements.",
+      "Internal auditors help companies identify risks and improve processes."
+    ],
+    "collocations": ["external auditor", "internal auditor", "auditor general"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bankrupt",
+    "word": "bankrupt",
+    "phonetic": "/ˈbæŋkrʌpt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "declared in law as unable to pay outstanding debts",
+    "definitionZh": "破产的",
+    "examples": [
+      "The company went bankrupt after years of declining revenue.",
+      "Several large retailers were declared bankrupt during the economic downturn."
+    ],
+    "collocations": ["go bankrupt", "declare bankrupt", "bankrupt company"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-profitable",
+    "word": "profitable",
+    "phonetic": "/ˈprɒfɪtəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "yielding profit or financial gain",
+    "definitionZh": "有利可图的；盈利的",
+    "examples": [
+      "The business became profitable within its first two years of operation.",
+      "It is more profitable to sell directly to consumers than through retailers."
+    ],
+    "collocations": ["highly profitable", "profitable business", "profitable investment"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commercial",
+    "word": "commercial",
+    "phonetic": "/kəˈmɜːʃl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "concerned with or engaged in commerce; making or intended to make a profit",
+    "definitionZh": "商业的；商务的",
+    "examples": [
+      "The area has been rezoned for commercial development.",
+      "The product has significant commercial potential in overseas markets."
+    ],
+    "collocations": ["commercial bank", "commercial property", "commercial success"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-competitive",
+    "word": "competitive",
+    "phonetic": "/kəmˈpetɪtɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or characterized by competition; as good as or better than others of a comparable nature",
+    "definitionZh": "有竞争力的；竞争的",
+    "examples": [
+      "The company offers competitive salaries to attract top talent.",
+      "The market is becoming increasingly competitive with new entrants."
+    ],
+    "collocations": ["competitive advantage", "competitive price", "highly competitive"],
+    "difficulty": 3,
+    "tags": ["business", "economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-domestic",
+    "word": "domestic",
+    "phonetic": "/dəˈmestɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "existing or occurring inside a particular country; relating to the home or household",
+    "definitionZh": "国内的；家庭的",
+    "examples": [
+      "Domestic demand for consumer electronics has risen steadily.",
+      "The company shifted its focus from exports to the domestic market."
+    ],
+    "collocations": ["domestic market", "domestic product", "gross domestic product"],
+    "difficulty": 3,
+    "tags": ["economics", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-industrial",
+    "word": "industrial",
+    "phonetic": "/ɪnˈdʌstriəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or characterized by industry; having highly developed industries",
+    "definitionZh": "工业的；产业的",
+    "examples": [
+      "The industrial sector accounts for 30% of the country's GDP.",
+      "Industrial output declined during the economic slowdown."
+    ],
+    "collocations": ["industrial revolution", "industrial output", "industrial zone"],
+    "difficulty": 3,
+    "tags": ["economics", "business"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-manufacture",
+    "word": "manufacture",
+    "phonetic": "/ˌmænjʊˈfæktʃə/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something on a large scale using machinery",
+    "definitionZh": "制造；生产",
+    "examples": [
+      "The factory manufactures electronic components for export.",
+      "Many consumer goods are manufactured in developing countries."
+    ],
+    "collocations": ["manufacture goods", "manufacture products", "manufacturing sector"],
+    "difficulty": 3,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-assess",
+    "word": "assess",
+    "phonetic": "/əˈses/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to evaluate or estimate the nature, ability, or quality of something; to calculate the value of something for taxation",
+    "definitionZh": "评估；估价",
+    "examples": [
+      "Analysts assessed the company's value at approximately $3 billion.",
+      "It is important to carefully assess the risks before making an investment."
+    ],
+    "collocations": ["assess risk", "assess value", "assess performance"],
+    "difficulty": 3,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-microeconomics",
+    "word": "microeconomics",
+    "phonetic": "/ˌmaɪkrəʊˌiːkəˈnɒmɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of economics that studies the behavior of individual consumers, firms, and markets",
+    "definitionZh": "微观经济学",
+    "examples": [
+      "Microeconomics examines how supply and demand determine prices in individual markets.",
+      "The course covers both microeconomics and macroeconomics."
+    ],
+    "collocations": ["microeconomics theory", "principles of microeconomics", "microeconomics course"],
+    "difficulty": 4,
+    "tags": ["economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-macroeconomics",
+    "word": "macroeconomics",
+    "phonetic": "/ˌmækrəʊˌiːkəˈnɒmɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of economics concerned with large-scale economic factors, such as interest rates, national productivity, and inflation",
+    "definitionZh": "宏观经济学",
+    "examples": [
+      "Macroeconomics focuses on aggregate indicators such as GDP and unemployment.",
+      "Understanding macroeconomics is essential for formulating government policy."
+    ],
+    "collocations": ["macroeconomics policy", "macroeconomics analysis", "principles of macroeconomics"],
+    "difficulty": 4,
+    "tags": ["economics"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-underperform",
+    "word": "underperform",
+    "phonetic": "/ˌʌndəpəˈfɔːm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to perform less well than expected or less well than others in the same category",
+    "definitionZh": "表现不佳；低于预期",
+    "examples": [
+      "The stock has underperformed the market for three consecutive quarters.",
+      "Companies that fail to innovate tend to underperform their competitors."
+    ],
+    "collocations": ["underperform the market", "underperform expectations", "significantly underperform"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "stock-market"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outbid",
+    "word": "outbid",
+    "phonetic": "/ˌaʊtˈbɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to offer a higher price for something than another person or company",
+    "definitionZh": "出价高于；竞标胜过",
+    "examples": [
+      "A rival firm outbid them for the lucrative government contract.",
+      "She was outbid at the last moment during the property auction."
+    ],
+    "collocations": ["outbid a rival", "outbid competitors", "outbid at auction"],
+    "difficulty": 4,
+    "tags": ["business", "trade"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tycoon",
+    "word": "tycoon",
+    "phonetic": "/taɪˈkuːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a wealthy, powerful person in business or industry",
+    "definitionZh": "大亨；巨头",
+    "examples": [
+      "The real estate tycoon built an empire spanning three continents.",
+      "Media tycoons exert considerable influence on public opinion."
+    ],
+    "collocations": ["business tycoon", "media tycoon", "real estate tycoon"],
+    "difficulty": 4,
+    "tags": ["business"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-indebtedness",
+    "word": "indebtedness",
+    "phonetic": "/ɪnˈdetɪdnəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the condition of owing money; the amount of money owed",
+    "definitionZh": "负债；债务状况",
+    "examples": [
+      "Rising household indebtedness is a growing concern for the central bank.",
+      "The country's level of indebtedness has reached unsustainable levels."
+    ],
+    "collocations": ["household indebtedness", "level of indebtedness", "public indebtedness"],
+    "difficulty": 4,
+    "tags": ["economics", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-embezzlement",
+    "word": "embezzlement",
+    "phonetic": "/ɪmˈbezlmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the theft or misappropriation of funds placed in one's trust or belonging to one's employer",
+    "definitionZh": "挪用公款；贪污",
+    "examples": [
+      "The CFO was charged with embezzlement of company funds.",
+      "Strict internal controls can help prevent embezzlement."
+    ],
+    "collocations": ["corporate embezzlement", "charge of embezzlement", "prevent embezzlement"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-onshore",
+    "word": "onshore",
+    "phonetic": "/ˈɒnʃɔː/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "situated or occurring within a country's borders; relating to domestic operations as opposed to offshore",
+    "definitionZh": "在岸的；国内的",
+    "examples": [
+      "The company moved its manufacturing operations onshore to reduce shipping costs.",
+      "Onshore banking is subject to stricter regulations than offshore banking."
+    ],
+    "collocations": ["onshore operations", "onshore banking", "onshore investment"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monopolist",
+    "word": "monopolist",
+    "phonetic": "/məˈnɒpəlɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or business that has a monopoly; one who controls a market exclusively",
+    "definitionZh": "垄断者",
+    "examples": [
+      "The monopolist set prices far above what a competitive market would allow.",
+      "Regulators took action to prevent the tech giant from becoming a monopolist."
+    ],
+    "collocations": ["market monopolist", "natural monopolist", "accused monopolist"],
+    "difficulty": 4,
+    "tags": ["economics", "business"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-defaulter",
+    "word": "defaulter",
+    "phonetic": "/dɪˈfɔːltə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who fails to fulfill a duty, obligation, or undertaking, especially to pay a debt",
+    "definitionZh": "违约者；拖欠者",
+    "examples": [
+      "Banks maintain a list of loan defaulters for risk assessment.",
+      "The court ordered the defaulter to repay the outstanding amount within six months."
+    ],
+    "collocations": ["loan defaulter", "tax defaulter", "willful defaulter"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "banking"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-creditworthy",
+    "word": "creditworthy",
+    "phonetic": "/ˈkredɪtwɜːði/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "considered suitable to receive credit, especially because of being reliable in paying money back in the past",
+    "definitionZh": "信誉良好的；有信用的",
+    "examples": [
+      "Only creditworthy borrowers are approved for low-interest loans.",
+      "The bank assesses whether applicants are creditworthy before granting mortgages."
+    ],
+    "collocations": ["creditworthy borrower", "deemed creditworthy", "creditworthy customer"],
+    "difficulty": 4,
+    "tags": ["business", "banking", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proprietorship",
+    "word": "proprietorship",
+    "phonetic": "/prəˈpraɪətəʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state or right of owning a business; a type of business owned and run by one individual",
+    "definitionZh": "独资企业；所有权",
+    "examples": [
+      "A sole proprietorship is the simplest form of business structure.",
+      "She registered her freelance work as a proprietorship for tax purposes."
+    ],
+    "collocations": ["sole proprietorship", "business proprietorship", "proprietorship structure"],
+    "difficulty": 4,
+    "tags": ["business"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-accountancy",
+    "word": "accountancy",
+    "phonetic": "/əˈkaʊntənsi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the profession or duties of an accountant; the practice of maintaining and auditing financial records",
+    "definitionZh": "会计职业；会计行业",
+    "examples": [
+      "She pursued a career in accountancy after graduating with a finance degree.",
+      "The accountancy firm provides auditing and tax advisory services."
+    ],
+    "collocations": ["accountancy firm", "chartered accountancy", "accountancy profession"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bookkeeper",
+    "word": "bookkeeper",
+    "phonetic": "/ˈbʊkkiːpə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person whose job is to keep records of the financial affairs of a business",
+    "definitionZh": "簿记员；记账员",
+    "examples": [
+      "The bookkeeper records every financial transaction in the company ledger.",
+      "Small businesses often hire a part-time bookkeeper to manage their accounts."
+    ],
+    "collocations": ["certified bookkeeper", "hire a bookkeeper", "company bookkeeper"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-custodian",
+    "word": "custodian",
+    "phonetic": "/kʌˈstəʊdiən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who has responsibility for taking care of or protecting something; in finance, an institution that holds securities on behalf of clients",
+    "definitionZh": "托管人；保管人",
+    "examples": [
+      "The bank acts as custodian for the investment fund's assets.",
+      "The custodian is responsible for safeguarding the securities held in the account."
+    ],
+    "collocations": ["custodian bank", "asset custodian", "custodian services"],
+    "difficulty": 4,
+    "tags": ["business", "finance", "banking"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-receivership",
+    "word": "receivership",
+    "phonetic": "/rɪˈsiːvəʃɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being dealt with by a receiver, especially an official appointed to manage the financial affairs of a bankrupt business",
+    "definitionZh": "破产管理；接管",
+    "examples": [
+      "The troubled company was placed into receivership by the court.",
+      "During receivership, an appointed manager oversees the sale of assets."
+    ],
+    "collocations": ["go into receivership", "placed in receivership", "under receivership"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-profitability",
+    "word": "profitability",
+    "phonetic": "/ˌprɒfɪtəˈbɪlɪti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the degree to which a business or activity yields profit or financial gain",
+    "definitionZh": "盈利能力；收益性",
+    "examples": [
+      "The company has improved its profitability by cutting operational costs.",
+      "Long-term profitability depends on sustainable business practices."
+    ],
+    "collocations": ["improve profitability", "profitability ratio", "long-term profitability"],
+    "difficulty": 4,
+    "tags": ["business", "finance"],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

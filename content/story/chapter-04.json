@@ -3,297 +3,339 @@
     {
       "id": "chapter-04",
       "number": 4,
-      "title": "Midnight Resonance",
-      "titleZh": "午夜共鸣",
-      "requiredSkills": { "lexicon": 3 },
-      "characters": ["shenhe", "luyan", "suwan"],
+      "title": "The First Trial",
+      "titleZh": "初试锋芒",
+      "requiredSkills": { "grammar": 2 },
+      "characters": ["shenhe", "luyan", "suwan", "jibai"],
       "nodes": [
         {
           "id": "c04-001",
-          "text": "Evening descends over the Academy. The corridors empty as students retreat to the dormitory wing — a sprawling network of shared rooms, study alcoves, and candlelit hallways.",
-          "background": "dormitory",
+          "text": "Dawn breaks over the Academy of Linguistic Arts. The study hall is quieter than usual — most students have arrived early, hunched over textbooks and scribbled notes. Today is the day of the First Trial, a rite of passage that every student must face.",
+          "background": "study-hall",
           "nextNodeId": "c04-002"
         },
         {
           "id": "c04-002",
-          "text": "Your room is small but comfortable: a desk stacked with grammar manuals, a narrow bed, and a window overlooking the Academy Garden. The stone circle is barely visible in the twilight.",
+          "characterId": "luyan",
+          "text": "I barely slept last night. I kept dreaming that I forgot every irregular verb in the English language. All of them. Gone.",
+          "expression": "worried",
           "nextNodeId": "c04-003"
         },
         {
           "id": "c04-003",
-          "text": "A sharp knock at the door breaks the silence. Before you can answer, it swings open.",
+          "text": "Lu Yan sits across from you, dark circles under her eyes, surrounded by a fortress of vocabulary flashcards and grammar reference sheets.",
           "nextNodeId": "c04-004"
         },
         {
           "id": "c04-004",
           "characterId": "luyan",
-          "text": "Hey! Are you busy? I found something weird in my textbook — half the pages turned blank after I tried that advanced conjugation exercise. Can you help?",
+          "text": "How are you feeling about the trial? Honestly — and don't just say 'fine' to make me feel better.",
           "expression": "worried",
           "nextNodeId": "c04-005"
         },
         {
           "id": "c04-005",
-          "text": "Lu Yan drops a thick grammar tome on your desk. Several pages are indeed blank, their content seemingly erased. Faint traces of text shimmer at certain angles.",
-          "nextNodeId": "c04-006"
-        },
-        {
-          "id": "c04-006",
-          "text": "How do you approach the problem?",
+          "text": "Lu Yan looks at you expectantly, fidgeting with a pencil.",
           "choices": [
             {
-              "text": "Examine the blank pages carefully with your Resonance ability",
-              "nextNodeId": "c04-007a"
+              "text": "I've been preparing. I think we'll do well.",
+              "nextNodeId": "c04-006a"
             },
             {
-              "text": "Suggest asking Shen He for help tomorrow",
-              "nextNodeId": "c04-007b"
+              "text": "Honestly? I'm terrified. But at least we're in this together.",
+              "nextNodeId": "c04-006b"
             }
           ]
         },
         {
-          "id": "c04-007a",
-          "text": "You place your hand on the blank page. Your Resonance stirs — the hidden text is encrypted with a grammar cipher. If you can parse the structure, the content should reappear.",
-          "nextNodeId": "c04-008"
+          "id": "c04-006a",
+          "characterId": "luyan",
+          "text": "That confidence is exactly what I needed to hear. Alright — if you're not panicking, then neither am I. Probably.",
+          "expression": "happy",
+          "nextNodeId": "c04-007"
         },
         {
-          "id": "c04-007b",
+          "id": "c04-006b",
           "characterId": "luyan",
-          "text": "Tomorrow? The midterm review is TOMORROW. I need those pages tonight! Come on, you're the Resonance prodigy — just try something!",
-          "expression": "excited",
+          "text": "You know what? That actually makes me feel better. At least I'm not the only one. We'll survive this — together.",
+          "expression": "happy",
+          "nextNodeId": "c04-007"
+        },
+        {
+          "id": "c04-007",
+          "characterId": "suwan",
+          "text": "If either of you has time for one last review, I compiled a summary of the most commonly tested grammar patterns. Third conditional, subjunctive mood, and inverted conditionals. Here.",
+          "expression": "neutral",
           "nextNodeId": "c04-008"
         },
         {
           "id": "c04-008",
-          "text": "The grammar cipher on the blank pages pulses with hidden structure. You must decode it to restore the content.",
-          "triggerChallenge": {
-            "type": "grammar",
-            "difficulty": 3
-          },
+          "text": "Su Wan slides a neatly organized sheet across the table. Every entry is color-coded and cross-referenced. You marvel at her ability to stay calm when everyone else is unraveling.",
           "nextNodeId": "c04-009"
         },
         {
           "id": "c04-009",
-          "text": "Text floods back onto the pages in elegant script. Lu Yan's eyes widen as words reassemble themselves before him.",
+          "characterId": "suwan",
+          "text": "Remember: the trial tests precision, not speed. Read every question carefully. The examiners embed traps in the phrasing — they want to see if you can distinguish meaning from misdirection.",
+          "expression": "thoughtful",
           "nextNodeId": "c04-010"
         },
         {
           "id": "c04-010",
-          "characterId": "luyan",
-          "text": "That was incredible! The words just... came back to life. You really can interact with language on a completely different level, can't you?",
-          "expression": "excited",
+          "text": "A deep bell reverberates through the Academy. The sound shakes the dust from the study hall shelves. All around you, students rise and begin filing toward the Grand Hall.",
+          "background": "academy-hall",
           "nextNodeId": "c04-011"
         },
         {
           "id": "c04-011",
-          "text": "As you flip through the restored pages, you notice something strange — there's an extra chapter at the back that wasn't in the original table of contents. It's titled 'Resonance Theory: Forbidden Applications.'",
+          "text": "The Academy Hall has been transformed. Rows of individual desks stretch across the marble floor, each one inscribed with containment glyphs to prevent cheating. Floating lanterns cast a steady, cold light from above.",
           "nextNodeId": "c04-012"
         },
         {
           "id": "c04-012",
-          "characterId": "luyan",
-          "text": "That chapter definitely wasn't there before. Should we read it? It might explain what's been happening with the stone circle and the weird energy in the library.",
-          "expression": "default",
+          "characterId": "jibai",
+          "text": "Well, well. The Resonance prodigy graces us with their presence. I hope you've prepared something more impressive than raw talent this time. Talent alone won't carry you through the Trial.",
+          "expression": "neutral",
           "nextNodeId": "c04-013"
         },
         {
           "id": "c04-013",
-          "text": "What do you decide?",
+          "characterId": "jibai",
+          "text": "At Helix Academy, our first-years could pass this Trial in their sleep. But then again, standards here have always been... generous.",
+          "expression": "determined",
+          "nextNodeId": "c04-014"
+        },
+        {
+          "id": "c04-014",
+          "text": "Ji Bai's smirk is carefully measured, designed to unsettle. Several students nearby shift uncomfortably. How do you respond?",
           "choices": [
             {
-              "text": "Read the forbidden chapter together with Lu Yan",
-              "nextNodeId": "c04-014a"
+              "text": "Ignore him completely and find your seat",
+              "nextNodeId": "c04-015a"
             },
             {
-              "text": "Close the book — forbidden content is forbidden for a reason",
-              "nextNodeId": "c04-014b"
+              "text": "\"Talk is cheap. Let's see who the scoreboard favors.\"",
+              "nextNodeId": "c04-015b"
             },
             {
-              "text": "Read it, but only after checking that no one is watching",
-              "nextNodeId": "c04-014c",
-              "requiredSkill": "lexicon",
-              "requiredLevel": 3
+              "text": "Smile calmly. \"I appreciate the motivation.\"",
+              "nextNodeId": "c04-015c"
             }
           ]
         },
         {
-          "id": "c04-014a",
-          "text": "You and Lu Yan huddle over the book. The forbidden chapter describes how Resonance users can project their understanding of language into physical reality — shaping barriers, unlocking sealed spaces, even rewriting inscriptions.",
+          "id": "c04-015a",
+          "text": "You walk past Ji Bai without a word. He watches you go, his smirk faltering for just a moment. Sometimes silence speaks louder than any comeback.",
           "nextNodeId": "c04-016"
         },
         {
-          "id": "c04-014b",
+          "id": "c04-015b",
+          "characterId": "jibai",
+          "text": "Ha! At least you have some spine. Very well — may the best linguist win. And that will be me.",
+          "expression": "surprised",
+          "nextNodeId": "c04-016"
+        },
+        {
+          "id": "c04-015c",
           "characterId": "luyan",
-          "text": "You're probably right. Last time someone ignored a 'forbidden' label at this Academy, they ended up scrubbing corridors for a month. Let's just study the normal chapters.",
-          "expression": "grin",
-          "nextNodeId": "c04-015"
-        },
-        {
-          "id": "c04-014c",
-          "text": "You check the hallway — empty. You lock the door and dim the candle. The chapter reveals that Resonance is not just an amplifier for learning, but a bridge between language and reality itself.",
+          "text": "Did you see his face? He had no idea what to do with that. You're cooler under pressure than I thought.",
+          "expression": "happy",
           "nextNodeId": "c04-016"
-        },
-        {
-          "id": "c04-015",
-          "text": "You study the standard chapters together. Despite the distraction, you make solid progress on vocabulary and sentence structure. Lu Yan's energy is infectious, even when he gets answers wrong.",
-          "nextNodeId": "c04-017"
         },
         {
           "id": "c04-016",
-          "text": "A passage in the forbidden chapter catches your eye: 'The Dormitory Wards were originally designed as Resonance amplifiers, not mere protections. A sufficiently skilled user could activate the old ward network to...' — the rest is smudged beyond reading.",
+          "characterId": "shenhe",
+          "text": "Attention! All students, take your assigned seats. The First Trial begins in two minutes. I will not repeat the rules, so listen carefully.",
+          "expression": "serious",
           "nextNodeId": "c04-017"
         },
         {
           "id": "c04-017",
-          "text": "A soft knock at the door. This time, it's precise — three taps, evenly spaced.",
+          "characterId": "shenhe",
+          "text": "The Trial consists of three phases. Phase One tests grammatical precision. Phase Two tests reading comprehension. Phase Three tests vocabulary mastery. Each phase is timed. Your scores determine your ranking and course placement for the next term.",
+          "expression": "serious",
           "nextNodeId": "c04-018"
         },
         {
           "id": "c04-018",
-          "characterId": "suwan",
-          "text": "I heard your Resonance from down the hall. You should learn to contain it — the entire floor can feel when you use it carelessly.",
-          "expression": "stern",
+          "characterId": "shenhe",
+          "text": "One more thing. The containment glyphs on your desks will respond to your answers. Correct responses strengthen the glyph; incorrect ones cause it to dim. If your glyph goes dark entirely... well, let's hope it doesn't come to that.",
+          "expression": "serious",
           "nextNodeId": "c04-019"
         },
         {
           "id": "c04-019",
-          "text": "Su Wan stands in the doorway, arms crossed. Her gaze flickers to the book on your desk, then back to you. Her expression gives nothing away.",
+          "text": "A hush falls over the hall. Shen He raises her hand, and the floating lanterns shift from cold white to a deep amber. The trial has begun.",
           "nextNodeId": "c04-020"
         },
         {
           "id": "c04-020",
-          "characterId": "suwan",
-          "text": "The midterm isn't just a written exam. There's a practical component — a vocabulary gauntlet. I've been preparing study materials. If you're serious about passing, you should practice.",
-          "expression": "default",
+          "text": "Phase One: Grammatical Precision. The glyph on your desk flares to life, projecting shimmering sentences into the air before you. Each one contains a grammatical puzzle waiting to be solved.",
+          "triggerChallenge": {
+            "type": "grammar",
+            "difficulty": 3
+          },
           "nextNodeId": "c04-021"
         },
         {
           "id": "c04-021",
-          "text": "Su Wan produces a set of flashcards covered in dense vocabulary. The words shimmer with difficulty — these are advanced TEM-4 terms that require precise understanding.",
-          "triggerChallenge": {
-            "type": "cloze",
-            "difficulty": 4
-          },
+          "text": "Your containment glyph pulses with a steady light as you complete the first phase. Around the hall, some students' glyphs flicker nervously. You notice Ji Bai's glyph burns an unnervingly bright blue.",
           "nextNodeId": "c04-022"
         },
         {
           "id": "c04-022",
-          "characterId": "suwan",
-          "text": "Not bad. You have raw comprehension, but your precision needs work. In the gauntlet, a single misplaced word can cascade into failure.",
-          "expression": "thinking",
+          "characterId": "jibai",
+          "text": "Child's play. I finished a full minute before anyone else. But do continue — I enjoy watching amateurs at work.",
+          "expression": "determined",
           "nextNodeId": "c04-023"
         },
         {
           "id": "c04-023",
-          "characterId": "luyan",
-          "text": "Su Wan, are you actually being helpful right now? I thought you only cared about your own ranking.",
-          "expression": "grin",
+          "characterId": "shenhe",
+          "text": "Phase Two begins now. Silence.",
+          "expression": "serious",
           "nextNodeId": "c04-024"
         },
         {
           "id": "c04-024",
-          "characterId": "suwan",
-          "text": "Rankings are irrelevant if the entire Academy's reputation suffers. A strong cohort benefits everyone. Besides... there are things happening at this Academy that concern me more than exams.",
-          "expression": "thinking",
+          "text": "Phase Two: Reading Comprehension. A dense passage materializes above your desk — an excerpt from a historical account of the Academy's founding. The questions that follow test not just understanding, but the ability to read between the lines.",
+          "triggerChallenge": {
+            "type": "reading",
+            "difficulty": 3
+          },
           "nextNodeId": "c04-025"
         },
         {
           "id": "c04-025",
-          "text": "Su Wan's eyes drift toward the window — toward the Garden and the stone circle below. For a moment, her composed mask slips, revealing something like worry.",
+          "text": "You finish the reading section and lean back. The glyph on your desk thrums with warmth. Across the aisle, Lu Yan catches your eye and gives a tiny, hopeful thumbs-up.",
           "nextNodeId": "c04-026"
         },
         {
           "id": "c04-026",
-          "text": "How do you respond?",
-          "choices": [
-            {
-              "text": "Ask Su Wan what she knows about the stone circle",
-              "nextNodeId": "c04-027a"
-            },
-            {
-              "text": "Change the subject back to exam preparation",
-              "nextNodeId": "c04-027b"
-            }
-          ]
+          "characterId": "luyan",
+          "text": "One more phase. We're almost there. You've got this — I can tell from how bright your glyph is.",
+          "expression": "happy",
+          "nextNodeId": "c04-027"
         },
         {
-          "id": "c04-027a",
-          "characterId": "suwan",
-          "text": "The circle predates the Academy itself. Old records in the senior archive mention it as a 'Convergence Point' — a place where linguistic energy naturally concentrates. Recently, the energy readings have been... anomalous.",
-          "expression": "thinking",
+          "id": "c04-027",
+          "characterId": "shenhe",
+          "text": "Final phase. This will test the depth of your vocabulary and your ability to wield words with precision. Begin.",
+          "expression": "serious",
           "nextNodeId": "c04-028"
         },
         {
-          "id": "c04-027b",
-          "characterId": "suwan",
-          "text": "Smart. Focus on what you can control. But when the exam is over, we should talk. There are things in the senior archive that a Resonance user should know.",
-          "expression": "default",
-          "nextNodeId": "c04-030"
-        },
-        {
           "id": "c04-028",
-          "characterId": "luyan",
-          "text": "Wait — anomalous how? Is the Academy in danger? Because if so, I'm definitely not going to be able to focus on studying.",
-          "expression": "worried",
+          "text": "Phase Three: Vocabulary Mastery. The glyph erupts with a cascade of words — definitions, synonyms, contextual usages. You must match each word to its correct meaning before the timer expires.",
+          "triggerChallenge": {
+            "type": "vocabulary",
+            "difficulty": 3
+          },
           "nextNodeId": "c04-029"
         },
         {
           "id": "c04-029",
-          "characterId": "suwan",
-          "text": "Not danger. Not yet. But the energy fluctuations coincide with the arrival of a certain new student with Resonance abilities. Draw your own conclusions.",
-          "expression": "smirk",
+          "text": "The amber lanterns shift back to white. The trial is over. A collective exhale sweeps through the hall. Some students slump in their chairs; others stare at their glyphs, trying to gauge their performance.",
           "nextNodeId": "c04-030"
         },
         {
           "id": "c04-030",
-          "text": "The conversation trails off as midnight approaches. Su Wan leaves with a curt nod. Lu Yan lingers, fidgeting with the corner of his restored textbook.",
+          "characterId": "shenhe",
+          "text": "The results are being compiled. Your glyph intensity reflects your overall performance. Those with the strongest glyphs have demonstrated exceptional command of the English language.",
+          "expression": "neutral",
           "nextNodeId": "c04-031"
         },
         {
           "id": "c04-031",
-          "characterId": "luyan",
-          "text": "Hey, before I go — I know I joke around a lot, but I'm glad we're at this Academy together. Whatever's going on with that circle, or the forbidden chapters, or Ji Bai's scheming... we'll figure it out.",
-          "expression": "default",
+          "text": "Shen He walks between the rows, examining each student's glyph. When she reaches yours, she pauses. Her expression is difficult to read — somewhere between surprise and something that might be pride.",
           "nextNodeId": "c04-032"
         },
         {
           "id": "c04-032",
-          "text": "Lu Yan heads back to his room. You're alone now, the dormitory quiet except for the distant hum of ward-stones embedded in the walls.",
-          "nextNodeId": "c04-033"
+          "text": "The results sink in. How do you process the outcome of the trial?",
+          "choices": [
+            {
+              "text": "Check your ranking against Ji Bai's immediately",
+              "nextNodeId": "c04-033a"
+            },
+            {
+              "text": "Find Lu Yan first to see how she did",
+              "nextNodeId": "c04-033b"
+            }
+          ]
         },
         {
-          "id": "c04-033",
-          "text": "You try to sleep, but your Resonance stirs. Through the window, the stone circle in the Garden is glowing — a steady, pulsing blue light that wasn't there an hour ago.",
-          "background": "dormitory",
+          "id": "c04-033a",
+          "text": "You glance toward Ji Bai's desk. His glyph blazes with cold intensity, but when you compare it to yours, the difference is marginal. His jaw tightens — he noticed too.",
+          "nextNodeId": "c04-034"
+        },
+        {
+          "id": "c04-033b",
+          "characterId": "luyan",
+          "text": "I passed! I actually passed! My glyph didn't go dark — look, it's still glowing! Not as bright as yours, but it's there!",
+          "expression": "happy",
           "nextNodeId": "c04-034"
         },
         {
           "id": "c04-034",
-          "text": "The ward-stones in the dormitory walls begin to hum in response, creating a low vibration you feel in your bones. Your Resonance is reacting to something — a reading challenge materializes in your mind.",
-          "triggerChallenge": {
-            "type": "reading",
-            "difficulty": 5
-          },
+          "characterId": "jibai",
+          "text": "Interesting. Your Resonance gives you an unfair edge — the glyph responds to raw linguistic energy, not just knowledge. Don't mistake that for genuine skill.",
+          "expression": "angry",
           "nextNodeId": "c04-035"
         },
         {
           "id": "c04-035",
-          "text": "As you parse the resonant patterns, you glimpse fragments of meaning: the wards are old, far older than the Academy. They were built not to protect students, but to contain something underneath the Garden.",
+          "characterId": "shenhe",
+          "text": "Ji Bai, that's enough. Resonance or not, the trial measures what it measures. You would do well to focus on your own performance rather than questioning others'.",
+          "expression": "serious",
           "nextNodeId": "c04-036"
         },
         {
           "id": "c04-036",
-          "text": "The blue glow fades. The wards fall silent. But the knowledge lingers — whatever lies beneath the stone circle is stirring, and your Resonance may be the key that awakens it.",
-          "background": "dormitory",
+          "characterId": "jibai",
+          "text": "Of course, Instructor. My apologies. But mark my words — when the real tests come, talent without discipline crumbles. I'll be waiting.",
+          "expression": "determined",
           "nextNodeId": "c04-037"
         },
         {
           "id": "c04-037",
-          "text": "Dawn breaks over the Academy. As you prepare for the midterm, one thought dominates your mind: the Academy's secrets are deeper than anyone suspects, and your journey has only begun.",
+          "text": "Ji Bai turns on his heel and strides from the hall, his coat cutting a sharp silhouette against the doorway light. The air feels lighter once he's gone.",
+          "nextNodeId": "c04-038"
+        },
+        {
+          "id": "c04-038",
+          "characterId": "shenhe",
+          "text": "A moment, if you don't mind. I'd like a word in private.",
+          "expression": "neutral",
+          "nextNodeId": "c04-039"
+        },
+        {
+          "id": "c04-039",
+          "text": "Shen He waits until the other students have filed out, then gestures for you to follow her to a quiet alcove at the side of the hall.",
+          "nextNodeId": "c04-040"
+        },
+        {
+          "id": "c04-040",
+          "characterId": "shenhe",
+          "text": "Your trial results are impressive, but that's not why I pulled you aside. During Phase Two, the containment glyph on your desk did something I've never seen before. It resonated with the text itself — as if the passage was responding to you.",
+          "expression": "thoughtful",
+          "nextNodeId": "c04-041"
+        },
+        {
+          "id": "c04-041",
+          "characterId": "shenhe",
+          "text": "There's an advanced assessment next month — the Gauntlet. It's normally reserved for third-year students, but the Headmaster has taken an interest in your case. I think you should prepare for it.",
+          "expression": "serious",
+          "nextNodeId": "c04-042"
+        },
+        {
+          "id": "c04-042",
+          "text": "A chill runs down your spine. The Gauntlet — you've heard rumors about it in the dormitory. An examination that pushes students to the very limits of their linguistic ability. Some say it involves the sealed areas beneath the Academy.",
           "nextNodeId": "c04-end"
         },
         {
           "id": "c04-end",
-          "text": "Through the morning mist, you see Shen He standing by the Garden entrance, staring at the stone circle with an expression you've never seen on her face before — fear."
+          "text": "As you leave the hall, the lanterns above flicker once — then twice. In the distance, somewhere deep beneath the Academy's foundations, you could swear you hear the faintest echo of words being spoken in a language that no longer exists."
         }
       ]
     }

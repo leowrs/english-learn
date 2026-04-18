@@ -1,0 +1,2389 @@
+[
+  {
+    "id": "vocab-syllabus-design",
+    "word": "syllabus design",
+    "phonetic": "/ˈsɪləbəs dɪˈzaɪn/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "the process of planning and organizing the content and structure of a course",
+    "definitionZh": "教学大纲设计",
+    "examples": [
+      "The professor spent weeks on the syllabus design before the semester began.",
+      "Good syllabus design ensures that learning objectives are clearly stated."
+    ],
+    "collocations": [
+      "syllabus design process",
+      "effective syllabus design"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-criterion",
+    "word": "criterion",
+    "phonetic": "/kraɪˈtɪəriən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a standard by which something is judged or decided",
+    "definitionZh": "标准，准则",
+    "examples": [
+      "Academic performance is an important criterion for scholarship selection.",
+      "The grading criterion was clearly outlined in the course handbook."
+    ],
+    "collocations": [
+      "selection criterion",
+      "meet the criterion",
+      "evaluation criterion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation-proposal",
+    "word": "dissertation proposal",
+    "phonetic": "/ˌdɪsəˈteɪʃən prəˈpəʊzəl/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a formal document outlining the planned research for a doctoral thesis",
+    "definitionZh": "论文开题报告",
+    "examples": [
+      "She submitted her dissertation proposal to the committee last Friday.",
+      "Writing a strong dissertation proposal is the first step toward a successful PhD."
+    ],
+    "collocations": [
+      "submit a dissertation proposal",
+      "dissertation proposal defense"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rubric",
+    "word": "rubric",
+    "phonetic": "/ˈruːbrɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of guidelines or criteria used for assessing student work",
+    "definitionZh": "评分标准；评价准则",
+    "examples": [
+      "The teacher provided a rubric so students knew how their essays would be graded.",
+      "Each rubric category was worth a different number of points."
+    ],
+    "collocations": [
+      "grading rubric",
+      "assessment rubric",
+      "rubric criteria"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-proctor",
+    "word": "proctor",
+    "phonetic": "/ˈprɒktər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who supervises students during an examination",
+    "definitionZh": "监考人",
+    "examples": [
+      "The proctor walked between the rows to ensure no one was cheating.",
+      "Students must show their ID to the proctor before entering the exam hall."
+    ],
+    "collocations": [
+      "exam proctor",
+      "proctor an exam"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cumulative",
+    "word": "cumulative",
+    "phonetic": "/ˈkjuːmjʊlətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "increasing or growing by accumulation or successive additions",
+    "definitionZh": "累积的",
+    "examples": [
+      "The final exam is cumulative, covering all topics from the semester.",
+      "The cumulative effect of missed classes was a drop in her GPA."
+    ],
+    "collocations": [
+      "cumulative exam",
+      "cumulative effect",
+      "cumulative GPA"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thesis-defense",
+    "word": "thesis defense",
+    "phonetic": "/ˈθiːsɪs dɪˈfens/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "an oral examination where a student defends their research findings",
+    "definitionZh": "论文答辩",
+    "examples": [
+      "Her thesis defense lasted over two hours.",
+      "He prepared thoroughly for his thesis defense by rehearsing with classmates."
+    ],
+    "collocations": [
+      "thesis defense committee",
+      "pass the thesis defense"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-annotation",
+    "word": "annotation",
+    "phonetic": "/ˌænəˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a note or comment added to a text for explanation or reference",
+    "definitionZh": "注释；批注",
+    "examples": [
+      "The student's annotations in the margins helped her review later.",
+      "Proper annotation of sources is essential in academic writing."
+    ],
+    "collocations": [
+      "text annotation",
+      "add an annotation",
+      "annotation tool"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-syllabus-week",
+    "word": "syllabus week",
+    "phonetic": "/ˈsɪləbəs wiːk/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "the first week of a semester when syllabi are distributed and course expectations explained",
+    "definitionZh": "教学大纲周（开学第一周）",
+    "examples": [
+      "Syllabus week is the best time to decide whether to keep a course.",
+      "During syllabus week, students familiarize themselves with course requirements."
+    ],
+    "collocations": [
+      "during syllabus week",
+      "first syllabus week"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-formative",
+    "word": "formative",
+    "phonetic": "/ˈfɔːmətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "serving to form or develop something, especially relating to ongoing assessment",
+    "definitionZh": "形成性的；塑造性的",
+    "examples": [
+      "Formative assessments help teachers adjust instruction throughout the course.",
+      "Her formative years at university shaped her career path."
+    ],
+    "collocations": [
+      "formative assessment",
+      "formative evaluation",
+      "formative feedback"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-summative",
+    "word": "summative",
+    "phonetic": "/ˈsʌmətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a final assessment that evaluates learning at the end of a period",
+    "definitionZh": "终结性的；总结性的",
+    "examples": [
+      "The summative exam covers all material from the entire course.",
+      "Summative assessments determine whether students have met learning goals."
+    ],
+    "collocations": [
+      "summative assessment",
+      "summative evaluation",
+      "summative test"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plagiarize",
+    "word": "plagiarize",
+    "phonetic": "/ˈpleɪdʒəraɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to use someone else's work or ideas without proper attribution",
+    "definitionZh": "剽窃；抄袭",
+    "examples": [
+      "Students who plagiarize risk expulsion from the university.",
+      "She was accused of plagiarizing several paragraphs from an online article."
+    ],
+    "collocations": [
+      "plagiarize someone's work",
+      "accused of plagiarizing"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abstract-noun",
+    "word": "abstract",
+    "phonetic": "/ˈæbstrækt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a brief summary of a research paper or academic article",
+    "definitionZh": "摘要",
+    "examples": [
+      "The abstract should summarize the main findings of the study.",
+      "Readers often decide whether to read a paper based on its abstract."
+    ],
+    "collocations": [
+      "write an abstract",
+      "paper abstract",
+      "research abstract"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-appendix",
+    "word": "appendix",
+    "phonetic": "/əˈpendɪks/",
+    "partOfSpeech": "noun",
+    "definitionEn": "supplementary material at the end of a book or document",
+    "definitionZh": "附录",
+    "examples": [
+      "The raw data can be found in the appendix of the report.",
+      "She included the survey questionnaire as an appendix to her thesis."
+    ],
+    "collocations": [
+      "in the appendix",
+      "appendix section",
+      "refer to the appendix"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peer-review",
+    "word": "peer review",
+    "phonetic": "/pɪə rɪˈvjuː/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "evaluation of academic work by experts in the same field",
+    "definitionZh": "同行评审",
+    "examples": [
+      "The article underwent rigorous peer review before publication.",
+      "Peer review ensures the quality and credibility of scientific research."
+    ],
+    "collocations": [
+      "peer review process",
+      "undergo peer review",
+      "peer-reviewed journal"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hypothesis-noun",
+    "word": "hypothesize",
+    "phonetic": "/haɪˈpɒθəsaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to propose an explanation as a starting point for investigation",
+    "definitionZh": "假设；假定",
+    "examples": [
+      "The researchers hypothesized that sleep deprivation affects memory.",
+      "We hypothesize that the new method will yield better results."
+    ],
+    "collocations": [
+      "hypothesize that",
+      "hypothesize about"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation-chapter",
+    "word": "chapter",
+    "phonetic": "/ˈtʃæptər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a main division of a book, thesis, or lengthy document",
+    "definitionZh": "章节",
+    "examples": [
+      "Each chapter of the dissertation addresses a different research question.",
+      "The professor assigned three chapters for next week's reading."
+    ],
+    "collocations": [
+      "chapter outline",
+      "book chapter",
+      "opening chapter"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-colloquium",
+    "word": "colloquium",
+    "phonetic": "/kəˈləʊkwiəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an academic conference or seminar for discussion of a specific topic",
+    "definitionZh": "学术研讨会",
+    "examples": [
+      "The department held a colloquium on modern literary theory.",
+      "Attendance at the weekly colloquium is required for graduate students."
+    ],
+    "collocations": [
+      "attend a colloquium",
+      "department colloquium",
+      "research colloquium"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-symposium",
+    "word": "symposium",
+    "phonetic": "/sɪmˈpəʊziəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal meeting at which experts discuss a particular subject",
+    "definitionZh": "专题讨论会；研讨会",
+    "examples": [
+      "The international symposium attracted scholars from over twenty countries.",
+      "She presented her findings at the annual symposium on climate change."
+    ],
+    "collocations": [
+      "academic symposium",
+      "international symposium",
+      "hold a symposium"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-accredit",
+    "word": "accredit",
+    "phonetic": "/əˈkredɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to officially recognize an institution as meeting certain standards",
+    "definitionZh": "认证；授权",
+    "examples": [
+      "The university was accredited by the national education board.",
+      "Only accredited programs qualify for government funding."
+    ],
+    "collocations": [
+      "accredit a program",
+      "accredited institution",
+      "nationally accredited"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thesis-statement",
+    "word": "thesis statement",
+    "phonetic": "/ˈθiːsɪs ˈsteɪtmənt/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a sentence that expresses the main argument of an essay or paper",
+    "definitionZh": "论题陈述；中心论点",
+    "examples": [
+      "A strong thesis statement guides the entire essay.",
+      "The professor asked students to revise their thesis statements."
+    ],
+    "collocations": [
+      "write a thesis statement",
+      "clear thesis statement",
+      "strong thesis statement"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paraphrase",
+    "word": "paraphrase",
+    "phonetic": "/ˈpærəfreɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to express the meaning of something using different words",
+    "definitionZh": "改述；释义",
+    "examples": [
+      "You should paraphrase the source material rather than copying it directly.",
+      "She paraphrased the author's argument in her own words."
+    ],
+    "collocations": [
+      "paraphrase a passage",
+      "paraphrase correctly",
+      "paraphrase the text"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cohort",
+    "word": "cohort",
+    "phonetic": "/ˈkəʊhɔːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of students who enter and progress through a program together",
+    "definitionZh": "同期学员；同批学生",
+    "examples": [
+      "Each cohort consists of approximately thirty students.",
+      "She bonded with her cohort during the orientation week."
+    ],
+    "collocations": [
+      "student cohort",
+      "cohort study",
+      "join a cohort"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-curriculum-vitae",
+    "word": "curriculum vitae",
+    "phonetic": "/kəˌrɪkjʊləm ˈviːtaɪ/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a detailed document of a person's educational and professional history",
+    "definitionZh": "个人简历（学术用）",
+    "examples": [
+      "Applicants must submit a curriculum vitae along with their cover letter.",
+      "Her curriculum vitae listed over twenty published papers."
+    ],
+    "collocations": [
+      "submit a curriculum vitae",
+      "update your CV",
+      "academic CV"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tenure-track",
+    "word": "tenure track",
+    "phonetic": "/ˈtenjə træk/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a career path leading to a permanent academic position",
+    "definitionZh": "终身教职轨道",
+    "examples": [
+      "She accepted a tenure-track position at the university.",
+      "Tenure-track professors are expected to publish regularly."
+    ],
+    "collocations": [
+      "tenure-track position",
+      "tenure-track faculty",
+      "on the tenure track"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-matriculate",
+    "word": "matriculate",
+    "phonetic": "/məˈtrɪkjʊleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to formally enroll as a student at a college or university",
+    "definitionZh": "正式入学注册",
+    "examples": [
+      "Students must matriculate before the start of the academic year.",
+      "She matriculated at Oxford in September."
+    ],
+    "collocations": [
+      "matriculate at a university",
+      "newly matriculated students"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-expository",
+    "word": "expository",
+    "phonetic": "/ɪkˈspɒzɪtəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "intended to explain or describe something in a clear and logical way",
+    "definitionZh": "说明性的；阐述性的",
+    "examples": [
+      "The assignment required students to write an expository essay.",
+      "Expository writing presents facts without personal opinions."
+    ],
+    "collocations": [
+      "expository essay",
+      "expository writing",
+      "expository text"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-persuasive",
+    "word": "persuasive",
+    "phonetic": "/pəˈsweɪsɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "good at convincing someone to do or believe something",
+    "definitionZh": "有说服力的",
+    "examples": [
+      "She wrote a persuasive essay arguing for renewable energy.",
+      "His persuasive arguments won the debate competition."
+    ],
+    "collocations": [
+      "persuasive essay",
+      "persuasive argument",
+      "persuasive writing"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-argumentative",
+    "word": "argumentative",
+    "phonetic": "/ˌɑːɡjʊˈmentətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "presenting reasons for or against something in a structured way",
+    "definitionZh": "论证性的；好争辩的",
+    "examples": [
+      "An argumentative essay requires evidence to support each claim.",
+      "The student adopted an argumentative approach in her research paper."
+    ],
+    "collocations": [
+      "argumentative essay",
+      "argumentative writing",
+      "argumentative tone"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-empirical-adj",
+    "word": "empirically",
+    "phonetic": "/ɪmˈpɪrɪkəli/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in a way that is based on observation or experiment rather than theory",
+    "definitionZh": "以经验为依据地；实证地",
+    "examples": [
+      "The theory has been empirically tested in several studies.",
+      "Claims must be empirically verified before being accepted."
+    ],
+    "collocations": [
+      "empirically tested",
+      "empirically verified",
+      "empirically supported"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-seminar-room",
+    "word": "seminar room",
+    "phonetic": "/ˈsemɪnɑː ruːm/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a small classroom designed for group discussions and presentations",
+    "definitionZh": "研讨室",
+    "examples": [
+      "The seminar room was equipped with a projector and whiteboard.",
+      "Students gathered in the seminar room for the weekly discussion."
+    ],
+    "collocations": [
+      "book a seminar room",
+      "seminar room discussion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-keynote",
+    "word": "keynote",
+    "phonetic": "/ˈkiːnəʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the main speech or presentation at a conference or event",
+    "definitionZh": "主题演讲",
+    "examples": [
+      "The keynote was delivered by a Nobel Prize-winning scientist.",
+      "Her keynote address set the tone for the entire conference."
+    ],
+    "collocations": [
+      "keynote speaker",
+      "keynote address",
+      "deliver a keynote"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-discourse",
+    "word": "discourse",
+    "phonetic": "/ˈdɪskɔːs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "written or spoken communication on a subject, especially formal discussion",
+    "definitionZh": "话语；论述",
+    "examples": [
+      "Academic discourse requires precise language and logical structure.",
+      "The discourse on education reform has intensified in recent years."
+    ],
+    "collocations": [
+      "academic discourse",
+      "discourse analysis",
+      "public discourse"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pedagogue",
+    "word": "pedagogue",
+    "phonetic": "/ˈpedəɡɒɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a teacher, especially a strict or formal one",
+    "definitionZh": "教育者；教师",
+    "examples": [
+      "The pedagogue insisted on discipline and structured learning.",
+      "Great pedagogues inspire students beyond the classroom."
+    ],
+    "collocations": [
+      "strict pedagogue",
+      "experienced pedagogue"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-didactic",
+    "word": "didactic",
+    "phonetic": "/daɪˈdæktɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "intended to teach or instruct, especially in a moral sense",
+    "definitionZh": "教诲的；说教的",
+    "examples": [
+      "The novel has a strongly didactic tone.",
+      "Didactic materials should engage students rather than bore them."
+    ],
+    "collocations": [
+      "didactic approach",
+      "didactic materials",
+      "didactic purpose"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-quantitative",
+    "word": "quantitative",
+    "phonetic": "/ˈkwɒntɪtətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or measured by quantity or numerical data",
+    "definitionZh": "定量的；数量的",
+    "examples": [
+      "The study used quantitative methods to analyze the survey data.",
+      "Quantitative research often involves statistical analysis."
+    ],
+    "collocations": [
+      "quantitative research",
+      "quantitative analysis",
+      "quantitative data"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-qualitative",
+    "word": "qualitative",
+    "phonetic": "/ˈkwɒlɪtətɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or measured by quality rather than quantity",
+    "definitionZh": "定性的；质的",
+    "examples": [
+      "Qualitative research explores people's experiences and perspectives.",
+      "The study combined qualitative and quantitative approaches."
+    ],
+    "collocations": [
+      "qualitative research",
+      "qualitative analysis",
+      "qualitative data"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-correlate-b4",
+    "word": "correlation",
+    "phonetic": "/ˌkɒrəˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mutual relationship between two or more things",
+    "definitionZh": "相关性",
+    "examples": [
+      "There is a strong correlation between study hours and exam scores.",
+      "The research found no significant correlation between the two variables."
+    ],
+    "collocations": [
+      "positive correlation",
+      "strong correlation",
+      "correlation between"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-variable",
+    "word": "variable",
+    "phonetic": "/ˈveəriəbl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a factor that can change and may affect the outcome of an experiment",
+    "definitionZh": "变量",
+    "examples": [
+      "The researchers controlled for all extraneous variables.",
+      "Temperature was the independent variable in the experiment."
+    ],
+    "collocations": [
+      "independent variable",
+      "dependent variable",
+      "control variable"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sample-size",
+    "word": "sample size",
+    "phonetic": "/ˈsɑːmpl saɪz/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "the number of participants or observations in a study",
+    "definitionZh": "样本量",
+    "examples": [
+      "A larger sample size increases the reliability of the results.",
+      "The study was limited by its small sample size."
+    ],
+    "collocations": [
+      "large sample size",
+      "adequate sample size",
+      "determine the sample size"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paradigm",
+    "word": "paradigm",
+    "phonetic": "/ˈpærədaɪm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a typical example or pattern of something; a model or framework",
+    "definitionZh": "范式；典范",
+    "examples": [
+      "The discovery led to a paradigm shift in modern physics.",
+      "Each research paradigm has its own set of assumptions and methods."
+    ],
+    "collocations": [
+      "paradigm shift",
+      "research paradigm",
+      "new paradigm"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-synopsis-noun",
+    "word": "synopsis",
+    "phonetic": "/sɪˈnɒpsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a brief summary of the main points of a text or presentation",
+    "definitionZh": "概要；提要",
+    "examples": [
+      "Please provide a synopsis of the research paper.",
+      "The synopsis gave readers a quick overview of the book's plot."
+    ],
+    "collocations": [
+      "brief synopsis",
+      "plot synopsis",
+      "write a synopsis"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-annotated",
+    "word": "annotated",
+    "phonetic": "/ˈænəteɪtɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having notes or comments added for explanation",
+    "definitionZh": "带注释的",
+    "examples": [
+      "The annotated bibliography included a summary of each source.",
+      "She submitted an annotated version of the primary text."
+    ],
+    "collocations": [
+      "annotated bibliography",
+      "annotated edition",
+      "annotated text"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-corroborate",
+    "word": "corroborate",
+    "phonetic": "/kəˈrɒbəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to confirm or support with evidence or authority",
+    "definitionZh": "证实；佐证",
+    "examples": [
+      "The witness's testimony corroborated the defendant's alibi.",
+      "Additional experiments corroborated the initial findings."
+    ],
+    "collocations": [
+      "corroborate evidence",
+      "corroborate findings",
+      "corroborate a claim"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-postulate",
+    "word": "postulate",
+    "phonetic": "/ˈpɒstjʊleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to suggest or assume the existence or truth of something as a basis for reasoning",
+    "definitionZh": "假定；假设",
+    "examples": [
+      "The scientist postulated a new theory of particle behavior.",
+      "It is postulated that early childhood education improves literacy rates."
+    ],
+    "collocations": [
+      "postulate a theory",
+      "postulate that"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-infer",
+    "word": "infer",
+    "phonetic": "/ɪnˈfɜːr/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to conclude from evidence or reasoning rather than explicit statement",
+    "definitionZh": "推断；推论",
+    "examples": [
+      "From the data, we can infer that the treatment was effective.",
+      "The reader is left to infer the character's true motives."
+    ],
+    "collocations": [
+      "infer from",
+      "infer that",
+      "reasonably infer"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deduce",
+    "word": "deduce",
+    "phonetic": "/dɪˈdjuːs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to arrive at a conclusion by logical reasoning from evidence",
+    "definitionZh": "推演；演绎",
+    "examples": [
+      "From the clues provided, the detective was able to deduce the suspect's identity.",
+      "We can deduce the formula from first principles."
+    ],
+    "collocations": [
+      "deduce from",
+      "deduce that",
+      "logically deduce"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prerequisite-noun",
+    "word": "prerequisite",
+    "phonetic": "/priːˈrekwɪzɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a course or condition required before another can be taken",
+    "definitionZh": "先决条件；先修课",
+    "examples": [
+      "Calculus I is a prerequisite for Calculus II.",
+      "Meeting the language prerequisite is necessary for admission."
+    ],
+    "collocations": [
+      "course prerequisite",
+      "prerequisite for",
+      "meet the prerequisite"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-elective-noun",
+    "word": "elective course",
+    "phonetic": "/ɪˈlektɪv kɔːs/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a course that a student can choose to take, not mandatory",
+    "definitionZh": "选修课",
+    "examples": [
+      "She chose art history as her elective course.",
+      "Students must take at least three elective courses to graduate."
+    ],
+    "collocations": [
+      "take an elective course",
+      "popular elective course"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compulsory-adj",
+    "word": "compulsory course",
+    "phonetic": "/kəmˈpʌlsəri kɔːs/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a course that students are required to take",
+    "definitionZh": "必修课",
+    "examples": [
+      "English is a compulsory course for all first-year students.",
+      "The university reduced the number of compulsory courses in its new curriculum."
+    ],
+    "collocations": [
+      "compulsory course requirement",
+      "complete compulsory courses"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation-advisor",
+    "word": "dissertation advisor",
+    "phonetic": "/ˌdɪsəˈteɪʃən ədˈvaɪzər/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a faculty member who guides a student through their doctoral research",
+    "definitionZh": "论文导师",
+    "examples": [
+      "Her dissertation advisor provided invaluable feedback on her research design.",
+      "Choosing the right dissertation advisor is crucial for academic success."
+    ],
+    "collocations": [
+      "meet with dissertation advisor",
+      "dissertation advisor feedback"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-provost",
+    "word": "provost",
+    "phonetic": "/ˈprɒvəst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a senior academic administrator in a university",
+    "definitionZh": "教务长",
+    "examples": [
+      "The provost announced the new academic policies.",
+      "The provost oversees all academic programs at the university."
+    ],
+    "collocations": [
+      "university provost",
+      "provost office",
+      "provost's decision"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bursar",
+    "word": "bursar",
+    "phonetic": "/ˈbɜːsər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an official in charge of finances at a college or university",
+    "definitionZh": "财务主管；司库",
+    "examples": [
+      "Students should contact the bursar's office for billing inquiries.",
+      "The bursar handles tuition payments and financial records."
+    ],
+    "collocations": [
+      "bursar's office",
+      "university bursar"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation-committee",
+    "word": "dissertation committee",
+    "phonetic": "/ˌdɪsəˈteɪʃən kəˈmɪti/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a group of professors who oversee and evaluate a doctoral dissertation",
+    "definitionZh": "论文委员会",
+    "examples": [
+      "The dissertation committee approved her research proposal.",
+      "Each member of the dissertation committee offered constructive criticism."
+    ],
+    "collocations": [
+      "dissertation committee members",
+      "form a dissertation committee"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-monograph",
+    "word": "monograph",
+    "phonetic": "/ˈmɒnəɡrɑːf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a detailed scholarly study on a single specialized subject",
+    "definitionZh": "专著；专题论文",
+    "examples": [
+      "She published a monograph on Victorian literature.",
+      "The monograph was well-received by the academic community."
+    ],
+    "collocations": [
+      "publish a monograph",
+      "academic monograph",
+      "research monograph"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-periodical",
+    "word": "periodical",
+    "phonetic": "/ˌpɪəriˈɒdɪkəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a magazine or journal published at regular intervals",
+    "definitionZh": "期刊",
+    "examples": [
+      "The library subscribes to several academic periodicals.",
+      "Her article appeared in a leading periodical on linguistics."
+    ],
+    "collocations": [
+      "academic periodical",
+      "periodical publication",
+      "subscribe to a periodical"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-endnote",
+    "word": "endnote",
+    "phonetic": "/ˈendnəʊt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a note placed at the end of a text providing additional information",
+    "definitionZh": "尾注",
+    "examples": [
+      "The endnotes provided detailed references for each chapter.",
+      "She preferred using endnotes rather than footnotes for a cleaner page layout."
+    ],
+    "collocations": [
+      "add endnotes",
+      "endnote section",
+      "detailed endnotes"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-abstract-concept",
+    "word": "abstraction",
+    "phonetic": "/æbˈstrækʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process of considering something independently of its specific instances",
+    "definitionZh": "抽象概念；抽象化",
+    "examples": [
+      "The paper discussed the abstraction of data in computer science.",
+      "Philosophy often deals with high levels of abstraction."
+    ],
+    "collocations": [
+      "level of abstraction",
+      "data abstraction",
+      "high abstraction"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-empiricism",
+    "word": "empiricism",
+    "phonetic": "/ɪmˈpɪrɪsɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the theory that knowledge comes primarily from sensory experience",
+    "definitionZh": "经验主义",
+    "examples": [
+      "Empiricism emphasizes observation and experiment over pure reasoning.",
+      "British empiricism had a profound influence on modern science."
+    ],
+    "collocations": [
+      "British empiricism",
+      "logical empiricism",
+      "empiricism and rationalism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rationalism",
+    "word": "rationalism",
+    "phonetic": "/ˈræʃənəlɪzəm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the theory that reason is the primary source of knowledge",
+    "definitionZh": "理性主义",
+    "examples": [
+      "Rationalism holds that some knowledge is innate and not derived from experience.",
+      "Descartes is often considered the father of modern rationalism."
+    ],
+    "collocations": [
+      "philosophical rationalism",
+      "rationalism vs empiricism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grading-scale",
+    "word": "grading scale",
+    "phonetic": "/ˈɡreɪdɪŋ skeɪl/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a system used to evaluate and classify student performance",
+    "definitionZh": "评分等级标准",
+    "examples": [
+      "The university uses a 4.0 grading scale.",
+      "Different countries use different grading scales."
+    ],
+    "collocations": [
+      "letter grading scale",
+      "numerical grading scale"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oral-exam",
+    "word": "oral examination",
+    "phonetic": "/ˈɔːrəl ɪɡˌzæmɪˈneɪʃən/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "an exam conducted through spoken questions and answers",
+    "definitionZh": "口试",
+    "examples": [
+      "The oral examination tested students' ability to explain concepts clearly.",
+      "She was nervous about her oral examination in French."
+    ],
+    "collocations": [
+      "pass the oral examination",
+      "oral examination panel"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation-abstract",
+    "word": "dissertation abstract",
+    "phonetic": "/ˌdɪsəˈteɪʃən ˈæbstrækt/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a concise summary of a doctoral dissertation",
+    "definitionZh": "论文摘要",
+    "examples": [
+      "The dissertation abstract must not exceed 350 words.",
+      "She revised her dissertation abstract several times before submission."
+    ],
+    "collocations": [
+      "write a dissertation abstract",
+      "dissertation abstract guidelines"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-extrapolate",
+    "word": "extrapolate",
+    "phonetic": "/ɪkˈstræpəleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to extend known information to estimate unknown data or predict trends",
+    "definitionZh": "推断；外推",
+    "examples": [
+      "We can extrapolate future trends from the current data.",
+      "It would be unwise to extrapolate too far from such limited evidence."
+    ],
+    "collocations": [
+      "extrapolate from",
+      "extrapolate data",
+      "extrapolate trends"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-interpolate",
+    "word": "interpolate",
+    "phonetic": "/ɪnˈtɜːpəleɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to insert or estimate values between two known data points",
+    "definitionZh": "插值；内插",
+    "examples": [
+      "The software can interpolate missing values in the dataset.",
+      "Researchers interpolated the data to fill gaps in the time series."
+    ],
+    "collocations": [
+      "interpolate data",
+      "interpolate between",
+      "linear interpolation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-synthesize",
+    "word": "synthesize",
+    "phonetic": "/ˈsɪnθəsaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to combine different ideas or information into a coherent whole",
+    "definitionZh": "综合；合成",
+    "examples": [
+      "The literature review synthesizes findings from multiple studies.",
+      "Students must learn to synthesize information from various sources."
+    ],
+    "collocations": [
+      "synthesize information",
+      "synthesize research",
+      "synthesize data"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deconstruct",
+    "word": "deconstruct",
+    "phonetic": "/ˌdiːkənˈstrʌkt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to analyze something by breaking it down into its component parts",
+    "definitionZh": "解构",
+    "examples": [
+      "The professor asked students to deconstruct the argument in the article.",
+      "Literary critics deconstruct texts to reveal underlying assumptions."
+    ],
+    "collocations": [
+      "deconstruct an argument",
+      "deconstruct a text",
+      "deconstruct meaning"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-elucidate",
+    "word": "elucidate",
+    "phonetic": "/ɪˈluːsɪdeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something clear by explaining it in more detail",
+    "definitionZh": "阐明；说明",
+    "examples": [
+      "The professor elucidated the complex theory with simple examples.",
+      "The report aims to elucidate the causes of the financial crisis."
+    ],
+    "collocations": [
+      "elucidate a point",
+      "elucidate the meaning",
+      "further elucidate"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-substantiate",
+    "word": "substantiate",
+    "phonetic": "/səbˈstænʃieɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to provide evidence to support or prove a claim",
+    "definitionZh": "证实；证明",
+    "examples": [
+      "The author failed to substantiate her claims with reliable data.",
+      "Further research is needed to substantiate these preliminary findings."
+    ],
+    "collocations": [
+      "substantiate a claim",
+      "substantiate evidence",
+      "substantiate findings"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rebut",
+    "word": "rebut",
+    "phonetic": "/rɪˈbʌt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to claim or prove that evidence or an argument is false",
+    "definitionZh": "反驳；驳斥",
+    "examples": [
+      "The researcher rebutted the criticism with new experimental data.",
+      "It is important to rebut opposing arguments in a persuasive essay."
+    ],
+    "collocations": [
+      "rebut an argument",
+      "rebut a claim",
+      "rebut criticism"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-connotation",
+    "word": "connotation",
+    "phonetic": "/ˌkɒnəˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an implied or associated meaning of a word beyond its literal definition",
+    "definitionZh": "内涵意义；隐含意义",
+    "examples": [
+      "The word 'home' has warm connotations of safety and comfort.",
+      "Understanding connotation is essential for literary analysis."
+    ],
+    "collocations": [
+      "positive connotation",
+      "negative connotation",
+      "cultural connotation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-denotation",
+    "word": "denotation",
+    "phonetic": "/ˌdiːnəʊˈteɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the literal or dictionary meaning of a word",
+    "definitionZh": "字面意义",
+    "examples": [
+      "The denotation of 'rose' is a type of flower.",
+      "Students should distinguish between the denotation and connotation of words."
+    ],
+    "collocations": [
+      "literal denotation",
+      "denotation and connotation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-taxonomy",
+    "word": "taxonomy",
+    "phonetic": "/tækˈsɒnəmi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of classification, especially in science or education",
+    "definitionZh": "分类法；分类学",
+    "examples": [
+      "Bloom's taxonomy classifies educational objectives into six levels.",
+      "The taxonomy of living organisms is fundamental to biology."
+    ],
+    "collocations": [
+      "Bloom's taxonomy",
+      "biological taxonomy",
+      "classification taxonomy"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-epistemology",
+    "word": "epistemology",
+    "phonetic": "/ɪˌpɪstɪˈmɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of philosophy concerned with the nature and scope of knowledge",
+    "definitionZh": "认识论",
+    "examples": [
+      "Epistemology asks how we know what we know.",
+      "The course covers epistemology, ethics, and logic."
+    ],
+    "collocations": [
+      "social epistemology",
+      "epistemology of science"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ontology",
+    "word": "ontology",
+    "phonetic": "/ɒnˈtɒlədʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the branch of philosophy dealing with the nature of being and existence",
+    "definitionZh": "本体论",
+    "examples": [
+      "Ontology explores questions about what exists in the world.",
+      "In computer science, an ontology defines the categories within a domain."
+    ],
+    "collocations": [
+      "philosophical ontology",
+      "ontology and epistemology"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pedagogy-study",
+    "word": "pedagogical",
+    "phonetic": "/ˌpedəˈɡɒdʒɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the methods and practice of teaching",
+    "definitionZh": "教学法的；教育学的",
+    "examples": [
+      "The workshop focused on pedagogical strategies for online teaching.",
+      "Her pedagogical approach emphasizes critical thinking."
+    ],
+    "collocations": [
+      "pedagogical approach",
+      "pedagogical methods",
+      "pedagogical innovation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-heuristic",
+    "word": "heuristic",
+    "phonetic": "/hjʊˈrɪstɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a practical method of learning through trial, experimentation, or discovery",
+    "definitionZh": "启发式的",
+    "examples": [
+      "The teacher used a heuristic approach to encourage problem-solving.",
+      "Heuristic methods are often used when exact solutions are impractical."
+    ],
+    "collocations": [
+      "heuristic approach",
+      "heuristic method",
+      "heuristic learning"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rubric-assessment",
+    "word": "assessment criteria",
+    "phonetic": "/əˈsesmənt kraɪˈtɪəriə/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "the standards used to evaluate student performance in an assignment",
+    "definitionZh": "评估标准",
+    "examples": [
+      "The assessment criteria were shared with students at the start of the project.",
+      "Clear assessment criteria help students understand expectations."
+    ],
+    "collocations": [
+      "meet assessment criteria",
+      "defined assessment criteria"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-benchmark",
+    "word": "benchmark",
+    "phonetic": "/ˈbentʃmɑːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a standard or reference point against which things can be compared",
+    "definitionZh": "基准；标杆",
+    "examples": [
+      "The national exam serves as a benchmark for student achievement.",
+      "The school set new benchmarks for academic performance."
+    ],
+    "collocations": [
+      "set a benchmark",
+      "benchmark test",
+      "performance benchmark"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-analytic",
+    "word": "analytic",
+    "phonetic": "/ˌænəˈlɪtɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "using analysis or logical reasoning to examine something",
+    "definitionZh": "分析的",
+    "examples": [
+      "An analytic essay breaks down a complex topic into smaller parts.",
+      "She has strong analytic skills that aid her research."
+    ],
+    "collocations": [
+      "analytic skills",
+      "analytic thinking",
+      "analytic approach"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deductive",
+    "word": "deductive",
+    "phonetic": "/dɪˈdʌktɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "reasoning from general principles to specific conclusions",
+    "definitionZh": "演绎的",
+    "examples": [
+      "Deductive reasoning starts with a general premise and arrives at a specific conclusion.",
+      "The detective used deductive logic to solve the case."
+    ],
+    "collocations": [
+      "deductive reasoning",
+      "deductive logic",
+      "deductive approach"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-inductive",
+    "word": "inductive",
+    "phonetic": "/ɪnˈdʌktɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "reasoning from specific observations to broader generalizations",
+    "definitionZh": "归纳的",
+    "examples": [
+      "Inductive reasoning moves from specific cases to a general theory.",
+      "The study used an inductive approach to develop its theoretical framework."
+    ],
+    "collocations": [
+      "inductive reasoning",
+      "inductive approach",
+      "inductive method"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-seminal",
+    "word": "seminal",
+    "phonetic": "/ˈsemɪnəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "strongly influencing later developments; highly original and important",
+    "definitionZh": "开创性的；有重大影响的",
+    "examples": [
+      "Darwin's seminal work on evolution changed the course of biology.",
+      "The professor's seminal paper is still widely cited today."
+    ],
+    "collocations": [
+      "seminal work",
+      "seminal paper",
+      "seminal contribution"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canonical",
+    "word": "canonical",
+    "phonetic": "/kəˈnɒnɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "accepted as authoritative or standard in a particular field",
+    "definitionZh": "经典的；权威的",
+    "examples": [
+      "Shakespeare's plays are part of the canonical works of English literature.",
+      "The canonical approach to this problem is well documented."
+    ],
+    "collocations": [
+      "canonical text",
+      "canonical work",
+      "canonical form"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-holistic",
+    "word": "holistic",
+    "phonetic": "/həʊˈlɪstɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "considering the whole rather than just individual parts",
+    "definitionZh": "整体的；全面的",
+    "examples": [
+      "The university takes a holistic approach to student admissions.",
+      "Holistic assessment considers all aspects of a student's development."
+    ],
+    "collocations": [
+      "holistic approach",
+      "holistic assessment",
+      "holistic view"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-criterion-referenced",
+    "word": "criterion-referenced",
+    "phonetic": "/kraɪˈtɪəriən ˈrefərənst/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "measuring performance against a fixed set of standards",
+    "definitionZh": "标准参照的",
+    "examples": [
+      "Criterion-referenced tests evaluate whether students have mastered specific skills.",
+      "The course uses criterion-referenced assessment rather than grading on a curve."
+    ],
+    "collocations": [
+      "criterion-referenced test",
+      "criterion-referenced assessment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-norm-referenced",
+    "word": "norm-referenced",
+    "phonetic": "/nɔːm ˈrefərənst/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "measuring performance relative to other test-takers",
+    "definitionZh": "常模参照的",
+    "examples": [
+      "Standardized tests are typically norm-referenced.",
+      "A norm-referenced test ranks students against their peers."
+    ],
+    "collocations": [
+      "norm-referenced test",
+      "norm-referenced assessment"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation-defense",
+    "word": "viva voce",
+    "phonetic": "/ˌvaɪvə ˈvəʊtʃi/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "an oral examination, especially for an academic qualification",
+    "definitionZh": "口头考试（尤指论文答辩）",
+    "examples": [
+      "The viva voce lasted nearly three hours.",
+      "He prepared extensively for his viva voce examination."
+    ],
+    "collocations": [
+      "viva voce examination",
+      "pass the viva voce"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-matriculation",
+    "word": "matriculation",
+    "phonetic": "/məˌtrɪkjʊˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the formal process of enrolling at a college or university",
+    "definitionZh": "入学注册",
+    "examples": [
+      "Matriculation takes place during the first week of September.",
+      "The matriculation ceremony welcomed over a thousand new students."
+    ],
+    "collocations": [
+      "matriculation ceremony",
+      "matriculation process",
+      "matriculation date"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-commencement-ceremony",
+    "word": "commencement ceremony",
+    "phonetic": "/kəˈmensmənt ˈserɪməni/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a graduation ceremony at a school or university",
+    "definitionZh": "毕业典礼",
+    "examples": [
+      "The commencement ceremony was held in the main auditorium.",
+      "Parents traveled from across the country to attend the commencement ceremony."
+    ],
+    "collocations": [
+      "attend the commencement ceremony",
+      "annual commencement ceremony"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-valedictory",
+    "word": "valedictory",
+    "phonetic": "/ˌvælɪˈdɪktəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "serving as a farewell, especially at a graduation ceremony",
+    "definitionZh": "告别的；毕业致辞的",
+    "examples": [
+      "She delivered the valedictory speech at the graduation.",
+      "The valedictory address was both inspiring and emotional."
+    ],
+    "collocations": [
+      "valedictory speech",
+      "valedictory address"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-magna-cum-laude",
+    "word": "magna cum laude",
+    "phonetic": "/ˌmæɡnə kʌm ˈlɔːdi/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "with great honor, a distinction for high academic achievement",
+    "definitionZh": "优等成绩（拉丁文荣誉称号）",
+    "examples": [
+      "She graduated magna cum laude from Harvard University.",
+      "Earning magna cum laude requires a GPA above 3.7."
+    ],
+    "collocations": [
+      "graduate magna cum laude",
+      "magna cum laude honors"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-summa-cum-laude",
+    "word": "summa cum laude",
+    "phonetic": "/ˌsʊmə kʌm ˈlɔːdi/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "with highest honor, the top academic distinction",
+    "definitionZh": "最优等成绩（最高荣誉称号）",
+    "examples": [
+      "Only two students graduated summa cum laude that year.",
+      "Achieving summa cum laude requires near-perfect grades."
+    ],
+    "collocations": [
+      "graduate summa cum laude",
+      "summa cum laude distinction"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cum-laude",
+    "word": "cum laude",
+    "phonetic": "/kʌm ˈlɔːdi/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "with honor, an academic distinction for above-average achievement",
+    "definitionZh": "荣誉毕业",
+    "examples": [
+      "He graduated cum laude with a degree in economics.",
+      "The cum laude designation appears on the diploma."
+    ],
+    "collocations": [
+      "graduate cum laude",
+      "cum laude honors"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-interdisciplinary",
+    "word": "interdisciplinary",
+    "phonetic": "/ˌɪntədɪsɪˈplɪnəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "involving two or more academic disciplines or fields of study",
+    "definitionZh": "跨学科的",
+    "examples": [
+      "The interdisciplinary program combines biology and computer science.",
+      "Interdisciplinary research often produces innovative solutions."
+    ],
+    "collocations": [
+      "interdisciplinary research",
+      "interdisciplinary approach",
+      "interdisciplinary studies"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-multidisciplinary",
+    "word": "multidisciplinary",
+    "phonetic": "/ˌmʌltɪdɪsɪˈplɪnəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "involving several academic disciplines working on a common problem",
+    "definitionZh": "多学科的",
+    "examples": [
+      "The project requires a multidisciplinary team of engineers and designers.",
+      "Multidisciplinary courses give students a broader perspective."
+    ],
+    "collocations": [
+      "multidisciplinary team",
+      "multidisciplinary approach",
+      "multidisciplinary research"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cross-disciplinary",
+    "word": "cross-disciplinary",
+    "phonetic": "/krɒs dɪsɪˈplɪnəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to or bridging more than one academic discipline",
+    "definitionZh": "跨领域的",
+    "examples": [
+      "The conference encourages cross-disciplinary dialogue between arts and sciences.",
+      "Cross-disciplinary thinking fosters creativity and innovation."
+    ],
+    "collocations": [
+      "cross-disciplinary collaboration",
+      "cross-disciplinary research"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dissertation-topic",
+    "word": "research topic",
+    "phonetic": "/rɪˈsɜːtʃ ˈtɒpɪk/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "the specific subject or question that a study investigates",
+    "definitionZh": "研究课题",
+    "examples": [
+      "Choosing a research topic is the first step in writing a thesis.",
+      "Her research topic focuses on bilingual education in primary schools."
+    ],
+    "collocations": [
+      "choose a research topic",
+      "narrow down a research topic"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-literature-review",
+    "word": "literature review",
+    "phonetic": "/ˈlɪtrətʃər rɪˈvjuː/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "a survey and evaluation of existing research on a topic",
+    "definitionZh": "文献综述",
+    "examples": [
+      "The literature review chapter summarizes prior research on the topic.",
+      "A thorough literature review identifies gaps in existing knowledge."
+    ],
+    "collocations": [
+      "conduct a literature review",
+      "comprehensive literature review"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-data-collection",
+    "word": "data collection",
+    "phonetic": "/ˈdeɪtə kəˈlekʃən/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "the systematic process of gathering information for research",
+    "definitionZh": "数据收集",
+    "examples": [
+      "Data collection took six months and involved over 500 participants.",
+      "The researcher used surveys and interviews for data collection."
+    ],
+    "collocations": [
+      "data collection methods",
+      "data collection process"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-control-group",
+    "word": "control group",
+    "phonetic": "/kənˈtrəʊl ɡruːp/",
+    "partOfSpeech": "phrase",
+    "definitionEn": "the group in an experiment that does not receive treatment, used for comparison",
+    "definitionZh": "对照组",
+    "examples": [
+      "The control group received a placebo instead of the actual medication.",
+      "Comparing the results with the control group validated the treatment's effectiveness."
+    ],
+    "collocations": [
+      "control group participants",
+      "control group comparison"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "academic",
+      "education"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

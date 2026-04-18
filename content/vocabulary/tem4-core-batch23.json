@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "vocab-arable",
+    "word": "arable",
+    "phonetic": "/ˈærəbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "suitable for growing crops",
+    "definitionZh": "可耕种的；适于耕作的",
+    "examples": [
+      "Only a small fraction of the desert region is arable land.",
+      "Climate change is reducing the amount of arable land available worldwide."
+    ],
+    "collocations": [
+      "arable land",
+      "arable farming",
+      "arable soil"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-archipelago",
+    "word": "archipelago",
+    "phonetic": "/ˌɑːrkɪˈpeləɡoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group or chain of islands",
+    "definitionZh": "群岛；列岛",
+    "examples": [
+      "Indonesia is the world's largest archipelago, consisting of over 17,000 islands.",
+      "The archipelago's unique ecosystems evolved in geographic isolation."
+    ],
+    "collocations": [
+      "island archipelago",
+      "tropical archipelago",
+      "volcanic archipelago"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-basin",
+    "word": "basin",
+    "phonetic": "/ˈbeɪsən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a natural depression on the earth's surface; the area drained by a river system",
+    "definitionZh": "盆地；流域",
+    "examples": [
+      "The Amazon basin contains the world's largest tropical rainforest.",
+      "The river basin supports agriculture for millions of people."
+    ],
+    "collocations": [
+      "river basin",
+      "drainage basin",
+      "sedimentary basin"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bog",
+    "word": "bog",
+    "phonetic": "/bɒɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of wet muddy ground that is too soft to support a heavy body",
+    "definitionZh": "沼泽；泥潭",
+    "examples": [
+      "Peat bogs store enormous amounts of carbon in their soil.",
+      "The hikers had to navigate carefully around the treacherous bog."
+    ],
+    "collocations": [
+      "peat bog",
+      "boggy ground",
+      "bog land"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-botanical",
+    "word": "botanical",
+    "phonetic": "/bəˈtænɪkəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the study or cultivation of plants",
+    "definitionZh": "植物学的；植物的",
+    "examples": [
+      "The botanical garden houses over 5,000 species of tropical plants.",
+      "Botanical research has led to the discovery of many important medicines."
+    ],
+    "collocations": [
+      "botanical garden",
+      "botanical research",
+      "botanical illustration"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-boulder",
+    "word": "boulder",
+    "phonetic": "/ˈboʊldər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large rock, typically one that has been worn smooth by erosion",
+    "definitionZh": "巨石；大圆石",
+    "examples": [
+      "Glaciers deposited massive boulders across the landscape thousands of years ago.",
+      "A huge boulder blocked the mountain path after the rockslide."
+    ],
+    "collocations": [
+      "large boulder",
+      "granite boulder",
+      "boulder field"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brook",
+    "word": "brook",
+    "phonetic": "/brʊk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small stream",
+    "definitionZh": "小溪；小河",
+    "examples": [
+      "A clear brook ran through the middle of the meadow.",
+      "The children played by the brook, catching tadpoles."
+    ],
+    "collocations": [
+      "babbling brook",
+      "mountain brook",
+      "brook trout"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bushfire",
+    "word": "bushfire",
+    "phonetic": "/ˈbʊʃfaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fire burning in scrub or a forest, especially one that spreads rapidly",
+    "definitionZh": "丛林大火；灌木丛火灾",
+    "examples": [
+      "Australian bushfires in 2020 destroyed millions of hectares of habitat.",
+      "Bushfire prevention includes controlled burns of dry vegetation."
+    ],
+    "collocations": [
+      "bushfire season",
+      "bushfire smoke",
+      "bushfire damage"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canyon",
+    "word": "canyon",
+    "phonetic": "/ˈkænjən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deep gorge, typically one with a river flowing through it",
+    "definitionZh": "峡谷",
+    "examples": [
+      "The Grand Canyon was carved by the Colorado River over millions of years.",
+      "The narrow canyon walls rose hundreds of meters on either side."
+    ],
+    "collocations": [
+      "deep canyon",
+      "river canyon",
+      "canyon walls"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cliff",
+    "word": "cliff",
+    "phonetic": "/klɪf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a steep rock face, especially at the edge of the sea",
+    "definitionZh": "悬崖；峭壁",
+    "examples": [
+      "Seabirds nest on the steep cliffs along the coast.",
+      "The hiker carefully approached the edge of the cliff to admire the view."
+    ],
+    "collocations": [
+      "sea cliff",
+      "cliff edge",
+      "steep cliff"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-conifer",
+    "word": "conifer",
+    "phonetic": "/ˈkɒnɪfər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tree that bears cones and evergreen needle-like or scale-like leaves",
+    "definitionZh": "针叶树",
+    "examples": [
+      "The northern boreal forests are dominated by conifers such as pine and spruce.",
+      "Conifers are well adapted to cold climates and poor soils."
+    ],
+    "collocations": [
+      "conifer forest",
+      "evergreen conifer",
+      "conifer plantation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crater",
+    "word": "crater",
+    "phonetic": "/ˈkreɪtər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large bowl-shaped cavity in the ground, especially one caused by an explosion or impact",
+    "definitionZh": "火山口；弹坑；陨石坑",
+    "examples": [
+      "The volcanic crater lake is a popular tourist attraction.",
+      "The meteor impact left a crater over a mile wide."
+    ],
+    "collocations": [
+      "volcanic crater",
+      "impact crater",
+      "crater lake"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-creek",
+    "word": "creek",
+    "phonetic": "/kriːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a narrow stream or minor tributary of a river",
+    "definitionZh": "小溪；小河",
+    "examples": [
+      "The creek dried up completely during the summer drought.",
+      "Fish populations in the creek declined after the factory opened upstream."
+    ],
+    "collocations": [
+      "mountain creek",
+      "dry creek",
+      "creek bed"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crust",
+    "word": "crust",
+    "phonetic": "/krʌst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the outermost layer of the earth",
+    "definitionZh": "地壳；外壳",
+    "examples": [
+      "Earthquakes occur when sections of the earth's crust shift.",
+      "The oceanic crust is thinner but denser than continental crust."
+    ],
+    "collocations": [
+      "earth's crust",
+      "oceanic crust",
+      "continental crust"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dam",
+    "word": "dam",
+    "phonetic": "/dæm/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a barrier constructed to hold back water and raise its level",
+    "definitionZh": "水坝；堤坝",
+    "examples": [
+      "The dam generates hydroelectric power for the entire province.",
+      "Building the dam disrupted the natural migration of fish species."
+    ],
+    "collocations": [
+      "build a dam",
+      "hydroelectric dam",
+      "dam collapse"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-deciduous",
+    "word": "deciduous",
+    "phonetic": "/dɪˈsɪdʒuəs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "describing a tree or shrub that sheds its leaves annually",
+    "definitionZh": "落叶的",
+    "examples": [
+      "Deciduous forests display spectacular autumn colors before the leaves fall.",
+      "Deciduous trees conserve water by dropping their leaves in winter."
+    ],
+    "collocations": [
+      "deciduous forest",
+      "deciduous tree",
+      "deciduous woodland"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-delta",
+    "word": "delta",
+    "phonetic": "/ˈdeltə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a triangular area of land where a river divides into several smaller rivers before flowing into the sea",
+    "definitionZh": "三角洲",
+    "examples": [
+      "The Nile Delta is one of the most fertile agricultural regions in Africa.",
+      "Rising sea levels threaten low-lying river deltas around the world."
+    ],
+    "collocations": [
+      "river delta",
+      "delta region",
+      "delta formation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dew",
+    "word": "dew",
+    "phonetic": "/djuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "tiny drops of water that form on cool surfaces during the night",
+    "definitionZh": "露水；露珠",
+    "examples": [
+      "The morning dew glistened on the blades of grass.",
+      "In desert environments, dew can be an important source of moisture for plants."
+    ],
+    "collocations": [
+      "morning dew",
+      "dew drops",
+      "dew point"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dike",
+    "word": "dike",
+    "phonetic": "/daɪk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an embankment built to prevent flooding from the sea or a river",
+    "definitionZh": "堤坝；堤防",
+    "examples": [
+      "The Netherlands relies on an extensive system of dikes to prevent flooding.",
+      "The dike was reinforced after the river reached record high levels."
+    ],
+    "collocations": [
+      "sea dike",
+      "river dike",
+      "build a dike"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-estuary",
+    "word": "estuary",
+    "phonetic": "/ˈestʃueri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the tidal mouth of a large river, where the tide meets the stream",
+    "definitionZh": "河口；入海口",
+    "examples": [
+      "Estuaries are important nursery areas for many fish species.",
+      "The estuary provides a rich habitat where freshwater and saltwater mix."
+    ],
+    "collocations": [
+      "river estuary",
+      "estuary habitat",
+      "tidal estuary"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-evergreen",
+    "word": "evergreen",
+    "phonetic": "/ˈevərɡriːn/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to a plant that retains green leaves throughout the year",
+    "definitionZh": "常绿的；常青的",
+    "examples": [
+      "Evergreen forests cover much of the northern latitudes.",
+      "Pine trees are a common type of evergreen tree."
+    ],
+    "collocations": [
+      "evergreen forest",
+      "evergreen tree",
+      "evergreen shrub"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fern",
+    "word": "fern",
+    "phonetic": "/fɜːrn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flowerless plant that has feathery green leaves and reproduces by spores",
+    "definitionZh": "蕨类植物",
+    "examples": [
+      "Ferns thrive in the moist, shady conditions of the forest floor.",
+      "Ancient ferns once dominated the earth's vegetation millions of years ago."
+    ],
+    "collocations": [
+      "tree fern",
+      "fern leaf",
+      "tropical fern"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fjord",
+    "word": "fjord",
+    "phonetic": "/fjɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, narrow, deep inlet of the sea between high cliffs, typically formed by glacial erosion",
+    "definitionZh": "峡湾",
+    "examples": [
+      "Norway's fjords attract millions of tourists each year.",
+      "The glacier carved the deep fjord thousands of years ago."
+    ],
+    "collocations": [
+      "Norwegian fjord",
+      "deep fjord",
+      "fjord landscape"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-foliage",
+    "word": "foliage",
+    "phonetic": "/ˈfoʊliɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the leaves of a plant or tree collectively",
+    "definitionZh": "树叶；叶子（总称）",
+    "examples": [
+      "The autumn foliage in New England attracts visitors from around the world.",
+      "Dense foliage provided shade along the forest path."
+    ],
+    "collocations": [
+      "autumn foliage",
+      "dense foliage",
+      "tropical foliage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gale",
+    "word": "gale",
+    "phonetic": "/ɡeɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a very strong wind",
+    "definitionZh": "大风；强风",
+    "examples": [
+      "The gale uprooted trees and knocked down power lines.",
+      "Ships were warned to stay in port due to gale-force winds."
+    ],
+    "collocations": [
+      "gale-force wind",
+      "gale warning",
+      "severe gale"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gorge",
+    "word": "gorge",
+    "phonetic": "/ɡɔːrdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a narrow valley between hills or mountains, typically with steep rocky walls and a stream running through",
+    "definitionZh": "峡谷；山峡",
+    "examples": [
+      "The river cut a deep gorge through the limestone over millions of years.",
+      "Tourists hiked through the spectacular gorge to see the waterfalls."
+    ],
+    "collocations": [
+      "deep gorge",
+      "river gorge",
+      "gorge walk"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grassland",
+    "word": "grassland",
+    "phonetic": "/ˈɡrɑːslænd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large open area of land covered with grass, especially one used for grazing",
+    "definitionZh": "草原；草地",
+    "examples": [
+      "The African grasslands are home to many large herbivores.",
+      "Converting grassland to farmland reduces natural habitats."
+    ],
+    "collocations": [
+      "tropical grassland",
+      "grassland ecosystem",
+      "grassland species"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gravel",
+    "word": "gravel",
+    "phonetic": "/ˈɡrævəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a loose aggregation of small water-worn or pounded stones",
+    "definitionZh": "砾石；碎石",
+    "examples": [
+      "The riverbed was covered with smooth gravel.",
+      "Salmon lay their eggs in shallow gravel beds in streams."
+    ],
+    "collocations": [
+      "gravel road",
+      "gravel bed",
+      "gravel pit"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grove",
+    "word": "grove",
+    "phonetic": "/ɡroʊv/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small wood or group of trees",
+    "definitionZh": "小树林；果园",
+    "examples": [
+      "An ancient olive grove occupied the hillside for centuries.",
+      "The children played in the shady grove near the lake."
+    ],
+    "collocations": [
+      "olive grove",
+      "orange grove",
+      "pine grove"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gust",
+    "word": "gust",
+    "phonetic": "/ɡʌst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a brief, strong rush of wind",
+    "definitionZh": "阵风；一阵狂风",
+    "examples": [
+      "A strong gust of wind blew the umbrella inside out.",
+      "Wind gusts of up to 100 km/h were recorded during the storm."
+    ],
+    "collocations": [
+      "gust of wind",
+      "strong gust",
+      "wind gust"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-harvest",
+    "word": "harvest",
+    "phonetic": "/ˈhɑːrvɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the process or period of gathering in crops",
+    "definitionZh": "收获；收割",
+    "examples": [
+      "The wheat harvest was delayed by unexpected heavy rains.",
+      "A poor harvest can lead to food shortages and rising prices."
+    ],
+    "collocations": [
+      "harvest season",
+      "bumper harvest",
+      "harvest time"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-heath",
+    "word": "heath",
+    "phonetic": "/hiːθ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of open uncultivated land with characteristic vegetation of heather and gorse",
+    "definitionZh": "荒地；石南丛生的荒野",
+    "examples": [
+      "The heath was covered with purple heather in late summer.",
+      "Many rare bird species inhabit the lowland heaths."
+    ],
+    "collocations": [
+      "open heath",
+      "heathland",
+      "lowland heath"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-highland",
+    "word": "highland",
+    "phonetic": "/ˈhaɪlənd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of high or mountainous land",
+    "definitionZh": "高地；高原",
+    "examples": [
+      "The Scottish Highlands are famous for their rugged beauty.",
+      "Highland areas often have cooler temperatures and more rainfall."
+    ],
+    "collocations": [
+      "highland area",
+      "highland climate",
+      "highland plateau"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-horticulture",
+    "word": "horticulture",
+    "phonetic": "/ˈhɔːrtɪkʌltʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the art or practice of garden cultivation and management",
+    "definitionZh": "园艺学；园艺",
+    "examples": [
+      "She studied horticulture and now manages a large botanical garden.",
+      "Advances in horticulture have led to more productive fruit varieties."
+    ],
+    "collocations": [
+      "study horticulture",
+      "horticulture industry",
+      "horticulture techniques"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lagoon",
+    "word": "lagoon",
+    "phonetic": "/ləˈɡuːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stretch of salt water separated from the sea by a low sandbank or coral reef",
+    "definitionZh": "泻湖；环礁湖",
+    "examples": [
+      "The turquoise lagoon was surrounded by a ring of coral reef.",
+      "Flamingos gather in the shallow lagoon to feed on tiny shrimp."
+    ],
+    "collocations": [
+      "coral lagoon",
+      "shallow lagoon",
+      "tropical lagoon"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-lichen",
+    "word": "lichen",
+    "phonetic": "/ˈlaɪkən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a simple slow-growing plant that typically forms a low crusty growth on rocks, walls, and trees",
+    "definitionZh": "地衣；苔藓",
+    "examples": [
+      "Lichens growing on tree trunks are indicators of clean air quality.",
+      "Some species of lichen can survive in extremely harsh environments."
+    ],
+    "collocations": [
+      "lichen growth",
+      "tree lichen",
+      "lichen species"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-limestone",
+    "word": "limestone",
+    "phonetic": "/ˈlaɪmstoʊn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a hard sedimentary rock composed mainly of calcium carbonate",
+    "definitionZh": "石灰岩",
+    "examples": [
+      "The cave system was formed by water dissolving limestone over millions of years.",
+      "Limestone is widely used as a building material."
+    ],
+    "collocations": [
+      "limestone cliff",
+      "limestone cave",
+      "limestone quarry"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-livestock",
+    "word": "livestock",
+    "phonetic": "/ˈlaɪvstɒk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "farm animals regarded as an asset, such as cattle, sheep, and pigs",
+    "definitionZh": "家畜；牲畜",
+    "examples": [
+      "Livestock farming is responsible for a significant share of greenhouse gas emissions.",
+      "The drought caused severe losses for livestock farmers."
+    ],
+    "collocations": [
+      "livestock farming",
+      "livestock production",
+      "raise livestock"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-meadow",
+    "word": "meadow",
+    "phonetic": "/ˈmedoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of grassland, especially one used for hay or grazing",
+    "definitionZh": "草地；牧场",
+    "examples": [
+      "Wildflowers bloomed across the meadow in spring.",
+      "Alpine meadows provide grazing land for sheep and cattle."
+    ],
+    "collocations": [
+      "alpine meadow",
+      "flower meadow",
+      "meadow grass"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mesa",
+    "word": "mesa",
+    "phonetic": "/ˈmeɪsə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an isolated flat-topped hill with steep sides, found in landscapes with horizontal strata",
+    "definitionZh": "平顶山；台地",
+    "examples": [
+      "The mesas of the American Southwest are iconic landmarks.",
+      "Erosion carved the sandstone into spectacular mesa formations."
+    ],
+    "collocations": [
+      "desert mesa",
+      "sandstone mesa",
+      "mesa formation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mist",
+    "word": "mist",
+    "phonetic": "/mɪst/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cloud of tiny water droplets suspended in the atmosphere near the ground, limiting visibility",
+    "definitionZh": "薄雾；雾气",
+    "examples": [
+      "Morning mist hung over the valley as the sun began to rise.",
+      "The mountain peaks were hidden in thick mist."
+    ],
+    "collocations": [
+      "morning mist",
+      "thick mist",
+      "sea mist"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-moss",
+    "word": "moss",
+    "phonetic": "/mɒs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small flowerless green plant that grows in dense clusters in damp habitats",
+    "definitionZh": "苔藓",
+    "examples": [
+      "Thick moss covered the stones along the forest path.",
+      "Moss plays an important role in preventing soil erosion in forests."
+    ],
+    "collocations": [
+      "moss-covered",
+      "peat moss",
+      "moss growth"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-nocturnal",
+    "word": "nocturnal",
+    "phonetic": "/nɒkˈtɜːrnəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "active at night rather than during the day",
+    "definitionZh": "夜行的；夜间活动的",
+    "examples": [
+      "Owls are nocturnal hunters with excellent night vision.",
+      "Many desert animals are nocturnal to avoid the extreme daytime heat."
+    ],
+    "collocations": [
+      "nocturnal animal",
+      "nocturnal species",
+      "nocturnal habits"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oasis",
+    "word": "oasis",
+    "phonetic": "/oʊˈeɪsɪs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fertile spot in a desert where water is found",
+    "definitionZh": "绿洲",
+    "examples": [
+      "The desert oasis provided water and shade for weary travelers.",
+      "Date palms grow abundantly around desert oases."
+    ],
+    "collocations": [
+      "desert oasis",
+      "oasis town",
+      "oasis of calm"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pasture",
+    "word": "pasture",
+    "phonetic": "/ˈpɑːstʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "land covered with grass suitable for grazing animals",
+    "definitionZh": "牧场；草地",
+    "examples": [
+      "The cattle grazed peacefully in the green pastures.",
+      "Converting forest into pasture land is a major cause of deforestation."
+    ],
+    "collocations": [
+      "green pasture",
+      "grazing pasture",
+      "pasture land"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peat",
+    "word": "peat",
+    "phonetic": "/piːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a brown deposit of partially decomposed plant material formed in acidic, boggy conditions",
+    "definitionZh": "泥炭；泥煤",
+    "examples": [
+      "Peat bogs store vast amounts of carbon and play a crucial role in climate regulation.",
+      "The burning of peat for fuel releases significant carbon emissions."
+    ],
+    "collocations": [
+      "peat bog",
+      "peat soil",
+      "peat extraction"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plateau",
+    "word": "plateau",
+    "phonetic": "/plæˈtoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of relatively level high ground",
+    "definitionZh": "高原；台地",
+    "examples": [
+      "The Tibetan Plateau is known as the Roof of the World.",
+      "Temperatures on the high plateau can drop below freezing at night."
+    ],
+    "collocations": [
+      "high plateau",
+      "plateau region",
+      "elevated plateau"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pollen",
+    "word": "pollen",
+    "phonetic": "/ˈpɒlən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fine powdery substance produced by flowers, carried to other plants for fertilization",
+    "definitionZh": "花粉",
+    "examples": [
+      "Bees carry pollen from flower to flower, enabling plant reproduction.",
+      "High pollen counts in spring cause allergies for many people."
+    ],
+    "collocations": [
+      "pollen count",
+      "pollen grain",
+      "pollen allergy"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prairie",
+    "word": "prairie",
+    "phonetic": "/ˈpreri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large open area of grassland, especially in North America",
+    "definitionZh": "大草原",
+    "examples": [
+      "Bison once roamed the vast prairies of North America in huge herds.",
+      "Much of the original prairie has been converted to farmland."
+    ],
+    "collocations": [
+      "prairie grass",
+      "prairie land",
+      "prairie ecosystem"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-quarry",
+    "word": "quarry",
+    "phonetic": "/ˈkwɒri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place from which stone or other materials are excavated",
+    "definitionZh": "采石场；矿坑",
+    "examples": [
+      "The abandoned quarry has been transformed into a nature reserve.",
+      "Limestone was extracted from the quarry for road construction."
+    ],
+    "collocations": [
+      "stone quarry",
+      "quarry site",
+      "open quarry"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ravine",
+    "word": "ravine",
+    "phonetic": "/rəˈviːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deep, narrow gorge with steep sides",
+    "definitionZh": "峡谷；深沟",
+    "examples": [
+      "A stream flowed at the bottom of the deep ravine.",
+      "The hikers had to cross a narrow bridge over the ravine."
+    ],
+    "collocations": [
+      "deep ravine",
+      "steep ravine",
+      "narrow ravine"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ridge",
+    "word": "ridge",
+    "phonetic": "/rɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long narrow hilltop or mountain crest",
+    "definitionZh": "山脊；山脉",
+    "examples": [
+      "The hikers followed the ridge for several miles enjoying panoramic views.",
+      "A ridge of high pressure brought clear skies to the region."
+    ],
+    "collocations": [
+      "mountain ridge",
+      "ridge line",
+      "pressure ridge"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-savanna",
+    "word": "savanna",
+    "phonetic": "/səˈvænə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a grassy plain in tropical and subtropical regions with few trees",
+    "definitionZh": "热带草原；稀树草原",
+    "examples": [
+      "The African savanna supports large herds of zebras, wildebeest, and elephants.",
+      "Savannas cover roughly half of Africa's surface area."
+    ],
+    "collocations": [
+      "African savanna",
+      "tropical savanna",
+      "savanna grassland"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shrub",
+    "word": "shrub",
+    "phonetic": "/ʃrʌb/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a woody plant that is smaller than a tree and has several main stems",
+    "definitionZh": "灌木",
+    "examples": [
+      "Native shrubs provide food and shelter for local wildlife.",
+      "The garden was bordered by neatly trimmed shrubs."
+    ],
+    "collocations": [
+      "flowering shrub",
+      "evergreen shrub",
+      "native shrub"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-silt",
+    "word": "silt",
+    "phonetic": "/sɪlt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "fine sand, clay, or other material carried by running water and deposited as sediment",
+    "definitionZh": "淤泥；泥沙",
+    "examples": [
+      "The river deposited layers of rich silt across the floodplain.",
+      "Excessive silt in the water harms fish by clogging their gills."
+    ],
+    "collocations": [
+      "river silt",
+      "silt deposit",
+      "silt buildup"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slope",
+    "word": "slope",
+    "phonetic": "/sloʊp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a surface of which one end or side is at a higher level than another",
+    "definitionZh": "斜坡；山坡",
+    "examples": [
+      "Terraced farming on steep slopes prevents soil erosion.",
+      "The gentle slope of the valley was covered with wildflowers."
+    ],
+    "collocations": [
+      "steep slope",
+      "mountain slope",
+      "slope erosion"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-snowfall",
+    "word": "snowfall",
+    "phonetic": "/ˈsnoʊfɔːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fall of snow; the quantity of snow falling within a given area in a given time",
+    "definitionZh": "降雪；降雪量",
+    "examples": [
+      "Heavy snowfall caused road closures throughout the mountain region.",
+      "Annual snowfall in the Arctic has decreased due to rising temperatures."
+    ],
+    "collocations": [
+      "heavy snowfall",
+      "annual snowfall",
+      "record snowfall"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sprout",
+    "word": "sprout",
+    "phonetic": "/spraʊt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to begin to grow; to put forth shoots",
+    "definitionZh": "发芽；萌芽",
+    "examples": [
+      "Seeds begin to sprout within a few days of planting.",
+      "New green shoots sprouted from the burned tree stumps after the fire."
+    ],
+    "collocations": [
+      "seeds sprout",
+      "sprout new leaves",
+      "begin to sprout"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-steppe",
+    "word": "steppe",
+    "phonetic": "/step/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large area of flat unforested grassland, especially in southeastern Europe or Siberia",
+    "definitionZh": "干草原；大草原",
+    "examples": [
+      "The Eurasian steppe stretches from Hungary to Mongolia.",
+      "Nomadic herders have lived on the steppe for thousands of years."
+    ],
+    "collocations": [
+      "Eurasian steppe",
+      "grassy steppe",
+      "steppe region"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-summit",
+    "word": "summit",
+    "phonetic": "/ˈsʌmɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the highest point of a hill or mountain",
+    "definitionZh": "山顶；顶峰",
+    "examples": [
+      "The climbers reached the summit of the mountain at dawn.",
+      "Snow covered the summit even in midsummer."
+    ],
+    "collocations": [
+      "mountain summit",
+      "reach the summit",
+      "summit peak"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-swamp",
+    "word": "swamp",
+    "phonetic": "/swɒmp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of low-lying, uncultivated ground where water collects; a bog or marsh",
+    "definitionZh": "沼泽；湿地",
+    "examples": [
+      "The swamp is home to alligators and many species of wading birds.",
+      "Draining the swamp for development destroyed critical wildlife habitat."
+    ],
+    "collocations": [
+      "mangrove swamp",
+      "swamp land",
+      "swamp area"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-timber",
+    "word": "timber",
+    "phonetic": "/ˈtɪmbər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "wood prepared for use in building and carpentry; trees grown for their wood",
+    "definitionZh": "木材；木料",
+    "examples": [
+      "The timber industry is a major economic driver in the region.",
+      "Sustainable timber harvesting ensures forests can regenerate naturally."
+    ],
+    "collocations": [
+      "timber industry",
+      "timber harvesting",
+      "timber production"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-topography",
+    "word": "topography",
+    "phonetic": "/təˈpɒɡrəfi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the arrangement of the physical features of an area of land",
+    "definitionZh": "地形；地貌",
+    "examples": [
+      "The topography of the region includes mountains, valleys, and coastal plains.",
+      "Detailed topography maps are essential for urban planning."
+    ],
+    "collocations": [
+      "local topography",
+      "topography map",
+      "varied topography"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tributary",
+    "word": "tributary",
+    "phonetic": "/ˈtrɪbjʊtəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a river or stream flowing into a larger river or lake",
+    "definitionZh": "支流",
+    "examples": [
+      "The Missouri River is the longest tributary of the Mississippi.",
+      "Pollutants entering small tributaries can contaminate the entire river system."
+    ],
+    "collocations": [
+      "river tributary",
+      "main tributary",
+      "tributary stream"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-undergrowth",
+    "word": "undergrowth",
+    "phonetic": "/ˈʌndərɡroʊθ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "dense growth of shrubs and other plants beneath the trees in a forest",
+    "definitionZh": "下层灌木丛；林下植被",
+    "examples": [
+      "The hikers struggled to push through the thick undergrowth.",
+      "Many small mammals and insects make their homes in the forest undergrowth."
+    ],
+    "collocations": [
+      "dense undergrowth",
+      "forest undergrowth",
+      "thick undergrowth"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-upstream",
+    "word": "upstream",
+    "phonetic": "/ˌʌpˈstriːm/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in the direction against the flow of a stream or river",
+    "definitionZh": "上游的；逆流而上",
+    "examples": [
+      "Salmon swim upstream to spawn in the rivers where they were born.",
+      "Pollution from factories upstream affects communities downstream."
+    ],
+    "collocations": [
+      "swim upstream",
+      "upstream area",
+      "upstream pollution"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-valley",
+    "word": "valley",
+    "phonetic": "/ˈvæli/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a low area of land between hills or mountains, typically with a river running through it",
+    "definitionZh": "山谷；河谷",
+    "examples": [
+      "The fertile valley is one of the most productive agricultural regions.",
+      "Fog often fills the valley on cool autumn mornings."
+    ],
+    "collocations": [
+      "river valley",
+      "valley floor",
+      "fertile valley"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vineyard",
+    "word": "vineyard",
+    "phonetic": "/ˈvɪnjərd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a plantation of grapevines, typically producing grapes used in winemaking",
+    "definitionZh": "葡萄园",
+    "examples": [
+      "The hillside vineyard produces award-winning wines.",
+      "Climate change is affecting traditional vineyard regions across Europe."
+    ],
+    "collocations": [
+      "wine vineyard",
+      "vineyard owner",
+      "vineyard region"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-waterfall",
+    "word": "waterfall",
+    "phonetic": "/ˈwɔːtərfɔːl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cascade of water falling from a height, formed when a river flows over a cliff edge",
+    "definitionZh": "瀑布",
+    "examples": [
+      "The waterfall plunges over 100 meters into the gorge below.",
+      "Tourists gather at the viewing platform to photograph the spectacular waterfall."
+    ],
+    "collocations": [
+      "spectacular waterfall",
+      "waterfall pool",
+      "cascading waterfall"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-weed",
+    "word": "weed",
+    "phonetic": "/wiːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a wild plant growing where it is not wanted, especially among cultivated plants",
+    "definitionZh": "杂草；野草",
+    "examples": [
+      "Farmers spend considerable time removing weeds from their fields.",
+      "Some weeds have developed resistance to common herbicides."
+    ],
+    "collocations": [
+      "pull weeds",
+      "weed killer",
+      "invasive weed"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-badlands",
+    "word": "badlands",
+    "phonetic": "/ˈbædlændz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dry, barren area of land with deeply eroded ridges and gullies",
+    "definitionZh": "荒地；劣地",
+    "examples": [
+      "The badlands of South Dakota feature spectacular eroded rock formations.",
+      "Very few plants can survive in the harsh conditions of the badlands."
+    ],
+    "collocations": [
+      "badlands terrain",
+      "eroded badlands",
+      "badlands formation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bramble",
+    "word": "bramble",
+    "phonetic": "/ˈbræmbəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a prickly scrambling shrub, especially a blackberry bush",
+    "definitionZh": "荆棘；黑莓丛",
+    "examples": [
+      "The path was overgrown with brambles and difficult to pass.",
+      "Bramble berries are gathered in late summer for jam and pies."
+    ],
+    "collocations": [
+      "bramble bush",
+      "bramble patch",
+      "bramble thicket"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-briar",
+    "word": "briar",
+    "phonetic": "/ˈbraɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thorny shrub or bush, especially a wild rose",
+    "definitionZh": "荆棘；野蔷薇",
+    "examples": [
+      "The abandoned garden was choked with briars and wild roses.",
+      "The briar patch provided shelter for rabbits and small birds."
+    ],
+    "collocations": [
+      "briar patch",
+      "briar rose",
+      "thorny briar"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brushwood",
+    "word": "brushwood",
+    "phonetic": "/ˈbrʌʃwʊd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "small trees, bushes, and other vegetation growing thickly together",
+    "definitionZh": "灌木丛；柴木",
+    "examples": [
+      "The fire spread quickly through the dry brushwood.",
+      "They gathered brushwood to build a campfire."
+    ],
+    "collocations": [
+      "dry brushwood",
+      "dense brushwood",
+      "brushwood fire"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-drumlin",
+    "word": "drumlin",
+    "phonetic": "/ˈdrʌmlɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an elongated hill formed by glacial action, with one steep and one gentle slope",
+    "definitionZh": "鼓丘（冰川地貌）",
+    "examples": [
+      "The landscape is covered in drumlins left behind by retreating glaciers.",
+      "Drumlins are typically found in clusters and indicate the direction of ice flow."
+    ],
+    "collocations": [
+      "glacial drumlin",
+      "drumlin field",
+      "drumlin formation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fen",
+    "word": "fen",
+    "phonetic": "/fen/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a low and marshy area of land, often partially covered by water",
+    "definitionZh": "沼泽地",
+    "examples": [
+      "The fens of eastern England were drained for agriculture centuries ago.",
+      "Fens support a unique ecosystem of wetland plants and birds."
+    ],
+    "collocations": [
+      "fenland",
+      "peat fen",
+      "drained fen"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-furrow",
+    "word": "furrow",
+    "phonetic": "/ˈfʌroʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, narrow trench made in the ground by a plow for planting seeds",
+    "definitionZh": "犁沟；沟",
+    "examples": [
+      "The farmer plowed straight furrows across the field.",
+      "Seeds were planted along the furrows at regular intervals."
+    ],
+    "collocations": [
+      "plow furrow",
+      "deep furrow",
+      "furrow in the field"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-granite",
+    "word": "granite",
+    "phonetic": "/ˈɡrænɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a very hard, granular igneous rock used widely in construction",
+    "definitionZh": "花岗岩",
+    "examples": [
+      "The kitchen counter was made of polished granite.",
+      "Granite mountains in the region date back millions of years."
+    ],
+    "collocations": [
+      "granite rock",
+      "granite countertop",
+      "granite cliff"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-moor",
+    "word": "moor",
+    "phonetic": "/mʊr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tract of open, uncultivated upland covered with heather and coarse grass",
+    "definitionZh": "荒野；沼泽高地",
+    "examples": [
+      "The Yorkshire moors stretch for miles across the wild landscape.",
+      "Grouse and sheep are commonly found on the open moors."
+    ],
+    "collocations": [
+      "open moor",
+      "moorland",
+      "moor landscape"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mudflat",
+    "word": "mudflat",
+    "phonetic": "/ˈmʌdflæt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a stretch of muddy land left uncovered at low tide",
+    "definitionZh": "泥滩",
+    "examples": [
+      "Wading birds feed on the mudflats exposed at low tide.",
+      "The mudflats are an important habitat for shellfish and marine invertebrates."
+    ],
+    "collocations": [
+      "coastal mudflat",
+      "tidal mudflat",
+      "mudflat habitat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oxbow",
+    "word": "oxbow",
+    "phonetic": "/ˈɒksboʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a U-shaped bend in a river or a lake formed when a meander is cut off",
+    "definitionZh": "牛轭湖；河曲",
+    "examples": [
+      "The oxbow lake was formed when the river changed its course.",
+      "Oxbow lakes are common features in flat river valleys."
+    ],
+    "collocations": [
+      "oxbow lake",
+      "oxbow bend",
+      "oxbow formation"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sedimentary",
+    "word": "sedimentary",
+    "phonetic": "/ˌsedɪˈmentəri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to rock formed by the accumulation of sediment deposited by water, wind, or ice",
+    "definitionZh": "沉积的；沉积岩的",
+    "examples": [
+      "Sedimentary rocks often contain fossils of ancient organisms.",
+      "Limestone and sandstone are common types of sedimentary rock."
+    ],
+    "collocations": [
+      "sedimentary rock",
+      "sedimentary layer",
+      "sedimentary deposit"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shoal",
+    "word": "shoal",
+    "phonetic": "/ʃoʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a shallow area of water; also a large number of fish swimming together",
+    "definitionZh": "浅滩；鱼群",
+    "examples": [
+      "The boat ran aground on a hidden shoal near the harbour.",
+      "A shoal of silvery fish swam past the diver."
+    ],
+    "collocations": [
+      "sandy shoal",
+      "shoal of fish",
+      "shoal water"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sinkhole",
+    "word": "sinkhole",
+    "phonetic": "/ˈsɪŋkhoʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cavity in the ground caused by water erosion, creating a hole on the surface",
+    "definitionZh": "天坑；陷穴",
+    "examples": [
+      "A massive sinkhole opened up in the middle of the road.",
+      "Sinkholes are common in karst landscapes where limestone dissolves."
+    ],
+    "collocations": [
+      "giant sinkhole",
+      "sinkhole collapse",
+      "sinkhole formation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stalactite",
+    "word": "stalactite",
+    "phonetic": "/stəˈlæktaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tapering structure hanging from the roof of a cave, formed by mineral deposits",
+    "definitionZh": "钟乳石",
+    "examples": [
+      "The cave was filled with impressive stalactites hanging from the ceiling.",
+      "Stalactites form over thousands of years as mineral-rich water drips from above."
+    ],
+    "collocations": [
+      "limestone stalactite",
+      "stalactite formation",
+      "hanging stalactite"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-stalagmite",
+    "word": "stalagmite",
+    "phonetic": "/stəˈlæɡmaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tapering column rising from the floor of a cave, formed by mineral deposits from dripping water",
+    "definitionZh": "石笋",
+    "examples": [
+      "Some stalagmites in the cave are over a million years old.",
+      "When a stalactite and stalagmite meet, they form a column."
+    ],
+    "collocations": [
+      "cave stalagmite",
+      "stalagmite formation",
+      "tall stalagmite"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-taiga",
+    "word": "taiga",
+    "phonetic": "/ˈtaɪɡə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the swampy coniferous forest of high northern latitudes, between tundra and temperate regions",
+    "definitionZh": "泰加林；北方针叶林",
+    "examples": [
+      "The taiga is the world's largest land biome, stretching across Russia and Canada.",
+      "Taiga forests are dominated by spruce, pine, and fir trees."
+    ],
+    "collocations": [
+      "taiga biome",
+      "taiga forest",
+      "Siberian taiga"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-thicket",
+    "word": "thicket",
+    "phonetic": "/ˈθɪkɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a dense group of bushes or trees",
+    "definitionZh": "灌木丛；密林",
+    "examples": [
+      "The rabbit disappeared into the thicket and could not be found.",
+      "A dense thicket of thorny bushes bordered the path."
+    ],
+    "collocations": [
+      "dense thicket",
+      "thorny thicket",
+      "thicket of bushes"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tor",
+    "word": "tor",
+    "phonetic": "/tɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a high craggy hill or rocky peak, especially one that is bare of vegetation",
+    "definitionZh": "突岩；岩峰",
+    "examples": [
+      "The tor on the hilltop was a popular destination for hikers.",
+      "Wind and rain have shaped the granite tors of Dartmoor."
+    ],
+    "collocations": [
+      "granite tor",
+      "hilltop tor",
+      "rocky tor"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trench",
+    "word": "trench",
+    "phonetic": "/trentʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, narrow, deep depression in the ocean floor, typically at a tectonic plate boundary",
+    "definitionZh": "海沟",
+    "examples": [
+      "The Mariana Trench is the deepest point in the world's oceans.",
+      "Ocean trenches are formed where one tectonic plate slides beneath another."
+    ],
+    "collocations": [
+      "ocean trench",
+      "deep-sea trench",
+      "trench formation"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-upland",
+    "word": "upland",
+    "phonetic": "/ˈʌplənd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of high or hilly land",
+    "definitionZh": "高地；丘陵地",
+    "examples": [
+      "The uplands provide important grazing land for sheep.",
+      "Upland areas receive more rainfall than the lowland plains below."
+    ],
+    "collocations": [
+      "upland area",
+      "upland region",
+      "upland habitat"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-veld",
+    "word": "veld",
+    "phonetic": "/felt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "open grassland in southern Africa with scattered shrubs or trees",
+    "definitionZh": "草原（南非）",
+    "examples": [
+      "The African veld stretches endlessly across the horizon.",
+      "Many species of antelope graze on the open veld."
+    ],
+    "collocations": [
+      "African veld",
+      "open veld",
+      "highveld"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pampas",
+    "word": "pampas",
+    "phonetic": "/ˈpæmpəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "large treeless plains in South America",
+    "definitionZh": "南美大草原",
+    "examples": [
+      "The pampas of Argentina are known for cattle ranching.",
+      "Pampas grass grows wild across the South American plains."
+    ],
+    "collocations": [
+      "Argentine pampas",
+      "pampas grass",
+      "pampas region"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-permaculture",
+    "word": "permaculture",
+    "phonetic": "/ˈpɜːrməkʌltʃər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of agricultural principles designed to simulate natural ecosystems",
+    "definitionZh": "永续农业",
+    "examples": [
+      "Permaculture gardens mimic natural ecosystems to produce food sustainably.",
+      "She attended a course on permaculture design principles."
+    ],
+    "collocations": [
+      "permaculture design",
+      "permaculture garden",
+      "permaculture principles"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tectonic",
+    "word": "tectonic",
+    "phonetic": "/tekˈtɒnɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the structure of the Earth's crust and the large-scale movements within it",
+    "definitionZh": "构造的；地壳运动的",
+    "examples": [
+      "Tectonic plates move slowly, causing earthquakes and volcanic activity.",
+      "The Himalayas were formed by the collision of two tectonic plates."
+    ],
+    "collocations": [
+      "tectonic plate",
+      "tectonic activity",
+      "tectonic movement"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tephra",
+    "word": "tephra",
+    "phonetic": "/ˈtefrə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "rock fragments and particles ejected by a volcanic eruption",
+    "definitionZh": "火山碎屑",
+    "examples": [
+      "The eruption covered the surrounding area in a thick layer of tephra.",
+      "Scientists analyse tephra deposits to study past volcanic events."
+    ],
+    "collocations": [
+      "volcanic tephra",
+      "tephra deposit",
+      "tephra layer"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fumarole",
+    "word": "fumarole",
+    "phonetic": "/ˈfjuːməroʊl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an opening in the Earth's surface that emits steam and volcanic gases",
+    "definitionZh": "喷气孔",
+    "examples": [
+      "Fumaroles near the volcano release sulfurous gases into the air.",
+      "The geothermal area is dotted with active fumaroles and hot springs."
+    ],
+    "collocations": [
+      "volcanic fumarole",
+      "active fumarole",
+      "fumarole emission"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-subsoil",
+    "word": "subsoil",
+    "phonetic": "/ˈsʌbsɔɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the layer of soil beneath the topsoil, usually containing fewer nutrients",
+    "definitionZh": "底土；下层土",
+    "examples": [
+      "The subsoil was heavy clay, making drainage a problem.",
+      "Roots of deep-rooted plants penetrate into the subsoil for water."
+    ],
+    "collocations": [
+      "clay subsoil",
+      "subsoil layer",
+      "subsoil drainage"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-escarpment",
+    "word": "escarpment",
+    "phonetic": "/ɪˈskɑːrpmənt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, steep slope or cliff at the edge of a plateau or ridge",
+    "definitionZh": "悬崖；陡坡",
+    "examples": [
+      "The Niagara Escarpment stretches for hundreds of kilometres through Ontario.",
+      "The village was nestled at the foot of the escarpment."
+    ],
+    "collocations": [
+      "steep escarpment",
+      "rock escarpment",
+      "escarpment edge"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dale",
+    "word": "dale",
+    "phonetic": "/deɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a valley, especially a broad one",
+    "definitionZh": "山谷；谷地",
+    "examples": [
+      "The Yorkshire Dales are popular with hikers and nature lovers.",
+      "A stream meandered through the quiet dale between the hills."
+    ],
+    "collocations": [
+      "Yorkshire dale",
+      "green dale",
+      "dale valley"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "environment",
+      "nature"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]

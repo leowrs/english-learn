@@ -1,0 +1,2354 @@
+[
+  {
+    "id": "vocab-abseil",
+    "word": "abseil",
+    "phonetic": "/ˈæbseɪl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to descend a steep surface by using a doubled rope",
+    "definitionZh": "绕绳下降",
+    "examples": [
+      "They abseiled down the cliff face as part of the adventure course.",
+      "Learning to abseil safely requires proper training and equipment."
+    ],
+    "collocations": [
+      "abseil down",
+      "abseil technique",
+      "abseil a cliff"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-acrobat",
+    "word": "acrobat",
+    "phonetic": "/ˈækrəbæt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who performs spectacular gymnastic feats",
+    "definitionZh": "杂技演员",
+    "examples": [
+      "The acrobat performed a series of flips high above the ground.",
+      "Circus acrobats train for years to master their routines."
+    ],
+    "collocations": [
+      "circus acrobat",
+      "skilled acrobat",
+      "aerial acrobat"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-angler",
+    "word": "angler",
+    "phonetic": "/ˈæŋɡlər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who fishes with a rod and line",
+    "definitionZh": "垂钓者",
+    "examples": [
+      "The angler waited patiently by the riverbank for a bite.",
+      "Experienced anglers know the best spots on the lake."
+    ],
+    "collocations": [
+      "keen angler",
+      "experienced angler",
+      "fly angler"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-archery",
+    "word": "archery",
+    "phonetic": "/ˈɑːrtʃəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sport or practice of shooting arrows with a bow",
+    "definitionZh": "射箭运动",
+    "examples": [
+      "Archery requires focus, patience, and steady hands.",
+      "She took up archery as a hobby and soon entered competitions."
+    ],
+    "collocations": [
+      "archery competition",
+      "archery range",
+      "Olympic archery"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-backpack-b4",
+    "word": "backpack",
+    "phonetic": "/ˈbækpæk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a bag carried on the back, used for hiking and outdoor activities",
+    "definitionZh": "背包",
+    "examples": [
+      "She packed her backpack with supplies for the three-day hike.",
+      "A good backpack distributes weight evenly across your shoulders and hips."
+    ],
+    "collocations": [
+      "hiking backpack",
+      "travel backpack",
+      "backpack trip"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-belay",
+    "word": "belay",
+    "phonetic": "/bɪˈleɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to secure a rope to control the descent or fall of a climber",
+    "definitionZh": "确保（攀岩术语）",
+    "examples": [
+      "She belayed her partner as he climbed the rock face.",
+      "Always check your belay device before starting a climb."
+    ],
+    "collocations": [
+      "belay device",
+      "belay a climber",
+      "belay station"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-biathlon",
+    "word": "biathlon",
+    "phonetic": "/baɪˈæθlɒn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sporting event combining cross-country skiing and rifle shooting",
+    "definitionZh": "冬季两项",
+    "examples": [
+      "The biathlon is one of the most challenging winter sports.",
+      "Competitors in the biathlon must ski and shoot with precision."
+    ],
+    "collocations": [
+      "winter biathlon",
+      "biathlon race",
+      "biathlon champion"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bivouac",
+    "word": "bivouac",
+    "phonetic": "/ˈbɪvuæk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a temporary camp without tents or cover, used by climbers or soldiers",
+    "definitionZh": "露营地；临时营地",
+    "examples": [
+      "The mountaineers set up a bivouac at 5,000 meters.",
+      "They spent the night in a bivouac under the stars."
+    ],
+    "collocations": [
+      "set up a bivouac",
+      "mountain bivouac",
+      "emergency bivouac"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bobsled",
+    "word": "bobsled",
+    "phonetic": "/ˈbɒbsled/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a mechanically steered sled used for racing down an ice-covered run",
+    "definitionZh": "有舵雪橇",
+    "examples": [
+      "The bobsled team reached speeds of over 150 kilometers per hour.",
+      "Bobsled racing is a thrilling winter Olympic event."
+    ],
+    "collocations": [
+      "bobsled team",
+      "bobsled race",
+      "bobsled track"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bouldering",
+    "word": "bouldering",
+    "phonetic": "/ˈboʊldərɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the sport of climbing on large rocks or artificial rock walls without ropes",
+    "definitionZh": "抱石攀岩",
+    "examples": [
+      "Bouldering has become increasingly popular at indoor climbing gyms.",
+      "She started with bouldering before progressing to rope climbing."
+    ],
+    "collocations": [
+      "indoor bouldering",
+      "bouldering wall",
+      "bouldering gym"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-bungee",
+    "word": "bungee",
+    "phonetic": "/ˈbʌndʒi/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an elastic cord used in the activity of jumping from a height while attached",
+    "definitionZh": "蹦极绳",
+    "examples": [
+      "She did a bungee jump from a 200-meter bridge.",
+      "The bungee cord stretched as he plunged toward the river below."
+    ],
+    "collocations": [
+      "bungee jump",
+      "bungee cord",
+      "bungee jumping"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-campfire",
+    "word": "campfire",
+    "phonetic": "/ˈkæmpfaɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an open-air fire in a camp, used for cooking or warmth",
+    "definitionZh": "营火；篝火",
+    "examples": [
+      "They gathered around the campfire and told stories.",
+      "The campfire crackled as they roasted marshmallows."
+    ],
+    "collocations": [
+      "sit around a campfire",
+      "campfire stories",
+      "build a campfire"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canoe-b4",
+    "word": "canoe",
+    "phonetic": "/kəˈnuː/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a narrow boat propelled with a paddle",
+    "definitionZh": "独木舟",
+    "examples": [
+      "They paddled the canoe across the calm lake at sunset.",
+      "Canoe racing is an Olympic sport with sprint and slalom events."
+    ],
+    "collocations": [
+      "paddle a canoe",
+      "canoe trip",
+      "canoe race"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-canyon-b4-b4",
+    "word": "canyon",
+    "phonetic": "/ˈkænjən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deep gorge, typically with a river flowing through it",
+    "definitionZh": "峡谷",
+    "examples": [
+      "The Grand Canyon is one of the most spectacular natural wonders.",
+      "They hiked along the rim of the canyon and admired the view."
+    ],
+    "collocations": [
+      "deep canyon",
+      "canyon wall",
+      "slot canyon"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-carabiner",
+    "word": "carabiner",
+    "phonetic": "/ˌkærəˈbiːnər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a metal loop with a spring-loaded gate, used in climbing to connect ropes",
+    "definitionZh": "登山扣；快挂",
+    "examples": [
+      "Always check that your carabiner is properly locked before climbing.",
+      "The climber clipped the carabiner onto the anchor point."
+    ],
+    "collocations": [
+      "locking carabiner",
+      "climbing carabiner",
+      "clip a carabiner"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cliff-b4-b4",
+    "word": "cliff",
+    "phonetic": "/klɪf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a steep rock face, especially at the edge of the sea",
+    "definitionZh": "悬崖；峭壁",
+    "examples": [
+      "The cliff rose over 200 meters above the crashing waves below.",
+      "They stood at the edge of the cliff and gazed out at the ocean."
+    ],
+    "collocations": [
+      "steep cliff",
+      "cliff edge",
+      "sea cliff"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-climb",
+    "word": "climb",
+    "phonetic": "/klaɪm/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to go up or ascend a steep surface or slope",
+    "definitionZh": "攀登；爬",
+    "examples": [
+      "They climbed to the summit of the mountain in seven hours.",
+      "Rock climbing requires both physical strength and mental focus."
+    ],
+    "collocations": [
+      "climb a mountain",
+      "rock climb",
+      "climb to the top"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-compass-b4",
+    "word": "compass",
+    "phonetic": "/ˈkʌmpəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an instrument showing the direction of magnetic north, used for navigation",
+    "definitionZh": "指南针；罗盘",
+    "examples": [
+      "Always carry a compass when hiking in unfamiliar territory.",
+      "She used a map and compass to find her way through the forest."
+    ],
+    "collocations": [
+      "magnetic compass",
+      "compass direction",
+      "read a compass"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-crest",
+    "word": "crest",
+    "phonetic": "/krest/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the top of a mountain, hill, or wave",
+    "definitionZh": "山顶；浪峰",
+    "examples": [
+      "They reached the crest of the hill and saw the valley spread out below.",
+      "The surfer rode the crest of the wave toward the shore."
+    ],
+    "collocations": [
+      "mountain crest",
+      "wave crest",
+      "crest of a hill"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cross-country",
+    "word": "cross-country",
+    "phonetic": "/ˌkrɒsˈkʌntri/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "across fields or countryside rather than on roads or a track",
+    "definitionZh": "越野的",
+    "examples": [
+      "Cross-country running is a popular autumn sport in many schools.",
+      "She competed in cross-country skiing at the Winter Olympics."
+    ],
+    "collocations": [
+      "cross-country running",
+      "cross-country skiing",
+      "cross-country race"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-dart",
+    "word": "dart",
+    "phonetic": "/dɑːrt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small pointed missile thrown at a circular target in a game",
+    "definitionZh": "飞镖",
+    "examples": [
+      "He threw three darts and scored a perfect 180.",
+      "Darts is a popular pub game in many countries."
+    ],
+    "collocations": [
+      "throw a dart",
+      "dart board",
+      "dart game"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-descent",
+    "word": "descent",
+    "phonetic": "/dɪˈsent/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an act of moving downward or going down",
+    "definitionZh": "下降；下坡",
+    "examples": [
+      "The descent from the mountain took longer than expected.",
+      "The steep descent required careful footwork and concentration."
+    ],
+    "collocations": [
+      "steep descent",
+      "rapid descent",
+      "descent route"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-equestrian",
+    "word": "equestrian",
+    "phonetic": "/ɪˈkwestriən/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to horse riding",
+    "definitionZh": "马术的；骑马的",
+    "examples": [
+      "Equestrian events include dressage, show jumping, and eventing.",
+      "She has been passionate about equestrian sports since childhood."
+    ],
+    "collocations": [
+      "equestrian sport",
+      "equestrian event",
+      "equestrian center"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fairway",
+    "word": "fairway",
+    "phonetic": "/ˈfeərweɪ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the part of a golf course between a tee and the corresponding green",
+    "definitionZh": "球道（高尔夫）",
+    "examples": [
+      "His drive landed right in the middle of the fairway.",
+      "Keeping the ball on the fairway is key to a good golf score."
+    ],
+    "collocations": [
+      "golf fairway",
+      "hit the fairway",
+      "fairway wood"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fatigue-b4",
+    "word": "fatigue",
+    "phonetic": "/fəˈtiːɡ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "extreme tiredness resulting from mental or physical exertion",
+    "definitionZh": "疲劳；疲乏",
+    "examples": [
+      "Muscle fatigue set in after the second hour of the marathon.",
+      "Proper rest is essential for managing training fatigue."
+    ],
+    "collocations": [
+      "muscle fatigue",
+      "mental fatigue",
+      "combat fatigue"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-frostbite",
+    "word": "frostbite",
+    "phonetic": "/ˈfrɒstbaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "injury to body tissues caused by exposure to extreme cold",
+    "definitionZh": "冻伤",
+    "examples": [
+      "Mountaineers at high altitudes are at risk of frostbite.",
+      "He suffered frostbite on his fingers during the arctic expedition."
+    ],
+    "collocations": [
+      "severe frostbite",
+      "frostbite risk",
+      "prevent frostbite"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-glide",
+    "word": "glide",
+    "phonetic": "/ɡlaɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to move smoothly and effortlessly",
+    "definitionZh": "滑行；滑翔",
+    "examples": [
+      "The skier glided gracefully down the snow-covered slope.",
+      "Eagles glide on thermal currents high above the mountains."
+    ],
+    "collocations": [
+      "glide smoothly",
+      "glide across",
+      "glide through"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-golf",
+    "word": "golf",
+    "phonetic": "/ɡɒlf/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a game in which players use clubs to hit a ball into a series of holes",
+    "definitionZh": "高尔夫球",
+    "examples": [
+      "Golf is a sport that demands patience and precision.",
+      "He plays golf every weekend at the local country club."
+    ],
+    "collocations": [
+      "golf course",
+      "golf club",
+      "play golf"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grapple",
+    "word": "grapple",
+    "phonetic": "/ˈɡræpəl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to engage in a close fight or struggle without weapons",
+    "definitionZh": "搏斗；扭打",
+    "examples": [
+      "The two wrestlers grappled intensely for control.",
+      "He grappled with his opponent for nearly a minute before gaining advantage."
+    ],
+    "collocations": [
+      "grapple with",
+      "grapple for control",
+      "close grapple"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-grip",
+    "word": "grip",
+    "phonetic": "/ɡrɪp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a firm hold or grasp on something",
+    "definitionZh": "握力；抓握",
+    "examples": [
+      "A strong grip is essential for rock climbing.",
+      "She adjusted her grip on the tennis racket between points."
+    ],
+    "collocations": [
+      "firm grip",
+      "grip strength",
+      "lose grip"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hoist",
+    "word": "hoist",
+    "phonetic": "/hɔɪst/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to raise or lift something with effort or by using equipment",
+    "definitionZh": "升起；吊起",
+    "examples": [
+      "The captain hoisted the championship trophy above his head.",
+      "They hoisted the sail and set off across the lake."
+    ],
+    "collocations": [
+      "hoist a flag",
+      "hoist the trophy",
+      "hoist up"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-horizon-b4",
+    "word": "horizon",
+    "phonetic": "/həˈraɪzən/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the line at which the earth's surface and the sky appear to meet",
+    "definitionZh": "地平线",
+    "examples": [
+      "The sun dipped below the horizon as they finished their hike.",
+      "Mountains stretched across the horizon in every direction."
+    ],
+    "collocations": [
+      "on the horizon",
+      "beyond the horizon",
+      "distant horizon"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-kayak-b4",
+    "word": "kayak",
+    "phonetic": "/ˈkaɪæk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small, narrow watercraft propelled by a double-bladed paddle",
+    "definitionZh": "皮划艇",
+    "examples": [
+      "They rented a kayak and paddled along the coastline.",
+      "Whitewater kayaking is an extreme sport that requires skill and courage."
+    ],
+    "collocations": [
+      "sea kayak",
+      "kayak paddle",
+      "kayak trip"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-kite",
+    "word": "kite",
+    "phonetic": "/kaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a toy consisting of a frame covered with cloth or plastic, flown in the wind on a string",
+    "definitionZh": "风筝",
+    "examples": [
+      "They flew a kite on the beach during the windy afternoon.",
+      "Kite surfing combines the thrill of surfing with the power of the wind."
+    ],
+    "collocations": [
+      "fly a kite",
+      "kite surfing",
+      "kite festival"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-luge",
+    "word": "luge",
+    "phonetic": "/luːʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a light toboggan ridden in a supine position, used in winter racing",
+    "definitionZh": "无舵雪橇",
+    "examples": [
+      "The luge is one of the fastest events at the Winter Olympics.",
+      "Athletes on the luge can reach speeds exceeding 140 km/h."
+    ],
+    "collocations": [
+      "luge race",
+      "luge track",
+      "Olympic luge"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-mountaineer",
+    "word": "mountaineer",
+    "phonetic": "/ˌmaʊntɪˈnɪər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who climbs mountains as a sport or profession",
+    "definitionZh": "登山者",
+    "examples": [
+      "The mountaineer reached the peak after a grueling five-day ascent.",
+      "Experienced mountaineers know how to read weather conditions."
+    ],
+    "collocations": [
+      "experienced mountaineer",
+      "professional mountaineer",
+      "mountaineer expedition"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-orienteering",
+    "word": "orienteering",
+    "phonetic": "/ˌɔːriənˈtɪərɪŋ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a competitive sport in which participants navigate between checkpoints using a map and compass",
+    "definitionZh": "定向越野",
+    "examples": [
+      "Orienteering develops both physical fitness and navigation skills.",
+      "The orienteering course was set through dense forest and hilly terrain."
+    ],
+    "collocations": [
+      "orienteering course",
+      "orienteering competition",
+      "orienteering map"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-paraglide",
+    "word": "paraglide",
+    "phonetic": "/ˈpærəɡlaɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to fly using a wide parachute-like canopy attached to the body by a harness",
+    "definitionZh": "滑翔伞飞行",
+    "examples": [
+      "They paraglided over the valley and enjoyed breathtaking views.",
+      "Paragliding is a popular adventure activity in mountainous regions."
+    ],
+    "collocations": [
+      "tandem paraglide",
+      "paraglide flight",
+      "paraglide over"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-parachute",
+    "word": "parachute",
+    "phonetic": "/ˈpærəʃuːt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cloth canopy that allows a person to descend slowly when dropped from an aircraft",
+    "definitionZh": "降落伞",
+    "examples": [
+      "The parachute opened perfectly and she landed safely in the field.",
+      "Skydivers rely on their parachutes for a safe descent."
+    ],
+    "collocations": [
+      "open a parachute",
+      "parachute jump",
+      "parachute landing"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-peak",
+    "word": "peak",
+    "phonetic": "/piːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the pointed top of a mountain",
+    "definitionZh": "山顶；顶峰",
+    "examples": [
+      "The peak was covered in snow all year round.",
+      "They reached the peak just as the sun began to rise."
+    ],
+    "collocations": [
+      "mountain peak",
+      "snow-capped peak",
+      "reach the peak"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-perseverance",
+    "word": "perseverance",
+    "phonetic": "/ˌpɜːrsɪˈvɪərəns/",
+    "partOfSpeech": "noun",
+    "definitionEn": "persistence in doing something despite difficulty or delay",
+    "definitionZh": "毅力；坚持不懈",
+    "examples": [
+      "His perseverance paid off when he finally completed the ultramarathon.",
+      "Perseverance is a quality shared by all great athletes."
+    ],
+    "collocations": [
+      "show perseverance",
+      "sheer perseverance",
+      "perseverance and dedication"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-prowess",
+    "word": "prowess",
+    "phonetic": "/ˈpraʊəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "great skill or bravery, especially in fighting or sport",
+    "definitionZh": "英勇；高超技艺",
+    "examples": [
+      "Her athletic prowess earned her a scholarship to a top university.",
+      "The team demonstrated their prowess by winning every match this season."
+    ],
+    "collocations": [
+      "athletic prowess",
+      "physical prowess",
+      "sporting prowess"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-raft",
+    "word": "raft",
+    "phonetic": "/ræft/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a flat structure for floating, or an inflatable boat for whitewater sports",
+    "definitionZh": "筏；橡皮艇",
+    "examples": [
+      "They went whitewater rafting on the Colorado River.",
+      "The raft bounced over the rapids as everyone held on tightly."
+    ],
+    "collocations": [
+      "inflatable raft",
+      "whitewater raft",
+      "raft trip"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rappel",
+    "word": "rappel",
+    "phonetic": "/ræˈpel/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to descend a steep rock face by sliding down a rope",
+    "definitionZh": "绕绳下降",
+    "examples": [
+      "The climbers rappelled down the cliff after reaching the summit.",
+      "She learned to rappel during the outdoor adventure course."
+    ],
+    "collocations": [
+      "rappel down",
+      "rappel technique",
+      "rappel off"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ridge-b4-b4",
+    "word": "ridge",
+    "phonetic": "/rɪdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long narrow hilltop or mountain range",
+    "definitionZh": "山脊；山脉",
+    "examples": [
+      "They followed the ridge trail for several kilometers.",
+      "The narrow ridge offered stunning views on both sides."
+    ],
+    "collocations": [
+      "mountain ridge",
+      "ridge trail",
+      "knife-edge ridge"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rink",
+    "word": "rink",
+    "phonetic": "/rɪŋk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an enclosed area of ice for skating or playing ice hockey",
+    "definitionZh": "溜冰场",
+    "examples": [
+      "The ice rink was crowded with skaters on the weekend.",
+      "They practice at the rink every morning before school."
+    ],
+    "collocations": [
+      "ice rink",
+      "skating rink",
+      "hockey rink"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rope",
+    "word": "rope",
+    "phonetic": "/roʊp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a thick cord made by twisting fibers together, used in climbing and sailing",
+    "definitionZh": "绳索",
+    "examples": [
+      "The climber secured the rope to the anchor before descending.",
+      "Always inspect your rope for wear before a climbing expedition."
+    ],
+    "collocations": [
+      "climbing rope",
+      "tug of rope",
+      "rope bridge"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-saddle",
+    "word": "saddle",
+    "phonetic": "/ˈsædəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a seat fastened on the back of a horse or a bicycle for riding",
+    "definitionZh": "马鞍；座垫",
+    "examples": [
+      "She adjusted the saddle before mounting the horse.",
+      "A comfortable saddle makes long bike rides much more enjoyable."
+    ],
+    "collocations": [
+      "horse saddle",
+      "bicycle saddle",
+      "saddle up"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scuba",
+    "word": "scuba",
+    "phonetic": "/ˈskuːbə/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an apparatus for breathing underwater, used in diving",
+    "definitionZh": "水肺潜水装备",
+    "examples": [
+      "They went scuba diving on the coral reef during their vacation.",
+      "Scuba gear includes a tank, regulator, and buoyancy compensator."
+    ],
+    "collocations": [
+      "scuba diving",
+      "scuba gear",
+      "scuba certification"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ski",
+    "word": "ski",
+    "phonetic": "/skiː/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to travel over snow on skis as a sport or recreation",
+    "definitionZh": "滑雪",
+    "examples": [
+      "They ski in the Alps every winter.",
+      "Learning to ski takes practice, but the thrill is worth the effort."
+    ],
+    "collocations": [
+      "ski resort",
+      "ski slope",
+      "go skiing"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-skydive",
+    "word": "skydive",
+    "phonetic": "/ˈskaɪdaɪv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to jump from an aircraft and perform maneuvers before opening a parachute",
+    "definitionZh": "跳伞",
+    "examples": [
+      "She skydived from 15,000 feet on her thirtieth birthday.",
+      "Skydiving is an exhilarating experience for thrill seekers."
+    ],
+    "collocations": [
+      "tandem skydive",
+      "skydive experience",
+      "first skydive"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-sled",
+    "word": "sled",
+    "phonetic": "/sled/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a vehicle on runners for traveling over snow",
+    "definitionZh": "雪橇",
+    "examples": [
+      "The children rode their sled down the snowy hill.",
+      "Dog sledding is a traditional mode of transport in arctic regions."
+    ],
+    "collocations": [
+      "dog sled",
+      "sled ride",
+      "pull a sled"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-snorkel-b4",
+    "word": "snorkel",
+    "phonetic": "/ˈsnɔːrkəl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a tube for breathing while swimming with the face submerged",
+    "definitionZh": "潜水通气管",
+    "examples": [
+      "She put on her snorkel and explored the shallow reef.",
+      "Snorkeling is a great way to see marine life without scuba certification."
+    ],
+    "collocations": [
+      "snorkel gear",
+      "snorkel mask",
+      "go snorkeling"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-snowboard",
+    "word": "snowboard",
+    "phonetic": "/ˈsnoʊbɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a board resembling a short broad ski used for sliding downhill on snow",
+    "definitionZh": "单板滑雪板",
+    "examples": [
+      "He bought a new snowboard for the winter season.",
+      "Snowboarding became an Olympic sport in 1998."
+    ],
+    "collocations": [
+      "snowboard competition",
+      "snowboard halfpipe",
+      "ride a snowboard"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-somersault",
+    "word": "somersault",
+    "phonetic": "/ˈsʌmərsɔːlt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an acrobatic movement in which the body rolls forward or backward in a complete revolution",
+    "definitionZh": "翻跟头；空翻",
+    "examples": [
+      "The diver performed a double somersault before entering the water.",
+      "She did a perfect somersault on the trampoline."
+    ],
+    "collocations": [
+      "backward somersault",
+      "forward somersault",
+      "double somersault"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-summit-b4-b4",
+    "word": "summit",
+    "phonetic": "/ˈsʌmɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the highest point of a hill or mountain",
+    "definitionZh": "山顶；顶峰",
+    "examples": [
+      "The team reached the summit of Everest after weeks of climbing.",
+      "From the summit, they could see for hundreds of kilometers."
+    ],
+    "collocations": [
+      "reach the summit",
+      "mountain summit",
+      "summit attempt"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-surf",
+    "word": "surf",
+    "phonetic": "/sɜːrf/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to ride on the crest of a wave toward the shore while standing on a surfboard",
+    "definitionZh": "冲浪",
+    "examples": [
+      "They learned to surf during their trip to Hawaii.",
+      "The waves were perfect for surfing that morning."
+    ],
+    "collocations": [
+      "surf the waves",
+      "surf board",
+      "go surfing"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trail-b4",
+    "word": "trail",
+    "phonetic": "/treɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a path or track through the countryside or wilderness",
+    "definitionZh": "小径；步道",
+    "examples": [
+      "The hiking trail wound through dense forest and along the river.",
+      "They followed the trail markers to avoid getting lost."
+    ],
+    "collocations": [
+      "hiking trail",
+      "nature trail",
+      "trail map"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trek-b4",
+    "word": "trek",
+    "phonetic": "/trek/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a long difficult journey, especially on foot",
+    "definitionZh": "徒步旅行",
+    "examples": [
+      "They trekked through the Himalayas for two weeks.",
+      "Trekking in Nepal is a dream for many outdoor enthusiasts."
+    ],
+    "collocations": [
+      "mountain trek",
+      "trek through",
+      "long trek"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-trampoline",
+    "word": "trampoline",
+    "phonetic": "/ˌtræmpəˈliːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong sheet of canvas attached by springs to a frame, used for jumping",
+    "definitionZh": "蹦床",
+    "examples": [
+      "Trampoline gymnastics became an Olympic sport in 2000.",
+      "The children bounced on the trampoline in the backyard."
+    ],
+    "collocations": [
+      "trampoline park",
+      "trampoline gymnastics",
+      "bounce on a trampoline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-vault",
+    "word": "vault",
+    "phonetic": "/vɔːlt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a gymnastics event involving a springboard jump over a vaulting horse",
+    "definitionZh": "跳马（体操项目）",
+    "examples": [
+      "She scored a 9.8 on the vault in the Olympic final.",
+      "The vault requires explosive speed and precise timing."
+    ],
+    "collocations": [
+      "gymnastics vault",
+      "vault event",
+      "vault landing"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-wilderness-b4-b4",
+    "word": "wilderness",
+    "phonetic": "/ˈwɪldərnəs/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an uncultivated, uninhabited region left in its natural state",
+    "definitionZh": "荒野；原野",
+    "examples": [
+      "They spent a week camping in the wilderness.",
+      "The wilderness area is home to bears, wolves, and eagles."
+    ],
+    "collocations": [
+      "vast wilderness",
+      "wilderness area",
+      "wilderness survival"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-windsurf",
+    "word": "windsurf",
+    "phonetic": "/ˈwɪndsɜːrf/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to ride on water using a board with a sail attached",
+    "definitionZh": "帆板运动",
+    "examples": [
+      "They learned to windsurf on the lake during the summer.",
+      "Windsurfing combines elements of surfing and sailing."
+    ],
+    "collocations": [
+      "windsurf board",
+      "go windsurfing",
+      "windsurf competition"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-zipline",
+    "word": "zipline",
+    "phonetic": "/ˈzɪplaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a cable suspended between two points, along which a person slides for recreation",
+    "definitionZh": "高空滑索",
+    "examples": [
+      "The zipline stretched 300 meters over the jungle canopy.",
+      "She screamed with excitement as she zoomed across the zipline."
+    ],
+    "collocations": [
+      "zipline adventure",
+      "zipline tour",
+      "ride a zipline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-altitude-b4",
+    "word": "altitude",
+    "phonetic": "/ˈæltɪtjuːd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the height of an object or point above sea level",
+    "definitionZh": "海拔；高度",
+    "examples": [
+      "At high altitude, the air contains less oxygen.",
+      "The plane reached an altitude of 10,000 meters."
+    ],
+    "collocations": [
+      "high altitude",
+      "altitude sickness",
+      "altitude training"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ascend",
+    "word": "ascend",
+    "phonetic": "/əˈsend/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to go up or climb",
+    "definitionZh": "攀登；上升",
+    "examples": [
+      "The hikers ascended the steep path to the mountain top.",
+      "It took six hours to ascend to the base camp."
+    ],
+    "collocations": [
+      "ascend a mountain",
+      "ascend rapidly",
+      "ascend to the top"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-binoculars-b4",
+    "word": "binoculars",
+    "phonetic": "/bɪˈnɒkjʊlərz/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an optical instrument with lenses for both eyes, used for viewing distant objects",
+    "definitionZh": "双筒望远镜",
+    "examples": [
+      "She brought binoculars to watch the birds from a distance.",
+      "Through binoculars, they spotted a deer at the edge of the forest."
+    ],
+    "collocations": [
+      "pair of binoculars",
+      "use binoculars",
+      "look through binoculars"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-blister-b4",
+    "word": "blister",
+    "phonetic": "/ˈblɪstər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small bubble on the skin caused by friction or a burn",
+    "definitionZh": "水泡",
+    "examples": [
+      "She got a blister on her heel from the long hike.",
+      "Wearing proper footwear can help prevent blisters."
+    ],
+    "collocations": [
+      "foot blister",
+      "blister plaster",
+      "painful blister"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-brook-b4",
+    "word": "brook",
+    "phonetic": "/brʊk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small stream",
+    "definitionZh": "小溪",
+    "examples": [
+      "They stopped to rest by a babbling brook.",
+      "The hiking trail crossed several brooks and small rivers."
+    ],
+    "collocations": [
+      "babbling brook",
+      "mountain brook",
+      "cross a brook"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-campsite-b4",
+    "word": "campsite",
+    "phonetic": "/ˈkæmpsaɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place used for camping, often with basic facilities",
+    "definitionZh": "营地",
+    "examples": [
+      "They set up their tent at the campsite near the lake.",
+      "The campsite had clean water, restrooms, and fire pits."
+    ],
+    "collocations": [
+      "set up a campsite",
+      "campsite facilities",
+      "designated campsite"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-cascade-b4",
+    "word": "cascade",
+    "phonetic": "/kæˈskeɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small waterfall or a series of waterfalls",
+    "definitionZh": "瀑布；级联",
+    "examples": [
+      "Water cascaded over the rocks into the pool below.",
+      "The cascade was a beautiful sight along the hiking trail."
+    ],
+    "collocations": [
+      "water cascade",
+      "cascading waterfall",
+      "cascade of water"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-coastline-b4",
+    "word": "coastline",
+    "phonetic": "/ˈkoʊstlaɪn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the outline of a coast, especially as seen from the sea",
+    "definitionZh": "海岸线",
+    "examples": [
+      "The rugged coastline stretched for hundreds of kilometers.",
+      "They kayaked along the scenic coastline at sunset."
+    ],
+    "collocations": [
+      "rugged coastline",
+      "rocky coastline",
+      "coastline trail"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-creek-b4-b4",
+    "word": "creek",
+    "phonetic": "/kriːk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small stream or narrow waterway",
+    "definitionZh": "小溪；小河",
+    "examples": [
+      "They waded across the shallow creek during their hike.",
+      "The creek flowed gently through the wooded valley."
+    ],
+    "collocations": [
+      "mountain creek",
+      "shallow creek",
+      "creek bed"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-fjord-b4-b4",
+    "word": "fjord",
+    "phonetic": "/fjɔːrd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a long, narrow, deep inlet of the sea between high cliffs, formed by glacial erosion",
+    "definitionZh": "峡湾",
+    "examples": [
+      "The Norwegian fjords are among the most breathtaking natural landscapes.",
+      "They took a boat tour through the dramatic fjord."
+    ],
+    "collocations": [
+      "Norwegian fjord",
+      "deep fjord",
+      "fjord cruise"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-foothill-b4",
+    "word": "foothill",
+    "phonetic": "/ˈfʊthɪl/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a low hill at the base of a mountain or mountain range",
+    "definitionZh": "山麓小丘",
+    "examples": [
+      "The village lies in the foothills of the Himalayas.",
+      "They hiked through the foothills before attempting the main peak."
+    ],
+    "collocations": [
+      "mountain foothills",
+      "rolling foothills",
+      "foothill trail"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-forage",
+    "word": "forage",
+    "phonetic": "/ˈfɒrɪdʒ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to search widely for food or provisions in the wild",
+    "definitionZh": "觅食；搜寻",
+    "examples": [
+      "They foraged for wild berries and mushrooms in the forest.",
+      "Foraging for edible plants is an important wilderness survival skill."
+    ],
+    "collocations": [
+      "forage for food",
+      "wild foraging",
+      "forage in the woods"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-gorge-b4-b4",
+    "word": "gorge",
+    "phonetic": "/ɡɔːrdʒ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a narrow valley between hills or mountains, typically with steep rocky walls",
+    "definitionZh": "峡谷",
+    "examples": [
+      "The river carved a deep gorge through the limestone rock.",
+      "They crossed the gorge using a rope bridge."
+    ],
+    "collocations": [
+      "deep gorge",
+      "river gorge",
+      "gorge walk"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-hammock",
+    "word": "hammock",
+    "phonetic": "/ˈhæmək/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a bed made of canvas or rope mesh, suspended by cords at both ends",
+    "definitionZh": "吊床",
+    "examples": [
+      "He relaxed in a hammock between two palm trees.",
+      "Camping hammocks are a lightweight alternative to tents."
+    ],
+    "collocations": [
+      "hang a hammock",
+      "camping hammock",
+      "hammock tent"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-headlamp",
+    "word": "headlamp",
+    "phonetic": "/ˈhedlæmp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a lamp worn on the head, typically used for outdoor activities at night",
+    "definitionZh": "头灯",
+    "examples": [
+      "He switched on his headlamp as they entered the dark cave.",
+      "A reliable headlamp is essential gear for night hiking."
+    ],
+    "collocations": [
+      "LED headlamp",
+      "camping headlamp",
+      "headlamp beam"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-marsh-b4-b4",
+    "word": "marsh",
+    "phonetic": "/mɑːrʃ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of low-lying land that is flooded in wet seasons and typically waterlogged",
+    "definitionZh": "沼泽；湿地",
+    "examples": [
+      "The trail led through a marsh where they spotted several species of birds.",
+      "Marshes are important ecosystems that support diverse wildlife."
+    ],
+    "collocations": [
+      "salt marsh",
+      "freshwater marsh",
+      "marshy ground"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-meadow-b4-b4",
+    "word": "meadow",
+    "phonetic": "/ˈmedoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of grassland, especially one used for hay or pasture",
+    "definitionZh": "草地；牧场",
+    "examples": [
+      "Wildflowers covered the alpine meadow in a blanket of color.",
+      "They set up camp in a beautiful meadow near the stream."
+    ],
+    "collocations": [
+      "alpine meadow",
+      "wildflower meadow",
+      "grassy meadow"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-oar",
+    "word": "oar",
+    "phonetic": "/ɔːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a pole with a flat blade used for rowing a boat",
+    "definitionZh": "桨",
+    "examples": [
+      "She dipped the oars into the water and began rowing.",
+      "The wooden oars creaked as they pulled the boat forward."
+    ],
+    "collocations": [
+      "rowing oar",
+      "paddle oar",
+      "oar stroke"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-outcrop-b4",
+    "word": "outcrop",
+    "phonetic": "/ˈaʊtkrɒp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a rock formation that is visible on the surface of the ground",
+    "definitionZh": "露出地面的岩石",
+    "examples": [
+      "They rested on a rocky outcrop overlooking the valley.",
+      "The limestone outcrop provided a natural shelter from the wind."
+    ],
+    "collocations": [
+      "rocky outcrop",
+      "granite outcrop",
+      "sandstone outcrop"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-pedal",
+    "word": "pedal",
+    "phonetic": "/ˈpedəl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to move a bicycle by working its pedals with the feet",
+    "definitionZh": "踩踏板；骑车",
+    "examples": [
+      "She pedaled uphill for thirty minutes before reaching the summit.",
+      "He pedaled furiously to keep up with the group."
+    ],
+    "collocations": [
+      "pedal hard",
+      "pedal uphill",
+      "pedal a bicycle"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plateau-b4-b4",
+    "word": "plateau",
+    "phonetic": "/plæˈtoʊ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an area of relatively level high ground",
+    "definitionZh": "高原",
+    "examples": [
+      "The Tibetan Plateau is the highest plateau in the world.",
+      "After a steep climb, they reached a flat plateau with panoramic views."
+    ],
+    "collocations": [
+      "high plateau",
+      "mountain plateau",
+      "flat plateau"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-plunge",
+    "word": "plunge",
+    "phonetic": "/plʌndʒ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to jump or dive quickly and energetically into water or a situation",
+    "definitionZh": "跳入；猛冲",
+    "examples": [
+      "He plunged into the icy water for a refreshing morning swim.",
+      "The cliff diver plunged 20 meters into the ocean below."
+    ],
+    "collocations": [
+      "plunge into water",
+      "take the plunge",
+      "plunge pool"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ramble",
+    "word": "ramble",
+    "phonetic": "/ˈræmbəl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to walk for pleasure in the countryside",
+    "definitionZh": "漫步；闲逛",
+    "examples": [
+      "They rambled through the English countryside on a Sunday afternoon.",
+      "Rambling is a popular pastime in rural Britain."
+    ],
+    "collocations": [
+      "countryside ramble",
+      "go rambling",
+      "ramble along"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ranger",
+    "word": "ranger",
+    "phonetic": "/ˈreɪndʒər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person employed to manage and protect a forest or nature reserve",
+    "definitionZh": "护林员；管理员",
+    "examples": [
+      "The park ranger warned hikers about bear activity in the area.",
+      "Rangers patrol the trails and maintain the park facilities."
+    ],
+    "collocations": [
+      "park ranger",
+      "forest ranger",
+      "ranger station"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-ravine-b4-b4",
+    "word": "ravine",
+    "phonetic": "/rəˈviːn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a deep, narrow gorge with steep sides",
+    "definitionZh": "深谷；沟壑",
+    "examples": [
+      "A wooden bridge spanned the deep ravine.",
+      "The ravine was carved over centuries by the flowing river."
+    ],
+    "collocations": [
+      "deep ravine",
+      "steep ravine",
+      "ravine bridge"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-reservoir-b4-b4",
+    "word": "reservoir",
+    "phonetic": "/ˈrezərvwɑːr/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large natural or artificial lake used as a source of water supply",
+    "definitionZh": "水库",
+    "examples": [
+      "The reservoir supplies drinking water to the entire city.",
+      "They cycled around the reservoir on a scenic bike path."
+    ],
+    "collocations": [
+      "water reservoir",
+      "reservoir trail",
+      "dam reservoir"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-rugged",
+    "word": "rugged",
+    "phonetic": "/ˈrʌɡɪd/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having a rocky, uneven surface; rough and wild in appearance",
+    "definitionZh": "崎岖的；粗犷的",
+    "examples": [
+      "The rugged mountain terrain made the hike challenging.",
+      "The coastline features rugged cliffs and hidden coves."
+    ],
+    "collocations": [
+      "rugged terrain",
+      "rugged landscape",
+      "rugged coastline"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scenic-b4",
+    "word": "scenic",
+    "phonetic": "/ˈsiːnɪk/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "providing or relating to views of impressive natural scenery",
+    "definitionZh": "景色优美的",
+    "examples": [
+      "They took the scenic route through the mountains.",
+      "The scenic overlook offered a panoramic view of the valley."
+    ],
+    "collocations": [
+      "scenic route",
+      "scenic view",
+      "scenic overlook"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-scramble",
+    "word": "scramble",
+    "phonetic": "/ˈskræmbəl/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to climb or move quickly over rough or steep ground using hands and feet",
+    "definitionZh": "攀爬；手脚并用地爬",
+    "examples": [
+      "They scrambled over the rocks to reach the waterfall.",
+      "The ridge walk involved some easy scrambling over boulders."
+    ],
+    "collocations": [
+      "scramble up",
+      "rock scramble",
+      "scramble over"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-shelter",
+    "word": "shelter",
+    "phonetic": "/ˈʃeltər/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a place giving temporary protection from bad weather or danger",
+    "definitionZh": "避难所；庇护处",
+    "examples": [
+      "They found shelter from the storm under a rocky overhang.",
+      "Building an emergency shelter is an essential survival skill."
+    ],
+    "collocations": [
+      "take shelter",
+      "emergency shelter",
+      "mountain shelter"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-slope-b4-b4",
+    "word": "slope",
+    "phonetic": "/sloʊp/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a surface that lies at an angle to the horizontal; the side of a hill or mountain",
+    "definitionZh": "斜坡；坡道",
+    "examples": [
+      "The ski slopes were covered with fresh powder snow.",
+      "They climbed the steep slope to the lookout point."
+    ],
+    "collocations": [
+      "ski slope",
+      "steep slope",
+      "gentle slope"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-steep",
+    "word": "steep",
+    "phonetic": "/stiːp/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "rising or falling sharply at a large angle",
+    "definitionZh": "陡峭的",
+    "examples": [
+      "The steep climb tested even the most experienced hikers.",
+      "Be careful on the steep section of the trail near the cliff."
+    ],
+    "collocations": [
+      "steep hill",
+      "steep climb",
+      "steep path"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-tide",
+    "word": "tide",
+    "phonetic": "/taɪd/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the regular rise and fall of the sea caused by the gravitational pull of the moon",
+    "definitionZh": "潮汐",
+    "examples": [
+      "They checked the tide schedule before going rock pooling.",
+      "The tide came in quickly, covering the sandy beach."
+    ],
+    "collocations": [
+      "high tide",
+      "low tide",
+      "tide table"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-traverse-b4",
+    "word": "traverse",
+    "phonetic": "/trəˈvɜːrs/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to travel across or through a region or terrain",
+    "definitionZh": "横穿；穿越",
+    "examples": [
+      "They traversed the glacier using ropes and crampons.",
+      "The expedition traversed 500 kilometers of remote wilderness."
+    ],
+    "collocations": [
+      "traverse a glacier",
+      "traverse the terrain",
+      "mountain traverse"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  }
+]
