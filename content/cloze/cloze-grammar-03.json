@@ -157,8 +157,8 @@
     "blanks": [
       {
         "index": 0,
-        "answer": "was",
-        "distractors": ["were", "is", "has"]
+        "answer": "had",
+        "distractors": ["was", "is", "has"]
       },
       {
         "index": 1,
@@ -166,7 +166,7 @@
         "distractors": ["being", "be", "to be"]
       }
     ],
-    "explanation": "Nowhere 位于句首引起倒装：was any reference found。had ... been found 或 was ... found。此处 was 与后面的 found 构成被动语态。",
+    "explanation": "Nowhere 位于句首引起倒装。had ... been found 是过去完成时被动语态的倒装形式，表示在发现密室之前从未找到过。",
     "difficulty": 5,
     "tags": ["inversion", "negative-adverbials", "passive"]
   },

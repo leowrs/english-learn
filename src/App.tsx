@@ -193,7 +193,7 @@ export function App() {
         mode: 'word-to-def' as const,
       };
     });
-  }, [vocabularyContent.data]);
+  }, [vocabularyContent.data, recentPerformance]);
 
   // Pick random cloze questions for a session (adaptive difficulty)
   const clozeQuestionsForSession = useMemo(() => {

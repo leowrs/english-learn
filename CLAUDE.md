@@ -88,7 +88,7 @@ tools/            CLI tools (validate-content.ts)
 - **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz, VocabularyQuiz, or ClozeQuiz overlay via `useChallengeSession` hook (no screen navigation)
 - **Story persistence:** Progress saved to `storyStore` (chapterId, nodeId, visitedNodes, choicesMade, completedChapters)
 - **Chapter select:** ChapterSelectScreen shows all chapters with lock/unlock status based on completion and skill requirements
-- **Screen transitions:** AnimatePresence + motion.div fade transitions (300ms enter, 200ms exit) on all screen changes
+- **Screen transitions:** AnimatePresence + motion.div fade transitions (300ms) on all screen changes
 
 ### Audio
 - `src/systems/audio/audioManager.ts` — singleton managing BGM (Howler.js fallback + programmatic) and SFX
