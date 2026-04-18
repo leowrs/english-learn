@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   scoreClozeAnswer,
   scoreClozeSession,
+  scoreMultiBlankCloze,
 } from '@/systems/scoring/clozeScorer';
 
 describe('scoreClozeAnswer', () => {
@@ -146,5 +147,52 @@ describe('scoreClozeSession', () => {
     expect(session.correct).toBe(0);
     expect(session.accuracy).toBe(0);
     expect(session.averageDifficulty).toBe(5);
+  });
+});
+
+describe('scoreMultiBlankCloze', () => {
+  it('should score all correct blanks with time bonus', () => {
+    const result = scoreMultiBlankCloze([1, 2], [1, 2], 5000, 3);
+    expect(result.isCorrect).toBe(true);
+    // 2 blanks * (10*3) = 60 base + 2 * (3*3) = 18 time bonus = 78
+    expect(result.score).toBe(78);
+    expect(result.maxScore).toBe(78);
+    expect(result.timeBonus).toBe(18);
+  });
+
+  it('should score partially correct blanks', () => {
+    const result = scoreMultiBlankCloze([1, 0], [1, 2], 5000, 2);
+    expect(result.isCorrect).toBe(false);
+    // 1 correct blank: 10*2 = 20, no time bonus since not all correct
+    expect(result.score).toBe(20);
+    expect(result.timeBonus).toBe(0);
+  });
+
+  it('should score all incorrect blanks', () => {
+    const result = scoreMultiBlankCloze([0, 0], [1, 2], 5000, 2);
+    expect(result.isCorrect).toBe(false);
+    expect(result.score).toBe(0);
+    expect(result.timeBonus).toBe(0);
+  });
+
+  it('should not give time bonus for slow all-correct answers', () => {
+    const result = scoreMultiBlankCloze([1, 2], [1, 2], 25000, 2);
+    expect(result.isCorrect).toBe(true);
+    expect(result.timeBonus).toBe(0);
+    expect(result.score).toBe(40); // 2 * 10 * 2
+  });
+
+  it('should handle empty blanks', () => {
+    const result = scoreMultiBlankCloze([], [], 5000, 3);
+    expect(result.isCorrect).toBe(true);
+    expect(result.score).toBe(0);
+    expect(result.maxScore).toBe(0);
+  });
+
+  it('should scale with difficulty', () => {
+    const d1 = scoreMultiBlankCloze([0, 1], [0, 1], 5000, 1);
+    const d5 = scoreMultiBlankCloze([0, 1], [0, 1], 5000, 5);
+    expect(d1.score).toBe(26); // 2*10*1 + 2*3*1
+    expect(d5.score).toBe(130); // 2*10*5 + 2*3*5
   });
 });

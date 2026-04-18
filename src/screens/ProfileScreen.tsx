@@ -6,6 +6,8 @@
 
 import { motion } from 'framer-motion';
 import { usePlayerStore } from '../stores/playerStore';
+import { useAchievementStore } from '../stores/achievementStore';
+import { getAllAchievementsWithStatus } from '../systems/achievement/achievementChecker';
 import { SkillRadar } from '../components/ui/SkillRadar';
 import type { AcademyRank, SkillDimension, SkillState } from '../types/game';
 
@@ -131,6 +133,8 @@ export function ProfileScreen({ onBack }: ProfileScreenProps) {
   const profile = usePlayerStore((s) => s.profile);
   const skills = usePlayerStore((s) => s.skills);
   const rank = usePlayerStore((s) => s.rank);
+  const unlockedIds = useAchievementStore((s) => s.unlockedIds);
+  const achievements = getAllAchievementsWithStatus(unlockedIds);
 
   const rankInfo = RANK_DISPLAY[rank];
   const levelXp = profile.xp;
@@ -306,6 +310,53 @@ export function ProfileScreen({ onBack }: ProfileScreenProps) {
               color={meta.color}
             />
           ))}
+        </motion.section>
+
+        {/* -- Achievements -- */}
+        <motion.section
+          variants={itemVariants}
+          className="rounded-xl p-4 flex flex-col gap-3"
+          style={{
+            backgroundColor: 'var(--color-academy-surface)',
+            border: '1px solid rgba(226, 179, 64, 0.15)',
+          }}
+        >
+          <h2
+            className="text-sm font-semibold"
+            style={{ color: 'var(--color-academy-text)' }}
+          >
+            Achievements ({unlockedIds.length}/{achievements.length})
+          </h2>
+          <div className="grid grid-cols-2 gap-2">
+            {achievements.map(({ def, unlocked }) => (
+              <div
+                key={def.id}
+                className="rounded-lg p-2.5"
+                style={{
+                  backgroundColor: unlocked
+                    ? 'rgba(226, 179, 64, 0.1)'
+                    : 'rgba(15, 52, 96, 0.3)',
+                  border: unlocked
+                    ? '1px solid rgba(226, 179, 64, 0.3)'
+                    : '1px solid rgba(100, 100, 100, 0.2)',
+                  opacity: unlocked ? 1 : 0.5,
+                }}
+              >
+                <p
+                  className="text-xs font-semibold truncate"
+                  style={{ color: unlocked ? 'var(--color-academy-primary)' : 'var(--color-academy-muted)' }}
+                >
+                  {def.title}
+                </p>
+                <p
+                  className="text-[10px] truncate"
+                  style={{ color: 'var(--color-academy-muted)' }}
+                >
+                  {def.description}
+                </p>
+              </div>
+            ))}
+          </div>
         </motion.section>
 
         {/* -- Footer stats -- */}

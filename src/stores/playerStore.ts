@@ -2,11 +2,27 @@ import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import type { AcademyRank, SkillDimension, SkillProfile, SkillState, PlayerProfile } from '../types/game';
 import { RANK_THRESHOLDS } from '../types/game';
+import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
+
+/** A single learning history entry for stats tracking. */
+export interface LearningHistoryEntry {
+  readonly date: string;
+  readonly type: 'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'writing' | 'review';
+  readonly correct: boolean;
+  readonly tags: readonly string[];
+  readonly difficulty: number;
+  readonly score: number;
+}
+
+const MAX_PERFORMANCE_RECORDS = 100;
+const MAX_LEARNING_HISTORY = 500;
 
 interface PlayerStoreState {
   readonly profile: PlayerProfile;
   readonly skills: SkillProfile;
   readonly rank: AcademyRank;
+  readonly recentPerformance: readonly PerformanceRecord[];
+  readonly learningHistory: readonly LearningHistoryEntry[];
 }
 
 interface PlayerStoreActions {
@@ -15,6 +31,8 @@ interface PlayerStoreActions {
   readonly addSkillXp: (dimension: SkillDimension, amount: number) => void;
   readonly updateStreak: (days: number) => void;
   readonly setLastLoginDate: (date: string) => void;
+  readonly recordPerformance: (record: PerformanceRecord) => void;
+  readonly recordLearning: (entry: LearningHistoryEntry) => void;
 }
 
 const DEFAULT_SKILL: SkillState = { level: 1, xp: 0, maxXp: 100 };
@@ -70,6 +88,8 @@ export const usePlayerStore = create<PlayerStoreState & PlayerStoreActions>()(
   profile: DEFAULT_PROFILE,
   skills: DEFAULT_SKILLS,
   rank: 'novice',
+  recentPerformance: [],
+  learningHistory: [],
 
   setProfile: (profile) =>
     set({ profile, rank: calculateRank(profile.level) }),
@@ -108,6 +128,16 @@ export const usePlayerStore = create<PlayerStoreState & PlayerStoreActions>()(
     set((state) => ({
       profile: { ...state.profile, lastLoginDate: date },
     })),
+
+  recordPerformance: (record) =>
+    set((state) => ({
+      recentPerformance: [...state.recentPerformance, record].slice(-MAX_PERFORMANCE_RECORDS),
+    })),
+
+  recordLearning: (entry) =>
+    set((state) => ({
+      learningHistory: [...state.learningHistory, entry].slice(-MAX_LEARNING_HISTORY),
+    })),
 }),
     {
       name: 'wkc-player-store',
@@ -116,6 +146,8 @@ export const usePlayerStore = create<PlayerStoreState & PlayerStoreActions>()(
         profile: state.profile,
         skills: state.skills,
         rank: state.rank,
+        recentPerformance: state.recentPerformance,
+        learningHistory: state.learningHistory,
       }),
     },
   ),

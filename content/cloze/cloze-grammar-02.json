@@ -1,0 +1,112 @@
+[
+  {
+    "id": "cloze-multi-001",
+    "sentence": "If she {{blank}} harder, she {{blank}} the exam.",
+    "blanks": [
+      { "index": 0, "answer": "had studied", "distractors": ["studied", "studies", "would study"] },
+      { "index": 1, "answer": "would have passed", "distractors": ["will pass", "passed", "has passed"] }
+    ],
+    "explanation": "虚拟语气：与过去事实相反。if 从句用 had + 过去分词，主句用 would have + 过去分词",
+    "difficulty": 4,
+    "tags": ["subjunctive", "conditional", "past-unreal"]
+  },
+  {
+    "id": "cloze-multi-002",
+    "sentence": "Not only {{blank}} the book, but he also {{blank}} a review of it.",
+    "blanks": [
+      { "index": 0, "answer": "did he read", "distractors": ["he read", "he did read", "has he read"] },
+      { "index": 1, "answer": "wrote", "distractors": ["write", "written", "writing"] }
+    ],
+    "explanation": "not only 位于句首时，主句需倒装 (did he read)；but also 后面正常语序",
+    "difficulty": 4,
+    "tags": ["inversion", "not-only"]
+  },
+  {
+    "id": "cloze-multi-003",
+    "sentence": "The teacher suggested that we {{blank}} more attention to grammar and {{blank}} more exercises.",
+    "blanks": [
+      { "index": 0, "answer": "pay", "distractors": ["paid", "should paid", "paying"] },
+      { "index": 1, "answer": "do", "distractors": ["did", "done", "doing"] }
+    ],
+    "explanation": "suggest that + 主语 + (should) + 动词原形（虚拟语气）",
+    "difficulty": 3,
+    "tags": ["subjunctive", "mandative"]
+  },
+  {
+    "id": "cloze-multi-004",
+    "sentence": "It was not until midnight {{blank}} he finished his homework and {{blank}} to bed.",
+    "blanks": [
+      { "index": 0, "answer": "that", "distractors": ["when", "which", "what"] },
+      { "index": 1, "answer": "went", "distractors": ["go", "going", "gone"] }
+    ],
+    "explanation": "强调句型 It was not until ... that ...；and 连接的并列谓语 finished 和 went",
+    "difficulty": 3,
+    "tags": ["emphasis", "cleft-sentence"]
+  },
+  {
+    "id": "cloze-multi-005",
+    "sentence": "Had I {{blank}} about the meeting, I {{blank}} attended it.",
+    "blanks": [
+      { "index": 0, "answer": "known", "distractors": ["know", "knew", "knowing"] },
+      { "index": 1, "answer": "would have", "distractors": ["will have", "would", "had"] }
+    ],
+    "explanation": "虚拟语气倒装：Had I known = If I had known; 主句 would have + 过去分词",
+    "difficulty": 5,
+    "tags": ["subjunctive", "inversion", "past-unreal"]
+  },
+  {
+    "id": "cloze-multi-006",
+    "sentence": "The more you {{blank}}, the {{blank}} you will become.",
+    "blanks": [
+      { "index": 0, "answer": "practice", "distractors": ["practiced", "practices", "practicing"] },
+      { "index": 1, "answer": "better", "distractors": ["good", "best", "well"] }
+    ],
+    "explanation": "the + 比较级, the + 比较级：越...越...。practice 用原形，better 是比较级",
+    "difficulty": 2,
+    "tags": ["comparative", "the-more"]
+  },
+  {
+    "id": "cloze-multi-007",
+    "sentence": "Neither the students {{blank}} the teacher {{blank}} satisfied with the result.",
+    "blanks": [
+      { "index": 0, "answer": "nor", "distractors": ["or", "and", "but"] },
+      { "index": 1, "answer": "was", "distractors": ["were", "is", "are"] }
+    ],
+    "explanation": "neither ... nor ... 就近原则：谓语与最近的主语 the teacher 一致，用 was",
+    "difficulty": 3,
+    "tags": ["neither-nor", "subject-verb-agreement"]
+  },
+  {
+    "id": "cloze-multi-008",
+    "sentence": "So {{blank}} was the noise that we could {{blank}} hear ourselves speak.",
+    "blanks": [
+      { "index": 0, "answer": "great", "distractors": ["greatly", "greater", "greatest"] },
+      { "index": 1, "answer": "hardly", "distractors": ["hard", "harder", "nearly"] }
+    ],
+    "explanation": "so + adj/adv + 倒装 that ...：如此...以至于...；hardly 表示几乎不",
+    "difficulty": 4,
+    "tags": ["inversion", "so-that"]
+  },
+  {
+    "id": "cloze-multi-009",
+    "sentence": "It is high time that the government {{blank}} action to {{blank}} pollution.",
+    "blanks": [
+      { "index": 0, "answer": "took", "distractors": ["takes", "take", "has taken"] },
+      { "index": 1, "answer": "reduce", "distractors": ["reducing", "reduced", "reduction"] }
+    ],
+    "explanation": "It is high time that + 主语 + 过去时（虚拟语气）；to reduce 不定式表目的",
+    "difficulty": 4,
+    "tags": ["subjunctive", "high-time"]
+  },
+  {
+    "id": "cloze-multi-010",
+    "sentence": "Only after he {{blank}} abroad {{blank}} he realize how much he loved his hometown.",
+    "blanks": [
+      { "index": 0, "answer": "had gone", "distractors": ["went", "goes", "going"] },
+      { "index": 1, "answer": "did", "distractors": ["does", "had", "was"] }
+    ],
+    "explanation": "Only + 状语位于句首时，主句需倒装；时间先后用过去完成时 had gone",
+    "difficulty": 5,
+    "tags": ["inversion", "only", "past-perfect"]
+  }
+]

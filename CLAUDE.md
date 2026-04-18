@@ -45,20 +45,22 @@ src/
     backgrounds/  SVG scene backgrounds (GateEntrance, Courtyard, AcademyHall, StudyHall, Dormitory, Library, Garden)
     portraits/    SVG character portraits with expression variants (ShenHe, LuYan, SuWan, JiBai, PeiZheng)
   screens/        Page-level components (StoryScreen, ReviewScreen, ChallengeScreen, ProfileScreen,
-                  MainMenuScreen, SettingsScreen, ChallengeSelectScreen, ChapterSelectScreen, WritingScreen)
+                  MainMenuScreen, SettingsScreen, ChallengeSelectScreen, ChapterSelectScreen, WritingScreen, StatsScreen)
   components/
     common/       Shared UI (FlashCard, ErrorBoundary, ContentErrorState)
     story/        Visual novel (DialogueBox, CharacterDisplay, ChoicePanel, Background)
-    mini-games/   Grammar quiz, reading comprehension, vocabulary quiz, cloze fill-in-blank, writing exercise
-    ui/           SkillRadar, DailyQuestList, ProgressBar, Modal, StreakBanner, LoadingScreen, Timer
+    mini-games/   Grammar quiz, reading comprehension, vocabulary quiz, cloze fill-in-blank (multi-blank), writing exercise
+    ui/           SkillRadar, DailyQuestList, ProgressBar, Modal, StreakBanner, LoadingScreen, Timer, StatsChart, AchievementToast
   systems/        Pure logic, zero UI dependencies
     srs/          SM-2 algorithm (sm2.ts, reviewQueue.ts, leechDetector.ts, cardSeeder.ts)
     audio/        Audio manager, programmatic SFX synthesis, programmatic BGM synthesis, audio key constants
     dialogue/     JSON-driven branching dialogue state machine (dialogueEngine.ts)
-    scoring/      grammarScorer.ts, readingScorer.ts, vocabScorer.ts, clozeScorer.ts, writingScorer.ts
+    scoring/      grammarScorer.ts, readingScorer.ts, vocabScorer.ts, clozeScorer.ts (multi-blank), writingScorer.ts
     progression/  xpCalculator.ts, rankSystem.ts, skillSystem.ts
     quest/        dailyQuestGen.ts, questTracker.ts, streakManager.ts
-  stores/         Zustand stores (playerStore, srsStore, storyStore, questStore, settingsStore)
+    adaptive/     difficultyEngine.ts — ELO-style adaptive difficulty recommendations
+    achievement/  achievementDefs.ts, achievementChecker.ts — 20 achievement definitions + checker
+  stores/         Zustand stores (playerStore, srsStore, storyStore, questStore, settingsStore, achievementStore)
   data/           database.ts (sql.js), contentLoader.ts, fallbackContent.ts, repositories/
   types/          TypeScript type definitions (game.ts, story.ts, srs.ts, content.ts)
   hooks/          React hooks (useContent, useAudio, useTypewriter, useChallengeSession)
@@ -113,12 +115,40 @@ tools/            CLI tools (validate-content.ts)
 - `readingScorer.ts`: main-idea questions = 15 points, standard = 10 points
 - `grammarScorer.ts`: standard scoring with time bonus
 - `vocabScorer.ts`: BASE_POINTS=10, TIME_BONUS_THRESHOLD=10s, difficulty scaling
-- `clozeScorer.ts`: BASE_POINTS=10, TIME_BONUS_THRESHOLD=20s, difficulty scaling
+- `clozeScorer.ts`: BASE_POINTS=10, TIME_BONUS_THRESHOLD=20s, difficulty scaling; `scoreMultiBlankCloze` for multi-blank (per-blank scoring, time bonus only if all correct)
 - `writingScorer.ts`: keyword matching (10pts each) + length bonus (5pts if ≥10 chars)
 
 ### Streak System
 - `streakManager.ts`: `checkStreak(lastCheckInDate, today)` returns `{ streakDays, isNewDay, streakBroken }`
 - Gaps > 1 day reset streak to 1
+
+### Adaptive Difficulty
+- `src/systems/adaptive/difficultyEngine.ts` — ELO-style adaptive engine (pure functions)
+- Uses weighted accuracy with exponential decay (recent answers weighted more heavily)
+- Thresholds: 80% raise, 50% lower difficulty; step size = 1
+- `recommendDifficulty(records)` returns `{ min, max, target }` range
+- `filterByDifficulty(items, recommendation)` filters questions by difficulty range
+- `calculateTagAccuracy(records)` identifies weak tags (sorted weakest first)
+- Performance records stored in `playerStore.recentPerformance` (max 100)
+- Integrated into App.tsx: grammar, vocabulary, and cloze question selection uses adaptive filtering
+
+### Achievement System
+- `src/systems/achievement/achievementDefs.ts` — 20 achievements across 4 categories (learning, streak, mastery, exploration)
+- `src/systems/achievement/achievementChecker.ts` — pure functions: `checkNewAchievements`, `buildAchievementStats`, `getAllAchievementsWithStatus`
+- `src/stores/achievementStore.ts` — Zustand persist store (`wkc-achievement-store`) with notification queue
+- `src/components/ui/AchievementToast.tsx` — fixed-position toast with auto-dismiss (4s), AnimatePresence
+- Achievements checked in App.tsx useEffect when learningHistory changes; XP rewards auto-added
+- Achievements displayed in ProfileScreen (2-column grid, unlocked/locked styling)
+
+### Stats Dashboard
+- `src/screens/StatsScreen.tsx` — learning stats with summary cards, accuracy charts, activity calendar
+- `src/components/ui/StatsChart.tsx` — pure SVG components (BarChart, AccuracyBar, ActivityCalendar)
+- Data sourced from `playerStore.learningHistory`; no third-party chart libraries
+
+### Performance Recording
+- `playerStore.recordPerformance(record)` — feeds adaptive difficulty engine (max 100 records)
+- `playerStore.recordLearning(entry)` — feeds stats dashboard + achievement checker (max 500 entries)
+- Both called from ChallengeScreen handlers for grammar, reading, vocabulary, and cloze
 
 ## Conventions
 
@@ -139,7 +169,7 @@ content/
   grammar/      Organized by grammar point (subjunctive, non-finite, etc.)
   reading/      Passages + question sets
   story/        Chapter JSON with per-node backgrounds (chapter-01.json, chapter-02.json, characters.json)
-  cloze/        Fill-in-the-blank exercises (cloze-grammar-01.json)
+  cloze/        Fill-in-the-blank exercises (cloze-grammar-01.json, cloze-grammar-02.json)
   writing/      Sentence rewrite and composition prompts (sentence-rewrite-01.json)
 ```
 
@@ -158,14 +188,15 @@ Dialogue node schema: `{ id, text, characterId?, expression?, background?, nextN
 | VocabularyQuiz | 1-4 | Select answer |
 | VocabularyQuiz | Enter/Space | Continue after answering |
 | ClozeQuiz | 1-4 | Select answer |
+| ClozeQuiz | Tab | Switch between blanks (multi-blank) |
 | WritingExercise | Ctrl+Enter | Submit answer |
 | MainMenuScreen | Arrow Up/Down | Navigate menu items |
 | MainMenuScreen | Enter | Select focused item |
 
 ## Testing
 
-- 30 test files, 595 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing), quest system, card seeder, registries, audio, schemas
+- 34 test files, 646 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing), quest system, card seeder, registries, audio, schemas, adaptive difficulty, achievement checker, stats dashboard
 - Run `npx vitest run` before every commit
 
 ## Known Limitations
