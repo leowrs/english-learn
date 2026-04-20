@@ -13,7 +13,7 @@ npx vitest run tests/systems/srs   # specific directory
 
 # E2E Tests (Playwright)
 npm run e2e                 # run E2E tests
-npx playwright test --ui    # interactive UI mode
+npm run e2e:ui              # interactive UI mode
 
 # Type check
 npx tsc --noEmit
@@ -23,6 +23,9 @@ npm run build
 
 # Content validation
 npm run validate
+
+# Full local gate (matches CI)
+npm run check:all
 
 # Electron
 npm run electron:dev
@@ -40,7 +43,7 @@ npm run electron:build  # Production build (.exe)
 - **Desktop:** Electron + electron-builder
 - **Testing:** Vitest + React Testing Library
 - **E2E Testing:** Playwright (Chromium)
-- **CI:** GitHub Actions (type-check + test + validate)
+- **CI:** GitHub Actions (type-check + test + validate + Playwright E2E)
 - **Content validation:** Zod schemas
 
 ## Architecture
@@ -74,7 +77,7 @@ src/
   utils/          Utility functions (shuffle.ts — Fisher-Yates shuffle, formatTime.ts)
 content/          Educational content JSON (vocabulary/, grammar/, reading/, story/, cloze/, writing/, listening/)
 tests/            Mirrors src/ structure
-e2e/              Playwright E2E tests (story-playthrough, challenge-session, navigation)
+e2e/              Playwright E2E tests (story-playthrough, challenge-session, navigation, review-writing)
 tools/            CLI tools (validate-content.ts)
 .github/          GitHub Actions CI workflow
 ```
@@ -193,10 +196,11 @@ tools/            CLI tools (validate-content.ts)
 - `e2e/story-playthrough.spec.ts` — story navigation, dialogue advancement, choice selection, Escape return
 - `e2e/challenge-session.spec.ts` — challenge type selection, answering, scoring, back navigation
 - `e2e/navigation.spec.ts` — all menu entries reachable, keyboard nav, empty states, achievements display
+- `e2e/review-writing.spec.ts` — review empty state, writing submission, keyboard shortcuts, menu return
 
 ### CI/CD
-- `.github/workflows/ci.yml` — GitHub Actions: type-check, vitest, content validation on push/PR
-- Triggers on push to main, phase4-deliver, phase5-deliver branches and PRs to main
+- `.github/workflows/ci.yml` — GitHub Actions: `npm ci`, type-check, Vitest, content validation, Playwright Chromium E2E
+- Triggers on push to `main` and pull requests targeting `main`
 
 ## Conventions
 
@@ -278,10 +282,10 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 
 ## Testing
 
-- 52 test files, 765 tests, all passing
+- 65 Vitest test files, 853 tests, all passing
 - Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
-- E2E: 3 Playwright spec files covering story, challenges, navigation
-- Run `npx vitest run` before every commit
+- E2E: 4 Playwright spec files, 25 tests, covering story, challenges, navigation, review, and writing
+- Run `npm run check:all` before every commit
 
 ## Known Limitations
 
@@ -290,5 +294,5 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 - No app icon yet (electron-builder uses default)
 - Writing scorer uses simple keyword matching (no NLP)
 - E2E tests require dev server running (auto-started by Playwright config)
-- CI does not run E2E tests (browser not available in CI without additional setup)
+- CI E2E coverage is Chromium-only
 - Listening uses SpeechSynthesis API (requires browser support, quality varies by device)

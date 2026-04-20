@@ -10,7 +10,8 @@ test.describe('Story Playthrough', () => {
   test('can navigate from main menu to chapter select', async ({ page }) => {
     await page.getByText('Story Chapters').click();
     // Should see chapter select screen with at least one chapter
-    await expect(page.getByText(/Chapter/i)).toBeVisible({ timeout: 5_000 });
+    await expect(page.getByRole('heading', { name: 'Story Chapters' })).toBeVisible({ timeout: 5_000 });
+    await expect(page.getByText('Select a chapter to play')).toBeVisible();
   });
 
   test('can enter a story chapter and see dialogue', async ({ page }) => {

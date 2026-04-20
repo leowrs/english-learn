@@ -33,8 +33,8 @@ test.describe('Global Navigation', () => {
   test('can navigate to profile screen', async ({ page }) => {
     await page.getByText('Scholar Profile').click();
     // Should see profile content
-    await expect(page.getByText(/Level/i)).toBeVisible({ timeout: 5_000 });
-    await expect(page.getByText(/Skill/i).first()).toBeVisible();
+    await expect(page.getByText(/^Level \d+$/)).toBeVisible({ timeout: 5_000 });
+    await expect(page.getByText('Skill Overview')).toBeVisible();
   });
 
   test('profile screen Escape returns to menu', async ({ page }) => {
