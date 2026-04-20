@@ -1,0 +1,122 @@
+[
+  {
+    "id": "write-rewrite-021",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用“not only... but also...”结构：他不仅按时完成了任务，而且还主动帮助了同学。",
+    "referenceAnswer": "He not only finished the task on time, but also helped his classmates actively.",
+    "keywords": ["not only", "but also", "finished", "helped"],
+    "hints": ["Keep the two actions in one sentence", "Use parallel verb forms after 'not only' and 'but also'"],
+    "difficulty": 3,
+    "tags": ["translation", "rewrite", "parallel-structure"]
+  },
+  {
+    "id": "write-rewrite-022",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用被动语态：这本书昨天被放在图书馆入口处。",
+    "referenceAnswer": "The book was placed at the entrance of the library yesterday.",
+    "keywords": ["was", "placed", "library", "yesterday"],
+    "hints": ["Use passive voice with 'be + past participle'", "Keep the time expression at the end"],
+    "difficulty": 2,
+    "tags": ["translation", "rewrite", "passive-voice"]
+  },
+  {
+    "id": "write-rewrite-023",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用倒装结构：直到会议结束他才意识到问题的严重性。",
+    "referenceAnswer": "Not until the meeting ended did he realize the seriousness of the problem.",
+    "keywords": ["not until", "did", "realize", "seriousness"],
+    "hints": ["Put the time phrase first", "Use inversion after 'Not until'"],
+    "difficulty": 4,
+    "tags": ["translation", "rewrite", "inversion"]
+  },
+  {
+    "id": "write-rewrite-024",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用强调句：正是这种支持让他坚持到了最后。",
+    "referenceAnswer": "It was this support that kept him going to the end.",
+    "keywords": ["it was", "that", "kept", "support"],
+    "hints": ["Use a cleft sentence to emphasize 'this support'", "Keep the meaning natural and concise"],
+    "difficulty": 3,
+    "tags": ["translation", "rewrite", "emphasis"]
+  },
+  {
+    "id": "write-rewrite-025",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用定语从句：昨天和我交谈的那位老师非常耐心。",
+    "referenceAnswer": "The teacher who talked with me yesterday was very patient.",
+    "keywords": ["who", "talked", "yesterday", "patient"],
+    "hints": ["Use 'who' to introduce the relative clause", "Place the clause after the noun it modifies"],
+    "difficulty": 2,
+    "tags": ["translation", "rewrite", "relative-clause"]
+  },
+  {
+    "id": "write-rewrite-026",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用虚拟语气：如果没有你的帮助，我不会通过这次考试。",
+    "referenceAnswer": "If it had not been for your help, I would not have passed this exam.",
+    "keywords": ["if", "had not been", "would not have", "help"],
+    "hints": ["Use a past unreal conditional", "Keep the result clause in the perfect form"],
+    "difficulty": 5,
+    "tags": ["translation", "rewrite", "subjunctive"]
+  },
+  {
+    "id": "write-rewrite-027",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用“as long as”结构：只要你坚持练习，你就会取得进步。",
+    "referenceAnswer": "As long as you keep practicing, you will make progress.",
+    "keywords": ["as long as", "keep practicing", "will", "progress"],
+    "hints": ["Use 'as long as' to show condition", "Use a future result in the main clause"],
+    "difficulty": 2,
+    "tags": ["translation", "rewrite", "condition"]
+  },
+  {
+    "id": "write-rewrite-028",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用appositive structure：我的朋友李华，一名热心的志愿者，总是愿意帮忙。",
+    "referenceAnswer": "My friend Li Hua, a helpful volunteer, is always willing to help.",
+    "keywords": ["a helpful volunteer", "always", "willing", "help"],
+    "hints": ["Use commas to set off the appositive", "Keep the sentence smooth and natural"],
+    "difficulty": 3,
+    "tags": ["translation", "rewrite", "appositive"]
+  },
+  {
+    "id": "write-rewrite-029",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用“hardly...when...”结构：我刚到家，电话就响了。",
+    "referenceAnswer": "Hardly had I arrived home when the phone rang.",
+    "keywords": ["hardly", "had", "arrived", "when"],
+    "hints": ["Begin with 'Hardly'", "Use inversion and keep the second clause in the past tense"],
+    "difficulty": 4,
+    "tags": ["translation", "rewrite", "inversion"]
+  },
+  {
+    "id": "write-rewrite-030",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用被动语态：学校正在为新生准备欢迎活动。",
+    "referenceAnswer": "A welcome activity is being prepared for the new students by the school.",
+    "keywords": ["is being", "prepared", "new students", "school"],
+    "hints": ["Use present continuous passive", "Keep the agent at the end with 'by'"],
+    "difficulty": 3,
+    "tags": ["translation", "rewrite", "passive-voice"]
+  },
+  {
+    "id": "write-rewrite-031",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用强调句：我们真正需要的是更多时间和耐心。",
+    "referenceAnswer": "What we really need is more time and patience.",
+    "keywords": ["what", "need", "time", "patience"],
+    "hints": ["Use a 'What...is...' pattern", "Emphasize the needed thing, not the people"],
+    "difficulty": 3,
+    "tags": ["translation", "rewrite", "emphasis"]
+  },
+  {
+    "id": "write-rewrite-032",
+    "type": "rewrite",
+    "prompt": "将下列中文改写成英文，并使用定语从句：我昨天借的那台电脑运行得很好。",
+    "referenceAnswer": "The computer that I borrowed yesterday works very well.",
+    "keywords": ["that", "borrowed", "yesterday", "works"],
+    "hints": ["Use a relative clause after 'the computer'", "Keep the tense natural in English"],
+    "difficulty": 2,
+    "tags": ["translation", "rewrite", "relative-clause"]
+  }
+]

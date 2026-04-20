@@ -1,0 +1,124 @@
+{
+  "questions": [
+    {
+      "id": "listen-71",
+      "sentence": "After the criticism, he decided to bite the bullet and finish the report.",
+      "translation": "在受到批评后，他决定咬紧牙关把报告做完。",
+      "distractors": [
+        "在受到批评后，他真的咬碎了子弹。",
+        "在受到批评后，他决定把报告撕掉。",
+        "在受到批评后，他把报告交给了子弹检查。"
+      ],
+      "difficulty": 3,
+      "tags": ["idiom", "expression"]
+    },
+    {
+      "id": "listen-72",
+      "sentence": "She finally hit the nail on the head during the meeting.",
+      "translation": "她在会议上终于一针见血地说中了要点。",
+      "distractors": [
+        "她在会议上真的敲到了钉子的头。",
+        "她在会议上把问题说得更模糊了。",
+        "她在会议上批评了所有钉子。"
+      ],
+      "difficulty": 3,
+      "tags": ["idiom", "communication"]
+    },
+    {
+      "id": "listen-73",
+      "sentence": "I was ready to leave, but the invitation came out of the blue.",
+      "translation": "我本来准备离开，但这个邀请来得很突然。",
+      "distractors": [
+        "邀请是从蓝色盒子里拿出来的。",
+        "我提前知道了这个邀请，所以一点也不意外。",
+        "这个邀请是为了让我去看蓝天。"
+      ],
+      "difficulty": 3,
+      "tags": ["idiom", "surprise"]
+    },
+    {
+      "id": "listen-74",
+      "sentence": "They decided to keep an eye on the market before investing.",
+      "translation": "他们决定在投资前先密切关注市场。",
+      "distractors": [
+        "他们决定把一只眼睛放进市场里。",
+        "他们决定现在就把所有钱投进去。",
+        "他们决定完全不看市场走势。"
+      ],
+      "difficulty": 3,
+      "tags": ["idiom", "business"]
+    },
+    {
+      "id": "listen-75",
+      "sentence": "The manager said the plan would get the ball rolling on Monday.",
+      "translation": "经理说这个计划会在周一启动起来。",
+      "distractors": [
+        "经理说周一要真的去滚一个球。",
+        "经理说这个计划会在周一结束。",
+        "经理表示这个计划不需要任何开始动作。"
+      ],
+      "difficulty": 4,
+      "tags": ["idiom", "work"]
+    },
+    {
+      "id": "listen-76",
+      "sentence": "We had to play it by ear because the schedule kept changing.",
+      "translation": "我们不得不随机应变，因为日程一直在变。",
+      "distractors": [
+        "我们不得不按照耳朵来安排所有事情。",
+        "我们提前知道了所有变化，所以没必要调整。",
+        "我们决定完全停止安排日程。"
+      ],
+      "difficulty": 4,
+      "tags": ["idiom", "planning"]
+    },
+    {
+      "id": "listen-77",
+      "sentence": "The test was easier than expected, so she had a field day.",
+      "translation": "考试比预期简单，所以她大显身手。",
+      "distractors": [
+        "考试让她整天待在田里。",
+        "考试太难了，所以她完全没时间发挥。",
+        "她因为考试取消了外出的计划。"
+      ],
+      "difficulty": 4,
+      "tags": ["idiom", "success"]
+    },
+    {
+      "id": "listen-78",
+      "sentence": "He got cold feet right before signing the contract.",
+      "translation": "他在签合同前一刻突然打了退堂鼓。",
+      "distractors": [
+        "他因为天气太冷，脚真的冻僵了。",
+        "他签完合同后才后悔。",
+        "他觉得合同太热，所以拿不稳。"
+      ],
+      "difficulty": 4,
+      "tags": ["idiom", "decision"]
+    },
+    {
+      "id": "listen-79",
+      "sentence": "The speaker went off the beaten track and surprised everyone.",
+      "translation": "演讲者偏离常规，令所有人感到惊讶。",
+      "distractors": [
+        "演讲者走上了常被踩出的那条路。",
+        "演讲者按部就班，完全没有新意。",
+        "演讲者迷路到停车场去了。"
+      ],
+      "difficulty": 5,
+      "tags": ["idiom", "presentation"]
+    },
+    {
+      "id": "listen-80",
+      "sentence": "When the deadline changed, everyone had to think on their feet.",
+      "translation": "截止日期一变，大家都得临场随机应变。",
+      "distractors": [
+        "截止日期一变，大家都必须站着思考自己的脚。",
+        "截止日期一变，大家就完全不用再做决定。",
+        "截止日期一变，大家都开始讨论鞋子。"
+      ],
+      "difficulty": 5,
+      "tags": ["idiom", "pressure"]
+    }
+  ]
+}

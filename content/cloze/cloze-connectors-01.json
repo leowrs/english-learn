@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cloze-091",
+    "sentence": "I wanted to call you, {{blank}} my phone battery died.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "but",
+        "distractors": [
+          "and",
+          "so",
+          "because"
+        ]
+      }
+    ],
+    "explanation": "前后意思转折，用 but。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "contrast"
+    ]
+  },
+  {
+    "id": "cloze-092",
+    "sentence": "She studied hard, {{blank}} she passed the exam easily.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "so",
+        "distractors": [
+          "but",
+          "or",
+          "although"
+        ]
+      }
+    ],
+    "explanation": "前因后果关系，用 so。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "result"
+    ]
+  },
+  {
+    "id": "cloze-093",
+    "sentence": "We stayed inside {{blank}} it was raining.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "because",
+        "distractors": [
+          "but",
+          "so",
+          "unless"
+        ]
+      }
+    ],
+    "explanation": "表示原因，用 because。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "cause"
+    ]
+  },
+  {
+    "id": "cloze-094",
+    "sentence": "{{blank}} the movie was long, it was very interesting.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "Although",
+        "distractors": [
+          "Because",
+          "So",
+          "Unless"
+        ]
+      }
+    ],
+    "explanation": "前后让步关系，用 Although。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "concession"
+    ]
+  },
+  {
+    "id": "cloze-095",
+    "sentence": "You can take the train {{blank}} the bus to get there.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "or",
+        "distractors": [
+          "and",
+          "but",
+          "because"
+        ]
+      }
+    ],
+    "explanation": "两种选择，用 or。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "choice"
+    ]
+  },
+  {
+    "id": "cloze-096",
+    "sentence": "I will leave early {{blank}} I miss the last bus.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "so that",
+        "distractors": [
+          "although",
+          "even if",
+          "unless"
+        ]
+      }
+    ],
+    "explanation": "表示目的，用 so that。",
+    "difficulty": 3,
+    "tags": [
+      "connectors",
+      "purpose"
+    ]
+  },
+  {
+    "id": "cloze-097",
+    "sentence": "He did not call me, {{blank}} he sent a message instead.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "instead",
+        "distractors": [
+          "because",
+          "however",
+          "although"
+        ]
+      }
+    ],
+    "explanation": "表示替代方案，用 instead。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "replacement"
+    ]
+  },
+  {
+    "id": "cloze-098",
+    "sentence": "She was tired; {{blank}}, she finished the homework.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "however",
+        "distractors": [
+          "therefore",
+          "because",
+          "meanwhile"
+        ]
+      }
+    ],
+    "explanation": "前后是转折关系，副词 however 更合适。",
+    "difficulty": 3,
+    "tags": [
+      "connectors",
+      "contrast"
+    ]
+  },
+  {
+    "id": "cloze-099",
+    "sentence": "{{blank}} you finish your work, you can go home.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "Once",
+        "distractors": [
+          "Before",
+          "While",
+          "Since"
+        ]
+      }
+    ],
+    "explanation": "表示一旦完成，用 once。",
+    "difficulty": 3,
+    "tags": [
+      "connectors",
+      "time"
+    ]
+  },
+  {
+    "id": "cloze-100",
+    "sentence": "I will join you {{blank}} I am free this afternoon.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "if",
+        "distractors": [
+          "though",
+          "because",
+          "unless"
+        ]
+      }
+    ],
+    "explanation": "表示条件，用 if。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "condition"
+    ]
+  },
+  {
+    "id": "cloze-101",
+    "sentence": "He works hard, {{blank}} he wants to support his family.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "because",
+        "distractors": [
+          "but",
+          "although",
+          "until"
+        ]
+      }
+    ],
+    "explanation": "说明原因，用 because。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "cause"
+    ]
+  },
+  {
+    "id": "cloze-102",
+    "sentence": "The room was small; {{blank}}, it felt comfortable.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "still",
+        "distractors": [
+          "therefore",
+          "otherwise",
+          "unless"
+        ]
+      }
+    ],
+    "explanation": "前后有轻微转折，用 still。",
+    "difficulty": 3,
+    "tags": [
+      "connectors",
+      "contrast"
+    ]
+  },
+  {
+    "id": "cloze-103",
+    "sentence": "We will go for a walk {{blank}} the rain stops.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "when",
+        "distractors": [
+          "because",
+          "although",
+          "unless"
+        ]
+      }
+    ],
+    "explanation": "表示时间条件关系，用 when。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "time"
+    ]
+  },
+  {
+    "id": "cloze-104",
+    "sentence": "He saved money {{blank}} he could buy a bike.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "so that",
+        "distractors": [
+          "because",
+          "although",
+          "unless"
+        ]
+      }
+    ],
+    "explanation": "表示目的，用 so that。",
+    "difficulty": 3,
+    "tags": [
+      "connectors",
+      "purpose"
+    ]
+  },
+  {
+    "id": "cloze-105",
+    "sentence": "I will come to the party {{blank}} you invite me.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "if",
+        "distractors": [
+          "because",
+          "although",
+          "before"
+        ]
+      }
+    ],
+    "explanation": "表示条件，用 if。",
+    "difficulty": 2,
+    "tags": [
+      "connectors",
+      "condition"
+    ]
+  }
+]

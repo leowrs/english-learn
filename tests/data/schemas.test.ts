@@ -562,6 +562,8 @@ describe('edge cases', () => {
     const categories = [
       'subjunctive', 'non-finite', 'clause', 'tense',
       'article', 'preposition', 'agreement',
+      'situational-grammar', 'contextual-tense', 'pragmatic-grammar',
+      'conditional-in-context', 'relative-clauses-in-context',
     ] as const;
     for (const cat of categories) {
       const q = { ...validGrammarQuestion(), category: cat };

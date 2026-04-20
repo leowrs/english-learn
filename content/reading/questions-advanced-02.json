@@ -1,0 +1,302 @@
+[
+  {
+    "id": "rq-reading-016-01",
+    "passageId": "reading-016",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "AI can make fair decisions without any human supervision.",
+      "AI may help decision-making, but only if humans keep it accountable and transparent.",
+      "Historical data should never be used to train algorithms.",
+      "Human reviewers are always less biased than machines."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage argues that AI can be useful, but only if governance, auditing, and human judgment remain in place.",
+    "explanationZh": "文章认为人工智能可以有用，但前提是必须保留监管、审计和人的判断。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-016-02",
+    "passageId": "reading-016",
+    "stem": "According to the passage, what is one way bias can remain in a supposedly neutral algorithm?",
+    "options": [
+      "The system may use too little electricity.",
+      "Indirect clues in the data may still reveal race, class, or gender.",
+      "The algorithm may work too quickly.",
+      "Users may refuse to read the results."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage explains that even when sensitive information is removed, indirect clues can still reveal protected traits.",
+    "explanationZh": "文章解释说，即使去掉敏感信息，间接线索仍可能暴露种族、阶层或性别。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-016-03",
+    "passageId": "reading-016",
+    "stem": "What is the author's attitude toward AI in important decisions?",
+    "options": [
+      "Fully trusting and enthusiastic",
+      "Strongly dismissive",
+      "Cautious and conditional",
+      "Indifferent"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The author sees AI as potentially useful but insists that human judgment and transparency are necessary.",
+    "explanationZh": "作者认为人工智能可能有用，但强调必须有人的判断和透明机制。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-016-04",
+    "passageId": "reading-016",
+    "stem": "In the passage, the word 'answerable' most nearly means:",
+    "options": [
+      "Able to answer any question",
+      "Responsible to someone else's authority",
+      "Easy to understand",
+      "Protected from criticism"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "Here, 'answerable' means accountable to human judgment and oversight.",
+    "explanationZh": "这里的answerable表示需要对人的判断和监督负责。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-017-01",
+    "passageId": "reading-017",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "Urbanization is always harmful and should be stopped.",
+      "Cities bring opportunity, but their growth must be managed to remain livable.",
+      "Rural life has no disadvantages at all.",
+      "Tall buildings are the only solution to city problems."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage presents urbanization as a mixed force that creates opportunity while also producing serious costs.",
+    "explanationZh": "文章把城市化写成一种双重力量：既带来机会，也带来严重代价。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-017-02",
+    "passageId": "reading-017",
+    "stem": "What problem does urban growth often create for low-income families?",
+    "options": [
+      "They cannot find hospitals.",
+      "Housing prices rise faster than wages.",
+      "They are forced to stop using public transit.",
+      "They have too much access to green space."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says rising housing prices push low-income families toward the outskirts.",
+    "explanationZh": "文章说，房价上涨会把低收入家庭挤到城市边缘。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-017-03",
+    "passageId": "reading-017",
+    "stem": "It can be inferred that the author believes a city is most successful when it:",
+    "options": [
+      "focuses only on building taller towers",
+      "balances density with livability and access",
+      "removes all forms of specialization",
+      "keeps new residents away from existing neighborhoods"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The author explicitly says the best policies combine density with livability, including housing, transit, and green space.",
+    "explanationZh": "作者明确说，最佳政策要把密度与宜居性结合起来，包括住房、交通和绿地。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-017-04",
+    "passageId": "reading-017",
+    "stem": "In the passage, the word 'densify' most nearly means:",
+    "options": [
+      "Become more crowded or concentrated",
+      "Become more expensive only",
+      "Become less modern",
+      "Move farther from the city"
+    ],
+    "correctIndex": 0,
+    "explanationEn": "In context, 'densify' refers to neighborhoods becoming more crowded and concentrated.",
+    "explanationZh": "在文中，densify指社区变得更拥挤、更集中。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-018-01",
+    "passageId": "reading-018",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "Language should remain unchanged to preserve tradition.",
+      "Language evolves through contact, technology, and social use.",
+      "Borrowed words always weaken a language.",
+      "Slang disappears before it can affect speech."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage explains that languages change constantly through borrowing, media, and everyday use.",
+    "explanationZh": "文章解释说，语言会通过借词、媒体和日常使用不断变化。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-018-02",
+    "passageId": "reading-018",
+    "stem": "According to the passage, what has accelerated language change in recent years?",
+    "options": [
+      "Handwritten letters",
+      "Social media platforms",
+      "Older dictionaries",
+      "Formal ceremonies"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says social media spreads expressions across borders in hours rather than decades.",
+    "explanationZh": "文章说，社交媒体能在数小时内而不是数十年内传播表达方式。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-018-03",
+    "passageId": "reading-018",
+    "stem": "What is the author's attitude toward language change?",
+    "options": [
+      "Concerned that it signals decline",
+      "Supportive and largely reassuring",
+      "Angry and dismissive",
+      "Uncertain and confused"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage argues that language adapts rather than decays and treats change as proof of a living language.",
+    "explanationZh": "文章认为语言是在适应而不是衰败，并把变化看作语言有生命力的证明。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-018-04",
+    "passageId": "reading-018",
+    "stem": "In the passage, the word 'absorb' most nearly means:",
+    "options": [
+      "Take in and make part of itself",
+      "Reject completely",
+      "Translate slowly",
+      "Forget intentionally"
+    ],
+    "correctIndex": 0,
+    "explanationEn": "The passage says borrowed expressions are absorbed until they feel native, so absorb means take in.",
+    "explanationZh": "文章说借来的表达会被吸收，直到听起来像本族语言，因此absorb表示吸纳、吸收。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-019-01",
+    "passageId": "reading-019",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "Psychology experiments always reveal final truths about human nature.",
+      "Psychology experiments are useful, but their findings must be tested carefully and interpreted with caution.",
+      "Laboratory studies should replace observation entirely.",
+      "Replication is unnecessary if a study is famous."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage values experiments but stresses limits, replication, and uncertainty.",
+    "explanationZh": "文章肯定实验的价值，但强调其局限、重复验证和不确定性。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-019-02",
+    "passageId": "reading-019",
+    "stem": "Why is replication important, according to the passage?",
+    "options": [
+      "It makes experiments cheaper to run.",
+      "It shows whether a finding can be trusted or may have happened by chance.",
+      "It removes the need for large samples.",
+      "It guarantees the same result in every study."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says replication distinguishes findings that can be trusted from those that may result from chance, bias, or a narrow sample.",
+    "explanationZh": "文章说，重复验证可以区分可信发现与可能由偶然、偏差或样本过窄造成的结果。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-019-03",
+    "passageId": "reading-019",
+    "stem": "It can be inferred that the author thinks some famous psychology studies were reevaluated because:",
+    "options": [
+      "researchers wanted to make psychology less scientific",
+      "other teams could not reproduce the same effects",
+      "all participants complained about the experiments",
+      "the studies used too many open data sets"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage states that many famous studies were reevaluated when other researchers failed to reproduce the same effects.",
+    "explanationZh": "文章说，许多著名研究在其他研究者无法复现相同效果后被重新评估。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-019-04",
+    "passageId": "reading-019",
+    "stem": "In the passage, the word 'narrow' most nearly means:",
+    "options": [
+      "Limited in scope",
+      "Very humorous",
+      "Brightly colored",
+      "Carefully recorded"
+    ],
+    "correctIndex": 0,
+    "explanationEn": "Here, 'narrow' means limited, referring to a sample that does not represent all people.",
+    "explanationZh": "这里的narrow表示范围有限，指样本不能代表所有人。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-020-01",
+    "passageId": "reading-020",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "Climate change is too expensive to address and should be postponed.",
+      "Delaying climate action creates larger costs and shifts the burden onto future generations.",
+      "Only poor countries are affected by climate change.",
+      "Flood protection is unnecessary in coastal cities."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage argues that waiting makes the problem more expensive and unfairly shifts costs to those with less power later.",
+    "explanationZh": "文章认为拖延会让问题更昂贵，并把代价不公平地转嫁给未来更弱势的人。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-020-02",
+    "passageId": "reading-020",
+    "stem": "According to the passage, what is one effect of repeated storms on a coastal city?",
+    "options": [
+      "They lower insurance rates.",
+      "They cause compound damage over time.",
+      "They make roads improve naturally.",
+      "They stop families from moving away."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says each storm compounds the damage by breaking roads, closing hospitals, and raising insurance rates.",
+    "explanationZh": "文章说，每次风暴都会通过破坏道路、关闭医院和提高保险费而累积损害。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-020-03",
+    "passageId": "reading-020",
+    "stem": "What does the passage suggest about the cost of waiting on climate change?",
+    "options": [
+      "It is only emotional, not financial.",
+      "It stays small unless storms become impossible to predict.",
+      "It may seem cheap at first but becomes much more expensive later.",
+      "It affects only future cities, not present ones."
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The author emphasizes that inaction looks cheap in the short term but becomes a larger burden over time.",
+    "explanationZh": "作者强调，短期内不作为看似便宜，但长期会变成更大的负担。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-020-04",
+    "passageId": "reading-020",
+    "stem": "In the passage, the word 'accumulate' most nearly means:",
+    "options": [
+      "Disappear suddenly",
+      "Build up over time",
+      "Become less important",
+      "Move from one place to another"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "Here, 'accumulate' means the costs gather and build up gradually.",
+    "explanationZh": "这里的accumulate表示成本逐渐累积、不断增加。",
+    "questionType": "vocabulary"
+  }
+]

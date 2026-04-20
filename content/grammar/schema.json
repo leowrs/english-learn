@@ -31,7 +31,12 @@
           "tense",
           "article",
           "preposition",
-          "agreement"
+          "agreement",
+          "situational-grammar",
+          "contextual-tense",
+          "pragmatic-grammar",
+          "conditional-in-context",
+          "relative-clauses-in-context"
         ]
       },
       "stem": {

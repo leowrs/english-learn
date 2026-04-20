@@ -1,0 +1,122 @@
+[
+  {
+    "id": "write-rewrite-009",
+    "type": "rewrite",
+    "prompt": "Rewrite the sentence into passive voice: 'The committee approved the new plan yesterday.'",
+    "referenceAnswer": "The new plan was approved by the committee yesterday.",
+    "keywords": ["was", "approved", "by", "committee"],
+    "hints": ["Move the object to the subject position", "Use 'was + past participle'"],
+    "difficulty": 2,
+    "tags": ["passive-voice", "grammar"]
+  },
+  {
+    "id": "write-rewrite-010",
+    "type": "rewrite",
+    "prompt": "Rewrite with inversion: 'I had no sooner arrived than the rain started.'",
+    "referenceAnswer": "No sooner had I arrived than the rain started.",
+    "keywords": ["no sooner", "had", "arrived", "than"],
+    "hints": ["Put 'No sooner' at the beginning", "Use auxiliary + subject word order"],
+    "difficulty": 4,
+    "tags": ["inversion", "emphasis"]
+  },
+  {
+    "id": "write-rewrite-011",
+    "type": "rewrite",
+    "prompt": "Rewrite using emphasis with 'It was...that...': 'The teacher praised Li Ming for his careful work.'",
+    "referenceAnswer": "It was Li Ming that the teacher praised for his careful work.",
+    "keywords": ["it was", "that", "praised"],
+    "hints": ["Use a cleft sentence to emphasize the person", "Keep the rest of the sentence intact"],
+    "difficulty": 3,
+    "tags": ["emphasis", "cleft-sentence"]
+  },
+  {
+    "id": "write-rewrite-012",
+    "type": "rewrite",
+    "prompt": "Rewrite using an appositive clause: 'The rumor spread quickly. The rumor was that the exam would be canceled.'",
+    "referenceAnswer": "The rumor, that the exam would be canceled, spread quickly.",
+    "keywords": ["rumor", "that", "exam", "canceled"],
+    "hints": ["Insert the explanation after the noun", "Use commas to set off the appositive clause"],
+    "difficulty": 4,
+    "tags": ["appositive-clause", "noun-clause"]
+  },
+  {
+    "id": "write-rewrite-013",
+    "type": "rewrite",
+    "prompt": "Rewrite into passive voice: 'People have already discussed the proposal several times.'",
+    "referenceAnswer": "The proposal has already been discussed several times.",
+    "keywords": ["has", "been", "discussed", "proposal"],
+    "hints": ["Use present perfect passive", "Do not keep the subject 'people'"],
+    "difficulty": 3,
+    "tags": ["passive-voice", "present-perfect"]
+  },
+  {
+    "id": "write-rewrite-014",
+    "type": "rewrite",
+    "prompt": "Rewrite with inversion for a negative adverbial: 'She never realized how important the warning was.'",
+    "referenceAnswer": "Never did she realize how important the warning was.",
+    "keywords": ["never", "did", "she", "realize"],
+    "hints": ["Begin with the negative adverb", "Use auxiliary 'did' before the subject"],
+    "difficulty": 4,
+    "tags": ["inversion", "negative-adverb"]
+  },
+  {
+    "id": "write-rewrite-015",
+    "type": "rewrite",
+    "prompt": "Rewrite using emphasis with 'What...is/was...': 'I want a quiet place for study.'",
+    "referenceAnswer": "What I want is a quiet place for study.",
+    "keywords": ["what", "want", "is", "quiet place"],
+    "hints": ["Put the important idea after 'What...'", "Keep the meaning focused on the object"],
+    "difficulty": 2,
+    "tags": ["emphasis", "what-cleft"]
+  },
+  {
+    "id": "write-rewrite-016",
+    "type": "rewrite",
+    "prompt": "Rewrite using an appositive clause: 'The assumption is wrong. The assumption is that everyone has the same schedule.'",
+    "referenceAnswer": "The assumption, that everyone has the same schedule, is wrong.",
+    "keywords": ["assumption", "that", "schedule", "wrong"],
+    "hints": ["Place the explanatory clause after the noun", "Set it off with commas"],
+    "difficulty": 3,
+    "tags": ["appositive-clause", "explanation"]
+  },
+  {
+    "id": "write-rewrite-017",
+    "type": "rewrite",
+    "prompt": "Rewrite into passive voice: 'They are repairing the road this week.'",
+    "referenceAnswer": "The road is being repaired this week.",
+    "keywords": ["is", "being", "repaired", "road"],
+    "hints": ["Use present continuous passive", "Move 'the road' to the front"],
+    "difficulty": 2,
+    "tags": ["passive-voice", "continuous"]
+  },
+  {
+    "id": "write-rewrite-018",
+    "type": "rewrite",
+    "prompt": "Rewrite with inversion: 'He had hardly sat down when the phone rang.'",
+    "referenceAnswer": "Hardly had he sat down when the phone rang.",
+    "keywords": ["hardly", "had", "sat down", "when"],
+    "hints": ["Move 'Hardly' to the front", "Invert the auxiliary and subject"],
+    "difficulty": 4,
+    "tags": ["inversion", "hardly-when"]
+  },
+  {
+    "id": "write-rewrite-019",
+    "type": "rewrite",
+    "prompt": "Rewrite using emphasis with 'Not until...': 'We did not understand the problem until the teacher explained it again.'",
+    "referenceAnswer": "Not until the teacher explained it again did we understand the problem.",
+    "keywords": ["not until", "did", "understand", "problem"],
+    "hints": ["Place the time phrase at the beginning", "Use inversion after 'Not until'"],
+    "difficulty": 4,
+    "tags": ["emphasis", "inversion"]
+  },
+  {
+    "id": "write-rewrite-020",
+    "type": "rewrite",
+    "prompt": "Rewrite using an appositive clause: 'The evidence suggests one thing. The evidence is that the experiment was repeated too late.'",
+    "referenceAnswer": "The evidence, that the experiment was repeated too late, suggests one thing.",
+    "keywords": ["evidence", "that", "experiment", "repeated"],
+    "hints": ["Attach the explanation directly to the noun", "Use commas around the appositive clause"],
+    "difficulty": 4,
+    "tags": ["appositive-clause", "evidence"]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "write-compose-005",
+    "type": "compose",
+    "prompt": "Write a short email to your classmate asking for lecture notes because you missed class yesterday.",
+    "referenceAnswer": "Hi Tom, I missed class yesterday because of a fever. Could you please send me your lecture notes when you have time? Thanks a lot. Best, Li Hua.",
+    "keywords": ["send", "lecture notes", "missed class", "thanks"],
+    "hints": ["State the reason clearly", "Use a polite request and a brief closing"],
+    "difficulty": 2,
+    "tags": ["email", "request", "school"]
+  },
+  {
+    "id": "write-compose-006",
+    "type": "compose",
+    "prompt": "Write a thank-you note to a neighbor who helped you carry your luggage upstairs.",
+    "referenceAnswer": "Dear Mrs. Wang, thank you for helping me carry my luggage upstairs yesterday. Your kindness really meant a lot to me. I appreciate it very much. Sincerely, Li Hua.",
+    "keywords": ["thank you", "helping", "kindness", "appreciate"],
+    "hints": ["Mention the specific help", "Add one sentence to express sincere appreciation"],
+    "difficulty": 2,
+    "tags": ["thank-you", "note", "gratitude"]
+  },
+  {
+    "id": "write-compose-007",
+    "type": "compose",
+    "prompt": "Write a complaint email to a bookstore about a damaged book you received.",
+    "referenceAnswer": "Dear Sir or Madam, I received a damaged book from your bookstore yesterday. The cover was torn and several pages were folded. I would like to ask for a replacement or a refund. Please reply at your earliest convenience. Sincerely, Li Hua.",
+    "keywords": ["damaged", "replacement", "refund", "reply"],
+    "hints": ["Describe the problem factually", "End with a clear request for action"],
+    "difficulty": 3,
+    "tags": ["complaint", "email", "service"]
+  },
+  {
+    "id": "write-compose-008",
+    "type": "compose",
+    "prompt": "Write an invitation to a friend for your birthday party next Saturday evening.",
+    "referenceAnswer": "Hi Mary, I am having a birthday party next Saturday evening at my home. I would be very happy if you could come and celebrate with us. Please let me know if you can make it. Best wishes, Li Hua.",
+    "keywords": ["birthday party", "next Saturday", "come", "celebrate"],
+    "hints": ["Include the time and place", "Use warm and friendly language"],
+    "difficulty": 2,
+    "tags": ["invitation", "party", "friend"]
+  },
+  {
+    "id": "write-compose-009",
+    "type": "compose",
+    "prompt": "Write a short leave note to your teacher explaining that you need to leave school early for a medical appointment.",
+    "referenceAnswer": "Dear Teacher, I need to leave school early today for a medical appointment. I will make sure to finish my homework and catch up on the missed lesson. Thank you for your understanding. Li Hua.",
+    "keywords": ["leave school early", "medical appointment", "homework", "understanding"],
+    "hints": ["Explain the reason briefly", "Show responsibility for missed work"],
+    "difficulty": 2,
+    "tags": ["leave-note", "school", "polite"]
+  },
+  {
+    "id": "write-compose-010",
+    "type": "compose",
+    "prompt": "Write a job application email for a part-time library assistant position.",
+    "referenceAnswer": "Dear Hiring Manager, I am writing to apply for the part-time library assistant position. I am careful, organized, and good at helping people. I believe I would be a useful member of your team. Please find my resume attached. Sincerely, Li Hua.",
+    "keywords": ["apply", "part-time library assistant", "organized", "resume"],
+    "hints": ["State the position in the first sentence", "Mention two strengths related to the job"],
+    "difficulty": 4,
+    "tags": ["job-application", "email", "work"]
+  },
+  {
+    "id": "write-compose-011",
+    "type": "compose",
+    "prompt": "Write a complaint note to your roommate about loud music late at night.",
+    "referenceAnswer": "Could you please keep the music down after 11 p.m.? The loud music makes it hard for me to sleep, and I have classes early in the morning. Thanks for understanding.",
+    "keywords": ["keep the music down", "sleep", "classes", "understanding"],
+    "hints": ["Stay polite but direct", "Explain how the problem affects you"],
+    "difficulty": 3,
+    "tags": ["complaint", "note", "roommate"]
+  },
+  {
+    "id": "write-compose-012",
+    "type": "compose",
+    "prompt": "Write a thank-you email to a professor who wrote you a recommendation letter.",
+    "referenceAnswer": "Dear Professor Liu, thank you very much for writing me a recommendation letter. I truly appreciate your support and guidance over the years. Your help means a great deal to me. Best regards, Li Hua.",
+    "keywords": ["recommendation letter", "appreciate", "support", "guidance"],
+    "hints": ["Thank the professor directly", "Add a sentence about the value of the support"],
+    "difficulty": 3,
+    "tags": ["thank-you", "email", "teacher"]
+  },
+  {
+    "id": "write-compose-013",
+    "type": "compose",
+    "prompt": "Write a brief invitation message asking classmates to join a weekend volunteer activity.",
+    "referenceAnswer": "Hi everyone, we are organizing a volunteer activity this Sunday morning to clean the neighborhood park. I hope you can join us and help make our community cleaner. Please reply if you are interested.",
+    "keywords": ["volunteer activity", "Sunday morning", "join", "community"],
+    "hints": ["Say what the activity is", "Include a friendly call to action"],
+    "difficulty": 3,
+    "tags": ["invitation", "volunteer", "community"]
+  },
+  {
+    "id": "write-compose-014",
+    "type": "compose",
+    "prompt": "Write a short email to the dormitory office asking them to fix a broken lamp in your room.",
+    "referenceAnswer": "Dear Dormitory Office, the lamp in my room stopped working yesterday. Could you please arrange a repair as soon as possible? Thank you for your help. Sincerely, Li Hua.",
+    "keywords": ["broken lamp", "repair", "as soon as possible", "help"],
+    "hints": ["Describe the problem in one sentence", "Make the request clear and polite"],
+    "difficulty": 2,
+    "tags": ["email", "repair", "dormitory"]
+  },
+  {
+    "id": "write-compose-015",
+    "type": "compose",
+    "prompt": "Write a complaint email to an online store about a delayed delivery.",
+    "referenceAnswer": "Dear Customer Service, I ordered a notebook from your online store ten days ago, but it has not arrived yet. Please check the delivery status and tell me when I can expect it. I hope this issue can be solved quickly. Best regards, Li Hua.",
+    "keywords": ["delayed delivery", "check", "expect", "solved"],
+    "hints": ["Mention when you ordered the item", "Ask for a clear update on the delivery"],
+    "difficulty": 3,
+    "tags": ["complaint", "email", "delivery"]
+  },
+  {
+    "id": "write-compose-028",
+    "type": "compose",
+    "prompt": "Write a short invitation email to your classmates inviting them to join a study group before the final exam.",
+    "referenceAnswer": "Hi everyone, I am organizing a study group this Friday evening before the final exam. We can review key points together and help each other with difficult questions. Please let me know if you would like to join. Best, Li Hua.",
+    "keywords": ["study group", "final exam", "join", "review"],
+    "hints": ["Say when the study group will meet", "Give one reason why the study group will be useful"],
+    "difficulty": 3,
+    "tags": ["invitation", "email", "study"]
+  }
+]

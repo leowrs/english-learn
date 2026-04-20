@@ -130,6 +130,9 @@ export function useGrammarQuestions(): ContentState<GrammarQuestion> {
       '/content/grammar/questions.json',
       '/content/grammar/advanced-grammar.json',
       '/content/grammar/grammar-contextual.json',
+      '/content/grammar/grammar-contextual-02.json',
+      '/content/grammar/grammar-tricky-01.json',
+      '/content/grammar/grammar-advanced-02.json',
     ];
 
     const allItems: GrammarQuestion[] = [];
@@ -162,6 +165,8 @@ export function useReadingPassages(): ContentState<ReadingPassage> {
     const files = [
       '/content/reading/passages.json',
       '/content/reading/passages-advanced.json',
+      '/content/reading/passages-intermediate.json',
+      '/content/reading/passages-advanced-02.json',
     ];
 
     const allItems: ReadingPassage[] = [];
@@ -194,6 +199,8 @@ export function useReadingQuestions(): ContentState<ReadingQuestion> {
     const files = [
       '/content/reading/questions.json',
       '/content/reading/questions-advanced.json',
+      '/content/reading/questions-intermediate.json',
+      '/content/reading/questions-advanced-02.json',
     ];
 
     const allItems: ReadingQuestion[] = [];
@@ -228,6 +235,10 @@ export function useClozeQuestions(): ContentState<ClozeQuestion> {
       '/content/cloze/cloze-grammar-02.json',
       '/content/cloze/cloze-grammar-03.json',
       '/content/cloze/cloze-grammar-04.json',
+      '/content/cloze/cloze-tense-01.json',
+      '/content/cloze/cloze-connectors-01.json',
+      '/content/cloze/cloze-multi-blank-01.json',
+      '/content/cloze/cloze-vocab-01.json',
     ];
 
     const allItems: ClozeQuestion[] = [];
@@ -257,8 +268,36 @@ export function useClozeQuestions(): ContentState<ClozeQuestion> {
 
 export function useWritingPrompts(): ContentState<WritingPrompt> {
   return useContentLoader(async () => {
-    const json = await fetchJson('/content/writing/sentence-rewrite-01.json');
-    return loadWritingPrompts(json, 'writing/sentence-rewrite-01.json');
+    const files = [
+      '/content/writing/sentence-rewrite-01.json',
+      '/content/writing/sentence-rewrite-02.json',
+      '/content/writing/situational-compose-01.json',
+      '/content/writing/opinion-writing-01.json',
+      '/content/writing/translation-rewrite-01.json',
+    ];
+
+    const allItems: WritingPrompt[] = [];
+    const allErrors: ContentValidationError[] = [];
+
+    const results = await Promise.allSettled(
+      files.map(async (file) => {
+        try {
+          const json = await fetchJson(file);
+          return loadWritingPrompts(json, file);
+        } catch {
+          return { items: [] as readonly WritingPrompt[], errors: [] as readonly ContentValidationError[] };
+        }
+      }),
+    );
+
+    for (const result of results) {
+      if (result.status === 'fulfilled') {
+        allItems.push(...result.value.items);
+        allErrors.push(...result.value.errors);
+      }
+    }
+
+    return { items: allItems, errors: allErrors };
   });
 }
 
@@ -382,6 +421,10 @@ export function useListeningQuestions(): ContentState<ListeningQuestion> {
     const files = [
       '/content/listening/listening-01.json',
       '/content/listening/listening-02.json',
+      '/content/listening/listening-03.json',
+      '/content/listening/listening-04.json',
+      '/content/listening/listening-05.json',
+      '/content/listening/listening-06.json',
     ];
 
     const allItems: ListeningQuestion[] = [];

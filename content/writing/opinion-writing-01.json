@@ -1,0 +1,122 @@
+[
+  {
+    "id": "write-compose-016",
+    "type": "compose",
+    "prompt": "Write a short opinion paragraph on whether students should be allowed to use phones in class. Include a clear thesis, one piece of evidence, and a conclusion.",
+    "referenceAnswer": "I think students should not use phones in class unless the teacher allows it. Phones can distract students from listening and taking notes, which lowers learning efficiency. For example, many students lose focus when they check messages during lessons. In conclusion, limiting phone use in class can help students learn better.",
+    "keywords": ["thesis", "evidence", "conclusion", "phones"],
+    "hints": ["State your opinion in the first sentence", "Support it with one concrete reason or example"],
+    "difficulty": 3,
+    "tags": ["opinion", "campus", "thesis"]
+  },
+  {
+    "id": "write-compose-017",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether universities should require students to take part in volunteer work. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I believe universities should require students to take part in volunteer work. It helps students develop responsibility and learn how to cooperate with others. For instance, volunteering in a community center can improve communication skills and social awareness. In conclusion, a volunteer requirement can benefit both students and society.",
+    "keywords": ["universities", "volunteer work", "responsibility", "conclusion"],
+    "hints": ["Explain why the requirement may be helpful", "Finish by linking the idea to a wider benefit"],
+    "difficulty": 4,
+    "tags": ["opinion", "campus", "volunteer"]
+  },
+  {
+    "id": "write-compose-018",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether artificial intelligence will help or harm education. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I think artificial intelligence will help education more than it harms it. AI can provide quick feedback, personalized practice, and extra learning resources for students. For example, language-learning apps can adjust exercises to different levels. In conclusion, if used properly, AI can make education more efficient and accessible.",
+    "keywords": ["artificial intelligence", "education", "personalized", "conclusion"],
+    "hints": ["Make a clear judgment first", "Use one example to support the judgment"],
+    "difficulty": 4,
+    "tags": ["opinion", "tech-ethics", "education"]
+  },
+  {
+    "id": "write-compose-019",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether city governments should invest more in public transportation instead of private car roads. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I think city governments should invest more in public transportation. Public transport reduces traffic jams, saves energy, and lowers air pollution. For example, a well-designed subway system can carry many people faster than private cars. In conclusion, better public transportation is a smarter choice for modern cities.",
+    "keywords": ["public transportation", "traffic jams", "air pollution", "conclusion"],
+    "hints": ["Focus on social and environmental benefits", "Use one example to strengthen your point"],
+    "difficulty": 4,
+    "tags": ["opinion", "environment", "city"]
+  },
+  {
+    "id": "write-compose-020",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether students should do part-time jobs while studying. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I believe students should do part-time jobs if they can manage their time well. Part-time work can teach them responsibility, improve communication skills, and help them understand the value of money. For example, working in a bookstore can build patience and service skills. In conclusion, a suitable part-time job can be a useful part of student life.",
+    "keywords": ["part-time jobs", "responsibility", "communication", "conclusion"],
+    "hints": ["Mention a practical benefit and a personal skill", "Keep the paragraph balanced and organized"],
+    "difficulty": 3,
+    "tags": ["opinion", "campus", "work"]
+  },
+  {
+    "id": "write-compose-021",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether social media does more good than harm for young people. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I think social media does more harm than good for young people when it is used without limits. It can waste time, create pressure to compare lives, and affect mental health. For example, many teenagers feel anxious after spending too much time online. In conclusion, social media should be used carefully and in moderation.",
+    "keywords": ["social media", "harm", "mental health", "moderation"],
+    "hints": ["Choose one side and stay with it", "Support the idea with a social or emotional effect"],
+    "difficulty": 5,
+    "tags": ["opinion", "social", "ethics"]
+  },
+  {
+    "id": "write-compose-022",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether schools should ban single-use plastic bottles on campus. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I support banning single-use plastic bottles on campus. Such a policy can reduce waste and encourage students to develop greener habits. For example, if students use refillable bottles, the school will produce less plastic trash every day. In conclusion, a plastic-bottle ban is a simple but effective environmental measure.",
+    "keywords": ["ban", "single-use plastic bottles", "waste", "environmental"],
+    "hints": ["Connect the policy to an environmental result", "End with a practical conclusion"],
+    "difficulty": 4,
+    "tags": ["opinion", "environment", "campus"]
+  },
+  {
+    "id": "write-compose-023",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether exams are the best way to judge students' ability. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I do not think exams are the best way to judge students' ability. Exams measure only a student's performance on a single day and do not show creativity, teamwork, or practical skills. For example, some excellent students perform poorly because they are nervous during tests. In conclusion, schools should use exams together with other forms of assessment.",
+    "keywords": ["exams", "ability", "creativity", "assessment"],
+    "hints": ["Point out at least one limitation of exams", "Offer a better alternative in the conclusion"],
+    "difficulty": 4,
+    "tags": ["opinion", "education", "assessment"]
+  },
+  {
+    "id": "write-compose-024",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether people should choose online shopping over physical stores. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I think online shopping is convenient, but it should not completely replace physical stores. Online shopping saves time and offers more choices, yet physical stores let people check quality directly. For example, buying clothes in a store reduces the risk of getting the wrong size. In conclusion, both shopping methods have value, so people should choose according to their needs.",
+    "keywords": ["online shopping", "physical stores", "convenient", "conclusion"],
+    "hints": ["Give a balanced opinion", "Use a comparison to support your thesis"],
+    "difficulty": 4,
+    "tags": ["opinion", "tech-ethics", "consumer"]
+  },
+  {
+    "id": "write-compose-025",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether community service should be part of high school graduation requirements. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I believe community service should be part of high school graduation requirements. It helps students understand social problems, practice teamwork, and build empathy. For example, volunteering at a local shelter can teach students to value different lives and needs. In conclusion, community service can make students more responsible citizens.",
+    "keywords": ["community service", "graduation requirements", "empathy", "citizens"],
+    "hints": ["Link the activity to personal growth", "Make the final sentence broader than the example"],
+    "difficulty": 4,
+    "tags": ["opinion", "social", "school"]
+  },
+  {
+    "id": "write-compose-026",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether protecting wildlife should be a priority in environmental policy. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I think protecting wildlife should be a top priority in environmental policy. Animals and plants form important ecosystems, and losing them can cause wider environmental damage. For example, when one species disappears, the balance of nature may be broken. In conclusion, wildlife protection is necessary for a healthy planet.",
+    "keywords": ["wildlife", "ecosystems", "environmental policy", "conclusion"],
+    "hints": ["Explain why wildlife matters beyond the animals themselves", "End with a broad environmental statement"],
+    "difficulty": 5,
+    "tags": ["opinion", "environment", "ecology"]
+  },
+  {
+    "id": "write-compose-027",
+    "type": "compose",
+    "prompt": "Write an opinion paragraph on whether teachers should assign less homework to reduce student stress. Include a thesis, evidence, and conclusion.",
+    "referenceAnswer": "I think teachers should assign less homework to reduce student stress. Too much homework can take away sleep time, family time, and exercise time. For example, students who work late every night often feel tired and lose interest in learning. In conclusion, a lighter homework load can help students stay healthy and motivated.",
+    "keywords": ["less homework", "stress", "sleep", "motivate"],
+    "hints": ["Use daily life effects as evidence", "Show the connection between stress and learning"],
+    "difficulty": 3,
+    "tags": ["opinion", "education", "stress"]
+  }
+]

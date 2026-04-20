@@ -1,0 +1,431 @@
+[
+  {
+    "id": "cloze-071",
+    "sentence": "She {{blank}} to school every day by bus.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "goes",
+        "distractors": [
+          "go",
+          "going",
+          "gone"
+        ]
+      }
+    ],
+    "explanation": "主语 she 是第三人称单数，一般现在时需用 goes。",
+    "difficulty": 1,
+    "tags": [
+      "simple-present",
+      "third-person"
+    ]
+  },
+  {
+    "id": "cloze-072",
+    "sentence": "We usually {{blank}} dinner at seven o'clock.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "have",
+        "distractors": [
+          "has",
+          "having",
+          "had"
+        ]
+      }
+    ],
+    "explanation": "usually 表示习惯性动作，使用一般现在时 have。",
+    "difficulty": 1,
+    "tags": [
+      "simple-present",
+      "habits"
+    ]
+  },
+  {
+    "id": "cloze-073",
+    "sentence": "I {{blank}} my keys on the table yesterday.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "left",
+        "distractors": [
+          "leave",
+          "leaves",
+          "leaving"
+        ]
+      }
+    ],
+    "explanation": "yesterday 提示一般过去时，leave 的过去式是 left。",
+    "difficulty": 1,
+    "tags": [
+      "simple-past",
+      "time-markers"
+    ]
+  },
+  {
+    "id": "cloze-074",
+    "sentence": "They {{blank}} football in the park when it started to rain.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "were playing",
+        "distractors": [
+          "played",
+          "are playing",
+          "have played"
+        ]
+      }
+    ],
+    "explanation": "when it started to rain 表示过去某时正在进行，用过去进行时。",
+    "difficulty": 1,
+    "tags": [
+      "past-continuous",
+      "time-clause"
+    ]
+  },
+  {
+    "id": "cloze-075",
+    "sentence": "There {{blank}} an old bridge across the river for many years.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "has been",
+        "distractors": [
+          "is",
+          "was",
+          "had been"
+        ]
+      }
+    ],
+    "explanation": "for many years 表示从过去持续到现在，用现在完成时 has been。",
+    "difficulty": 2,
+    "tags": [
+      "present-perfect",
+      "duration"
+    ]
+  },
+  {
+    "id": "cloze-076",
+    "sentence": "By the time we arrived, the train {{blank}} already {{blank}}.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "had",
+        "distractors": [
+          "has",
+          "was",
+          "will have"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "left",
+        "distractors": [
+          "leave",
+          "leaves",
+          "leaving"
+        ]
+      }
+    ],
+    "explanation": "by the time we arrived 表示过去之前完成的动作，用过去完成时。",
+    "difficulty": 2,
+    "tags": [
+      "past-perfect",
+      "sequence"
+    ]
+  },
+  {
+    "id": "cloze-077",
+    "sentence": "She {{blank}} for the exam all night and felt exhausted the next morning.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "had studied",
+        "distractors": [
+          "studied",
+          "has studied",
+          "is studying"
+        ]
+      }
+    ],
+    "explanation": "all night and felt exhausted 指过去之前完成的动作，使用过去完成时。",
+    "difficulty": 2,
+    "tags": [
+      "past-perfect",
+      "duration"
+    ]
+  },
+  {
+    "id": "cloze-078",
+    "sentence": "Look at those clouds. It {{blank}} soon.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "is going to rain",
+        "distractors": [
+          "rains",
+          "rained",
+          "has rained"
+        ]
+      }
+    ],
+    "explanation": "Look at those clouds. 依据明显迹象预测将来，使用 be going to。",
+    "difficulty": 2,
+    "tags": [
+      "future",
+      "prediction"
+    ]
+  },
+  {
+    "id": "cloze-079",
+    "sentence": "I {{blank}} you at the station at five tomorrow.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "will meet",
+        "distractors": [
+          "meet",
+          "met",
+          "am meeting"
+        ]
+      }
+    ],
+    "explanation": "tomorrow 表示将来，最常见的表达是 will meet。",
+    "difficulty": 1,
+    "tags": [
+      "future",
+      "will"
+    ]
+  },
+  {
+    "id": "cloze-080",
+    "sentence": "Right now, the students {{blank}} a test in the classroom.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "are taking",
+        "distractors": [
+          "take",
+          "took",
+          "have taken"
+        ]
+      }
+    ],
+    "explanation": "right now 表示正在进行，使用现在进行时 are taking。",
+    "difficulty": 1,
+    "tags": [
+      "present-continuous",
+      "current-action"
+    ]
+  },
+  {
+    "id": "cloze-081",
+    "sentence": "When I called, he {{blank}} in the garden.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "was working",
+        "distractors": [
+          "worked",
+          "is working",
+          "has worked"
+        ]
+      }
+    ],
+    "explanation": "when I called 是过去时间点，强调当时正在进行，用过去进行时。",
+    "difficulty": 2,
+    "tags": [
+      "past-continuous",
+      "interruption"
+    ]
+  },
+  {
+    "id": "cloze-082",
+    "sentence": "The meeting {{blank}} by the time I arrived.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "had started",
+        "distractors": [
+          "started",
+          "has started",
+          "was starting"
+        ]
+      }
+    ],
+    "explanation": "by the time I arrived 表示到那时已经完成，用过去完成时。",
+    "difficulty": 2,
+    "tags": [
+      "past-perfect",
+      "time-clause"
+    ]
+  },
+  {
+    "id": "cloze-083",
+    "sentence": "I {{blank}} this movie three times already.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "have seen",
+        "distractors": [
+          "saw",
+          "see",
+          "was seeing"
+        ]
+      }
+    ],
+    "explanation": "already 常与现在完成时连用，表示到现在为止的经验。",
+    "difficulty": 2,
+    "tags": [
+      "present-perfect",
+      "experience"
+    ]
+  },
+  {
+    "id": "cloze-084",
+    "sentence": "She {{blank}} in London since 2020.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "has lived",
+        "distractors": [
+          "lives",
+          "lived",
+          "was living"
+        ]
+      }
+    ],
+    "explanation": "since 2020 表示从过去持续到现在，使用现在完成时。",
+    "difficulty": 2,
+    "tags": [
+      "present-perfect",
+      "since"
+    ]
+  },
+  {
+    "id": "cloze-085",
+    "sentence": "If it {{blank}} tomorrow, we will stay at home.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "rains",
+        "distractors": [
+          "will rain",
+          "rained",
+          "is raining"
+        ]
+      }
+    ],
+    "explanation": "if 引导的条件状语从句中，表示将来常用一般现在时。",
+    "difficulty": 2,
+    "tags": [
+      "simple-present",
+      "conditionals"
+    ]
+  },
+  {
+    "id": "cloze-086",
+    "sentence": "The lights went out while we {{blank}} dinner.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "were having",
+        "distractors": [
+          "had",
+          "are having",
+          "have had"
+        ]
+      }
+    ],
+    "explanation": "while 表示两个动作同时进行，过去背景动作用过去进行时。",
+    "difficulty": 2,
+    "tags": [
+      "past-continuous",
+      "while"
+    ]
+  },
+  {
+    "id": "cloze-087",
+    "sentence": "By next Monday, she {{blank}} the project.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "will have finished",
+        "distractors": [
+          "has finished",
+          "finished",
+          "will finish"
+        ]
+      }
+    ],
+    "explanation": "by next Monday 表示到将来某时之前完成，用将来完成时。",
+    "difficulty": 3,
+    "tags": [
+      "future-perfect",
+      "deadline"
+    ]
+  },
+  {
+    "id": "cloze-088",
+    "sentence": "He {{blank}} to the gym every evening before he moved to a new city.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "used to go",
+        "distractors": [
+          "goes",
+          "was going",
+          "has gone"
+        ]
+      }
+    ],
+    "explanation": "before he moved to a new city 表示过去的习惯，用 used to。",
+    "difficulty": 3,
+    "tags": [
+      "used-to",
+      "past-habit"
+    ]
+  },
+  {
+    "id": "cloze-089",
+    "sentence": "I {{blank}} the report when my boss called me.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "was writing",
+        "distractors": [
+          "wrote",
+          "am writing",
+          "have written"
+        ]
+      }
+    ],
+    "explanation": "when my boss called me 表示过去被打断的动作，用过去进行时。",
+    "difficulty": 2,
+    "tags": [
+      "past-continuous",
+      "interruption"
+    ]
+  },
+  {
+    "id": "cloze-090",
+    "sentence": "She {{blank}} the lesson before the class began.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "had prepared",
+        "distractors": [
+          "prepared",
+          "has prepared",
+          "was preparing"
+        ]
+      }
+    ],
+    "explanation": "before the class began 表示过去之前完成，使用过去完成时。",
+    "difficulty": 2,
+    "tags": [
+      "past-perfect",
+      "sequence"
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "questions": [
+    {
+      "id": "listen-61",
+      "sentence": "Officials said the bridge will reopen next week after safety inspections are completed.",
+      "translation": "官员表示，桥梁在安全检查完成后将于下周重新开放。",
+      "distractors": [
+        "官员说桥梁因为安全检查会永久关闭。",
+        "官员表示安全检查已经取消，桥梁明天关闭。",
+        "官员要求人们在桥梁重新开放前拆除它。"
+      ],
+      "difficulty": 3,
+      "tags": ["news", "infrastructure"]
+    },
+    {
+      "id": "listen-62",
+      "sentence": "The ministry announced new subsidies to help families pay for public transportation.",
+      "translation": "该部宣布了新的补贴，帮助家庭支付公共交通费用。",
+      "distractors": [
+        "该部宣布取消所有公共交通。",
+        "新的补贴要求家庭自己建造公共交通系统。",
+        "该部建议家庭不要再使用任何公共交通。"
+      ],
+      "difficulty": 3,
+      "tags": ["news", "policy", "transport"]
+    },
+    {
+      "id": "listen-63",
+      "sentence": "Residents were urged to conserve water as the city faced its driest month in years.",
+      "translation": "由于城市面临多年来最干旱的一个月，居民被敦促节约用水。",
+      "distractors": [
+        "居民被鼓励多用水，因为城市降雨创下新高。",
+        "由于城市最潮湿，居民被要求增加用水。",
+        "城市表示干旱已经结束，所以不需要节水。"
+      ],
+      "difficulty": 3,
+      "tags": ["news", "environment", "weather"]
+    },
+    {
+      "id": "listen-64",
+      "sentence": "The election results remained uncertain after both leading candidates demanded a recount.",
+      "translation": "在两位领先候选人都要求重新计票后，选举结果仍然不明朗。",
+      "distractors": [
+        "两位领先候选人放弃了重新计票，因此结果立即明确。",
+        "选举结果已经确定，因为没人要求重新计票。",
+        "重新计票是为了让两位候选人一起宣布胜利。"
+      ],
+      "difficulty": 4,
+      "tags": ["news", "election", "politics"]
+    },
+    {
+      "id": "listen-65",
+      "sentence": "Scientists reported that the vaccine showed strong results in early trials, though larger studies are still needed.",
+      "translation": "科学家报告说，这种疫苗在早期试验中表现出很强的效果，不过仍需更大规模的研究。",
+      "distractors": [
+        "科学家说疫苗在早期试验中毫无效果，而且不需要进一步研究。",
+        "更大规模的研究已经完成，早期试验结果被推翻了。",
+        "科学家建议停止所有疫苗试验，因为结果太强了。"
+      ],
+      "difficulty": 4,
+      "tags": ["news", "science", "health"]
+    },
+    {
+      "id": "listen-66",
+      "sentence": "The city council approved the housing plan after months of public debate.",
+      "translation": "经过数月的公开讨论后，市议会批准了这项住房计划。",
+      "distractors": [
+        "市议会在没有讨论的情况下否决了住房计划。",
+        "住房计划因公众反对而被无限期搁置。",
+        "公开讨论结束后，市议会要求重新设计所有住房。"
+      ],
+      "difficulty": 3,
+      "tags": ["news", "housing", "government"]
+    },
+    {
+      "id": "listen-67",
+      "sentence": "Airlines warned passengers that severe weather could delay flights across the region.",
+      "translation": "航空公司提醒乘客，恶劣天气可能会使整个地区的航班延误。",
+      "distractors": [
+        "航空公司保证恶劣天气不会影响任何航班。",
+        "航空公司通知乘客所有航班都会提前起飞。",
+        "恶劣天气只会影响地面交通，不会影响航班。"
+      ],
+      "difficulty": 3,
+      "tags": ["news", "travel", "weather"]
+    },
+    {
+      "id": "listen-68",
+      "sentence": "The report said online scams have increased, especially among older users who trust unfamiliar messages.",
+      "translation": "报告称网络诈骗有所增加，尤其是在容易相信陌生信息的老年用户中。",
+      "distractors": [
+        "报告称网络诈骗正在减少，老年用户完全不受影响。",
+        "陌生信息被证明是防止网络诈骗的最佳方法。",
+        "在线诈骗只影响年轻用户，从不针对老年人。"
+      ],
+      "difficulty": 4,
+      "tags": ["news", "cybersecurity", "society"]
+    },
+    {
+      "id": "listen-69",
+      "sentence": "A spokesperson confirmed that negotiations would continue despite disagreements over the deadline.",
+      "translation": "发言人证实，尽管对截止日期存在分歧，谈判仍会继续。",
+      "distractors": [
+        "发言人表示谈判因截止日期分歧已经彻底结束。",
+        "谈判会继续，因为双方在截止日期上完全一致。",
+        "发言人否认存在任何谈判。"
+      ],
+      "difficulty": 4,
+      "tags": ["news", "negotiation", "reported-speech"]
+    },
+    {
+      "id": "listen-70",
+      "sentence": "The campaign focused on job creation, but critics said the numbers were still too modest to matter.",
+      "translation": "该竞选活动聚焦于创造就业岗位，但批评者说这些数字仍然太少，不足以产生影响。",
+      "distractors": [
+        "该竞选活动取消了所有就业目标，因为数字太高。",
+        "批评者认为这些数字太大，所以已经足够有影响。",
+        "竞选活动主要讨论了天气变化，而不是就业。"
+      ],
+      "difficulty": 4,
+      "tags": ["news", "politics", "economy"]
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cloze-121",
+    "sentence": "The scientist made an important {{blank}} in the lab.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "discovery",
+        "distractors": [
+          "decision",
+          "discussion",
+          "direction"
+        ]
+      }
+    ],
+    "explanation": "important 与科学实验搭配，常用 discovery。",
+    "difficulty": 2,
+    "tags": [
+      "vocabulary",
+      "science"
+    ]
+  },
+  {
+    "id": "cloze-122",
+    "sentence": "We need to find a better {{blank}} to this problem.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "solution",
+        "distractors": [
+          "action",
+          "reason",
+          "result"
+        ]
+      }
+    ],
+    "explanation": "problem 的常见搭配是 solution to a problem。",
+    "difficulty": 2,
+    "tags": [
+      "vocabulary",
+      "problem-solving"
+    ]
+  },
+  {
+    "id": "cloze-123",
+    "sentence": "Her idea was simple, but very {{blank}}.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "effective",
+        "distractors": [
+          "expensive",
+          "elective",
+          "exciting"
+        ]
+      }
+    ],
+    "explanation": "表示“有效的”最合适的是 effective。",
+    "difficulty": 2,
+    "tags": [
+      "vocabulary",
+      "adjectives"
+    ]
+  },
+  {
+    "id": "cloze-124",
+    "sentence": "The team showed great {{blank}} during the long project.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "perseverance",
+        "distractors": [
+          "preference",
+          "performance",
+          "prevention"
+        ]
+      }
+    ],
+    "explanation": "描述长期坚持最合适的名词是 perseverance。",
+    "difficulty": 3,
+    "tags": [
+      "vocabulary",
+      "qualities"
+    ]
+  },
+  {
+    "id": "cloze-125",
+    "sentence": "The article gave a clear {{blank}} of the issue.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "analysis",
+        "distractors": [
+          "announcement",
+          "arrival",
+          "argument"
+        ]
+      }
+    ],
+    "explanation": "对问题做出清晰说明，常用 analysis。",
+    "difficulty": 3,
+    "tags": [
+      "vocabulary",
+      "academic"
+    ]
+  },
+  {
+    "id": "cloze-126",
+    "sentence": "Students should learn to think {{blank}} about new information.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "critically",
+        "distractors": [
+          "carefully",
+          "quickly",
+          "quietly"
+        ]
+      }
+    ],
+    "explanation": "think critically 是高频搭配，表示批判性思考。",
+    "difficulty": 3,
+    "tags": [
+      "vocabulary",
+      "academic-skills"
+    ]
+  },
+  {
+    "id": "cloze-127",
+    "sentence": "The company's rapid {{blank}} surprised its rivals.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "growth",
+        "distractors": [
+          "grace",
+          "ground",
+          "goal"
+        ]
+      }
+    ],
+    "explanation": "公司发展最快常用 growth。",
+    "difficulty": 2,
+    "tags": [
+      "vocabulary",
+      "business"
+    ]
+  },
+  {
+    "id": "cloze-128",
+    "sentence": "Her speech had a strong {{blank}} on the audience.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "impact",
+        "distractors": [
+          "image",
+          "income",
+          "injury"
+        ]
+      }
+    ],
+    "explanation": "have an impact on 是常见搭配，表示影响。",
+    "difficulty": 3,
+    "tags": [
+      "vocabulary",
+      "effect"
+    ]
+  },
+  {
+    "id": "cloze-129",
+    "sentence": "The doctor recommended more exercise for better {{blank}}.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "health",
+        "distractors": [
+          "wealth",
+          "growth",
+          "truth"
+        ]
+      }
+    ],
+    "explanation": "exercise 与 health 搭配自然，表示健康。",
+    "difficulty": 2,
+    "tags": [
+      "vocabulary",
+      "health"
+    ]
+  },
+  {
+    "id": "cloze-130",
+    "sentence": "The city is known for its rich {{blank}} and modern art scene.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "culture",
+        "distractors": [
+          "courage",
+          "closure",
+          "contrast"
+        ]
+      }
+    ],
+    "explanation": "rich culture 是常见表达，表示文化丰富。",
+    "difficulty": 2,
+    "tags": [
+      "vocabulary",
+      "culture"
+    ]
+  },
+  {
+    "id": "cloze-131",
+    "sentence": "He gave a detailed {{blank}} of what happened.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "description",
+        "distractors": [
+          "destination",
+          "definition",
+          "distribution"
+        ]
+      }
+    ],
+    "explanation": "对事情进行详细描述，常用 description。",
+    "difficulty": 2,
+    "tags": [
+      "vocabulary",
+      "communication"
+    ]
+  },
+  {
+    "id": "cloze-132",
+    "sentence": "The weather today is unusually {{blank}} for this season.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "mild",
+        "distractors": [
+          "blind",
+          "mean",
+          "major"
+        ]
+      }
+    ],
+    "explanation": "描述天气温和、不过分炎热或寒冷，用 mild。",
+    "difficulty": 2,
+    "tags": [
+      "vocabulary",
+      "weather"
+    ]
+  },
+  {
+    "id": "cloze-133",
+    "sentence": "She wanted to make a positive {{blank}} in her community.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "contribution",
+        "distractors": [
+          "conversation",
+          "competition",
+          "construction"
+        ]
+      }
+    ],
+    "explanation": "make a contribution to 是常见搭配。",
+    "difficulty": 3,
+    "tags": [
+      "vocabulary",
+      "community"
+    ]
+  },
+  {
+    "id": "cloze-134",
+    "sentence": "They discussed the topic in a very {{blank}} way.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "thorough",
+        "distractors": [
+          "thoughtless",
+          "thirsty",
+          "theoretical"
+        ]
+      }
+    ],
+    "explanation": "in a thorough way 表示全面、彻底地。",
+    "difficulty": 3,
+    "tags": [
+      "vocabulary",
+      "adjectives"
+    ]
+  },
+  {
+    "id": "cloze-135",
+    "sentence": "The teacher praised her for her excellent {{blank}}.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "performance",
+        "distractors": [
+          "permission",
+          "personality",
+          "preference"
+        ]
+      }
+    ],
+    "explanation": "老师表扬学生的表现，常用 performance。",
+    "difficulty": 3,
+    "tags": [
+      "vocabulary",
+      "education"
+    ]
+  }
+]

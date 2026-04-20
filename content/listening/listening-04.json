@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "id": "listen-46",
+      "sentence": "Although the experiment began smoothly, the temperature drifted upward, which affected the final readings.",
+      "translation": "虽然实验开始顺利，但温度逐渐升高，这影响了最终读数。",
+      "distractors": [
+        "实验顺利开始后，温度保持稳定，因此读数完全可靠。",
+        "实验因为温度下降而提前结束，最终读数没有变化。",
+        "最终读数显示，温度升高是实验开始顺利的原因。"
+      ],
+      "difficulty": 3,
+      "tags": ["academic", "experiment", "concession"]
+    },
+    {
+      "id": "listen-47",
+      "sentence": "The lecture explained how renewable grids, if properly managed, can balance supply and demand more efficiently.",
+      "translation": "这场讲座解释了，如果管理得当，可再生电网如何更高效地平衡供需。",
+      "distractors": [
+        "讲座说可再生电网无法平衡供需，除非完全停止管理。",
+        "讲座认为只有传统电网才能更高效地平衡供需。",
+        "讲座要求学生解释可再生电网为何总是供过于求。"
+      ],
+      "difficulty": 3,
+      "tags": ["academic", "lecture", "energy"]
+    },
+    {
+      "id": "listen-48",
+      "sentence": "Because the sample size was limited, the researchers cautioned that their conclusions should be treated as preliminary.",
+      "translation": "由于样本量有限，研究人员提醒说，他们的结论应被视为初步结果。",
+      "distractors": [
+        "因为样本量很大，研究人员确信结论已经完全定论。",
+        "研究人员把样本量有限当作结论已经成熟的证据。",
+        "研究人员建议读者忽略所有初步结论。"
+      ],
+      "difficulty": 3,
+      "tags": ["academic", "research", "methodology"]
+    },
+    {
+      "id": "listen-49",
+      "sentence": "The professor asked whether the students had compared the two datasets before drawing any firm conclusions.",
+      "translation": "教授问学生们在得出明确结论之前是否比较过这两组数据。",
+      "distractors": [
+        "教授问学生们是不是先下了结论，再去比较数据。",
+        "教授要求学生直接忽略这两组数据。",
+        "教授已经替学生们得出了关于数据的最终结论。"
+      ],
+      "difficulty": 3,
+      "tags": ["academic", "discussion", "question"]
+    },
+    {
+      "id": "listen-50",
+      "sentence": "While the first trial produced unexpected noise, the second run confirmed that the sensor itself was stable.",
+      "translation": "虽然第一次试验产生了意外噪音，但第二次运行证实传感器本身是稳定的。",
+      "distractors": [
+        "第一次试验没有噪音，因此传感器不需要再测试。",
+        "第二次运行证明噪音来自传感器本身的不稳定。",
+        "传感器在第二次运行中被完全移除了。"
+      ],
+      "difficulty": 4,
+      "tags": ["academic", "experiment", "contrast"]
+    },
+    {
+      "id": "listen-51",
+      "sentence": "The speaker noted that, although urban trees reduce heat, they also require careful maintenance to survive drought.",
+      "translation": "演讲者指出，虽然城市树木可以降低热量，但它们也需要精心维护才能在干旱中存活。",
+      "distractors": [
+        "演讲者说城市树木只能增加热量，而且不需要维护。",
+        "演讲者认为干旱对城市树木完全没有影响。",
+        "演讲者建议把所有城市树木都移到室内。"
+      ],
+      "difficulty": 4,
+      "tags": ["academic", "lecture", "environment"]
+    },
+    {
+      "id": "listen-52",
+      "sentence": "If the control group had been larger, the statistician said the variance between outcomes might have been easier to interpret.",
+      "translation": "统计学家说，如果对照组更大，结果之间的差异可能会更容易解释。",
+      "distractors": [
+        "统计学家认为对照组越小，差异就越容易解释。",
+        "统计学家说结果已经完全无法解释，因此样本大小无关紧要。",
+        "统计学家建议删除对照组，以减少方差。"
+      ],
+      "difficulty": 4,
+      "tags": ["academic", "statistics", "subjunctive"]
+    },
+    {
+      "id": "listen-53",
+      "sentence": "The panel discussed how stricter peer review can improve credibility, even though it often slows publication.",
+      "translation": "小组讨论了更严格的同行评审如何提升可信度，尽管这常常会拖慢发表速度。",
+      "distractors": [
+        "小组认为更严格的同行评审会降低可信度并加快发表。",
+        "小组表示同行评审与发表速度之间没有任何关系。",
+        "小组要求取消同行评审以维持学术可信度。"
+      ],
+      "difficulty": 4,
+      "tags": ["academic", "discussion", "peer-review"]
+    },
+    {
+      "id": "listen-54",
+      "sentence": "The experiment was redesigned after the data revealed that one variable had been overlooked in the original setup.",
+      "translation": "在数据表明原始设置中遗漏了一个变量后，实验被重新设计了。",
+      "distractors": [
+        "原始设置已经包含了所有变量，所以实验没有必要重做。",
+        "实验重新设计是因为数据证明没有任何变量被遗漏。",
+        "研究人员在实验开始前就取消了数据收集。"
+      ],
+      "difficulty": 4,
+      "tags": ["academic", "experiment", "reporting"]
+    },
+    {
+      "id": "listen-55",
+      "sentence": "During the seminar, the lecturer clarified that correlation can be useful, provided it is not mistaken for causation.",
+      "translation": "在研讨会上，讲师澄清说，相关性是有用的，前提是不要把它误认为因果关系。",
+      "distractors": [
+        "讲师说相关性没有任何用处，因为它总是等于因果关系。",
+        "讲师认为因果关系只在没有任何相关性时才成立。",
+        "研讨会的结论是所有相关性都应该被当作因果关系。"
+      ],
+      "difficulty": 4,
+      "tags": ["academic", "seminar", "statistics"]
+    },
+    {
+      "id": "listen-56",
+      "sentence": "The discussion became more focused once the moderator asked each participant to support opinions with evidence.",
+      "translation": "在主持人要求每位参与者用证据支持观点后，讨论变得更聚焦了。",
+      "distractors": [
+        "主持人要求大家停止提供证据，讨论于是更分散了。",
+        "讨论之所以更聚焦，是因为没人发表任何观点。",
+        "主持人让每个人改为只重复别人的意见。"
+      ],
+      "difficulty": 3,
+      "tags": ["academic", "discussion", "moderation"]
+    },
+    {
+      "id": "listen-57",
+      "sentence": "The biologist explained that the cells, once exposed to the treatment, began dividing at a noticeably slower rate.",
+      "translation": "生物学家解释说，这些细胞一旦接触到治疗，分裂速度就明显变慢了。",
+      "distractors": [
+        "生物学家说治疗让细胞分裂得更快了。",
+        "细胞在接触治疗前就已经停止分裂。",
+        "生物学家认为细胞的分裂速度与治疗无关。"
+      ],
+      "difficulty": 4,
+      "tags": ["academic", "biology", "cause-effect"]
+    },
+    {
+      "id": "listen-58",
+      "sentence": "Although the presenter emphasized limitations, the audience seemed convinced that the findings were still valuable.",
+      "translation": "尽管演讲者强调了局限性，听众似乎仍然相信这些发现是有价值的。",
+      "distractors": [
+        "演讲者否认了所有局限性，所以听众完全没有兴趣。",
+        "听众认为这些发现毫无价值，因为演讲者没有提到局限性。",
+        "演讲者承认发现无价值后，听众才开始鼓掌。"
+      ],
+      "difficulty": 3,
+      "tags": ["academic", "presentation", "concession"]
+    },
+    {
+      "id": "listen-59",
+      "sentence": "The researcher argued that a mixed-methods approach would reveal nuances that a single survey could miss.",
+      "translation": "研究人员认为，混合方法能够揭示单一问卷可能遗漏的细微之处。",
+      "distractors": [
+        "研究人员认为单一问卷比混合方法更能发现细微差别。",
+        "研究人员建议只用一份调查来避免任何细节。",
+        "研究人员说混合方法会让所有结果变得一致。"
+      ],
+      "difficulty": 4,
+      "tags": ["academic", "research-methods", "discussion"]
+    },
+    {
+      "id": "listen-60",
+      "sentence": "By the end of the talk, the professor had connected the historical context to the present-day policy debate.",
+      "translation": "到演讲结束时，教授已经把历史背景与当下的政策争论联系起来了。",
+      "distractors": [
+        "演讲结束时，教授把历史背景和政策争论完全分开了。",
+        "教授在演讲开始前就解决了所有政策争论。",
+        "历史背景被证明与当下政策争论毫无关系。"
+      ],
+      "difficulty": 3,
+      "tags": ["academic", "lecture", "policy"]
+    }
+  ]
+}

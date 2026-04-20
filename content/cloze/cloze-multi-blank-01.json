@@ -1,0 +1,474 @@
+[
+  {
+    "id": "cloze-106",
+    "sentence": "If I {{blank}} more time, I {{blank}} learn another language.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "had",
+        "distractors": [
+          "have",
+          "has",
+          "will have"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "would",
+        "distractors": [
+          "will",
+          "can",
+          "may"
+        ]
+      }
+    ],
+    "explanation": "第二条件句：If + 过去式，主句用 would + 动词原形。",
+    "difficulty": 3,
+    "tags": [
+      "conditionals",
+      "multi-blank",
+      "subjunctive"
+    ]
+  },
+  {
+    "id": "cloze-107",
+    "sentence": "By the time we {{blank}} at the station, the train {{blank}} already {{blank}}.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "arrived",
+        "distractors": [
+          "arrive",
+          "arrives",
+          "arriving"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "had",
+        "distractors": [
+          "has",
+          "was",
+          "will have"
+        ]
+      },
+      {
+        "index": 2,
+        "answer": "left",
+        "distractors": [
+          "leave",
+          "leaves",
+          "leaving"
+        ]
+      }
+    ],
+    "explanation": "by the time 引导过去时间，主句常用过去完成时。",
+    "difficulty": 4,
+    "tags": [
+      "past-perfect",
+      "multi-blank",
+      "sequence"
+    ]
+  },
+  {
+    "id": "cloze-108",
+    "sentence": "She {{blank}} the keys on the desk and {{blank}} out of the room.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "left",
+        "distractors": [
+          "leaves",
+          "leaving",
+          "has left"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "walked",
+        "distractors": [
+          "walks",
+          "walking",
+          "had walked"
+        ]
+      }
+    ],
+    "explanation": "两个过去动作并列发生，用一般过去时。",
+    "difficulty": 3,
+    "tags": [
+      "simple-past",
+      "multi-blank"
+    ]
+  },
+  {
+    "id": "cloze-109",
+    "sentence": "I {{blank}} dinner when my friend {{blank}} me a message.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "was cooking",
+        "distractors": [
+          "cooked",
+          "am cooking",
+          "have cooked"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "sent",
+        "distractors": [
+          "sends",
+          "sending",
+          "has sent"
+        ]
+      }
+    ],
+    "explanation": "过去进行时表示背景动作，过去时表示打断动作。",
+    "difficulty": 3,
+    "tags": [
+      "past-continuous",
+      "multi-blank",
+      "interruption"
+    ]
+  },
+  {
+    "id": "cloze-110",
+    "sentence": "Not only {{blank}} the report, but she also {{blank}} a presentation.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "did she write",
+        "distractors": [
+          "she wrote",
+          "she did write",
+          "had she written"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "gave",
+        "distractors": [
+          "gives",
+          "given",
+          "giving"
+        ]
+      }
+    ],
+    "explanation": "Not only 位于句首引起倒装，第二个动作用一般过去时。",
+    "difficulty": 4,
+    "tags": [
+      "inversion",
+      "multi-blank",
+      "simple-past"
+    ]
+  },
+  {
+    "id": "cloze-111",
+    "sentence": "He has {{blank}} the book, so he {{blank}} it back tomorrow.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "finished",
+        "distractors": [
+          "finish",
+          "finishing",
+          "finishes"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "will return",
+        "distractors": [
+          "returns",
+          "returned",
+          "is returning"
+        ]
+      }
+    ],
+    "explanation": "前半句用现在完成时，后半句表示将来计划，用 will。",
+    "difficulty": 3,
+    "tags": [
+      "present-perfect",
+      "future",
+      "multi-blank"
+    ]
+  },
+  {
+    "id": "cloze-112",
+    "sentence": "She {{blank}} in London since she {{blank}} university.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "has lived",
+        "distractors": [
+          "lives",
+          "lived",
+          "is living"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "graduated from",
+        "distractors": [
+          "graduate from",
+          "graduates from",
+          "was graduating from"
+        ]
+      }
+    ],
+    "explanation": "since 后接过去时间点，主句用现在完成时；从句用一般过去时。",
+    "difficulty": 4,
+    "tags": [
+      "present-perfect",
+      "multi-blank",
+      "since"
+    ]
+  },
+  {
+    "id": "cloze-113",
+    "sentence": "When the teacher {{blank}} the class, the students {{blank}} quietly.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "entered",
+        "distractors": [
+          "enters",
+          "entering",
+          "has entered"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "were reading",
+        "distractors": [
+          "read",
+          "are reading",
+          "have read"
+        ]
+      }
+    ],
+    "explanation": "一个动作发生时另一个动作正在进行，用过去进行时。",
+    "difficulty": 3,
+    "tags": [
+      "past-continuous",
+      "multi-blank",
+      "time-clause"
+    ]
+  },
+  {
+    "id": "cloze-114",
+    "sentence": "The package {{blank}} before I {{blank}} home.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "had arrived",
+        "distractors": [
+          "arrived",
+          "has arrived",
+          "was arriving"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "came",
+        "distractors": [
+          "come",
+          "comes",
+          "coming"
+        ]
+      }
+    ],
+    "explanation": "到达发生在回家之前，用过去完成时配合一般过去时。",
+    "difficulty": 4,
+    "tags": [
+      "past-perfect",
+      "multi-blank",
+      "sequence"
+    ]
+  },
+  {
+    "id": "cloze-115",
+    "sentence": "If it {{blank}} tomorrow, we {{blank}} the trip and stay indoors.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "rains",
+        "distractors": [
+          "will rain",
+          "rained",
+          "is raining"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "will cancel",
+        "distractors": [
+          "cancel",
+          "canceled",
+          "are canceling"
+        ]
+      }
+    ],
+    "explanation": "条件从句用一般现在时，主句用 will。",
+    "difficulty": 3,
+    "tags": [
+      "conditionals",
+      "multi-blank",
+      "future"
+    ]
+  },
+  {
+    "id": "cloze-116",
+    "sentence": "Although the road {{blank}} long, we {{blank}} to finish before sunset.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "was",
+        "distractors": [
+          "is",
+          "were",
+          "has been"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "managed",
+        "distractors": [
+          "manage",
+          "manages",
+          "will manage"
+        ]
+      }
+    ],
+    "explanation": "although 表示让步；主句可用一般过去时描述已完成事件。",
+    "difficulty": 3,
+    "tags": [
+      "concession",
+      "multi-blank",
+      "simple-past"
+    ]
+  },
+  {
+    "id": "cloze-117",
+    "sentence": "The chef {{blank}} the soup carefully because he {{blank}} to serve it to guests.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "tasted",
+        "distractors": [
+          "tastes",
+          "tasting",
+          "has tasted"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "wanted",
+        "distractors": [
+          "wants",
+          "want",
+          "is wanting"
+        ]
+      }
+    ],
+    "explanation": "两个动作都发生在过去，使用一般过去时。",
+    "difficulty": 3,
+    "tags": [
+      "simple-past",
+      "multi-blank",
+      "cause"
+    ]
+  },
+  {
+    "id": "cloze-118",
+    "sentence": "By next week, they {{blank}} the new system and {{blank}} it for a month.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "will have tested",
+        "distractors": [
+          "test",
+          "tested",
+          "are testing"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "will have used",
+        "distractors": [
+          "use",
+          "used",
+          "are using"
+        ]
+      }
+    ],
+    "explanation": "by next week 表示将来完成时的截止点。",
+    "difficulty": 5,
+    "tags": [
+      "future-perfect",
+      "multi-blank",
+      "deadline"
+    ]
+  },
+  {
+    "id": "cloze-119",
+    "sentence": "The train had left before we {{blank}} at the platform, so we {{blank}} a taxi.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "arrived",
+        "distractors": [
+          "arrive",
+          "arrives",
+          "arriving"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "took",
+        "distractors": [
+          "take",
+          "takes",
+          "taking"
+        ]
+      }
+    ],
+    "explanation": "过去完成时表示更早发生的动作，后续动作用一般过去时。",
+    "difficulty": 4,
+    "tags": [
+      "past-perfect",
+      "multi-blank",
+      "sequence"
+    ]
+  },
+  {
+    "id": "cloze-120",
+    "sentence": "She {{blank}} her umbrella at home and {{blank}} wet on the way to work.",
+    "blanks": [
+      {
+        "index": 0,
+        "answer": "forgot",
+        "distractors": [
+          "forgets",
+          "forgetting",
+          "has forgotten"
+        ]
+      },
+      {
+        "index": 1,
+        "answer": "got",
+        "distractors": [
+          "get",
+          "gets",
+          "getting"
+        ]
+      }
+    ],
+    "explanation": "两个动作都发生在过去，使用一般过去时。",
+    "difficulty": 3,
+    "tags": [
+      "simple-past",
+      "multi-blank"
+    ]
+  }
+]

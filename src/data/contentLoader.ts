@@ -74,6 +74,25 @@ function validateArray<T>(
   return { items, errors };
 }
 
+function extractItemsArray(
+  data: unknown,
+  propertyName: string,
+): unknown {
+  if (Array.isArray(data)) {
+    return data;
+  }
+
+  if (
+    typeof data === 'object' &&
+    data !== null &&
+    propertyName in data
+  ) {
+    return (data as Record<string, unknown>)[propertyName];
+  }
+
+  return data;
+}
+
 /**
  * Safely parse a JSON string, returning validation errors on failure.
  */
@@ -194,5 +213,9 @@ export function loadListeningQuestions(
 ): { items: readonly ListeningQuestion[]; errors: readonly ContentValidationError[] } {
   const parsed = safeJsonParse(jsonString, fileName);
   if (parsed.error) return { items: [], errors: [parsed.error] };
-  return validateArray(parsed.data, listeningQuestionSchema, fileName);
+  return validateArray(
+    extractItemsArray(parsed.data, 'questions'),
+    listeningQuestionSchema,
+    fileName,
+  );
 }

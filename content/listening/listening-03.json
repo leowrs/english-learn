@@ -1,0 +1,184 @@
+{
+  "questions": [
+    {
+      "id": "listen-31",
+      "sentence": "Could you pick up some milk and bread on your way home?",
+      "translation": "你回家的路上能顺便买些牛奶和面包吗？",
+      "distractors": [
+        "你回家时能把牛奶和面包送回去吗？",
+        "你今天晚上要自己做牛奶面包吗？",
+        "你回家后能把晚饭准备好吗？"
+      ],
+      "difficulty": 1,
+      "tags": ["daily", "shopping", "daily-life"]
+    },
+    {
+      "id": "listen-32",
+      "sentence": "Turn left at the bookstore, then walk two blocks to the clinic.",
+      "translation": "在书店左转，然后走两个街区到诊所。",
+      "distractors": [
+        "在书店右转，然后走两个街区到诊所。",
+        "在书店旁边等两个街区的诊所。",
+        "从诊所左转后就能看到书店。"
+      ],
+      "difficulty": 1,
+      "tags": ["directions", "travel"]
+    },
+    {
+      "id": "listen-33",
+      "sentence": "I booked a dentist appointment for Tuesday afternoon.",
+      "translation": "我预约了周二下午的牙科检查。",
+      "distractors": [
+        "我取消了周二下午的牙科检查。",
+        "我在周二下午去牙科诊所工作。",
+        "我把牙科检查改到了周一晚上。"
+      ],
+      "difficulty": 1,
+      "tags": ["appointments", "health"]
+    },
+    {
+      "id": "listen-34",
+      "sentence": "The cashier said the price was lower after the discount.",
+      "translation": "收银员说打折后价格更低了。",
+      "distractors": [
+        "收银员说打折前价格更低。",
+        "收银员拒绝给这件商品打折。",
+        "收银员把价格改成了原来的两倍。"
+      ],
+      "difficulty": 2,
+      "tags": ["shopping", "price"]
+    },
+    {
+      "id": "listen-35",
+      "sentence": "Please wait near Gate 4 until the bus arrives.",
+      "translation": "请在四号登机口附近等候，直到公交车到达。",
+      "distractors": [
+        "请在四号登机口上车后再等公交车。",
+        "请在公交车到达前离开四号登机口。",
+        "请等到公交车开走后再去四号门。"
+      ],
+      "difficulty": 2,
+      "tags": ["travel", "directions"]
+    },
+    {
+      "id": "listen-36",
+      "sentence": "She called the pharmacy because her prescription was not ready yet.",
+      "translation": "她打电话给药房，因为她的处方药还没准备好。",
+      "distractors": [
+        "她去药房领回了已经准备好的处方药。",
+        "她打电话给药房是为了取消那张处方。",
+        "药房提醒她不要再服用处方药。"
+      ],
+      "difficulty": 2,
+      "tags": ["complaints", "health"]
+    },
+    {
+      "id": "listen-37",
+      "sentence": "I need to reschedule our meeting because my train is delayed.",
+      "translation": "我需要重新安排我们的会议，因为我的火车晚点了。",
+      "distractors": [
+        "我想提前结束会议，因为火车准点到达。",
+        "我的火车很准时，所以会议不用改时间。",
+        "我已经到会场，所以不必重新安排会议。"
+      ],
+      "difficulty": 2,
+      "tags": ["appointments", "travel"]
+    },
+    {
+      "id": "listen-38",
+      "sentence": "The hotel changed our room because the air conditioner stopped working.",
+      "translation": "因为空调坏了，酒店给我们换了房间。",
+      "distractors": [
+        "因为空调修好了，酒店保留了原来的房间。",
+        "酒店要求我们自己修理房间里的空调。",
+        "酒店取消了我们的预订，所以没有房间可换。"
+      ],
+      "difficulty": 2,
+      "tags": ["complaints", "travel"]
+    },
+    {
+      "id": "listen-39",
+      "sentence": "Could you tell me which platform the evening train leaves from?",
+      "translation": "你能告诉我晚上的火车从哪个站台出发吗？",
+      "distractors": [
+        "你能告诉我晚上的火车几点到站吗？",
+        "你能帮我在车站换成晚上的火车吗？",
+        "你知道晚上的火车票是不是免费的？"
+      ],
+      "difficulty": 2,
+      "tags": ["travel", "directions"]
+    },
+    {
+      "id": "listen-40",
+      "sentence": "The shop will deliver the sofa after you confirm the address.",
+      "translation": "你确认地址后，商店会送来那张沙发。",
+      "distractors": [
+        "商店会在你确认沙发型号后让你自取。",
+        "商店要求你先把沙发送回去。",
+        "商店只在你取消订单后才会送货。"
+      ],
+      "difficulty": 2,
+      "tags": ["shopping", "delivery"]
+    },
+    {
+      "id": "listen-41",
+      "sentence": "I asked the nurse for a softer pillow because my neck hurt.",
+      "translation": "我请护士给我一个更软的枕头，因为我脖子疼。",
+      "distractors": [
+        "我让护士把脖子治疗得更软一些。",
+        "护士问我是否需要更硬的床。",
+        "我因为脖子疼，拒绝了护士给我的枕头。"
+      ],
+      "difficulty": 2,
+      "tags": ["complaints", "health"]
+    },
+    {
+      "id": "listen-42",
+      "sentence": "The guide reminded us to stay together during the museum tour.",
+      "translation": "导游提醒我们在博物馆参观时要待在一起。",
+      "distractors": [
+        "导游提醒我们在博物馆外自由活动。",
+        "导游让我们分开参观不同的展厅。",
+        "导游取消了整个博物馆参观行程。"
+      ],
+      "difficulty": 1,
+      "tags": ["travel", "directions"]
+    },
+    {
+      "id": "listen-43",
+      "sentence": "My package arrived late, so I called customer service to complain.",
+      "translation": "我的包裹送晚了，所以我打电话给客服投诉。",
+      "distractors": [
+        "我的包裹准时到达，所以我表扬了客服。",
+        "客服因为包裹太早送到而道歉。",
+        "我打电话给客服是为了确认包裹地址。"
+      ],
+      "difficulty": 2,
+      "tags": ["complaints", "shopping"]
+    },
+    {
+      "id": "listen-44",
+      "sentence": "We should meet at the cafe before the 3 p.m. interview.",
+      "translation": "我们应该在下午三点面试前在咖啡馆见面。",
+      "distractors": [
+        "我们应该在下午三点面试后去咖啡馆。",
+        "我们可以把面试改到咖啡馆里进行。",
+        "我们已经错过了下午三点的咖啡馆约会。"
+      ],
+      "difficulty": 2,
+      "tags": ["appointments", "daily-life"]
+    },
+    {
+      "id": "listen-45",
+      "sentence": "The taxi driver took the faster road to avoid the traffic jam.",
+      "translation": "出租车司机走了更快的路来避开堵车。",
+      "distractors": [
+        "出租车司机故意把车开进了堵车最严重的路段。",
+        "出租车司机因为堵车改走了更慢的路。",
+        "出租车司机把我们留在了交通站旁边。"
+      ],
+      "difficulty": 2,
+      "tags": ["travel", "traffic"]
+    }
+  ]
+}

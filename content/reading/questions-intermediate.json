@@ -1,0 +1,302 @@
+[
+  {
+    "id": "rq-reading-011-01",
+    "passageId": "reading-011",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "University life becomes easier when students create small routines and respect shared space.",
+      "Dormitory living is too difficult for most students to handle.",
+      "Students should spend most of their time studying in the library.",
+      "Campus noise is the only real problem in university life."
+    ],
+    "correctIndex": 0,
+    "explanationEn": "The passage shows Mei learning to manage campus life through quiet routines, clear agreements, and respect for others.",
+    "explanationZh": "文章写梅通过安静的习惯、明确的约定和对他人的尊重来适应校园生活。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-011-02",
+    "passageId": "reading-011",
+    "stem": "Where did Mei begin spending ten minutes before breakfast?",
+    "options": [
+      "In the cafeteria",
+      "In a stairwell window seat",
+      "In the courtyard fountain area",
+      "In the dormitory kitchen"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says she began spending ten minutes before breakfast in a stairwell window seat.",
+    "explanationZh": "文章说她开始在楼梯间的窗边座位上吃早餐前待十分钟。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-011-03",
+    "passageId": "reading-011",
+    "stem": "It can be inferred that Mei's new habits helped her because they:",
+    "options": [
+      "removed all noise from campus",
+      "made her avoid other students completely",
+      "gave her small periods of control in a busy environment",
+      "allowed her to skip classes more often"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "She could not change the whole campus, but the passage suggests her habits gave her manageable spaces and routines within the busy setting.",
+    "explanationZh": "她无法改变整个校园，但文章暗示这些习惯让她在忙碌环境中拥有可掌控的小空间和节奏。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-011-04",
+    "passageId": "reading-011",
+    "stem": "In the passage, the word 'rhythms' most nearly means:",
+    "options": [
+      "Arguments",
+      "Paces or patterns of life",
+      "Buildings",
+      "Exams"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "Here, 'rhythms' refers to the regular habits and routines that shape daily life.",
+    "explanationZh": "这里的'rhythms'指的是塑造日常生活的规律习惯和节奏。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-012-01",
+    "passageId": "reading-012",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "Only dramatic friendships are valuable.",
+      "Small, ordinary friendships can provide strong support in daily life.",
+      "Students should avoid friendships during busy semesters.",
+      "Friendship mainly depends on traveling together."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage argues that small, repeated acts of friendship create stability, honesty, and support.",
+    "explanationZh": "文章认为，反复出现的小善意能带来稳定、诚实和支持。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-012-02",
+    "passageId": "reading-012",
+    "stem": "According to the passage, what can a short message before an exam do?",
+    "options": [
+      "It can replace all studying.",
+      "It can reduce anxiety.",
+      "It can guarantee a high score.",
+      "It can prevent the exam from being difficult."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says a classmate who sends a short message before an exam can reduce anxiety.",
+    "explanationZh": "文章说，考试前同学发的一条短消息可以减轻焦虑。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-012-03",
+    "passageId": "reading-012",
+    "stem": "What does the passage suggest about trustworthy friends?",
+    "options": [
+      "They must always be entertaining.",
+      "They are usually the people who notice when someone is struggling.",
+      "They never disagree with each other.",
+      "They are only important in large groups."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says close companions are more likely to notice when someone is tired, worried, or distracted.",
+    "explanationZh": "文章指出，亲近的朋友更可能注意到一个人是否疲惫、担心或分心。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-012-04",
+    "passageId": "reading-012",
+    "stem": "In the passage, the word 'theatrical' most nearly means:",
+    "options": [
+      "Quiet and ordinary",
+      "Dramatic and showy",
+      "Careless and rude",
+      "Expensive and formal"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage contrasts theatrical friendships with ordinary ones, so the word means dramatic or showy.",
+    "explanationZh": "文章把theatrical friendships与普通友谊对比，因此这个词表示夸张、戏剧化的。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-013-01",
+    "passageId": "reading-013",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "Studying longer is always the best way to remember more.",
+      "Effective study methods depend on active recall, spacing, and mixing subjects.",
+      "Flashcards are useful only for vocabulary learning.",
+      "Students should avoid taking notes while studying."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage explains that active retrieval, spaced review, and mixed practice help memory more than simply studying longer.",
+    "explanationZh": "文章说明主动回忆、间隔复习和混合练习比单纯延长学习时间更有助于记忆。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-013-02",
+    "passageId": "reading-013",
+    "stem": "According to the passage, what is one advantage of spacing review across several days?",
+    "options": [
+      "It makes students forget everything faster.",
+      "It helps the brain rebuild memory after a little forgetting.",
+      "It replaces the need for practice quizzes.",
+      "It works only for difficult subjects."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says the brain benefits from forgetting a little and then rebuilding the memory.",
+    "explanationZh": "文章说，大脑会从先遗忘一点、再重新建立记忆中受益。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-013-03",
+    "passageId": "reading-013",
+    "stem": "Why does mixing subjects in one study session often help learning?",
+    "options": [
+      "It makes the brain switch tasks and stay alert.",
+      "It allows students to ignore difficult topics.",
+      "It removes the need for any review later.",
+      "It is the fastest way to finish homework."
+    ],
+    "correctIndex": 0,
+    "explanationEn": "The passage explains that switching between subjects keeps the brain alert and can improve understanding.",
+    "explanationZh": "文章解释说，在不同科目之间切换能让大脑保持警觉，并帮助理解。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-013-04",
+    "passageId": "reading-013",
+    "stem": "In the passage, the word 'retrieval' most nearly means:",
+    "options": [
+      "Looking up new information online",
+      "Bringing information back from memory",
+      "Writing a summary for a teacher",
+      "Removing difficult material from a text"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "In context, retrieval means trying to remember and bring information back from memory.",
+    "explanationZh": "在文中，retrieval表示尝试回忆并把信息从记忆中提取出来。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-014-01",
+    "passageId": "reading-014",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "Cultural exchange works best when people try to make every tradition identical.",
+      "Curiosity and conversation make cultural differences meaningful.",
+      "Language games are more important than food at student events.",
+      "International fairs should focus on perfect performances."
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage argues that the fair succeeds because students approach differences with curiosity rather than judgment.",
+    "explanationZh": "文章认为，活动成功是因为学生以好奇心而不是评判心来面对差异。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-014-02",
+    "passageId": "reading-014",
+    "stem": "What did one group from the language department ask visitors to do?",
+    "options": [
+      "Translate a full poem",
+      "Explain a word without using translation",
+      "Sing a folk song in public",
+      "Write a speech about travel"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says they taught a game in which participants had to explain a word without using translation.",
+    "explanationZh": "文章说他们教了一个游戏，参与者必须在不使用翻译的情况下解释一个词。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-014-03",
+    "passageId": "reading-014",
+    "stem": "It can be inferred that the author views cultural exchange as most valuable when it:",
+    "options": [
+      "hides differences to avoid conflict",
+      "creates a single global culture",
+      "encourages people to explain and ask questions",
+      "focuses only on entertainment"
+    ],
+    "correctIndex": 2,
+    "explanationEn": "The author emphasizes explanations, questions, and curiosity as the reasons the fair worked well.",
+    "explanationZh": "作者强调解释、提问和好奇心是活动成功的原因。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-014-04",
+    "passageId": "reading-014",
+    "stem": "In the passage, the word 'adapted' most nearly means:",
+    "options": [
+      "Changed to fit new conditions",
+      "Ignored completely",
+      "Sold at a lower price",
+      "Memorized carefully"
+    ],
+    "correctIndex": 0,
+    "explanationEn": "The passage says a recipe could be changed with local ingredients, so 'adapted' means adjusted to fit new conditions.",
+    "explanationZh": "文章说食谱可以用当地食材来改动，因此adapted表示为适应新条件而调整。",
+    "questionType": "vocabulary"
+  },
+  {
+    "id": "rq-reading-015-01",
+    "passageId": "reading-015",
+    "stem": "What is the main idea of the passage?",
+    "options": [
+      "Seasonal change affects both the appearance of campus and the way students behave.",
+      "Only the weather changes during autumn.",
+      "Students prefer winter because it has fewer deadlines.",
+      "Campus life becomes less busy in every season."
+    ],
+    "correctIndex": 0,
+    "explanationEn": "The passage describes how autumn changes the campus atmosphere, routines, and mood.",
+    "explanationZh": "文章描述了秋天如何改变校园景色、作息和氛围。",
+    "questionType": "main-idea"
+  },
+  {
+    "id": "rq-reading-015-02",
+    "passageId": "reading-015",
+    "stem": "What did students begin choosing in the dining hall?",
+    "options": [
+      "Ice cream and cold juice",
+      "Soup and warm tea",
+      "Only sandwiches",
+      "Fruit and water"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage states that people began choosing soup and warm tea instead of iced drinks.",
+    "explanationZh": "文章说人们开始选择汤和热茶，而不是冰饮。",
+    "questionType": "detail"
+  },
+  {
+    "id": "rq-reading-015-03",
+    "passageId": "reading-015",
+    "stem": "Why did the campus feel more focused in autumn?",
+    "options": [
+      "Because students had fewer classes",
+      "Because the weather reminded people that time was moving on",
+      "Because all sports events were canceled",
+      "Because the library opened later"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "The passage says the weather itself reminded everyone to pay attention and made the campus feel more serious.",
+    "explanationZh": "文章说天气本身提醒大家要专注，使校园显得更严肃。",
+    "questionType": "inference"
+  },
+  {
+    "id": "rq-reading-015-04",
+    "passageId": "reading-015",
+    "stem": "In the passage, the word 'sharp' most nearly means:",
+    "options": [
+      "Easy to ignore",
+      "Strong and noticeable",
+      "Very expensive",
+      "Quiet and distant"
+    ],
+    "correctIndex": 1,
+    "explanationEn": "Here, 'sharp' describes a noticeable change in the cold air and weather.",
+    "explanationZh": "这里的sharp表示天气和冷空气带来的明显变化。",
+    "questionType": "vocabulary"
+  }
+]

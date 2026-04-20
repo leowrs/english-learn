@@ -4,6 +4,7 @@ import {
   loadGrammarQuestions,
   loadReadingPassages,
   loadReadingQuestions,
+  loadListeningQuestions,
   filterByDifficulty,
   filterByTags,
 } from '../../src/data/contentLoader';
@@ -75,6 +76,21 @@ function validReadingQuestion() {
     explanationEn: 'The passage presents both positive and negative aspects of social media.',
     explanationZh: '\u6587\u7ae0\u540c\u65f6\u5448\u73b0\u4e86\u793e\u4ea4\u5a92\u4f53\u7684\u79ef\u6781\u548c\u6d88\u6781\u65b9\u9762\u3002',
     questionType: 'main-idea' as const,
+  };
+}
+
+function validListeningQuestion() {
+  return {
+    id: 'listen-001',
+    sentence: 'The meeting has been moved to Thursday afternoon.',
+    translation: '会议已经改到周四下午。',
+    distractors: [
+      '会议将在周四上午开始。',
+      '会议已经被永久取消。',
+      '会议地点改到了另一栋楼。',
+    ] as [string, string, string],
+    difficulty: 2,
+    tags: ['daily'],
   };
 }
 
@@ -594,6 +610,34 @@ describe('loadReadingQuestions', () => {
     const invalid = { ...validReadingQuestion(), id: 'rq-bad', questionType: 'opinion' as const };
     const { errors } = loadReadingQuestions(JSON.stringify([valid, invalid]));
     expect(errors[0]!.errors[0]).toMatch(/^\[1\]\./);
+  });
+});
+
+// ---------------------------------------------------------------------------
+// loadListeningQuestions
+// ---------------------------------------------------------------------------
+
+describe('loadListeningQuestions', () => {
+  it('parses a valid listening question object with top-level questions array', () => {
+    const json = JSON.stringify({ questions: [validListeningQuestion()] });
+    const { items, errors } = loadListeningQuestions(json, 'listening-03.json');
+    expect(items).toHaveLength(1);
+    expect(errors).toHaveLength(0);
+    expect(items[0]!.id).toBe('listen-001');
+  });
+
+  it('parses a valid listening question array', () => {
+    const json = JSON.stringify([validListeningQuestion()]);
+    const { items, errors } = loadListeningQuestions(json);
+    expect(items).toHaveLength(1);
+    expect(errors).toHaveLength(0);
+  });
+
+  it('rejects an object without questions array', () => {
+    const { items, errors } = loadListeningQuestions(JSON.stringify({ items: [] }));
+    expect(items).toHaveLength(0);
+    expect(errors).toHaveLength(1);
+    expect(errors[0]!.errors).toContain('Expected an array');
   });
 });
 

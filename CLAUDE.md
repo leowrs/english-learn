@@ -184,7 +184,7 @@ tools/            CLI tools (validate-content.ts)
 - `src/components/mini-games/listening/ListeningQuiz.tsx` — listen to sentence, choose correct Chinese translation
 - `src/systems/scoring/listeningScorer.ts` — score with replay penalty (pure functions)
 - `src/data/schemas/listeningSchema.ts` — Zod schema for listening questions
-- Content: `content/listening/listening-01.json` (15 questions, D2-5) + `listening-02.json` (15 questions, D3-5)
+- Content: `content/listening/listening-01` through `listening-06` (80 questions, D1-5; daily, academic, news, and idiom sets)
 - Keyboard: 1-4 select answer, R replay audio, Enter/Space continue
 - Adaptive difficulty filtering applied to listening question selection
 
@@ -213,13 +213,20 @@ tools/            CLI tools (validate-content.ts)
 
 ```
 content/
-  vocabulary/   tem4-core-batch{1-40}.json  (3977 words, 12 themes, D1-5, Zod-validated)
-  grammar/      questions.json + advanced-grammar.json + grammar-contextual.json (128 questions, D1-5)
-  reading/      passages.json + passages-advanced.json (10 passages) + questions.json + questions-advanced.json
+  vocabulary/   tem4-core-batch{1-40}.json  (4000 words, 12 themes, D1-5, Zod-validated)
+  grammar/      questions.json + advanced-grammar.json + grammar-contextual.json
+                + grammar-contextual-02.json + grammar-tricky-01.json + grammar-advanced-02.json
+                (200 questions, D1-5)
+  reading/      passages.json + passages-advanced.json + passages-intermediate.json
+                + passages-advanced-02.json (20 passages)
+                + questions.json + questions-advanced.json + questions-intermediate.json
+                + questions-advanced-02.json
   story/        chapter-01 through chapter-08 + characters.json (8 chapters, 333 nodes, 3 endings)
-  cloze/        cloze-grammar-01 through 04 (55 questions, D1-5)
-  writing/      sentence-rewrite-01.json (12 prompts)
-  listening/    listening-01.json + listening-02.json (30 questions, D2-5)
+  cloze/        cloze-grammar-01 through 04 + cloze-tense-01.json + cloze-connectors-01.json
+                + cloze-multi-blank-01.json + cloze-vocab-01.json (120 questions, D1-5)
+  writing/      sentence-rewrite-01.json + sentence-rewrite-02.json + situational-compose-01.json
+                + opinion-writing-01.json + translation-rewrite-01.json (60 prompts, rewrite + compose)
+  listening/    listening-01.json through listening-06.json (80 questions, D1-5)
 ```
 
 Vocabulary themes (40 batches):
@@ -271,8 +278,8 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 
 ## Testing
 
-- 47 test files, 740 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, listening content validation, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
+- 52 test files, 765 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
 - E2E: 3 Playwright spec files covering story, challenges, navigation
 - Run `npx vitest run` before every commit
 
@@ -284,5 +291,4 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 - Writing scorer uses simple keyword matching (no NLP)
 - E2E tests require dev server running (auto-started by Playwright config)
 - CI does not run E2E tests (browser not available in CI without additional setup)
-- Vocabulary total is 3977 (not exact 4000 due to deduplication across batches)
 - Listening uses SpeechSynthesis API (requires browser support, quality varies by device)

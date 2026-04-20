@@ -96,25 +96,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-backpack-b4",
-    "word": "backpack",
-    "phonetic": "/ˈbækpæk/",
+    "id": "vocab-b40-aftermath",
+    "word": "aftermath",
+    "phonetic": "/ˈæftərmæθ/",
     "partOfSpeech": "noun",
-    "definitionEn": "a bag carried on the back, used for hiking and outdoor activities",
-    "definitionZh": "背包",
+    "definitionEn": "the consequences or remaining effects of an important event",
+    "definitionZh": "后果；余波",
     "examples": [
-      "She packed her backpack with supplies for the three-day hike.",
-      "A good backpack distributes weight evenly across your shoulders and hips."
+      "In the aftermath of the storm, the trail had to be cleared before hikers returned."
     ],
     "collocations": [
-      "hiking backpack",
-      "travel backpack",
-      "backpack trip"
+      "in the aftermath",
+      "aftermath of a storm",
+      "economic aftermath"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -288,49 +287,47 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-canoe-b4",
-    "word": "canoe",
-    "phonetic": "/kəˈnuː/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a narrow boat propelled with a paddle",
-    "definitionZh": "独木舟",
+    "id": "vocab-b40-concise",
+    "word": "concise",
+    "phonetic": "/kənˈsaɪs/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "expressing much in a few words without unnecessary detail",
+    "definitionZh": "简洁的",
     "examples": [
-      "They paddled the canoe across the calm lake at sunset.",
-      "Canoe racing is an Olympic sport with sprint and slalom events."
+      "The guide gave a concise summary of the route before the trip began."
     ],
     "collocations": [
-      "paddle a canoe",
-      "canoe trip",
-      "canoe race"
+      "concise explanation",
+      "concise summary",
+      "concise style"
     ],
     "difficulty": 2,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-canyon-b4-b4",
-    "word": "canyon",
-    "phonetic": "/ˈkænjən/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a deep gorge, typically with a river flowing through it",
-    "definitionZh": "峡谷",
+    "id": "vocab-b40-credible",
+    "word": "credible",
+    "phonetic": "/ˈkredəbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "able to be believed or trusted",
+    "definitionZh": "可信的",
     "examples": [
-      "The Grand Canyon is one of the most spectacular natural wonders.",
-      "They hiked along the rim of the canyon and admired the view."
+      "The committee asked for credible evidence before approving the proposal."
     ],
     "collocations": [
-      "deep canyon",
-      "canyon wall",
-      "slot canyon"
+      "credible source",
+      "credible explanation",
+      "credible evidence"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -360,25 +357,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-cliff-b4-b4",
-    "word": "cliff",
-    "phonetic": "/klɪf/",
+    "id": "vocab-b40-framework",
+    "word": "framework",
+    "phonetic": "/ˈfreɪmwɜːrk/",
     "partOfSpeech": "noun",
-    "definitionEn": "a steep rock face, especially at the edge of the sea",
-    "definitionZh": "悬崖；峭壁",
+    "definitionEn": "a basic structure that supports a system or idea",
+    "definitionZh": "框架",
     "examples": [
-      "The cliff rose over 200 meters above the crashing waves below.",
-      "They stood at the edge of the cliff and gazed out at the ocean."
+      "The project adopted a clear framework for reviewing new materials."
     ],
     "collocations": [
-      "steep cliff",
-      "cliff edge",
-      "sea cliff"
+      "legal framework",
+      "analytical framework",
+      "policy framework"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -408,25 +404,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-compass-b4",
-    "word": "compass",
-    "phonetic": "/ˈkʌmpəs/",
+    "id": "vocab-b40-milestone",
+    "word": "milestone",
+    "phonetic": "/ˈmaɪlstoʊn/",
     "partOfSpeech": "noun",
-    "definitionEn": "an instrument showing the direction of magnetic north, used for navigation",
-    "definitionZh": "指南针；罗盘",
+    "definitionEn": "an important stage or achievement in development",
+    "definitionZh": "里程碑",
     "examples": [
-      "Always carry a compass when hiking in unfamiliar territory.",
-      "She used a map and compass to find her way through the forest."
+      "Publishing the new content set was a major milestone for the project."
     ],
     "collocations": [
-      "magnetic compass",
-      "compass direction",
-      "read a compass"
+      "major milestone",
+      "reach a milestone",
+      "career milestone"
     ],
     "difficulty": 2,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -576,25 +571,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-fatigue-b4",
-    "word": "fatigue",
-    "phonetic": "/fəˈtiːɡ/",
-    "partOfSpeech": "noun",
-    "definitionEn": "extreme tiredness resulting from mental or physical exertion",
-    "definitionZh": "疲劳；疲乏",
+    "id": "vocab-b40-nuanced",
+    "word": "nuanced",
+    "phonetic": "/ˈnuːɑːnst/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "showing subtle differences or careful understanding",
+    "definitionZh": "细致入微的",
     "examples": [
-      "Muscle fatigue set in after the second hour of the marathon.",
-      "Proper rest is essential for managing training fatigue."
+      "Her answer gave a nuanced view of the environmental debate."
     ],
     "collocations": [
-      "muscle fatigue",
-      "mental fatigue",
-      "combat fatigue"
+      "nuanced view",
+      "nuanced discussion",
+      "nuanced argument"
     ],
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -744,49 +738,47 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-horizon-b4",
-    "word": "horizon",
-    "phonetic": "/həˈraɪzən/",
-    "partOfSpeech": "noun",
-    "definitionEn": "the line at which the earth's surface and the sky appear to meet",
-    "definitionZh": "地平线",
+    "id": "vocab-b40-streamline",
+    "word": "streamline",
+    "phonetic": "/ˈstriːmlaɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a process simpler and more efficient",
+    "definitionZh": "精简；使效率更高",
     "examples": [
-      "The sun dipped below the horizon as they finished their hike.",
-      "Mountains stretched across the horizon in every direction."
+      "The team used software to streamline the review process."
     ],
     "collocations": [
-      "on the horizon",
-      "beyond the horizon",
-      "distant horizon"
+      "streamline a process",
+      "streamline operations",
+      "streamline workflow"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-kayak-b4",
-    "word": "kayak",
-    "phonetic": "/ˈkaɪæk/",
+    "id": "vocab-b40-versatility",
+    "word": "versatility",
+    "phonetic": "/ˌvɜːrsəˈtɪləti/",
     "partOfSpeech": "noun",
-    "definitionEn": "a small, narrow watercraft propelled by a double-bladed paddle",
-    "definitionZh": "皮划艇",
+    "definitionEn": "the ability to adapt or be useful in many different ways",
+    "definitionZh": "多功能性；适应性",
     "examples": [
-      "They rented a kayak and paddled along the coastline.",
-      "Whitewater kayaking is an extreme sport that requires skill and courage."
+      "The device is valued for its versatility in both study and travel."
     ],
     "collocations": [
-      "sea kayak",
-      "kayak paddle",
-      "kayak trip"
+      "great versatility",
+      "design versatility",
+      "versatility of use"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1056,25 +1048,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-ridge-b4-b4",
-    "word": "ridge",
-    "phonetic": "/rɪdʒ/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a long narrow hilltop or mountain range",
-    "definitionZh": "山脊；山脉",
+    "id": "vocab-b40-yielding",
+    "word": "yielding",
+    "phonetic": "/ˈjiːldɪŋ/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "soft or flexible enough to give way under pressure",
+    "definitionZh": "柔软易弯曲的",
     "examples": [
-      "They followed the ridge trail for several kilometers.",
-      "The narrow ridge offered stunning views on both sides."
+      "The hikers preferred a yielding ground surface for setting up the tent."
     ],
     "collocations": [
-      "mountain ridge",
-      "ridge trail",
-      "knife-edge ridge"
+      "yielding surface",
+      "yielding material",
+      "yielding support"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1248,25 +1239,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-snorkel-b4",
-    "word": "snorkel",
-    "phonetic": "/ˈsnɔːrkəl/",
+    "id": "vocab-b40-alignment",
+    "word": "alignment",
+    "phonetic": "/əˈlaɪnmənt/",
     "partOfSpeech": "noun",
-    "definitionEn": "a tube for breathing while swimming with the face submerged",
-    "definitionZh": "潜水通气管",
+    "definitionEn": "the state of being arranged correctly or in agreement",
+    "definitionZh": "对齐；一致",
     "examples": [
-      "She put on her snorkel and explored the shallow reef.",
-      "Snorkeling is a great way to see marine life without scuba certification."
+      "The course stays in alignment with the exam objectives."
     ],
     "collocations": [
-      "snorkel gear",
-      "snorkel mask",
-      "go snorkeling"
+      "strategic alignment",
+      "proper alignment",
+      "alignment with goals"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1320,25 +1310,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-summit-b4-b4",
-    "word": "summit",
-    "phonetic": "/ˈsʌmɪt/",
-    "partOfSpeech": "noun",
-    "definitionEn": "the highest point of a hill or mountain",
-    "definitionZh": "山顶；顶峰",
+    "id": "vocab-b40-amplify",
+    "word": "amplify",
+    "phonetic": "/ˈæmplɪfaɪ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to increase the strength, effect, or importance of something",
+    "definitionZh": "放大；增强",
     "examples": [
-      "The team reached the summit of Everest after weeks of climbing.",
-      "From the summit, they could see for hundreds of kilometers."
+      "Warm-up exercises can amplify the benefits of a training session."
     ],
     "collocations": [
-      "reach the summit",
-      "mountain summit",
-      "summit attempt"
+      "amplify a signal",
+      "amplify an effect",
+      "amplify a message"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1368,49 +1357,47 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-trail-b4",
-    "word": "trail",
-    "phonetic": "/treɪl/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a path or track through the countryside or wilderness",
-    "definitionZh": "小径；步道",
+    "id": "vocab-b40-attainable",
+    "word": "attainable",
+    "phonetic": "/əˈteɪnəbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "possible to achieve",
+    "definitionZh": "可达到的",
     "examples": [
-      "The hiking trail wound through dense forest and along the river.",
-      "They followed the trail markers to avoid getting lost."
+      "The coach set an attainable target for the first month of practice."
     ],
     "collocations": [
-      "hiking trail",
-      "nature trail",
-      "trail map"
+      "attainable goal",
+      "attainable target",
+      "realistic and attainable"
     ],
     "difficulty": 2,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-trek-b4",
-    "word": "trek",
-    "phonetic": "/trek/",
-    "partOfSpeech": "verb",
-    "definitionEn": "to make a long difficult journey, especially on foot",
-    "definitionZh": "徒步旅行",
+    "id": "vocab-b40-breadth",
+    "word": "breadth",
+    "phonetic": "/bredθ/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the wide range or extent of something",
+    "definitionZh": "广度",
     "examples": [
-      "They trekked through the Himalayas for two weeks.",
-      "Trekking in Nepal is a dream for many outdoor enthusiasts."
+      "The curriculum is praised for the breadth of topics it covers."
     ],
     "collocations": [
-      "mountain trek",
-      "trek through",
-      "long trek"
+      "breadth of knowledge",
+      "breadth of experience",
+      "breadth of coverage"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1464,25 +1451,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-wilderness-b4-b4",
-    "word": "wilderness",
-    "phonetic": "/ˈwɪldərnəs/",
+    "id": "vocab-b40-clarity",
+    "word": "clarity",
+    "phonetic": "/ˈklærəti/",
     "partOfSpeech": "noun",
-    "definitionEn": "an uncultivated, uninhabited region left in its natural state",
-    "definitionZh": "荒野；原野",
+    "definitionEn": "the quality of being clear and easy to understand",
+    "definitionZh": "清晰；明确",
     "examples": [
-      "They spent a week camping in the wilderness.",
-      "The wilderness area is home to bears, wolves, and eagles."
+      "The map legend was redesigned for greater clarity."
     ],
     "collocations": [
-      "vast wilderness",
-      "wilderness area",
-      "wilderness survival"
+      "mental clarity",
+      "with clarity",
+      "clarity of purpose"
     ],
     "difficulty": 2,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1536,25 +1522,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-altitude-b4",
-    "word": "altitude",
-    "phonetic": "/ˈæltɪtjuːd/",
+    "id": "vocab-b40-compatibility",
+    "word": "compatibility",
+    "phonetic": "/kəmˌpætəˈbɪləti/",
     "partOfSpeech": "noun",
-    "definitionEn": "the height of an object or point above sea level",
-    "definitionZh": "海拔；高度",
+    "definitionEn": "the state of being able to exist or work well together",
+    "definitionZh": "兼容性",
     "examples": [
-      "At high altitude, the air contains less oxygen.",
-      "The plane reached an altitude of 10,000 meters."
+      "The update improved compatibility across different devices."
     ],
     "collocations": [
-      "high altitude",
-      "altitude sickness",
-      "altitude training"
+      "system compatibility",
+      "full compatibility",
+      "compatibility issue"
     ],
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1584,217 +1569,208 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-binoculars-b4",
-    "word": "binoculars",
-    "phonetic": "/bɪˈnɒkjʊlərz/",
+    "id": "vocab-b40-efficacy",
+    "word": "efficacy",
+    "phonetic": "/ˈefɪkəsi/",
     "partOfSpeech": "noun",
-    "definitionEn": "an optical instrument with lenses for both eyes, used for viewing distant objects",
-    "definitionZh": "双筒望远镜",
+    "definitionEn": "the ability to produce the intended result",
+    "definitionZh": "效力；效果",
     "examples": [
-      "She brought binoculars to watch the birds from a distance.",
-      "Through binoculars, they spotted a deer at the edge of the forest."
+      "Researchers measured the efficacy of the new study plan over eight weeks."
     ],
     "collocations": [
-      "pair of binoculars",
-      "use binoculars",
-      "look through binoculars"
+      "clinical efficacy",
+      "prove efficacy",
+      "efficacy of a method"
     ],
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-blister-b4",
-    "word": "blister",
-    "phonetic": "/ˈblɪstər/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a small bubble on the skin caused by friction or a burn",
-    "definitionZh": "水泡",
+    "id": "vocab-b40-granular",
+    "word": "granular",
+    "phonetic": "/ˈɡrænjulər/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "including very small, detailed parts",
+    "definitionZh": "细粒度的；详细的",
     "examples": [
-      "She got a blister on her heel from the long hike.",
-      "Wearing proper footwear can help prevent blisters."
+      "The report offers a granular breakdown of learner progress."
     ],
     "collocations": [
-      "foot blister",
-      "blister plaster",
-      "painful blister"
+      "granular data",
+      "granular control",
+      "granular analysis"
     ],
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-brook-b4",
-    "word": "brook",
-    "phonetic": "/brʊk/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a small stream",
-    "definitionZh": "小溪",
+    "id": "vocab-b40-iterate",
+    "word": "iterate",
+    "phonetic": "/ˈɪtəreɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to repeat a process in order to improve it",
+    "definitionZh": "反复改进；迭代",
     "examples": [
-      "They stopped to rest by a babbling brook.",
-      "The hiking trail crossed several brooks and small rivers."
+      "The designers iterate on each draft until the layout feels natural."
     ],
     "collocations": [
-      "babbling brook",
-      "mountain brook",
-      "cross a brook"
+      "iterate quickly",
+      "iterate on a design",
+      "iterate a process"
     ],
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-campsite-b4",
-    "word": "campsite",
-    "phonetic": "/ˈkæmpsaɪt/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a place used for camping, often with basic facilities",
-    "definitionZh": "营地",
+    "id": "vocab-b40-leverage",
+    "word": "leverage",
+    "phonetic": "/ˈlevərɪdʒ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to use something to gain the best possible advantage",
+    "definitionZh": "利用",
     "examples": [
-      "They set up their tent at the campsite near the lake.",
-      "The campsite had clean water, restrooms, and fire pits."
+      "The team leveraged student feedback to improve the challenge flow."
     ],
     "collocations": [
-      "set up a campsite",
-      "campsite facilities",
-      "designated campsite"
+      "leverage data",
+      "leverage experience",
+      "leverage resources"
     ],
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-cascade-b4",
-    "word": "cascade",
-    "phonetic": "/kæˈskeɪd/",
+    "id": "vocab-b40-mindset",
+    "word": "mindset",
+    "phonetic": "/ˈmaɪndset/",
     "partOfSpeech": "noun",
-    "definitionEn": "a small waterfall or a series of waterfalls",
-    "definitionZh": "瀑布；级联",
+    "definitionEn": "a fixed or habitual way of thinking",
+    "definitionZh": "思维方式",
     "examples": [
-      "Water cascaded over the rocks into the pool below.",
-      "The cascade was a beautiful sight along the hiking trail."
+      "A growth mindset helps learners recover from mistakes more quickly."
     ],
     "collocations": [
-      "water cascade",
-      "cascading waterfall",
-      "cascade of water"
+      "positive mindset",
+      "growth mindset",
+      "change a mindset"
     ],
     "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-coastline-b4",
-    "word": "coastline",
-    "phonetic": "/ˈkoʊstlaɪn/",
+    "id": "vocab-b40-overhaul",
+    "word": "overhaul",
+    "phonetic": "/ˈoʊvərhɔːl/",
     "partOfSpeech": "noun",
-    "definitionEn": "the outline of a coast, especially as seen from the sea",
-    "definitionZh": "海岸线",
+    "definitionEn": "a thorough repair or major revision of something",
+    "definitionZh": "全面检修；彻底改革",
     "examples": [
-      "The rugged coastline stretched for hundreds of kilometers.",
-      "They kayaked along the scenic coastline at sunset."
+      "The curriculum underwent an overhaul before the new term started."
     ],
     "collocations": [
-      "rugged coastline",
-      "rocky coastline",
-      "coastline trail"
-    ],
-    "difficulty": 2,
-    "tags": [
-      "sports",
-      "general"
-    ],
-    "source": "ai-generated",
-    "chapterIds": []
-  },
-  {
-    "id": "vocab-creek-b4-b4",
-    "word": "creek",
-    "phonetic": "/kriːk/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a small stream or narrow waterway",
-    "definitionZh": "小溪；小河",
-    "examples": [
-      "They waded across the shallow creek during their hike.",
-      "The creek flowed gently through the wooded valley."
-    ],
-    "collocations": [
-      "mountain creek",
-      "shallow creek",
-      "creek bed"
-    ],
-    "difficulty": 2,
-    "tags": [
-      "sports",
-      "general"
-    ],
-    "source": "ai-generated",
-    "chapterIds": []
-  },
-  {
-    "id": "vocab-fjord-b4-b4",
-    "word": "fjord",
-    "phonetic": "/fjɔːrd/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a long, narrow, deep inlet of the sea between high cliffs, formed by glacial erosion",
-    "definitionZh": "峡湾",
-    "examples": [
-      "The Norwegian fjords are among the most breathtaking natural landscapes.",
-      "They took a boat tour through the dramatic fjord."
-    ],
-    "collocations": [
-      "Norwegian fjord",
-      "deep fjord",
-      "fjord cruise"
+      "major overhaul",
+      "system overhaul",
+      "undergo an overhaul"
     ],
     "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-foothill-b4",
-    "word": "foothill",
-    "phonetic": "/ˈfʊthɪl/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a low hill at the base of a mountain or mountain range",
-    "definitionZh": "山麓小丘",
+    "id": "vocab-b40-prioritize",
+    "word": "prioritize",
+    "phonetic": "/praɪˈɔːrətaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to decide which things are most important and deal with them first",
+    "definitionZh": "优先处理",
     "examples": [
-      "The village lies in the foothills of the Himalayas.",
-      "They hiked through the foothills before attempting the main peak."
+      "Experienced hikers prioritize water and shelter in an emergency."
     ],
     "collocations": [
-      "mountain foothills",
-      "rolling foothills",
-      "foothill trail"
+      "prioritize tasks",
+      "prioritize safety",
+      "prioritize spending"
     ],
     "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-b40-trajectory",
+    "word": "trajectory",
+    "phonetic": "/trəˈdʒektəri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the path or direction that something follows over time",
+    "definitionZh": "轨迹；发展方向",
+    "examples": [
+      "The program is on a strong trajectory after the Phase 8 update."
+    ],
+    "collocations": [
+      "career trajectory",
+      "growth trajectory",
+      "trajectory of change"
+    ],
+    "difficulty": 4,
+    "tags": [
+      "general",
+      "phase8-refresh"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-b40-adaptability",
+    "word": "adaptability",
+    "phonetic": "/əˌdæptəˈbɪləti/",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to change easily to deal with new situations",
+    "definitionZh": "适应力",
+    "examples": [
+      "Adaptability is a valuable skill in both travel and study."
+    ],
+    "collocations": [
+      "high adaptability",
+      "adaptability to change",
+      "show adaptability"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1824,25 +1800,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-gorge-b4-b4",
-    "word": "gorge",
-    "phonetic": "/ɡɔːrdʒ/",
+    "id": "vocab-b40-checkpoint",
+    "word": "checkpoint",
+    "phonetic": "/ˈtʃekpɔɪnt/",
     "partOfSpeech": "noun",
-    "definitionEn": "a narrow valley between hills or mountains, typically with steep rocky walls",
-    "definitionZh": "峡谷",
+    "definitionEn": "a place or stage at which progress is checked",
+    "definitionZh": "检查点",
     "examples": [
-      "The river carved a deep gorge through the limestone rock.",
-      "They crossed the gorge using a rope bridge."
+      "The hikers agreed to meet again at the next checkpoint on the route."
     ],
     "collocations": [
-      "deep gorge",
-      "river gorge",
-      "gorge walk"
+      "security checkpoint",
+      "progress checkpoint",
+      "reach a checkpoint"
     ],
-    "difficulty": 3,
+    "difficulty": 2,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1896,49 +1871,47 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-marsh-b4-b4",
-    "word": "marsh",
-    "phonetic": "/mɑːrʃ/",
-    "partOfSpeech": "noun",
-    "definitionEn": "an area of low-lying land that is flooded in wet seasons and typically waterlogged",
-    "definitionZh": "沼泽；湿地",
+    "id": "vocab-b40-cohesive",
+    "word": "cohesive",
+    "phonetic": "/koʊˈhiːsɪv/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "forming a united whole",
+    "definitionZh": "有凝聚力的；连贯的",
     "examples": [
-      "The trail led through a marsh where they spotted several species of birds.",
-      "Marshes are important ecosystems that support diverse wildlife."
+      "The final lesson sequence feels cohesive from start to finish."
     ],
     "collocations": [
-      "salt marsh",
-      "freshwater marsh",
-      "marshy ground"
+      "cohesive team",
+      "cohesive design",
+      "cohesive argument"
     ],
     "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-meadow-b4-b4",
-    "word": "meadow",
-    "phonetic": "/ˈmedoʊ/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a piece of grassland, especially one used for hay or pasture",
-    "definitionZh": "草地；牧场",
+    "id": "vocab-b40-durable",
+    "word": "durable",
+    "phonetic": "/ˈdʊrəbəl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "strong enough to last for a long time",
+    "definitionZh": "耐用的",
     "examples": [
-      "Wildflowers covered the alpine meadow in a blanket of color.",
-      "They set up camp in a beautiful meadow near the stream."
+      "Durable boots are essential for repeated mountain walks."
     ],
     "collocations": [
-      "alpine meadow",
-      "wildflower meadow",
-      "grassy meadow"
+      "durable material",
+      "durable equipment",
+      "highly durable"
     ],
     "difficulty": 2,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -1968,25 +1941,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-outcrop-b4",
-    "word": "outcrop",
-    "phonetic": "/ˈaʊtkrɒp/",
+    "id": "vocab-b40-fallback",
+    "word": "fallback",
+    "phonetic": "/ˈfɔːlbæk/",
     "partOfSpeech": "noun",
-    "definitionEn": "a rock formation that is visible on the surface of the ground",
-    "definitionZh": "露出地面的岩石",
+    "definitionEn": "an alternative plan that can be used if something else fails",
+    "definitionZh": "备用方案",
     "examples": [
-      "They rested on a rocky outcrop overlooking the valley.",
-      "The limestone outcrop provided a natural shelter from the wind."
+      "The guide prepared a fallback plan in case the weather turned worse."
     ],
     "collocations": [
-      "rocky outcrop",
-      "granite outcrop",
-      "sandstone outcrop"
+      "fallback option",
+      "fallback plan",
+      "safe fallback"
     ],
     "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -2016,25 +1988,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-plateau-b4-b4",
-    "word": "plateau",
-    "phonetic": "/plæˈtoʊ/",
+    "id": "vocab-b40-handoff",
+    "word": "handoff",
+    "phonetic": "/ˈhændɔːf/",
     "partOfSpeech": "noun",
-    "definitionEn": "an area of relatively level high ground",
-    "definitionZh": "高原",
+    "definitionEn": "the act of transferring responsibility or information to another person",
+    "definitionZh": "交接",
     "examples": [
-      "The Tibetan Plateau is the highest plateau in the world.",
-      "After a steep climb, they reached a flat plateau with panoramic views."
+      "A smooth handoff between teachers kept the course schedule stable."
     ],
     "collocations": [
-      "high plateau",
-      "mountain plateau",
-      "flat plateau"
+      "clean handoff",
+      "project handoff",
+      "handoff process"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -2112,49 +2083,47 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-ravine-b4-b4",
-    "word": "ravine",
-    "phonetic": "/rəˈviːn/",
+    "id": "vocab-b40-interplay",
+    "word": "interplay",
+    "phonetic": "/ˈɪntərpleɪ/",
     "partOfSpeech": "noun",
-    "definitionEn": "a deep, narrow gorge with steep sides",
-    "definitionZh": "深谷；沟壑",
+    "definitionEn": "the way in which two or more things affect each other",
+    "definitionZh": "相互作用",
     "examples": [
-      "A wooden bridge spanned the deep ravine.",
-      "The ravine was carved over centuries by the flowing river."
+      "The lesson highlights the interplay between grammar and vocabulary."
     ],
     "collocations": [
-      "deep ravine",
-      "steep ravine",
-      "ravine bridge"
+      "complex interplay",
+      "interplay of factors",
+      "dynamic interplay"
     ],
-    "difficulty": 3,
+    "difficulty": 4,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
   },
   {
-    "id": "vocab-reservoir-b4-b4",
-    "word": "reservoir",
-    "phonetic": "/ˈrezərvwɑːr/",
+    "id": "vocab-b40-latency",
+    "word": "latency",
+    "phonetic": "/ˈleɪtənsi/",
     "partOfSpeech": "noun",
-    "definitionEn": "a large natural or artificial lake used as a source of water supply",
-    "definitionZh": "水库",
+    "definitionEn": "a delay between an action and its result",
+    "definitionZh": "延迟",
     "examples": [
-      "The reservoir supplies drinking water to the entire city.",
-      "They cycled around the reservoir on a scenic bike path."
+      "High latency made the audio response feel less natural."
     ],
     "collocations": [
-      "water reservoir",
-      "reservoir trail",
-      "dam reservoir"
+      "network latency",
+      "reduce latency",
+      "low latency"
     ],
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -2184,25 +2153,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-scenic-b4",
-    "word": "scenic",
-    "phonetic": "/ˈsiːnɪk/",
+    "id": "vocab-b40-modular",
+    "word": "modular",
+    "phonetic": "/ˈmɑːdʒələr/",
     "partOfSpeech": "adjective",
-    "definitionEn": "providing or relating to views of impressive natural scenery",
-    "definitionZh": "景色优美的",
+    "definitionEn": "designed in separate parts that can be connected or arranged in different ways",
+    "definitionZh": "模块化的",
     "examples": [
-      "They took the scenic route through the mountains.",
-      "The scenic overlook offered a panoramic view of the valley."
+      "The team built a modular content system so new sets could be added easily."
     ],
     "collocations": [
-      "scenic route",
-      "scenic view",
-      "scenic overlook"
+      "modular design",
+      "modular system",
+      "modular structure"
     ],
-    "difficulty": 2,
+    "difficulty": 4,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -2256,25 +2224,24 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-slope-b4-b4",
-    "word": "slope",
-    "phonetic": "/sloʊp/",
-    "partOfSpeech": "noun",
-    "definitionEn": "a surface that lies at an angle to the horizontal; the side of a hill or mountain",
-    "definitionZh": "斜坡；坡道",
+    "id": "vocab-b40-optimize",
+    "word": "optimize",
+    "phonetic": "/ˈɑːptəmaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something as effective as possible",
+    "definitionZh": "优化",
     "examples": [
-      "The ski slopes were covered with fresh powder snow.",
-      "They climbed the steep slope to the lookout point."
+      "They optimized the loading flow so learners could reach new content faster."
     ],
     "collocations": [
-      "ski slope",
-      "steep slope",
-      "gentle slope"
+      "optimize performance",
+      "optimize a process",
+      "optimize settings"
     ],
-    "difficulty": 2,
+    "difficulty": 3,
     "tags": [
-      "sports",
-      "general"
+      "general",
+      "phase8-refresh"
     ],
     "source": "ai-generated",
     "chapterIds": []
@@ -2328,22 +2295,573 @@
     "chapterIds": []
   },
   {
-    "id": "vocab-traverse-b4",
-    "word": "traverse",
-    "phonetic": "/trəˈvɜːrs/",
-    "partOfSpeech": "verb",
-    "definitionEn": "to travel across or through a region or terrain",
-    "definitionZh": "横穿；穿越",
+    "id": "vocab-b40-playbook",
+    "word": "playbook",
+    "phonetic": "/ˈpleɪbʊk/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a practical set of methods or strategies for dealing with a situation",
+    "definitionZh": "行动手册；操作指南",
     "examples": [
-      "They traversed the glacier using ropes and crampons.",
-      "The expedition traversed 500 kilometers of remote wilderness."
+      "The team followed a clear playbook for each testing round."
     ],
     "collocations": [
-      "traverse a glacier",
-      "traverse the terrain",
-      "mountain traverse"
+      "training playbook",
+      "detailed playbook",
+      "playbook for success"
     ],
     "difficulty": 3,
+    "tags": [
+      "general",
+      "phase8-refresh"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-benefit",
+    "word": "benefit",
+    "phonetic": "/'benɪfɪt/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an advantage or positive effect that something provides",
+    "definitionZh": "好处；益处",
+    "examples": [
+      "One benefit of online learning is flexibility.",
+      "Regular exercise brings clear health benefits."
+    ],
+    "collocations": [
+      "health benefit",
+      "major benefit",
+      "benefit from"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-compare",
+    "word": "compare",
+    "phonetic": "/kəm'peə(r)/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to look at two or more things and note their similarities and differences",
+    "definitionZh": "比较",
+    "examples": [
+      "Students compare the two texts before answering the question.",
+      "It is useful to compare prices before buying a phone."
+    ],
+    "collocations": [
+      "compare A with B",
+      "compare prices",
+      "compare results"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-concept",
+    "word": "concept",
+    "phonetic": "/'kɒnsept/",
+    "partOfSpeech": "noun",
+    "definitionEn": "an idea or general notion in the mind",
+    "definitionZh": "概念",
+    "examples": [
+      "The teacher explained the concept with a simple example.",
+      "This concept appears often in academic writing."
+    ],
+    "collocations": [
+      "basic concept",
+      "key concept",
+      "introduce a concept"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-consider",
+    "word": "consider",
+    "phonetic": "/kən'sɪdə(r)/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to think about carefully before making a decision",
+    "definitionZh": "考虑",
+    "examples": [
+      "Please consider the time and cost before you decide.",
+      "We should consider changing the plan."
+    ],
+    "collocations": [
+      "consider options",
+      "consider carefully",
+      "consider doing"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-determine",
+    "word": "determine",
+    "phonetic": "/dɪ'tɜːmɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to find out or decide exactly",
+    "definitionZh": "确定；查明",
+    "examples": [
+      "The test will determine the final result.",
+      "Researchers tried to determine the cause of the problem."
+    ],
+    "collocations": [
+      "determine the cause",
+      "determine the result",
+      "determine whether"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-develop",
+    "word": "develop",
+    "phonetic": "/dɪ'veləp/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to grow, improve, or make something more advanced",
+    "definitionZh": "发展；开发；形成",
+    "examples": [
+      "Children develop language skills very quickly.",
+      "The company plans to develop a new app."
+    ],
+    "collocations": [
+      "develop skills",
+      "develop a plan",
+      "develop quickly"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-different",
+    "word": "different",
+    "phonetic": "/'dɪfrənt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "not the same as another thing",
+    "definitionZh": "不同的",
+    "examples": [
+      "The two answers are different in important ways.",
+      "People have different opinions about the topic."
+    ],
+    "collocations": [
+      "different from",
+      "different opinion",
+      "make it different"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-efficient",
+    "word": "efficient",
+    "phonetic": "/ɪ'fɪʃnt/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "working well without wasting time or resources",
+    "definitionZh": "高效的",
+    "examples": [
+      "The new system is more efficient than the old one.",
+      "An efficient method can save both time and energy."
+    ],
+    "collocations": [
+      "efficient method",
+      "efficient system",
+      "energy efficient"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-emphasize",
+    "word": "emphasize",
+    "phonetic": "/'emfəsaɪz/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give special importance to something",
+    "definitionZh": "强调",
+    "examples": [
+      "The teacher emphasized the main idea twice.",
+      "Good writers emphasize key points clearly."
+    ],
+    "collocations": [
+      "emphasize importance",
+      "emphasize that",
+      "emphasize a point"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-encourage",
+    "word": "encourage",
+    "phonetic": "/ɪn'kʌrɪdʒ/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give someone support, confidence, or hope",
+    "definitionZh": "鼓励；促进",
+    "examples": [
+      "Parents should encourage children to ask questions.",
+      "The success of the project encouraged the whole team."
+    ],
+    "collocations": [
+      "encourage students",
+      "encourage progress",
+      "encourage someone to do"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-expand",
+    "word": "expand",
+    "phonetic": "/ɪk'spænd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to become larger or make something larger in size, amount, or scope",
+    "definitionZh": "扩大；扩展",
+    "examples": [
+      "The company wants to expand into new markets.",
+      "Warm air expands when it rises."
+    ],
+    "collocations": [
+      "expand business",
+      "expand the market",
+      "expand rapidly"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-improve",
+    "word": "improve",
+    "phonetic": "/ɪm'pruːv/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something better or become better",
+    "definitionZh": "改善；提高",
+    "examples": [
+      "Practice every day can improve your pronunciation.",
+      "The weather improved after lunch."
+    ],
+    "collocations": [
+      "improve skills",
+      "improve performance",
+      "improve over time"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-indicate",
+    "word": "indicate",
+    "phonetic": "/'ɪndɪkeɪt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to show, point out, or suggest something",
+    "definitionZh": "表明；指出",
+    "examples": [
+      "The graph indicates a steady increase in sales.",
+      "These signs indicate that the road is closed."
+    ],
+    "collocations": [
+      "indicate that",
+      "indicate a trend",
+      "indicate clearly"
+    ],
+    "difficulty": 3,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-maintain",
+    "word": "maintain",
+    "phonetic": "/meɪn'teɪn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to keep something in good condition or continue it",
+    "definitionZh": "维持；保持",
+    "examples": [
+      "It is important to maintain a healthy lifestyle.",
+      "The team worked hard to maintain its lead."
+    ],
+    "collocations": [
+      "maintain balance",
+      "maintain order",
+      "maintain contact"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-mention",
+    "word": "mention",
+    "phonetic": "/'menʃn/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to say or write about something briefly",
+    "definitionZh": "提及；提到",
+    "examples": [
+      "She did not mention the exam at all.",
+      "The article mentions several useful examples."
+    ],
+    "collocations": [
+      "mention a detail",
+      "mention briefly",
+      "mention that"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-occur",
+    "word": "occur",
+    "phonetic": "/ə'kɜː(r)/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to happen, or to exist or appear in a place",
+    "definitionZh": "发生；出现",
+    "examples": [
+      "The accident occurred late at night.",
+      "The word occurs several times in the passage."
+    ],
+    "collocations": [
+      "occur suddenly",
+      "occur to someone",
+      "rarely occur"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-option",
+    "word": "option",
+    "phonetic": "/'ɒpʃn/",
+    "partOfSpeech": "noun",
+    "definitionEn": "one of several possible choices",
+    "definitionZh": "选择；选项",
+    "examples": [
+      "You can choose the first option or the second one.",
+      "This is the best option for a busy student."
+    ],
+    "collocations": [
+      "best option",
+      "another option",
+      "multiple options"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-overall",
+    "word": "overall",
+    "phonetic": "/'əʊvərɔːl/",
+    "partOfSpeech": "adverb",
+    "definitionEn": "when all parts are considered together",
+    "definitionZh": "总体上；整体而言",
+    "examples": [
+      "Overall, the presentation was very clear.",
+      "The team performed well overall."
+    ],
+    "collocations": [
+      "overall performance",
+      "overall result",
+      "overall improvement"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-provide",
+    "word": "provide",
+    "phonetic": "/prə'vaɪd/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give something to someone or make it available",
+    "definitionZh": "提供",
+    "examples": [
+      "The library provides free Wi-Fi for students.",
+      "Please provide your name and phone number."
+    ],
+    "collocations": [
+      "provide support",
+      "provide information",
+      "provide access"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-reasonable",
+    "word": "reasonable",
+    "phonetic": "/'riːznəbl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "fair, sensible, or not too extreme",
+    "definitionZh": "合理的；合情合理的",
+    "examples": [
+      "That is a reasonable price for a good laptop.",
+      "The teacher gave us a reasonable amount of time."
+    ],
+    "collocations": [
+      "reasonable price",
+      "reasonable request",
+      "reasonable amount"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-summary",
+    "word": "summary",
+    "phonetic": "/'sʌməri/",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short statement of the main points",
+    "definitionZh": "摘要；总结",
+    "examples": [
+      "Please write a short summary of the article.",
+      "The teacher gave a summary at the end of class."
+    ],
+    "collocations": [
+      "short summary",
+      "summary report",
+      "give a summary"
+    ],
+    "difficulty": 2,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-support",
+    "word": "support",
+    "phonetic": "/sə'pɔːt/",
+    "partOfSpeech": "verb",
+    "definitionEn": "to help or approve of someone or something",
+    "definitionZh": "支持；帮助",
+    "examples": [
+      "We should support each other during hard times.",
+      "Many students support the new rule."
+    ],
+    "collocations": [
+      "support a decision",
+      "support a team",
+      "support one another"
+    ],
+    "difficulty": 1,
+    "tags": [
+      "sports",
+      "general"
+    ],
+    "source": "ai-generated",
+    "chapterIds": []
+  },
+  {
+    "id": "vocab-phase8-typical",
+    "word": "typical",
+    "phonetic": "/'tɪpɪkl/",
+    "partOfSpeech": "adjective",
+    "definitionEn": "showing the usual qualities of a person or thing",
+    "definitionZh": "典型的；通常的",
+    "examples": [
+      "This is a typical example of a formal email.",
+      "He is a typical college student who studies late."
+    ],
+    "collocations": [
+      "typical example",
+      "typical day",
+      "typical behavior"
+    ],
+    "difficulty": 2,
     "tags": [
       "sports",
       "general"
