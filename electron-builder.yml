@@ -1,6 +1,7 @@
 appId: com.wordkeeper.chronicle
 productName: "The Word Keeper's Chronicle"
 copyright: Copyright 2024
+afterPack: tools/after-pack-win-metadata.mjs
 
 directories:
   output: release
@@ -19,6 +20,7 @@ extraResources:
 
 win:
   icon: assets/icon.ico
+  signAndEditExecutable: false
   target:
     - target: nsis
       arch:

@@ -8,8 +8,9 @@
 
 - 当前主流程健康度较高：`npm run check:all` 通过，包含 `typecheck + vitest + validate + playwright`。
 - Web 构建可用：`npm run build` 通过。
-- Electron 打包可产出安装包和便携版，`electron:smoke` 通过，但发布链存在隐藏失败信号。
-- 工程治理仍有几个高优先级问题，主要集中在发布可靠性、覆盖率入口、内容加载容错和状态迁移。
+- 覆盖率命令已恢复：`npm ci` 后 `npm run test:coverage` 可直接运行并生成报告。
+- Electron 打包链已稳定：`npm run electron:verify` 通过，安装包、便携版和 `win-unpacked` 产物都能生成，且不再出现内置 `rcedit` 的隐藏失败日志。
+- 当前剩余的高优先级问题主要集中在内容加载容错、状态迁移、打包态自动化守护和包体控制。
 
 ## 本次核验结果
 
@@ -21,24 +22,25 @@
   - 通过。
   - 主 JS chunk 为 `610.65 kB`，已超过 Vite 默认 500 kB 警戒线。
 - `npm run test:coverage`
-  - 失败：缺少 `@vitest/coverage-v8` 运行时依赖。
+  - 通过。
+  - 生成 V8 覆盖率报告，当前总覆盖率为 statements `59.09%` / branches `45.77%` / functions `61.04%` / lines `59.31%`。
 - `npm run electron:verify`
   - 产物生成成功，`release/` 下已有安装包、便携版和 `win-unpacked`。
   - `electron-smoke` 通过。
-  - 但 `electron-builder` 日志中出现 `rcedit-x64.exe` 的 `Fatal error: Unable to commit changes`。
+  - 已通过 `afterPack` hook 接管 Windows `exe` 资源写入，构建日志中不再出现 `rcedit-x64.exe` 的 `Fatal error`。
 
 ## 已确认问题
 
 ### P0
 
-- [ ] 发布链元数据写入不稳定
-  - 证据：`npm run electron:verify` 期间，`rcedit-x64.exe` 对 `The Word Keeper's Chronicle.exe` 写入版本资源时报 `Fatal error: Unable to commit changes`，但流程继续向下执行。
-  - 风险：安装包虽然能产出，但 Windows 可执行文件的图标、版本信息、文件描述可能不可靠，后续签名/分发存在不确定性。
-  - 关注文件：`electron-builder.yml`
+- [x] 发布链元数据写入不稳定
+  - 已修复：关闭 `electron-builder` 内置 `signAndEditExecutable`，改为在 `afterPack` 阶段用本地 `rcedit` 直接写入主 `exe` 的版本信息和图标。
+  - 复验：`npm run electron:verify` 全程无 `Fatal error`，且主 `exe` 的 `FileDescription` / `ProductName` / `FileVersion` 等元数据可被系统读取。
+  - 关注文件：`electron-builder.yml`、`tools/after-pack-win-metadata.mjs`
 
-- [ ] 覆盖率入口失效
-  - 证据：`npm run test:coverage` 直接报 `Cannot find dependency '@vitest/coverage-v8'`。
-  - 风险：当前无法稳定输出覆盖率报告，质量门缺少“覆盖盲区”可视化。
+- [x] 覆盖率入口失效
+  - 已修复：执行 `npm ci` 后，`@vitest/coverage-v8` 已正确安装，`npm run test:coverage` 可直接运行。
+  - 决策：覆盖率暂不并入 `check:all`，保留为独立质量命令，避免把常规本地 gate 再拉长一轮。
   - 关注文件：`package.json`、`package-lock.json`、`vite.config.ts`
 
 ### P1
@@ -70,17 +72,16 @@
   - 风险：后续功能继续叠加时，回归成本和 review 成本都会上升。
   - 关注文件：`src/screens/StoryScreen.tsx`、`src/App.tsx`、`src/screens/ChallengeScreen.tsx`
 
-- [ ] 项目文档与真实状态已经漂移
-  - 证据：`CLAUDE.md` 仍写 65 个 Vitest 文件 / 853 tests / 25 E2E，但本次实测已是 68 / 862 / 28。
-  - 风险：后续协作和交接会基于旧数据做错误判断。
+- [x] 项目文档与真实状态已经漂移
+  - 已修复：`CLAUDE.md` 已同步为当前实测测试数量，并移除“无应用图标”的过期描述。
   - 关注文件：`CLAUDE.md`
 
 ## 下一阶段需求列表
 
-- [ ] 需求 1：发布链必须“无隐藏失败”完成
+- [x] 需求 1：发布链必须“无隐藏失败”完成
   - 验收：`npm run electron:verify` 全程无 `Fatal error`，安装包和便携版均可打开，文件图标和版本信息正确。
 
-- [ ] 需求 2：覆盖率命令在全新环境中可直接运行
+- [x] 需求 2：覆盖率命令在全新环境中可直接运行
   - 验收：`npm run test:coverage` 成功生成文本和 HTML 报告，不需要手工补装依赖。
 
 - [ ] 需求 3：任何内容包缺失都必须显式报错到文件级
@@ -95,7 +96,7 @@
 - [ ] 需求 6：主包体降到警戒线以下
   - 验收：主 JS chunk 低于 500 kB，或已有明确拆包策略并验证加载正常。
 
-- [ ] 需求 7：开发文档和真实状态保持同步
+- [x] 需求 7：开发文档和真实状态保持同步
   - 验收：`CLAUDE.md`、命令说明、测试数量、构建说明与实测一致。
 
 ## 执行计划
@@ -110,8 +111,8 @@
 
 ### 第一阶段：先修 P0
 
-- [ ] 修复 `electron-builder` 的 `rcedit` 失败，确认 Windows 可执行文件资源写入稳定。
-- [ ] 修复 `npm run test:coverage`，并决定是否将覆盖率纳入常规 gate 或单独质量任务。
+- [x] 修复 `electron-builder` 的 `rcedit` 失败，确认 Windows 可执行文件资源写入稳定。
+- [x] 修复 `npm run test:coverage`，并决定覆盖率继续作为独立质量命令保留在 `check:all` 之外。
 
 ### 第二阶段：补齐 P1 可靠性
 
@@ -124,11 +125,11 @@
 
 - [ ] 为 `App` 和主要 screen 做按路由或按场景拆包。
 - [ ] 拆分 `StoryScreen` / `ChallengeScreen` / `App` 的职责边界。
-- [ ] 同步 `CLAUDE.md` 与测试、构建、内容规模的真实数据。
+- [x] 同步 `CLAUDE.md` 与测试、构建、内容规模的真实数据。
 
 ## 建议的下一个执行顺序
 
-1. 先修 `electron-builder` 的 `rcedit` 问题。
-2. 立刻修复 `test:coverage`，恢复覆盖率可见性。
-3. 然后处理 `useContent` 的静默失败和 store migration。
-4. 最后再做拆包、文件瘦身和文档同步。
+1. 处理 `useContent` 的静默失败，让内容缺失变成显式错误。
+2. 为各个 persisted store 增加 `version` / `migrate`。
+3. 补打包态和 loader 的自动化守护。
+4. 最后做拆包和核心 screen 的职责拆分。

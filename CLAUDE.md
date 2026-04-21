@@ -282,9 +282,9 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 
 ## Testing
 
-- 65 Vitest test files, 853 tests, all passing
+- 68 Vitest test files, 862 tests, all passing
 - Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
-- E2E: 4 Playwright spec files, 25 tests, covering story, challenges, navigation, review, and writing
+- E2E: 4 Playwright spec files, 28 tests, covering story, challenges, navigation, review, and writing
 - Run `npm run check:all` before every commit
 - For user-visible desktop changes, do not stop at `npm run check:all`: either give explicit manual test steps to validate the changed flow, or rebuild the Windows package. For Electron runtime, packaging, navigation, scroll, or other packaged-app behavior changes, prefer `npm run electron:verify` and report the output artifact paths.
 
@@ -292,7 +292,6 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 
 - BGM uses programmatic Web Audio API synthesis (no audio files); Howler.js fallback available if files are added
 - Database layer uses sql.js (SQLite WASM) but repository layer is minimal
-- No app icon yet (electron-builder uses default)
 - Writing scorer uses simple keyword matching (no NLP)
 - E2E tests require dev server running (auto-started by Playwright config)
 - CI E2E coverage is Chromium-only
