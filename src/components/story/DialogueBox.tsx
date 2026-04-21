@@ -35,6 +35,7 @@ export function DialogueBox({
 
   return (
     <div
+      data-testid="dialogue-box"
       className="absolute bottom-0 left-0 right-0 mx-auto max-w-4xl px-4 pb-4"
       onClick={handleClick}
       role="button"

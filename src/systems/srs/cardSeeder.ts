@@ -44,6 +44,7 @@ export function seedNewCards(
     repetitions: 0,
     nextReviewDate: today,
     lastReviewDate: null,
+    lastGrade: null,
     isLeech: false,
     leechCount: 0,
     word: entry.word,

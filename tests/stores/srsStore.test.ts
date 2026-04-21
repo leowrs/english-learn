@@ -1,17 +1,17 @@
-import { beforeEach, describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { useSrsStore } from '../../src/stores/srsStore';
-import type { ReviewResult, SrsCard, SrsStats } from '../../src/types/srs';
+import type { ReviewResult, SrsCard } from '../../src/types/srs';
 
 type SrsPersistedState = {
-  readonly reviewQueue: readonly SrsCard[];
-  readonly stats: SrsStats;
+  readonly cards: readonly SrsCard[];
 };
 
 const initialState = useSrsStore.getState();
 
 function resetSrsStore(): void {
   useSrsStore.setState({
-    reviewQueue: [],
+    cards: [],
+    activeCardIds: [],
     currentIndex: 0,
     sessionResults: [],
     isReviewActive: false,
@@ -28,6 +28,7 @@ function makeCard(id: string, overrides: Partial<SrsCard> = {}): SrsCard {
     repetitions: 0,
     nextReviewDate: '2026-04-18',
     lastReviewDate: null,
+    lastGrade: null,
     isLeech: false,
     leechCount: 0,
     ...overrides,
@@ -47,19 +48,33 @@ function readPersistedSrsState(): SrsPersistedState {
 }
 
 beforeEach(() => {
+  vi.useFakeTimers();
+  vi.setSystemTime(new Date('2026-04-18T10:00:00.000Z'));
   resetSrsStore();
   localStorage.clear();
 });
 
 describe('useSrsStore', () => {
-  it('supports the review flow from start to finish', () => {
-    const cards = [makeCard('card-1'), makeCard('card-2')];
+  it('supports the review flow while keeping the full card collection persisted', () => {
+    const cards = [
+      makeCard('card-1'),
+      makeCard('card-2', { nextReviewDate: '2026-04-20' }),
+    ];
     const store = useSrsStore.getState();
 
-    store.startReview(cards);
+    store.setCards(cards);
+    store.startReview([cards[0]!]);
+
     expect(useSrsStore.getState().isReviewActive).toBe(true);
-    expect(useSrsStore.getState().reviewQueue).toHaveLength(2);
-    expect(useSrsStore.getState().currentIndex).toBe(0);
+    expect(useSrsStore.getState().activeCardIds).toEqual(['card-1']);
+    expect(useSrsStore.getState().cards).toHaveLength(2);
+    expect(useSrsStore.getState().stats).toMatchObject({
+      totalCards: 2,
+      dueToday: 1,
+      newToday: 1,
+      reviewedToday: 0,
+      correctRate: 0,
+    });
 
     const result: ReviewResult = {
       cardId: 'card-1',
@@ -68,64 +83,94 @@ describe('useSrsStore', () => {
       responseTimeMs: 1200,
     };
 
+    store.updateCard('card-1', {
+      lastReviewDate: '2026-04-18',
+      nextReviewDate: '2026-04-19',
+      lastGrade: 4,
+      repetitions: 1,
+    });
     store.recordResult(result);
-    store.advanceCard();
     store.endReview();
 
     const state = useSrsStore.getState();
     expect(state.sessionResults).toEqual([result]);
-    expect(state.currentIndex).toBe(1);
+    expect(state.activeCardIds).toEqual([]);
     expect(state.isReviewActive).toBe(false);
+    expect(state.stats).toMatchObject({
+      totalCards: 2,
+      dueToday: 0,
+      newToday: 0,
+      reviewedToday: 1,
+      correctRate: 1,
+    });
   });
 
-  it('adds cards without duplicating existing ids and updates a card', () => {
+  it('adds cards without duplicating existing ids and updates stats from card dates', () => {
     const store = useSrsStore.getState();
     const card1 = makeCard('card-1');
-    const card2 = makeCard('card-2');
+    const card2 = makeCard('card-2', { nextReviewDate: '2026-04-20' });
 
-    store.setQueue([card1]);
+    store.setCards([card1]);
     store.addCards([card1, card2]);
     store.updateCard('card-2', {
       easeFactor: 1.9,
       interval: 8,
       repetitions: 3,
-      lastReviewDate: '2026-04-17',
-      nextReviewDate: '2026-04-25',
+      lastReviewDate: '2026-04-18',
+      lastGrade: 0,
+      nextReviewDate: '2026-04-26',
       isLeech: true,
       leechCount: 2,
     });
 
     const state = useSrsStore.getState();
-    expect(state.reviewQueue).toHaveLength(2);
-    expect(state.reviewQueue.map((card) => card.id)).toEqual(['card-1', 'card-2']);
-    expect(state.reviewQueue[1]).toMatchObject({
+    expect(state.cards).toHaveLength(2);
+    expect(state.cards.map((card) => card.id)).toEqual(['card-1', 'card-2']);
+    expect(state.cards[1]).toMatchObject({
       easeFactor: 1.9,
       interval: 8,
       repetitions: 3,
-      lastReviewDate: '2026-04-17',
-      nextReviewDate: '2026-04-25',
+      lastReviewDate: '2026-04-18',
+      lastGrade: 0,
+      nextReviewDate: '2026-04-26',
       isLeech: true,
       leechCount: 2,
     });
+    expect(state.stats).toMatchObject({
+      totalCards: 2,
+      dueToday: 1,
+      reviewedToday: 1,
+      correctRate: 0,
+    });
   });
 
-  it('persists reviewQueue and stats only', () => {
+  it('persists cards only and rebuilds due stats after a fresh hydration', () => {
     const store = useSrsStore.getState();
-    const card = makeCard('card-1');
-    const stats: SrsStats = {
-      totalCards: 24,
-      dueToday: 6,
-      newToday: 3,
-      reviewedToday: 9,
-      correctRate: 0.75,
-    };
-
-    store.setQueue([card]);
-    store.updateStats(stats);
+    store.setCards([
+      makeCard('card-1', { nextReviewDate: '2026-04-18' }),
+      makeCard('card-2', { nextReviewDate: '2026-04-25' }),
+    ]);
 
     const persisted = readPersistedSrsState();
-    expect(persisted.reviewQueue).toHaveLength(1);
-    expect(persisted.reviewQueue[0]?.id).toBe('card-1');
-    expect(persisted.stats).toEqual(stats);
+    expect(persisted.cards).toHaveLength(2);
+    expect(persisted.cards.map((card) => card.id)).toEqual(['card-1', 'card-2']);
+
+    useSrsStore.setState({
+      cards: persisted.cards,
+      activeCardIds: [],
+      currentIndex: 0,
+      sessionResults: [],
+      isReviewActive: false,
+      stats: initialState.stats,
+    });
+    useSrsStore.getState().refreshStats('2026-04-18');
+
+    expect(useSrsStore.getState().stats).toMatchObject({
+      totalCards: 2,
+      dueToday: 1,
+      newToday: 1,
+      reviewedToday: 0,
+      correctRate: 0,
+    });
   });
 });

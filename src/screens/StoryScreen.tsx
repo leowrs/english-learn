@@ -46,6 +46,48 @@ export interface StoryScreenProps {
 
 type StoryPhase = 'dialogue' | 'choices' | 'challenge' | 'ended';
 
+interface StoryResumeState {
+  readonly currentChapterId: string;
+  readonly currentNodeId: string;
+  readonly isDialogueActive: boolean;
+}
+
+function resolveStartNodeId(
+  chapter: ChapterData,
+  storyStore: StoryResumeState,
+): string {
+  if (
+    storyStore.isDialogueActive
+    && storyStore.currentChapterId === chapter.id
+    && storyStore.currentNodeId
+  ) {
+    const savedNode = chapter.nodes.find((node) => node.id === storyStore.currentNodeId);
+    if (savedNode) {
+      return storyStore.currentNodeId;
+    }
+  }
+
+  return chapter.nodes[0]?.id ?? '';
+}
+
+function resolveBackground(
+  nodes: readonly { readonly id: string; readonly background?: string }[],
+  startNodeId: string,
+): string {
+  let background = 'academy-hall';
+
+  for (const node of nodes) {
+    if (node.background) {
+      background = node.background;
+    }
+    if (node.id === startNodeId) {
+      break;
+    }
+  }
+
+  return background;
+}
+
 export function StoryScreen({
   chapter,
   characters,
@@ -63,42 +105,20 @@ export function StoryScreen({
   const readingPassages = useReadingPassages();
   const readingQuestions = useReadingQuestions();
   const firstNodeId = chapter.nodes[0]?.id ?? '';
-
-  // Resume from saved progress or start fresh
-  const startNodeId = useMemo(() => {
-    if (storyStore.currentChapterId === chapter.id && storyStore.currentNodeId) {
-      const savedNode = chapter.nodes.find((n) => n.id === storyStore.currentNodeId);
-      if (savedNode) return storyStore.currentNodeId;
-    }
-    return firstNodeId;
-  }, [chapter.id, chapter.nodes, storyStore.currentChapterId, storyStore.currentNodeId, firstNodeId]);
-
-  const initialState = useMemo(
-    () => createStoryState(chapter.id, startNodeId),
-    [chapter.id, startNodeId],
+  const startNodeId = useMemo(
+    () => resolveStartNodeId(chapter, {
+      currentChapterId: storyStore.currentChapterId,
+      currentNodeId: storyStore.currentNodeId,
+      isDialogueActive: storyStore.isDialogueActive,
+    }),
+    [chapter, storyStore.currentChapterId, storyStore.currentNodeId, storyStore.isDialogueActive],
   );
-
-  const initialResult = useMemo(
-    () => advanceToNode(chapter, initialState, startNodeId, skills),
-    [chapter, initialState, startNodeId, skills],
-  );
-
-  const [currentResult, setCurrentResult] = useState<DialogueAdvanceResult | null>(initialResult);
-  const [phase, setPhase] = useState<StoryPhase>(
-    initialResult?.availableChoices.length ? 'choices' : 'dialogue',
-  );
-
-  // Derive initial background from chapter nodes up to the starting node
-  const initialBackground = useMemo(() => {
-    let bg = 'academy-hall';
-    for (const node of chapter.nodes) {
-      if (node.background) bg = node.background;
-      if (node.id === startNodeId) break;
-    }
-    return bg;
-  }, [chapter.nodes, startNodeId]);
-
-  const [currentBackground, setCurrentBackground] = useState<string>(initialBackground);
+  const [currentResult, setCurrentResult] = useState<DialogueAdvanceResult | null>(null);
+  const [phase, setPhase] = useState<StoryPhase>('dialogue');
+  const [currentBackground, setCurrentBackground] = useState<string>('academy-hall');
+  const [storyError, setStoryError] = useState<string | null>(null);
+  const prevNodeIdRef = useRef<string | undefined>(undefined);
+  const initializedStoryRef = useRef<string>('');
 
   const characterMap = useMemo(() => {
     const map = new Map<string, Character>();
@@ -109,7 +129,53 @@ export function StoryScreen({
   }, [characters]);
 
   const currentNode = currentResult?.node;
-  const currentState = currentResult?.state ?? initialState;
+  const currentState = currentResult?.state ?? createStoryState(chapter.id, startNodeId);
+
+  const initializeStory = useCallback((nodeId: string) => {
+    prevNodeIdRef.current = undefined;
+    setChallengeQuestionIndex(0);
+    setChallengeCorrect(0);
+
+    if (!nodeId) {
+      setCurrentResult(null);
+      setPhase('dialogue');
+      setCurrentBackground('academy-hall');
+      setStoryError('This chapter has no valid opening node.');
+      return;
+    }
+
+    const initialState = createStoryState(chapter.id, nodeId);
+    const initialResult = advanceToNode(chapter, initialState, nodeId, skills);
+
+    if (!initialResult) {
+      setCurrentResult(null);
+      setPhase('dialogue');
+      setCurrentBackground(resolveBackground(chapter.nodes, nodeId));
+      setStoryError(`Unable to load the saved story node "${nodeId}".`);
+      return;
+    }
+
+    setCurrentResult(initialResult);
+    setPhase(initialResult.availableChoices.length > 0 ? 'choices' : 'dialogue');
+    setCurrentBackground(resolveBackground(chapter.nodes, nodeId));
+    setStoryError(null);
+  }, [chapter, skills]);
+
+  useEffect(() => {
+    const initializationKey = `${chapter.id}:${startNodeId}`;
+
+    if (currentResult?.state.currentChapterId === chapter.id) {
+      initializedStoryRef.current = initializationKey;
+      return;
+    }
+
+    if (storyError && initializedStoryRef.current === initializationKey) {
+      return;
+    }
+
+    initializedStoryRef.current = initializationKey;
+    initializeStory(startNodeId);
+  }, [chapter.id, currentResult?.state.currentChapterId, startNodeId, storyError, initializeStory]);
 
   // Update background when node changes
   useEffect(() => {
@@ -119,7 +185,6 @@ export function StoryScreen({
   }, [currentNode]);
 
   // Persist progress to storyStore
-  const prevNodeIdRef = useRef<string | undefined>(undefined);
   useEffect(() => {
     if (currentNode && currentNode.id !== prevNodeIdRef.current) {
       prevNodeIdRef.current = currentNode.id;
@@ -158,6 +223,7 @@ export function StoryScreen({
     if (currentResult.isEnd) {
       setPhase('ended');
       playSfx(SFX_KEYS.LEVEL_UP);
+      storyStore.endDialogue();
       storyStore.completeChapter(chapter.id);
       onChapterEnd();
       return;
@@ -316,11 +382,61 @@ export function StoryScreen({
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [phase, handleAdvance, onBack]);
 
-  if (!currentNode) {
+  const handleRestartChapter = useCallback(() => {
+    storyStore.resetChapter();
+    initializedStoryRef.current = `${chapter.id}:${firstNodeId}`;
+    initializeStory(firstNodeId);
+  }, [storyStore, initializeStory, chapter.id, firstNodeId]);
+
+  if (storyError || !currentNode) {
     return (
-      <div className="w-full h-full flex items-center justify-center"
-           style={{ backgroundColor: 'var(--color-academy-bg)' }}>
-        <p style={{ color: 'var(--color-academy-muted)' }}>Loading chapter...</p>
+      <div
+        className="w-full h-full flex items-center justify-center px-6"
+        style={{ backgroundColor: 'var(--color-academy-bg)' }}
+        data-testid="story-load-error"
+      >
+        <div
+          className="max-w-md rounded-xl p-6 text-center"
+          style={{
+            backgroundColor: 'var(--color-academy-surface)',
+            border: '1px solid rgba(226, 179, 64, 0.2)',
+          }}
+        >
+          <h2
+            className="text-xl font-bold mb-3"
+            style={{ color: 'var(--color-academy-primary)' }}
+          >
+            Unable to Load Chapter
+          </h2>
+          <p
+            className="text-sm mb-5"
+            style={{ color: 'var(--color-academy-muted)' }}
+          >
+            {storyError ?? 'The story could not be initialized from the saved progress.'}
+          </p>
+          <div className="flex justify-center gap-3">
+            <button
+              className="px-4 py-2 rounded-lg cursor-pointer"
+              style={{
+                backgroundColor: 'var(--color-academy-primary)',
+                color: 'var(--color-academy-bg)',
+              }}
+              onClick={handleRestartChapter}
+            >
+              Restart Chapter
+            </button>
+            <button
+              className="px-4 py-2 rounded-lg cursor-pointer"
+              style={{
+                backgroundColor: 'var(--color-academy-secondary)',
+                color: 'var(--color-academy-text)',
+              }}
+              onClick={onBack}
+            >
+              Back to Menu
+            </button>
+          </div>
+        </div>
       </div>
     );
   }

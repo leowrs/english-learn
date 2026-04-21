@@ -19,6 +19,7 @@ import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
 import { useVocabulary } from '../hooks/useContent';
 import type { ReviewGrade } from '../types/srs';
+import { getDueCards, sortReviewQueue } from '../systems/srs/reviewQueue';
 
 interface SessionSummary {
   readonly totalCards: number;
@@ -54,7 +55,8 @@ function buildSummary(
 
 export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
   const {
-    reviewQueue,
+    cards,
+    activeCardIds,
     currentIndex,
     sessionResults,
     isReviewActive,
@@ -68,6 +70,7 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
 
   const addXp = usePlayerStore((s) => s.addXp);
   const addSkillXp = usePlayerStore((s) => s.addSkillXp);
+  const recordLearning = usePlayerStore((s) => s.recordLearning);
   const dailyNewWordLimit = useSettingsStore((s) => s.dailyNewWordLimit);
   const vocabContent = useVocabulary();
 
@@ -85,21 +88,47 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [onBack]);
 
-  // Auto-seed SRS cards from vocabulary when queue is empty
+  const today = useMemo(() => new Date().toISOString().split('T')[0]!, []);
+
+  const dueCards = useMemo(
+    () => sortReviewQueue(getDueCards(cards, today)),
+    [cards, today],
+  );
+
+  const cardMap = useMemo(
+    () => new Map(cards.map((card) => [card.id, card])),
+    [cards],
+  );
+
+  const activeCards = useMemo(
+    () => activeCardIds
+      .map((id) => cardMap.get(id))
+      .filter((card): card is NonNullable<typeof card> => card !== undefined),
+    [activeCardIds, cardMap],
+  );
+
+  // Auto-seed SRS cards from vocabulary only when nothing is currently due.
   useEffect(() => {
-    if (reviewQueue.length === 0 && vocabContent.data.length > 0 && !isReviewActive) {
-      const existingIds = new Set(reviewQueue.map((c) => c.vocabularyId));
+    if (!isReviewActive && cards.length === 0 && dueCards.length === 0 && vocabContent.data.length > 0) {
+      const existingIds = new Set(cards.map((card) => card.vocabularyId));
       const newCards = seedNewCards(vocabContent.data, existingIds, dailyNewWordLimit);
       if (newCards.length > 0) {
         addCards(newCards);
         startReview(newCards);
       }
     }
-  }, [reviewQueue.length, vocabContent.data, isReviewActive, dailyNewWordLimit, addCards, startReview]);
+  }, [cards, dueCards.length, vocabContent.data, isReviewActive, dailyNewWordLimit, addCards, startReview]);
+
+  // Resume a session from due cards when entering the screen without an active session.
+  useEffect(() => {
+    if (!isReviewActive && dueCards.length > 0) {
+      startReview(dueCards);
+    }
+  }, [dueCards, isReviewActive, startReview]);
 
   const currentCard = useMemo(
-    () => (currentIndex < reviewQueue.length ? reviewQueue[currentIndex] : undefined),
-    [reviewQueue, currentIndex],
+    () => (currentIndex < activeCards.length ? activeCards[currentIndex] : undefined),
+    [activeCards, currentIndex],
   );
 
   const handleRate = useCallback(
@@ -108,7 +137,6 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
 
       const responseTimeMs = Date.now() - cardStartTime;
       const reviewGrade = grade as ReviewGrade;
-      const today = new Date().toISOString().split('T')[0]!;
 
       // Play audio feedback
       playSfx(reviewGrade >= 3 ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
@@ -130,6 +158,7 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
         repetitions: sm2Result.repetitions,
         nextReviewDate: sm2Result.nextReviewDate,
         lastReviewDate: today,
+        lastGrade: reviewGrade,
       });
 
       // Record result in store
@@ -147,8 +176,17 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
         addSkillXp('lexicon', Math.ceil(xp / 2));
       }
 
+      recordLearning({
+        date: today,
+        type: 'review',
+        correct: reviewGrade >= 3,
+        tags: [],
+        difficulty: 1,
+        score: xp,
+      });
+
       // Advance to next card or finish
-      if (currentIndex + 1 < reviewQueue.length) {
+      if (currentIndex + 1 < activeCards.length) {
         advanceCard();
         setCardStartTime(Date.now());
       } else {
@@ -156,7 +194,7 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
         endReview();
       }
     },
-    [currentCard, cardStartTime, currentIndex, reviewQueue.length, updateCard, recordResult, advanceCard, endReview, addXp, addSkillXp],
+    [currentCard, cardStartTime, today, updateCard, recordResult, addXp, addSkillXp, recordLearning, currentIndex, activeCards.length, advanceCard, endReview],
   );
 
   const summary = useMemo(
@@ -288,7 +326,7 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
             className="text-sm font-medium"
             style={{ color: 'var(--color-academy-muted)' }}
           >
-            Card {currentIndex + 1} of {reviewQueue.length}
+            Card {currentIndex + 1} of {activeCards.length}
           </span>
           <span
             className="text-sm"
@@ -299,7 +337,7 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
         </div>
         <ProgressBar
           current={currentIndex}
-          max={reviewQueue.length}
+          max={activeCards.length}
           color="var(--color-academy-primary)"
           height={6}
         />

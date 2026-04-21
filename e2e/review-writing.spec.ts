@@ -28,6 +28,21 @@ test.describe('Review and Writing', () => {
     await expect(page.getByRole('heading', { name: /The Word Keeper's Chronicle/i })).toBeVisible();
   });
 
+  test('updates the Morning Meditation due count immediately after a review answer', async ({ page }) => {
+    await goToMainMenu(page);
+    await expect(page.getByText('All caught up!')).toBeVisible();
+
+    await page.getByRole('button', { name: /Morning Meditation/i }).click();
+
+    await expect(page.getByText(/Tap to reveal/i)).toBeVisible({ timeout: 10_000 });
+    await page.getByText(/Tap to reveal/i).click();
+    await page.getByRole('button', { name: /Good/i }).click();
+
+    await page.keyboard.press('Escape');
+    await expect(page.getByRole('heading', { name: /The Word Keeper's Chronicle/i })).toBeVisible();
+    await expect(page.getByText('19 cards due')).toBeVisible();
+  });
+
   test('loads a writing prompt, submits with Ctrl+Enter, and returns with Escape', async ({ page }) => {
     await goToMainMenu(page);
     await page.getByRole('button', { name: /Writing Workshop/i }).click();

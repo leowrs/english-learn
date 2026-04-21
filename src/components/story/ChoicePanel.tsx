@@ -38,7 +38,10 @@ export function ChoicePanel({ choices, skills, onChoose }: ChoicePanelProps) {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [handleKeyDown]);
   return (
-    <div className="absolute bottom-0 left-0 right-0 mx-auto max-w-2xl px-4 pb-6">
+    <div
+      className="absolute bottom-0 left-0 right-0 mx-auto max-w-2xl px-4 pb-6"
+      data-testid="choice-panel"
+    >
       <div className="flex flex-col gap-2">
         {choices.map((choice, index) => {
           const available = isChoiceAvailable(choice, skills);
@@ -47,6 +50,7 @@ export function ChoicePanel({ choices, skills, onChoose }: ChoicePanelProps) {
           return (
             <motion.button
               key={`choice-${choice.nextNodeId}`}
+              data-testid="choice-option"
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: index * 0.1, duration: 0.3 }}

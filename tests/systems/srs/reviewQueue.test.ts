@@ -4,7 +4,7 @@ import {
   getNewCards,
   sortReviewQueue,
 } from '../../../src/systems/srs/reviewQueue';
-import type { SrsCard } from '../../../src/systems/srs/sm2';
+import type { SrsCard } from '../../../src/types/srs';
 
 // ---------------------------------------------------------------------------
 // Helpers
@@ -12,10 +12,14 @@ import type { SrsCard } from '../../../src/systems/srs/sm2';
 
 function makeCard(overrides: Partial<SrsCard> & { vocabularyId: string }): SrsCard {
   return {
+    id: `card-${overrides.vocabularyId}`,
     easeFactor: 2.5,
     interval: 1,
     repetitions: 0,
     nextReviewDate: '2024-06-01',
+    lastReviewDate: null,
+    lastGrade: null,
+    isLeech: false,
     leechCount: 0,
     ...overrides,
   };

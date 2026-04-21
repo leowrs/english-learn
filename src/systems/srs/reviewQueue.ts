@@ -2,7 +2,7 @@
 // Review Queue Management — Pure Functions
 // ============================================================
 
-import type { SrsCard } from './sm2';
+import type { SrsCard } from '../../types/srs';
 
 /**
  * Return cards that are due for review on or before `today`.

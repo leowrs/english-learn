@@ -12,6 +12,7 @@ export interface SrsCard {
   readonly repetitions: number;
   readonly nextReviewDate: string;
   readonly lastReviewDate: string | null;
+  readonly lastGrade?: ReviewGrade | null;
   readonly isLeech: boolean;
   readonly leechCount: number;
   /** Display fields populated when card is loaded into review queue */

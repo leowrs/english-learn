@@ -79,6 +79,8 @@ export function ChapterSelectScreen({
           return (
             <motion.button
               key={chapter.id}
+              data-testid="chapter-card"
+              data-chapter-id={chapter.id}
               className="px-6 py-4 rounded-lg text-left cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
               style={{
                 backgroundColor: 'var(--color-academy-surface)',

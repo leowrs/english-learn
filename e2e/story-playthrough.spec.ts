@@ -16,22 +16,17 @@ test.describe('Story Playthrough', () => {
 
   test('can enter a story chapter and see dialogue', async ({ page }) => {
     await page.getByText('Story Chapters').click();
-    // Click the first available chapter
-    const chapterCard = page.locator('[data-testid="chapter-card"]').first();
-    // Fallback: click any visible chapter
-    const clickTarget = (await chapterCard.count()) > 0
-      ? chapterCard
-      : page.getByText(/Chapter 1/i).first();
-    await clickTarget.click();
+    await page.getByTestId('chapter-card').first().click();
 
-    // Should see story dialogue text
-    await expect(page.locator('[data-testid="dialogue-box"], .dialogue-box, p').first()).toBeVisible({ timeout: 5_000 });
+    await expect(page.getByTestId('dialogue-box')).toBeVisible({ timeout: 5_000 });
+    await expect(page.getByTestId('dialogue-box')).toContainText(/The iron gates of the Academy|You stand before the grand gates/i);
+    await expect(page.getByTestId('story-load-error')).toHaveCount(0);
+    await expect(page.getByText('Loading chapter...')).toHaveCount(0);
   });
 
   test('can advance dialogue with Space key', async ({ page }) => {
     await page.getByText('Story Chapters').click();
-    const clickTarget = page.getByText(/Chapter 1/i).first();
-    await clickTarget.click();
+    await page.getByTestId('chapter-card').first().click();
     await page.waitForTimeout(1_000);
 
     // Get initial text content
@@ -51,30 +46,31 @@ test.describe('Story Playthrough', () => {
 
   test('can select a choice when presented', async ({ page }) => {
     await page.getByText('Story Chapters').click();
-    await page.getByText(/Chapter 1/i).first().click();
+    await page.getByTestId('chapter-card').first().click();
     await page.waitForTimeout(1_000);
+    const choicePanel = page.getByTestId('choice-panel');
+    const firstChoice = page.getByTestId('choice-option').first();
+    let selectedChoice = false;
 
     // Advance dialogue until we see choices (press Space multiple times)
     for (let i = 0; i < 20; i++) {
-      const choiceButton = page.locator('button').filter({ hasText: /^[A-Z]|^[a-z]/ }).first();
-      // Check if a choice panel appeared
-      const choiceVisible = await page.locator('[data-testid="choice-panel"], [role="listbox"]').count();
-      if (choiceVisible > 0) {
-        // Click the first choice
-        await choiceButton.click();
+      if (await choicePanel.isVisible()) {
+        await expect(firstChoice).toBeVisible();
+        await page.keyboard.press('1');
+        selectedChoice = true;
         break;
       }
       await page.keyboard.press('Space');
       await page.waitForTimeout(300);
     }
 
-    // Page should still be functional
+    expect(selectedChoice).toBe(true);
     await expect(page.locator('body')).toBeVisible();
   });
 
   test('can return to menu with Escape', async ({ page }) => {
     await page.getByText('Story Chapters').click();
-    await page.getByText(/Chapter 1/i).first().click();
+    await page.getByTestId('chapter-card').first().click();
     await page.waitForTimeout(1_000);
 
     // Press Escape to return
