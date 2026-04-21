@@ -62,7 +62,7 @@ const quests: readonly DailyQuest[] = [
 function renderMenu(overrides: Partial<Parameters<typeof MainMenuScreen>[0]> = {}) {
   const onNavigate = vi.fn();
 
-  render(
+  const renderResult = render(
     <MainMenuScreen
       onNavigate={onNavigate}
       streakDays={5}
@@ -80,7 +80,7 @@ function renderMenu(overrides: Partial<Parameters<typeof MainMenuScreen>[0]> = {
     />,
   );
 
-  return { onNavigate };
+  return { ...renderResult, onNavigate };
 }
 
 describe('MainMenuScreen', () => {
@@ -176,6 +176,13 @@ describe('MainMenuScreen', () => {
     renderMenu({ dailyQuests: [] });
 
     expect(screen.queryByText('Daily Quests')).toBeNull();
+  });
+
+  it('uses a bounded internal scroll container for long menus', () => {
+    const { container } = renderMenu();
+
+    expect(container.firstChild).toHaveClass('overflow-y-auto');
+    expect(container.firstChild).toHaveClass('min-h-0');
   });
 
   it.each([

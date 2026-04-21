@@ -9,6 +9,7 @@ export interface DialogueBoxProps {
   readonly characterName?: string;
   readonly text: string;
   readonly textSpeed?: number;
+  readonly onTextComplete?: () => void;
   readonly onAdvance: () => void;
   readonly isLastNode?: boolean;
 }
@@ -17,12 +18,14 @@ export function DialogueBox({
   characterName,
   text,
   textSpeed = 30,
+  onTextComplete,
   onAdvance,
   isLastNode = false,
 }: DialogueBoxProps) {
   const { displayedText, isComplete, skip } = useTypewriter({
     text,
     speed: textSpeed,
+    onComplete: onTextComplete,
   });
 
   const handleClick = () => {

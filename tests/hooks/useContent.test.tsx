@@ -55,9 +55,21 @@ function countListeningFiles(): number {
 }
 
 function createFetchResponse(contentPath: string): MockFetchResponse {
-  const normalizedPath = contentPath.startsWith('/')
-    ? contentPath.slice(1)
-    : contentPath;
+  let normalizedPath = contentPath;
+
+  if (normalizedPath.startsWith('content://')) {
+    const url = new URL(normalizedPath);
+    normalizedPath = [url.host, url.pathname].join('');
+  }
+
+  normalizedPath = normalizedPath
+    .replace(/^\.\//, '')
+    .replace(/^\/+/, '');
+
+  if (!normalizedPath.startsWith('content/')) {
+    normalizedPath = `content/${normalizedPath}`;
+  }
+
   const filePath = resolve(repoRoot, normalizedPath);
 
   try {
@@ -85,8 +97,26 @@ describe('useContent hooks load all on-disk content', () => {
   });
 
   afterEach(() => {
+    delete window.electronAPI;
     vi.unstubAllGlobals();
     vi.restoreAllMocks();
+  });
+
+  it('routes packaged desktop content requests through the electron bridge', async () => {
+    const resolveContentUrl = vi.fn((relativePath: string) => `content://${relativePath}`);
+    window.electronAPI = {
+      platform: 'win32',
+      isPackaged: true,
+      resolveContentUrl,
+    };
+
+    const { result } = renderHook(() => useGrammarQuestions());
+
+    await waitFor(() => expect(result.current.loading).toBe(false));
+
+    expect(resolveContentUrl).toHaveBeenCalledWith('grammar/questions.json');
+    expect(result.current.error).toBeNull();
+    expect(result.current.data.length).toBeGreaterThan(0);
   });
 
   it('loads every grammar question file referenced on disk', async () => {

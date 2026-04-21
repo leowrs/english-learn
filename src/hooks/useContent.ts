@@ -1,6 +1,6 @@
 /**
  * React hooks for loading and validating game content from JSON files.
- * Content is fetched from /content/ directory and validated via Zod schemas.
+ * Content is fetched through a runtime-aware resolver and validated via Zod schemas.
  */
 
 import { useState, useEffect, useRef } from 'react';
@@ -24,6 +24,7 @@ import {
 import { characterSchema, chapterSchema } from '../data/schemas/storySchema';
 import type { Character, ChapterData } from '../types/story';
 import { z } from 'zod';
+import { resolveContentUrl } from '../utils/runtime';
 
 // --- Shared loading state ---
 
@@ -84,7 +85,7 @@ function useContentLoader<T>(
 // --- Fetch helper ---
 
 async function fetchJson(path: string): Promise<string> {
-  const response = await fetch(path);
+  const response = await fetch(resolveContentUrl(path));
   if (!response.ok) {
     throw new Error(`Failed to fetch ${path}: ${response.status}`);
   }
@@ -96,7 +97,7 @@ async function fetchJson(path: string): Promise<string> {
 export function useVocabulary(): ContentState<VocabularyEntry> {
   return useContentLoader(async () => {
     const files = Array.from({ length: 40 }, (_, i) =>
-      `/content/vocabulary/tem4-core-batch${i + 1}.json`,
+      `vocabulary/tem4-core-batch${i + 1}.json`,
     );
 
     const allItems: VocabularyEntry[] = [];
@@ -127,12 +128,12 @@ export function useVocabulary(): ContentState<VocabularyEntry> {
 export function useGrammarQuestions(): ContentState<GrammarQuestion> {
   return useContentLoader(async () => {
     const files = [
-      '/content/grammar/questions.json',
-      '/content/grammar/advanced-grammar.json',
-      '/content/grammar/grammar-contextual.json',
-      '/content/grammar/grammar-contextual-02.json',
-      '/content/grammar/grammar-tricky-01.json',
-      '/content/grammar/grammar-advanced-02.json',
+      'grammar/questions.json',
+      'grammar/advanced-grammar.json',
+      'grammar/grammar-contextual.json',
+      'grammar/grammar-contextual-02.json',
+      'grammar/grammar-tricky-01.json',
+      'grammar/grammar-advanced-02.json',
     ];
 
     const allItems: GrammarQuestion[] = [];
@@ -163,10 +164,10 @@ export function useGrammarQuestions(): ContentState<GrammarQuestion> {
 export function useReadingPassages(): ContentState<ReadingPassage> {
   return useContentLoader(async () => {
     const files = [
-      '/content/reading/passages.json',
-      '/content/reading/passages-advanced.json',
-      '/content/reading/passages-intermediate.json',
-      '/content/reading/passages-advanced-02.json',
+      'reading/passages.json',
+      'reading/passages-advanced.json',
+      'reading/passages-intermediate.json',
+      'reading/passages-advanced-02.json',
     ];
 
     const allItems: ReadingPassage[] = [];
@@ -197,10 +198,10 @@ export function useReadingPassages(): ContentState<ReadingPassage> {
 export function useReadingQuestions(): ContentState<ReadingQuestion> {
   return useContentLoader(async () => {
     const files = [
-      '/content/reading/questions.json',
-      '/content/reading/questions-advanced.json',
-      '/content/reading/questions-intermediate.json',
-      '/content/reading/questions-advanced-02.json',
+      'reading/questions.json',
+      'reading/questions-advanced.json',
+      'reading/questions-intermediate.json',
+      'reading/questions-advanced-02.json',
     ];
 
     const allItems: ReadingQuestion[] = [];
@@ -231,14 +232,14 @@ export function useReadingQuestions(): ContentState<ReadingQuestion> {
 export function useClozeQuestions(): ContentState<ClozeQuestion> {
   return useContentLoader(async () => {
     const files = [
-      '/content/cloze/cloze-grammar-01.json',
-      '/content/cloze/cloze-grammar-02.json',
-      '/content/cloze/cloze-grammar-03.json',
-      '/content/cloze/cloze-grammar-04.json',
-      '/content/cloze/cloze-tense-01.json',
-      '/content/cloze/cloze-connectors-01.json',
-      '/content/cloze/cloze-multi-blank-01.json',
-      '/content/cloze/cloze-vocab-01.json',
+      'cloze/cloze-grammar-01.json',
+      'cloze/cloze-grammar-02.json',
+      'cloze/cloze-grammar-03.json',
+      'cloze/cloze-grammar-04.json',
+      'cloze/cloze-tense-01.json',
+      'cloze/cloze-connectors-01.json',
+      'cloze/cloze-multi-blank-01.json',
+      'cloze/cloze-vocab-01.json',
     ];
 
     const allItems: ClozeQuestion[] = [];
@@ -269,11 +270,11 @@ export function useClozeQuestions(): ContentState<ClozeQuestion> {
 export function useWritingPrompts(): ContentState<WritingPrompt> {
   return useContentLoader(async () => {
     const files = [
-      '/content/writing/sentence-rewrite-01.json',
-      '/content/writing/sentence-rewrite-02.json',
-      '/content/writing/situational-compose-01.json',
-      '/content/writing/opinion-writing-01.json',
-      '/content/writing/translation-rewrite-01.json',
+      'writing/sentence-rewrite-01.json',
+      'writing/sentence-rewrite-02.json',
+      'writing/situational-compose-01.json',
+      'writing/opinion-writing-01.json',
+      'writing/translation-rewrite-01.json',
     ];
 
     const allItems: WritingPrompt[] = [];
@@ -324,18 +325,18 @@ export function useStoryContent(): StoryContentState {
     async function load() {
       try {
         const chapterFiles = [
-          '/content/story/chapter-01.json',
-          '/content/story/chapter-02.json',
-          '/content/story/chapter-03.json',
-          '/content/story/chapter-04.json',
-          '/content/story/chapter-05.json',
-          '/content/story/chapter-06.json',
-          '/content/story/chapter-07.json',
-          '/content/story/chapter-08.json',
+          'story/chapter-01.json',
+          'story/chapter-02.json',
+          'story/chapter-03.json',
+          'story/chapter-04.json',
+          'story/chapter-05.json',
+          'story/chapter-06.json',
+          'story/chapter-07.json',
+          'story/chapter-08.json',
         ];
 
         const [charsJson, ...chapterJsons] = await Promise.all([
-          fetchJson('/content/story/characters.json'),
+          fetchJson('story/characters.json'),
           ...chapterFiles.map((f) => fetchJson(f).catch(() => null)),
         ]);
 
@@ -419,12 +420,12 @@ export function useStoryContent(): StoryContentState {
 export function useListeningQuestions(): ContentState<ListeningQuestion> {
   return useContentLoader(async () => {
     const files = [
-      '/content/listening/listening-01.json',
-      '/content/listening/listening-02.json',
-      '/content/listening/listening-03.json',
-      '/content/listening/listening-04.json',
-      '/content/listening/listening-05.json',
-      '/content/listening/listening-06.json',
+      'listening/listening-01.json',
+      'listening/listening-02.json',
+      'listening/listening-03.json',
+      'listening/listening-04.json',
+      'listening/listening-05.json',
+      'listening/listening-06.json',
     ];
 
     const allItems: ListeningQuestion[] = [];

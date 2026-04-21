@@ -33,13 +33,16 @@ import type { ClozeAnswerResult } from '../systems/scoring/clozeScorer';
 import type { ListeningAnswerResult } from '../systems/scoring/listeningScorer';
 import type { ReadingAnswerResult } from '../systems/scoring/readingScorer';
 import type { ChapterData, Character } from '../types/story';
-import type { SkillProfile } from '../types/game';
+import type { SkillDimension, SkillProfile } from '../types/game';
+import { usePlayerStore, type LearningHistoryEntry } from '../stores/playerStore';
+import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
 
 export interface StoryScreenProps {
   readonly chapter: ChapterData;
   readonly characters: readonly Character[];
   readonly skills: SkillProfile;
   readonly textSpeed?: number;
+  readonly autoPlayDialogue?: boolean;
   readonly onChapterEnd: () => void;
   readonly onBack: () => void;
 }
@@ -88,16 +91,29 @@ function resolveBackground(
   return background;
 }
 
+const STORY_CHALLENGE_SKILL_MAP: Record<'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening', SkillDimension> = {
+  grammar: 'grammar',
+  reading: 'reading',
+  vocabulary: 'lexicon',
+  cloze: 'grammar',
+  listening: 'hearing',
+};
+
 export function StoryScreen({
   chapter,
   characters,
   skills,
   textSpeed = 30,
+  autoPlayDialogue = false,
   onChapterEnd,
   onBack,
 }: StoryScreenProps) {
   const storyStore = useStoryStore();
   const challengeSession = useChallengeSession();
+  const addXp = usePlayerStore((s) => s.addXp);
+  const addSkillXp = usePlayerStore((s) => s.addSkillXp);
+  const recordPerformance = usePlayerStore((s) => s.recordPerformance);
+  const recordLearning = usePlayerStore((s) => s.recordLearning);
   const grammarContent = useGrammarQuestions();
   const vocabularyContent = useVocabulary();
   const clozeContent = useClozeQuestions();
@@ -119,6 +135,7 @@ export function StoryScreen({
   const [storyError, setStoryError] = useState<string | null>(null);
   const prevNodeIdRef = useRef<string | undefined>(undefined);
   const initializedStoryRef = useRef<string>('');
+  const [isDialogueTextComplete, setIsDialogueTextComplete] = useState(false);
 
   const characterMap = useMemo(() => {
     const map = new Map<string, Character>();
@@ -158,6 +175,7 @@ export function StoryScreen({
     setCurrentResult(initialResult);
     setPhase(initialResult.availableChoices.length > 0 ? 'choices' : 'dialogue');
     setCurrentBackground(resolveBackground(chapter.nodes, nodeId));
+    setIsDialogueTextComplete(false);
     setStoryError(null);
   }, [chapter, skills]);
 
@@ -177,12 +195,56 @@ export function StoryScreen({
     initializeStory(startNodeId);
   }, [chapter.id, currentResult?.state.currentChapterId, startNodeId, storyError, initializeStory]);
 
+  const recordChallengeProgress = useCallback(({
+    type,
+    isCorrect,
+    score,
+    difficulty,
+    tags = [],
+  }: {
+    readonly type: 'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening';
+    readonly isCorrect: boolean;
+    readonly score: number;
+    readonly difficulty: number;
+    readonly tags?: readonly string[];
+  }) => {
+    const performanceRecord: PerformanceRecord = {
+      isCorrect,
+      difficulty,
+      timestamp: Date.now(),
+      tags: [...tags],
+    };
+    recordPerformance(performanceRecord);
+
+    const today = new Date().toISOString().split('T')[0]!;
+    const learningEntry: LearningHistoryEntry = {
+      date: today,
+      type,
+      correct: isCorrect,
+      tags: [...tags],
+      difficulty,
+      score,
+    };
+    recordLearning(learningEntry);
+
+    if (score > 0) {
+      addXp(score);
+      addSkillXp(STORY_CHALLENGE_SKILL_MAP[type], Math.max(1, Math.ceil(score / 2)));
+    }
+  }, [addSkillXp, addXp, recordLearning, recordPerformance]);
+
   // Update background when node changes
   useEffect(() => {
     if (currentNode?.background) {
       setCurrentBackground(currentNode.background);
     }
   }, [currentNode]);
+
+  useEffect(() => {
+    if (phase === 'dialogue') {
+      setIsDialogueTextComplete(false);
+    }
+  }, [currentNode?.id, phase]);
 
   // Persist progress to storyStore
   useEffect(() => {
@@ -242,7 +304,7 @@ export function StoryScreen({
       return;
     }
 
-    const nextResult = advanceNext(chapter, currentState, skills);
+      const nextResult = advanceNext(chapter, currentState, skills);
     if (nextResult) {
       playSfx(SFX_KEYS.PAGE_TURN);
       setCurrentResult(nextResult);
@@ -257,6 +319,18 @@ export function StoryScreen({
       setPhase(nextResult.availableChoices.length > 0 ? 'choices' : 'dialogue');
     }
   }, [chapter, currentState, skills]);
+
+  useEffect(() => {
+    if (!autoPlayDialogue || phase !== 'dialogue' || !isDialogueTextComplete) {
+      return undefined;
+    }
+
+    const timeout = window.setTimeout(() => {
+      handleAdvance();
+    }, 900);
+
+    return () => window.clearTimeout(timeout);
+  }, [autoPlayDialogue, phase, isDialogueTextComplete, handleAdvance]);
 
   // Inline challenge: pick up to 5 questions for the mini-game
   const [challengeQuestionIndex, setChallengeQuestionIndex] = useState(0);
@@ -321,6 +395,24 @@ export function StoryScreen({
   const [challengeCorrect, setChallengeCorrect] = useState(0);
 
   const handleChallengeAnswer = useCallback((result: GrammarAnswerResult | VocabAnswerResult | ClozeAnswerResult | ListeningAnswerResult) => {
+    const currentChallengeQuestion = currentChallengeType === 'vocabulary'
+      ? challengeVocabQuestions[challengeQuestionIndex]
+      : currentChallengeType === 'cloze'
+        ? challengeClozeQuestions[challengeQuestionIndex]
+        : currentChallengeType === 'listening'
+          ? challengeListeningQuestions[challengeQuestionIndex]
+          : challengeQuestions[challengeQuestionIndex];
+
+    if (currentChallengeQuestion) {
+      recordChallengeProgress({
+        type: currentChallengeType,
+        isCorrect: result.isCorrect,
+        score: result.score,
+        difficulty: currentChallengeQuestion.difficulty,
+        tags: 'tags' in currentChallengeQuestion ? currentChallengeQuestion.tags : [],
+      });
+    }
+
     const newCorrect = result.isCorrect ? challengeCorrect + 1 : challengeCorrect;
     setChallengeCorrect(newCorrect);
     playSfx(result.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
@@ -339,7 +431,7 @@ export function StoryScreen({
     } else {
       setChallengeQuestionIndex((prev) => prev + 1);
     }
-  }, [challengeCorrect, challengeQuestionIndex, challengeQuestions.length, challengeVocabQuestions.length, challengeClozeQuestions.length, challengeListeningQuestions.length, currentChallengeType, challengeSession]);
+  }, [challengeCorrect, challengeQuestionIndex, challengeQuestions, challengeQuestions.length, challengeVocabQuestions, challengeVocabQuestions.length, challengeClozeQuestions, challengeClozeQuestions.length, challengeListeningQuestions, challengeListeningQuestions.length, currentChallengeType, challengeSession, recordChallengeProgress]);
 
   const handleDismissChallenge = useCallback(() => {
     challengeSession.dismissChallenge();
@@ -359,10 +451,20 @@ export function StoryScreen({
   const handleReadingComplete = useCallback((results: readonly ReadingAnswerResult[]) => {
     const correct = results.filter((r) => r.isCorrect).length;
     const total = results.length;
+    results.forEach((result, index) => {
+      const question = challengeReadingData.questions[index];
+      recordChallengeProgress({
+        type: 'reading',
+        isCorrect: result.isCorrect,
+        score: result.score,
+        difficulty: challengeReadingData.passage?.difficulty ?? 1,
+        tags: question ? [question.questionType] : [],
+      });
+    });
     setChallengeCorrect(correct);
     playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
     challengeSession.completeChallenge(correct, total);
-  }, [challengeSession]);
+  }, [challengeReadingData.passage?.difficulty, challengeReadingData.questions, challengeSession, recordChallengeProgress]);
 
   // Keyboard navigation: Space/Enter to advance dialogue, Escape to go back
   useEffect(() => {
@@ -464,6 +566,7 @@ export function StoryScreen({
           characterName={speakingCharacter?.name}
           text={currentNode.text}
           textSpeed={textSpeed}
+          onTextComplete={() => setIsDialogueTextComplete(true)}
           onAdvance={handleAdvance}
           isLastNode={currentResult?.isEnd}
         />

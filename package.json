@@ -4,7 +4,7 @@
   "description": "The Word Keeper's Chronicle - TEM-4 exam prep game",
   "private": true,
   "type": "module",
-  "main": "dist-electron/main.js",
+  "main": "dist-electron/main.cjs",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
@@ -18,8 +18,10 @@
     "typecheck": "tsc --noEmit",
     "validate": "npx tsx tools/validate-content.ts",
     "check:all": "npm run typecheck && npm test && npm run validate && npm run e2e",
-    "electron:dev": "tsc -p tsconfig.electron.json && concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
-    "electron:build": "tsc -p tsconfig.electron.json && npm run build && electron-builder"
+    "electron:dev": "tsc -p tsconfig.electron.json && node tools/prepare-electron-dist.mjs && concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "electron:build": "node tools/generate-icon.mjs && tsc -p tsconfig.electron.json && node tools/prepare-electron-dist.mjs && npm run build && electron-builder",
+    "electron:smoke": "node tools/electron-smoke.mjs",
+    "electron:verify": "npm run electron:build && npm run electron:smoke"
   },
   "keywords": [],
   "author": "",

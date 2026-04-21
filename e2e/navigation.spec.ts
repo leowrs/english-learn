@@ -16,6 +16,22 @@ test.describe('Global Navigation', () => {
     await expect(page.getByText('Settings')).toBeVisible();
   });
 
+  test('main menu supports mouse-wheel scrolling in a short viewport', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 420 });
+    await page.goto('/');
+    await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 10_000 });
+
+    const scrollRegion = page.getByTestId('main-menu-scroll-region');
+    await scrollRegion.hover();
+
+    const beforeScrollTop = await scrollRegion.evaluate((node) => node.scrollTop);
+    await page.mouse.wheel(0, 1200);
+
+    await expect
+      .poll(async () => scrollRegion.evaluate((node) => node.scrollTop))
+      .toBeGreaterThan(beforeScrollTop);
+  });
+
   test('can navigate to review screen and back', async ({ page }) => {
     await page.getByText('Morning Meditation').click();
     // Should show review screen or empty state
@@ -124,5 +140,16 @@ test.describe('Global Navigation', () => {
 
     // Should see achievements section
     await expect(page.getByText(/Achievements/i)).toBeVisible({ timeout: 5_000 });
+  });
+
+  test('active challenge sessions expose a visible back button', async ({ page }) => {
+    await page.getByText('Challenge Arena').click();
+    await expect(page.getByText('Choose your challenge type')).toBeVisible({ timeout: 5_000 });
+
+    await page.getByRole('button', { name: /Grammar Quiz/i }).click();
+    await expect(page.getByRole('button', { name: 'Back to Menu' })).toBeVisible({ timeout: 5_000 });
+
+    await page.getByRole('button', { name: 'Back to Menu' }).click();
+    await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 5_000 });
   });
 });

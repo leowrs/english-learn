@@ -83,7 +83,10 @@ export function MainMenuScreen({
   }, [handleMenuKeyDown]);
 
   return (
-    <div className="flex-1 flex flex-col items-center px-4 py-8 overflow-y-auto">
+    <div
+      className="w-full min-h-0 flex-1 flex flex-col items-center px-4 py-8 overflow-y-auto"
+      data-testid="main-menu-scroll-region"
+    >
       <motion.h1
         className="text-4xl font-bold tracking-wide mb-1"
         style={{ color: 'var(--color-academy-primary)' }}

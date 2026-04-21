@@ -15,6 +15,13 @@ const { mockPlaySfx, promptResults } = vi.hoisted(() => ({
   promptResults: new Map<string, WritingAnswerResult>(),
 }));
 
+const playerStore = vi.hoisted(() => ({
+  addXp: vi.fn(),
+  addSkillXp: vi.fn(),
+  recordPerformance: vi.fn(),
+  recordLearning: vi.fn(),
+}));
+
 vi.mock('framer-motion', () => ({
   motion: {
     div: ({ children, ...props }: PropsWithChildren<Record<string, unknown>>) => {
@@ -31,6 +38,10 @@ vi.mock('framer-motion', () => ({
 
 vi.mock('../../src/systems/audio/audioManager', () => ({
   playSfx: mockPlaySfx,
+}));
+
+vi.mock('../../src/stores/playerStore', () => ({
+  usePlayerStore: (selector?: (state: typeof playerStore) => unknown) => (selector ? selector(playerStore) : playerStore),
 }));
 
 vi.mock('../../src/components/mini-games/writing/WritingExercise', () => ({
@@ -178,6 +189,49 @@ describe('WritingScreen', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Complete' }));
 
     expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.CORRECT);
+  });
+
+  it('records writing progress and awards XP for successful prompts', () => {
+    renderScreen();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Complete' }));
+
+    expect(playerStore.recordPerformance).toHaveBeenCalledWith(expect.objectContaining({
+      isCorrect: true,
+      difficulty: 2,
+      tags: ['grammar'],
+    }));
+    expect(playerStore.recordLearning).toHaveBeenCalledWith(expect.objectContaining({
+      type: 'writing',
+      correct: true,
+      difficulty: 2,
+      score: 15,
+      tags: ['grammar'],
+    }));
+    expect(playerStore.addXp).toHaveBeenCalledWith(15);
+    expect(playerStore.addSkillXp).toHaveBeenCalledWith('expression', 8);
+  });
+
+  it('records incorrect writing attempts without awarding XP', () => {
+    setPromptResults(0, 0);
+
+    renderScreen();
+    fireEvent.click(screen.getByRole('button', { name: 'Complete' }));
+
+    expect(playerStore.recordPerformance).toHaveBeenCalledWith(expect.objectContaining({
+      isCorrect: false,
+      difficulty: 2,
+      tags: ['grammar'],
+    }));
+    expect(playerStore.recordLearning).toHaveBeenCalledWith(expect.objectContaining({
+      type: 'writing',
+      correct: false,
+      difficulty: 2,
+      score: 0,
+      tags: ['grammar'],
+    }));
+    expect(playerStore.addXp).not.toHaveBeenCalled();
+    expect(playerStore.addSkillXp).not.toHaveBeenCalled();
   });
 
   it('plays the incorrect sound for a zero writing score', () => {
