@@ -1,0 +1,134 @@
+# english_learn 项目审计与下一步路线图
+
+更新日期：2026-04-22
+
+说明：本文件作为当前项目规划清单。每完成一项，直接把对应复选框改为 `[x]`。
+
+## 今日结论
+
+- 当前主流程健康度较高：`npm run check:all` 通过，包含 `typecheck + vitest + validate + playwright`。
+- Web 构建可用：`npm run build` 通过。
+- Electron 打包可产出安装包和便携版，`electron:smoke` 通过，但发布链存在隐藏失败信号。
+- 工程治理仍有几个高优先级问题，主要集中在发布可靠性、覆盖率入口、内容加载容错和状态迁移。
+
+## 本次核验结果
+
+- `npm run check:all`
+  - 68 个 Vitest 文件，862 个测试通过。
+  - 内容校验通过：vocabulary 4000 / grammar 200 / reading 20 / cloze 120 / writing 60 / listening 80。
+  - 28 个 Playwright E2E 通过。
+- `npm run build`
+  - 通过。
+  - 主 JS chunk 为 `610.65 kB`，已超过 Vite 默认 500 kB 警戒线。
+- `npm run test:coverage`
+  - 失败：缺少 `@vitest/coverage-v8` 运行时依赖。
+- `npm run electron:verify`
+  - 产物生成成功，`release/` 下已有安装包、便携版和 `win-unpacked`。
+  - `electron-smoke` 通过。
+  - 但 `electron-builder` 日志中出现 `rcedit-x64.exe` 的 `Fatal error: Unable to commit changes`。
+
+## 已确认问题
+
+### P0
+
+- [ ] 发布链元数据写入不稳定
+  - 证据：`npm run electron:verify` 期间，`rcedit-x64.exe` 对 `The Word Keeper's Chronicle.exe` 写入版本资源时报 `Fatal error: Unable to commit changes`，但流程继续向下执行。
+  - 风险：安装包虽然能产出，但 Windows 可执行文件的图标、版本信息、文件描述可能不可靠，后续签名/分发存在不确定性。
+  - 关注文件：`electron-builder.yml`
+
+- [ ] 覆盖率入口失效
+  - 证据：`npm run test:coverage` 直接报 `Cannot find dependency '@vitest/coverage-v8'`。
+  - 风险：当前无法稳定输出覆盖率报告，质量门缺少“覆盖盲区”可视化。
+  - 关注文件：`package.json`、`package-lock.json`、`vite.config.ts`
+
+### P1
+
+- [ ] 内容加载对缺文件/抓取失败的报错过于宽松
+  - 证据：`src/hooks/useContent.ts` 中多个 loader 在 `catch` 后直接返回空数组和空错误，导致内容文件缺失时可能被静默吞掉。
+  - 风险：开发态或部分打包场景下，内容异常可能表现为“数量变少”而不是明确报错。
+  - 关注文件：`src/hooks/useContent.ts`
+
+- [ ] Zustand 持久化仓库没有版本和迁移策略
+  - 证据：`playerStore`、`storyStore`、`settingsStore`、`questStore`、`achievementStore`、`srsStore` 都使用 `persist`，但未定义 `version` / `migrate`。
+  - 风险：未来结构变更后，老用户 `localStorage` 容易产生脏状态、丢字段或运行时异常。
+  - 关注文件：`src/stores/*.ts`
+
+- [ ] 打包态与内容加载的关键回归覆盖仍不完整
+  - 证据：`tests/hooks/useContent.test.tsx` 覆盖了 grammar / reading / cloze / writing / listening，但未直接覆盖 vocabulary 和 story loader；CI 也未跑 `electron:smoke`。
+  - 风险：最容易在内容扩容和桌面打包时回归的路径，没有进入常规自动化守护。
+  - 关注文件：`tests/hooks/useContent.test.tsx`、`.github/workflows/ci.yml`、`tools/electron-smoke.mjs`
+
+### P2
+
+- [ ] 首屏包体偏大，顶层仍是全量同步加载
+  - 证据：`npm run build` 的主 JS chunk 为 `610.65 kB`；`src/App.tsx` 直接静态导入全部 screen。
+  - 风险：冷启动、桌面包加载和后续扩展空间都会继续恶化。
+  - 关注文件：`src/App.tsx`、`vite.config.ts`
+
+- [ ] 核心文件复杂度继续堆积
+  - 证据：`src/screens/StoryScreen.tsx`、`src/App.tsx`、`src/screens/ChallengeScreen.tsx` 已明显超出当前仓库“文件聚焦、函数短小”的约束精神。
+  - 风险：后续功能继续叠加时，回归成本和 review 成本都会上升。
+  - 关注文件：`src/screens/StoryScreen.tsx`、`src/App.tsx`、`src/screens/ChallengeScreen.tsx`
+
+- [ ] 项目文档与真实状态已经漂移
+  - 证据：`CLAUDE.md` 仍写 65 个 Vitest 文件 / 853 tests / 25 E2E，但本次实测已是 68 / 862 / 28。
+  - 风险：后续协作和交接会基于旧数据做错误判断。
+  - 关注文件：`CLAUDE.md`
+
+## 下一阶段需求列表
+
+- [ ] 需求 1：发布链必须“无隐藏失败”完成
+  - 验收：`npm run electron:verify` 全程无 `Fatal error`，安装包和便携版均可打开，文件图标和版本信息正确。
+
+- [ ] 需求 2：覆盖率命令在全新环境中可直接运行
+  - 验收：`npm run test:coverage` 成功生成文本和 HTML 报告，不需要手工补装依赖。
+
+- [ ] 需求 3：任何内容包缺失都必须显式报错到文件级
+  - 验收：删掉任一内容文件时，界面或日志能明确指出缺失文件名，而不是静默降级为空数据。
+
+- [ ] 需求 4：持久化状态具备可演进能力
+  - 验收：所有 persisted store 都有 `version` 和 `migrate`，并有旧数据迁移测试。
+
+- [ ] 需求 5：打包态关键路径进入自动化守护
+  - 验收：CI 或独立发布验证流程包含 `electron:smoke`，并覆盖 story/vocabulary loader 与 listening 边界行为。
+
+- [ ] 需求 6：主包体降到警戒线以下
+  - 验收：主 JS chunk 低于 500 kB，或已有明确拆包策略并验证加载正常。
+
+- [ ] 需求 7：开发文档和真实状态保持同步
+  - 验收：`CLAUDE.md`、命令说明、测试数量、构建说明与实测一致。
+
+## 执行计划
+
+### 已完成
+
+- [x] 完成一次仓库深度审计。
+- [x] 跑通 `npm run check:all` 并记录实际测试/内容规模。
+- [x] 跑通 `npm run build` 并记录包体告警。
+- [x] 跑通 `npm run electron:verify` 并确认安装包产物和 smoke 结果。
+- [x] 将问题清单、需求列表和执行计划写入仓库文件。
+
+### 第一阶段：先修 P0
+
+- [ ] 修复 `electron-builder` 的 `rcedit` 失败，确认 Windows 可执行文件资源写入稳定。
+- [ ] 修复 `npm run test:coverage`，并决定是否将覆盖率纳入常规 gate 或单独质量任务。
+
+### 第二阶段：补齐 P1 可靠性
+
+- [ ] 重构 `useContent` 的错误上报，让缺文件、解析失败、验证失败都保留文件级信息。
+- [ ] 为所有 persisted store 增加 `version` / `migrate`，并补迁移测试。
+- [ ] 为 `useVocabulary`、`useStoryContent`、listening 同 id 刷新、speech voiceschanged 分支补测试。
+- [ ] 把 `electron:smoke` 纳入自动化验证链。
+
+### 第三阶段：控制技术债
+
+- [ ] 为 `App` 和主要 screen 做按路由或按场景拆包。
+- [ ] 拆分 `StoryScreen` / `ChallengeScreen` / `App` 的职责边界。
+- [ ] 同步 `CLAUDE.md` 与测试、构建、内容规模的真实数据。
+
+## 建议的下一个执行顺序
+
+1. 先修 `electron-builder` 的 `rcedit` 问题。
+2. 立刻修复 `test:coverage`，恢复覆盖率可见性。
+3. 然后处理 `useContent` 的静默失败和 store migration。
+4. 最后再做拆包、文件瘦身和文档同步。
