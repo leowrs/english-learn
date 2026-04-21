@@ -15,7 +15,7 @@
 ## 本次核验结果
 
 - `npm run check:all`
-  - 68 个 Vitest 文件，862 个测试通过。
+  - 68 个 Vitest 文件，864 个测试通过。
   - 内容校验通过：vocabulary 4000 / grammar 200 / reading 20 / cloze 120 / writing 60 / listening 80。
   - 28 个 Playwright E2E 通过。
 - `npm run build`
@@ -23,7 +23,7 @@
   - 主 JS chunk 为 `610.65 kB`，已超过 Vite 默认 500 kB 警戒线。
 - `npm run test:coverage`
   - 通过。
-  - 生成 V8 覆盖率报告，当前总覆盖率为 statements `59.09%` / branches `45.77%` / functions `61.04%` / lines `59.31%`。
+  - 生成 V8 覆盖率报告，当前总覆盖率为 statements `60.55%` / branches `46.19%` / functions `62.38%` / lines `60.81%`。
 - `npm run electron:verify`
   - 产物生成成功，`release/` 下已有安装包、便携版和 `win-unpacked`。
   - `electron-smoke` 通过。
@@ -45,9 +45,9 @@
 
 ### P1
 
-- [ ] 内容加载对缺文件/抓取失败的报错过于宽松
-  - 证据：`src/hooks/useContent.ts` 中多个 loader 在 `catch` 后直接返回空数组和空错误，导致内容文件缺失时可能被静默吞掉。
-  - 风险：开发态或部分打包场景下，内容异常可能表现为“数量变少”而不是明确报错。
+- [x] 内容加载对缺文件/抓取失败的报错过于宽松
+  - 已修复：`useContent` 各 loader 和 `useStoryContent` 现在都会把 fetch / parse / validation 失败记录到文件级 `validationErrors`，并生成可见的汇总错误。
+  - 复验：已补 `useVocabulary` 和 `useStoryContent` 的缺文件测试，缺失文件会明确暴露文件名。
   - 关注文件：`src/hooks/useContent.ts`
 
 - [ ] Zustand 持久化仓库没有版本和迁移策略
@@ -116,7 +116,7 @@
 
 ### 第二阶段：补齐 P1 可靠性
 
-- [ ] 重构 `useContent` 的错误上报，让缺文件、解析失败、验证失败都保留文件级信息。
+- [x] 重构 `useContent` 的错误上报，让缺文件、解析失败、验证失败都保留文件级信息。
 - [ ] 为所有 persisted store 增加 `version` / `migrate`，并补迁移测试。
 - [ ] 为 `useVocabulary`、`useStoryContent`、listening 同 id 刷新、speech voiceschanged 分支补测试。
 - [ ] 把 `electron:smoke` 纳入自动化验证链。
@@ -131,5 +131,5 @@
 
 1. 处理 `useContent` 的静默失败，让内容缺失变成显式错误。
 2. 为各个 persisted store 增加 `version` / `migrate`。
-3. 补打包态和 loader 的自动化守护。
+3. 补 `listening` 同 id 刷新、speech voiceschanged 分支和更多打包态守护。
 4. 最后做拆包和核心 screen 的职责拆分。

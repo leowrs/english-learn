@@ -167,6 +167,7 @@ describe('App desktop content errors', () => {
       chapters: [],
       loading: false,
       error: 'Failed to fetch story content',
+      validationErrors: [],
     });
     contentHooks.useGrammarQuestions.mockReturnValue(emptyContentState());
     contentHooks.useReadingPassages.mockReturnValue(emptyContentState());

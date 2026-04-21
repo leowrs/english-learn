@@ -6,6 +6,8 @@ import {
   useGrammarQuestions,
   useReadingPassages,
   useReadingQuestions,
+  useStoryContent,
+  useVocabulary,
   useClozeQuestions,
   useWritingPrompts,
   useListeningQuestions,
@@ -172,5 +174,59 @@ describe('useContent hooks load all on-disk content', () => {
     expect(result.current.error).toBeNull();
     expect(result.current.validationErrors).toHaveLength(0);
     expect(result.current.data).toHaveLength(countListeningFiles());
+  });
+
+  it('surfaces a missing vocabulary file as a file-level error', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: string | URL) => {
+      const requestPath = typeof input === 'string' ? input : input.toString();
+      if (requestPath.includes('vocabulary/tem4-core-batch1.json')) {
+        return {
+          ok: false,
+          status: 404,
+          text: async () => '',
+        };
+      }
+      return createFetchResponse(requestPath);
+    }));
+
+    const { result } = renderHook(() => useVocabulary());
+
+    await waitFor(() => expect(result.current.loading).toBe(false));
+
+    expect(result.current.error).toContain('vocabulary/tem4-core-batch1.json');
+    expect(result.current.validationErrors).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          file: 'vocabulary/tem4-core-batch1.json',
+        }),
+      ]),
+    );
+  });
+
+  it('surfaces a missing story chapter as a file-level error', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: string | URL) => {
+      const requestPath = typeof input === 'string' ? input : input.toString();
+      if (requestPath.includes('story/chapter-02.json')) {
+        return {
+          ok: false,
+          status: 404,
+          text: async () => '',
+        };
+      }
+      return createFetchResponse(requestPath);
+    }));
+
+    const { result } = renderHook(() => useStoryContent());
+
+    await waitFor(() => expect(result.current.loading).toBe(false));
+
+    expect(result.current.error).toContain('story/chapter-02.json');
+    expect(result.current.validationErrors).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          file: 'story/chapter-02.json',
+        }),
+      ]),
+    );
   });
 });

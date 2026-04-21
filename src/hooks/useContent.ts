@@ -35,6 +35,32 @@ export interface ContentState<T> {
   readonly validationErrors: readonly ContentValidationError[];
 }
 
+function buildContentError(file: string, message: string): ContentValidationError {
+  return {
+    file,
+    errors: [message],
+  };
+}
+
+function getErrorMessage(error: unknown, fallback: string): string {
+  return error instanceof Error ? error.message : fallback;
+}
+
+function summarizeContentErrors(errors: readonly ContentValidationError[]): string | null {
+  if (errors.length === 0) {
+    return null;
+  }
+
+  const files = Array.from(new Set(errors.map((error) => error.file)));
+  if (files.length === 1) {
+    return `Content errors in ${files[0]}`;
+  }
+  if (files.length === 2) {
+    return `Content errors in ${files[0]} and ${files[1]}`;
+  }
+  return `Content errors in ${files[0]}, ${files[1]}, and ${files.length - 2} more files`;
+}
+
 // --- Generic fetch + validate hook ---
 
 function useContentLoader<T>(
@@ -59,7 +85,7 @@ function useContentLoader<T>(
           setState({
             data: result.items,
             loading: false,
-            error: null,
+            error: summarizeContentErrors(result.errors),
             validationErrors: result.errors,
           });
         }
@@ -108,8 +134,11 @@ export function useVocabulary(): ContentState<VocabularyEntry> {
         try {
           const json = await fetchJson(file);
           return loadVocabulary(json, file);
-        } catch {
-          return { items: [] as readonly VocabularyEntry[], errors: [] as readonly ContentValidationError[] };
+        } catch (error) {
+          return {
+            items: [] as readonly VocabularyEntry[],
+            errors: [buildContentError(file, getErrorMessage(error, `Failed to fetch ${file}`))],
+          };
         }
       }),
     );
@@ -144,8 +173,11 @@ export function useGrammarQuestions(): ContentState<GrammarQuestion> {
         try {
           const json = await fetchJson(file);
           return loadGrammarQuestions(json, file);
-        } catch {
-          return { items: [] as readonly GrammarQuestion[], errors: [] as readonly ContentValidationError[] };
+        } catch (error) {
+          return {
+            items: [] as readonly GrammarQuestion[],
+            errors: [buildContentError(file, getErrorMessage(error, `Failed to fetch ${file}`))],
+          };
         }
       }),
     );
@@ -178,8 +210,11 @@ export function useReadingPassages(): ContentState<ReadingPassage> {
         try {
           const json = await fetchJson(file);
           return loadReadingPassages(json, file);
-        } catch {
-          return { items: [] as readonly ReadingPassage[], errors: [] as readonly ContentValidationError[] };
+        } catch (error) {
+          return {
+            items: [] as readonly ReadingPassage[],
+            errors: [buildContentError(file, getErrorMessage(error, `Failed to fetch ${file}`))],
+          };
         }
       }),
     );
@@ -212,8 +247,11 @@ export function useReadingQuestions(): ContentState<ReadingQuestion> {
         try {
           const json = await fetchJson(file);
           return loadReadingQuestions(json, file);
-        } catch {
-          return { items: [] as readonly ReadingQuestion[], errors: [] as readonly ContentValidationError[] };
+        } catch (error) {
+          return {
+            items: [] as readonly ReadingQuestion[],
+            errors: [buildContentError(file, getErrorMessage(error, `Failed to fetch ${file}`))],
+          };
         }
       }),
     );
@@ -250,8 +288,11 @@ export function useClozeQuestions(): ContentState<ClozeQuestion> {
         try {
           const json = await fetchJson(file);
           return loadClozeQuestions(json, file);
-        } catch {
-          return { items: [] as readonly ClozeQuestion[], errors: [] as readonly ContentValidationError[] };
+        } catch (error) {
+          return {
+            items: [] as readonly ClozeQuestion[],
+            errors: [buildContentError(file, getErrorMessage(error, `Failed to fetch ${file}`))],
+          };
         }
       }),
     );
@@ -285,8 +326,11 @@ export function useWritingPrompts(): ContentState<WritingPrompt> {
         try {
           const json = await fetchJson(file);
           return loadWritingPrompts(json, file);
-        } catch {
-          return { items: [] as readonly WritingPrompt[], errors: [] as readonly ContentValidationError[] };
+        } catch (error) {
+          return {
+            items: [] as readonly WritingPrompt[],
+            errors: [buildContentError(file, getErrorMessage(error, `Failed to fetch ${file}`))],
+          };
         }
       }),
     );
@@ -309,6 +353,7 @@ export interface StoryContentState {
   readonly chapters: readonly ChapterData[];
   readonly loading: boolean;
   readonly error: string | null;
+  readonly validationErrors: readonly ContentValidationError[];
 }
 
 export function useStoryContent(): StoryContentState {
@@ -317,6 +362,7 @@ export function useStoryContent(): StoryContentState {
     chapters: [],
     loading: true,
     error: null,
+    validationErrors: [],
   });
 
   useEffect(() => {
@@ -335,21 +381,71 @@ export function useStoryContent(): StoryContentState {
           'story/chapter-08.json',
         ];
 
-        const [charsJson, ...chapterJsons] = await Promise.all([
-          fetchJson('story/characters.json'),
-          ...chapterFiles.map((f) => fetchJson(f).catch(() => null)),
-        ]);
-
-        const charsData: unknown = JSON.parse(charsJson);
-        const charsResult = z
-          .object({ characters: z.array(characterSchema) })
-          .safeParse(charsData);
-
+        const validationErrors: ContentValidationError[] = [];
+        let characters: Character[] = [];
         const chapters: ChapterData[] = [];
-        let hasError = false;
+        let charsJson: string | null = null;
 
-        for (const json of chapterJsons) {
-          if (!json) continue;
+        try {
+          charsJson = await fetchJson('story/characters.json');
+        } catch (error) {
+          validationErrors.push(
+            buildContentError(
+              'story/characters.json',
+              getErrorMessage(error, 'Failed to fetch story/characters.json'),
+            ),
+          );
+        }
+
+        if (charsJson !== null) {
+          try {
+            const charsData: unknown = JSON.parse(charsJson);
+            const charsResult = z
+              .object({ characters: z.array(characterSchema) })
+              .safeParse(charsData);
+
+            if (charsResult.success) {
+              characters = charsResult.data.characters.map((character) => ({
+                id: character.id,
+                name: character.name,
+                nameZh: character.nameZh,
+                role: character.role,
+                description: character.description,
+                portraits: character.portraits,
+              }));
+            } else {
+              validationErrors.push({
+                file: 'story/characters.json',
+                errors: charsResult.error.issues.map(
+                  (issue) => `${issue.path.join('.') || 'characters'}: ${issue.message}`,
+                ),
+              });
+            }
+          } catch (error) {
+            validationErrors.push(
+              buildContentError(
+                'story/characters.json',
+                getErrorMessage(error, 'Failed to parse story/characters.json'),
+              ),
+            );
+          }
+        }
+
+        for (const file of chapterFiles) {
+          let json: string | null = null;
+
+          try {
+            json = await fetchJson(file);
+          } catch (error) {
+            validationErrors.push(
+              buildContentError(file, getErrorMessage(error, `Failed to fetch ${file}`)),
+            );
+          }
+
+          if (json === null) {
+            continue;
+          }
+
           try {
             const data: unknown = JSON.parse(json);
             const result = z
@@ -368,32 +464,27 @@ export function useStoryContent(): StoryContentState {
                 })),
               );
             } else {
-              hasError = true;
+              validationErrors.push({
+                file,
+                errors: result.error.issues.map(
+                  (issue) => `${issue.path.join('.') || 'chapters'}: ${issue.message}`,
+                ),
+              });
             }
-          } catch {
-            hasError = true;
+          } catch (error) {
+            validationErrors.push(
+              buildContentError(file, getErrorMessage(error, `Failed to parse ${file}`)),
+            );
           }
         }
 
         if (!cancelled) {
-          const characters: Character[] = charsResult.success
-            ? charsResult.data.characters.map((c) => ({
-                id: c.id,
-                name: c.name,
-                nameZh: c.nameZh,
-                role: c.role,
-                description: c.description,
-                portraits: c.portraits,
-              }))
-            : [];
-
           setState({
             characters,
             chapters,
             loading: false,
-            error: !charsResult.success || hasError
-              ? 'Some story content failed validation'
-              : null,
+            error: summarizeContentErrors(validationErrors),
+            validationErrors,
           });
         }
       } catch (err) {
@@ -403,6 +494,7 @@ export function useStoryContent(): StoryContentState {
             chapters: [],
             loading: false,
             error: err instanceof Error ? err.message : 'Failed to load story',
+            validationErrors: [],
           });
         }
       }
@@ -436,8 +528,11 @@ export function useListeningQuestions(): ContentState<ListeningQuestion> {
         try {
           const json = await fetchJson(file);
           return loadListeningQuestions(json, file);
-        } catch {
-          return { items: [] as readonly ListeningQuestion[], errors: [] as readonly ContentValidationError[] };
+        } catch (error) {
+          return {
+            items: [] as readonly ListeningQuestion[],
+            errors: [buildContentError(file, getErrorMessage(error, `Failed to fetch ${file}`))],
+          };
         }
       }),
     );
