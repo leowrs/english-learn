@@ -50,7 +50,7 @@ export function ChapterSelectScreen({
 
   return (
     <div
-      className="flex-1 flex flex-col items-center px-4 py-8 overflow-y-auto"
+      className="w-full min-h-0 flex-1 flex flex-col items-center px-4 py-8 overflow-y-auto"
       style={{ backgroundColor: 'var(--color-academy-bg)' }}
     >
       <motion.h2

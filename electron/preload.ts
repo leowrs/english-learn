@@ -1,6 +1,34 @@
 import { contextBridge } from 'electron';
 
+const isPackaged = process.env.WKC_FORCE_PACKAGED === '1' || !process.defaultApp;
+
+function normalizeRelativePath(relativePath: string): string {
+  const segments = relativePath
+    .replace(/\\/g, '/')
+    .split('/')
+    .filter((segment) => segment.length > 0 && segment !== '.');
+
+  if (segments.length === 0 || segments.some((segment) => segment === '..')) {
+    throw new Error(`Invalid content path: ${relativePath}`);
+  }
+
+  return segments.join('/');
+}
+
 contextBridge.exposeInMainWorld('electronAPI', {
   platform: process.platform,
-  getAppPath: () => process.resourcesPath,
+  isPackaged,
+  resolveContentUrl: (relativePath: string) => {
+    const normalizedPath = normalizeRelativePath(relativePath);
+    if (!isPackaged) {
+      return `./content/${normalizedPath}`;
+    }
+
+    const encodedPath = normalizedPath
+      .split('/')
+      .map((segment) => encodeURIComponent(segment))
+      .join('/');
+
+    return `content://${encodedPath}`;
+  },
 });

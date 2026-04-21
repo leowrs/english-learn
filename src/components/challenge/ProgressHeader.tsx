@@ -7,14 +7,27 @@ interface ProgressHeaderProps {
   readonly title: string;
   readonly total: number;
   readonly currentIndex: number;
+  readonly onBack?: () => void;
 }
 
-export function ProgressHeader({ title, total, currentIndex }: ProgressHeaderProps) {
+export function ProgressHeader({ title, total, currentIndex, onBack }: ProgressHeaderProps) {
   return (
     <div
       className="flex items-center gap-3 px-6 py-3"
       style={{ borderBottom: '1px solid var(--color-academy-secondary)' }}
     >
+      {onBack && (
+        <button
+          className="text-xs cursor-pointer px-3 py-1 rounded shrink-0"
+          style={{
+            backgroundColor: 'var(--color-academy-secondary)',
+            color: 'var(--color-academy-text)',
+          }}
+          onClick={onBack}
+        >
+          Back to Menu
+        </button>
+      )}
       <span
         className="text-sm font-semibold"
         style={{ color: 'var(--color-academy-primary)' }}

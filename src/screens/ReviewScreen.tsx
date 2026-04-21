@@ -52,7 +52,12 @@ function buildSummary(
   return { totalCards, correctCount, incorrectCount, xpEarned, averageResponseMs };
 }
 
-export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
+export interface ReviewScreenProps {
+  readonly onBack?: () => void;
+  readonly onStartChallenge?: () => void;
+}
+
+export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
   const {
     reviewQueue,
     currentIndex,
@@ -195,20 +200,34 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
           className="text-center text-xs max-w-sm"
           style={{ color: 'var(--color-academy-muted)' }}
         >
-          New words from vocabulary quizzes are automatically added for spaced repetition review.
+          Start in the Challenge Arena, learn new words, then return here to lock them in with spaced repetition.
         </p>
-        {onBack && (
-          <button
-            className="mt-4 px-6 py-2 rounded-lg font-medium cursor-pointer transition-transform hover:scale-105"
-            style={{
-              backgroundColor: 'var(--color-academy-primary)',
-              color: '#1a1a2e',
-            }}
-            onClick={onBack}
-          >
-            Back to Menu
-          </button>
-        )}
+        <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
+          {onStartChallenge && (
+            <button
+              className="px-6 py-2 rounded-lg font-medium cursor-pointer transition-transform hover:scale-105"
+              style={{
+                backgroundColor: 'var(--color-academy-primary)',
+                color: '#1a1a2e',
+              }}
+              onClick={onStartChallenge}
+            >
+              Start a Challenge
+            </button>
+          )}
+          {onBack && (
+            <button
+              className="px-6 py-2 rounded-lg font-medium cursor-pointer transition-transform hover:scale-105"
+              style={{
+                backgroundColor: 'var(--color-academy-surface)',
+                color: 'var(--color-academy-text)',
+              }}
+              onClick={onBack}
+            >
+              Back to Menu
+            </button>
+          )}
+        </div>
       </div>
     );
   }
@@ -281,8 +300,20 @@ export function ReviewScreen({ onBack }: { readonly onBack?: () => void }) {
 
   // --- Active review ---
   return (
-    <div className="flex flex-col items-center gap-6 px-4 py-8">
+    <div className="w-full h-full flex flex-col items-center gap-6 px-4 py-8 overflow-y-auto">
       <div className="w-full max-w-lg">
+        {onBack && (
+          <button
+            className="mb-4 text-sm cursor-pointer px-3 py-1 rounded"
+            style={{
+              backgroundColor: 'var(--color-academy-secondary)',
+              color: 'var(--color-academy-text)',
+            }}
+            onClick={handleBack}
+          >
+            Back to Menu
+          </button>
+        )}
         <div className="flex justify-between items-center mb-2">
           <span
             className="text-sm font-medium"

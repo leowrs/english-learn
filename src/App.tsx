@@ -11,6 +11,7 @@ import { ChapterSelectScreen } from './screens/ChapterSelectScreen';
 import { WritingScreen } from './screens/WritingScreen';
 import { StatsScreen } from './screens/StatsScreen';
 import { LoadingScreen } from './components/ui/LoadingScreen';
+import { ContentErrorState } from './components/common/ContentErrorState';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
 import type { VocabQuizQuestion } from './components/mini-games/vocabulary/VocabularyQuiz';
 import type { ChapterData, Character } from './types/story';
@@ -19,6 +20,7 @@ import { useQuestStore } from './stores/questStore';
 import { usePlayerStore } from './stores/playerStore';
 import { useStoryStore } from './stores/storyStore';
 import { useSrsStore } from './stores/srsStore';
+import { useSettingsStore } from './stores/settingsStore';
 import { generateDailyQuests } from './systems/quest/dailyQuestGen';
 import { checkStreak } from './systems/quest/streakManager';
 import {
@@ -37,9 +39,18 @@ import { recommendDifficulty, filterByDifficulty } from './systems/adaptive/diff
 import { AchievementToast } from './components/ui/AchievementToast';
 import { useAchievementStore } from './stores/achievementStore';
 import { checkNewAchievements, buildAchievementStats } from './systems/achievement/achievementChecker';
+import { isPackagedDesktopApp } from './utils/runtime';
 
 type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing' | 'stats';
 type ChallengeMode = 'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening' | null;
+type SupportedTextSpeed = 'slow' | 'normal' | 'fast' | 'instant';
+
+const STORY_TEXT_SPEED_MS: Record<SupportedTextSpeed, number> = {
+  slow: 45,
+  normal: 30,
+  fast: 16,
+  instant: 1,
+};
 
 export function App() {
   const [currentScreen, setCurrentScreen] = useState<Screen>('main-menu');
@@ -56,6 +67,9 @@ export function App() {
   const unlockAchievement = useAchievementStore((s) => s.unlockAchievement);
   const unlockedIds = useAchievementStore((s) => s.unlockedIds);
   const addXp = usePlayerStore((s) => s.addXp);
+  const textSpeed = useSettingsStore((s) => s.textSpeed);
+  const autoPlayDialogue = useSettingsStore((s) => s.autoPlayDialogue);
+  const isPackagedDesktop = isPackagedDesktopApp();
 
   // Initialize audio system
   useAudio();
@@ -70,7 +84,73 @@ export function App() {
   const writingContent = useWritingPrompts();
   const listeningContent = useListeningQuestions();
 
-  // Derive chapter and characters from loaded content, fallback to demo
+  const isLoading = storyContent.loading || grammarContent.loading || passagesContent.loading || readingQContent.loading || vocabularyContent.loading || clozeContent.loading || writingContent.loading || listeningContent.loading;
+
+  const packagedContentFailure = useMemo(() => {
+    if (!isPackagedDesktop || isLoading) {
+      return null;
+    }
+
+    const errorMessages = [
+      storyContent.error,
+      grammarContent.error,
+      passagesContent.error,
+      readingQContent.error,
+      vocabularyContent.error,
+      clozeContent.error,
+      writingContent.error,
+      listeningContent.error,
+    ].filter((message): message is string => Boolean(message));
+
+    const missingCollections: string[] = [];
+    if (storyContent.chapters.length === 0 || storyContent.characters.length === 0) {
+      missingCollections.push('story');
+    }
+    if (grammarContent.data.length === 0) missingCollections.push('grammar');
+    if (passagesContent.data.length === 0 || readingQContent.data.length === 0) missingCollections.push('reading');
+    if (vocabularyContent.data.length === 0) missingCollections.push('vocabulary');
+    if (clozeContent.data.length === 0) missingCollections.push('cloze');
+    if (writingContent.data.length === 0) missingCollections.push('writing');
+    if (listeningContent.data.length === 0) missingCollections.push('listening');
+
+    if (errorMessages.length === 0 && missingCollections.length === 0) {
+      return null;
+    }
+
+    const detailParts: string[] = [];
+    if (missingCollections.length > 0) {
+      detailParts.push(`Missing required content packs: ${Array.from(new Set(missingCollections)).join(', ')}.`);
+    }
+    if (errorMessages.length > 0) {
+      detailParts.push(errorMessages[0]!);
+    }
+
+    return detailParts.join(' ');
+  }, [
+    isPackagedDesktop,
+    isLoading,
+    storyContent.error,
+    storyContent.chapters.length,
+    storyContent.characters.length,
+    grammarContent.error,
+    grammarContent.data.length,
+    passagesContent.error,
+    passagesContent.data.length,
+    readingQContent.error,
+    readingQContent.data.length,
+    vocabularyContent.error,
+    vocabularyContent.data.length,
+    clozeContent.error,
+    clozeContent.data.length,
+    writingContent.error,
+    writingContent.data.length,
+    listeningContent.error,
+    listeningContent.data.length,
+  ]);
+
+  const shouldUseFallbackContent = !isPackagedDesktop && !packagedContentFailure;
+
+  // Derive chapter and characters from loaded content, fallback to demo outside packaged desktop builds.
   const chapter: ChapterData = useMemo(() => {
     if (storyContent.chapters.length > 0) {
       return storyContent.chapters[0]!;
@@ -139,6 +219,11 @@ export function App() {
 
   const openChallenge = useCallback((mode: ChallengeMode) => {
     setChallengeMode(mode);
+    setCurrentScreen('challenge');
+  }, []);
+
+  const openChallengeMenu = useCallback(() => {
+    setChallengeMode(null);
     setCurrentScreen('challenge');
   }, []);
 
@@ -224,16 +309,26 @@ export function App() {
     return shuffled.slice(0, 10);
   }, [listeningContent.data, recentPerformance]);
 
-  const isLoading = storyContent.loading || grammarContent.loading || passagesContent.loading || readingQContent.loading || vocabularyContent.loading || clozeContent.loading || writingContent.loading || listeningContent.loading;
-
   if (isLoading && currentScreen === 'main-menu') {
     return <LoadingScreen message="Preparing the Academy..." />;
+  }
+
+  if (packagedContentFailure) {
+    return (
+      <ErrorBoundary>
+        <ContentErrorState
+          title="Desktop Content Error"
+          message={`${packagedContentFailure} The packaged desktop build could not load its bundled learning content. Try reinstalling or rebuilding the app package.`}
+          onRetry={() => window.location.reload()}
+        />
+      </ErrorBoundary>
+    );
   }
 
   return (
     <ErrorBoundary>
       <div
-        className="w-full min-h-screen flex flex-col"
+        className="w-full h-full min-h-0 flex flex-col overflow-hidden"
         style={{ backgroundColor: 'var(--color-academy-bg)' }}
       >
         <AchievementToast />
@@ -244,7 +339,7 @@ export function App() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
-            className="flex-1 flex flex-col"
+            className="flex-1 min-h-0 flex flex-col"
           >
             {currentScreen === 'main-menu' && (
               <MainMenuScreen
@@ -267,25 +362,28 @@ export function App() {
                 chapter={selectedChapter ?? chapter}
                 characters={characters}
                 skills={skills}
+                textSpeed={STORY_TEXT_SPEED_MS[textSpeed as SupportedTextSpeed]}
+                autoPlayDialogue={autoPlayDialogue}
                 onChapterEnd={goBack}
                 onBack={goBack}
               />
             )}
             {currentScreen === 'chapter-select' && (
               <ChapterSelectScreen
-                chapters={storyContent.chapters.length > 0 ? storyContent.chapters : [FALLBACK_CHAPTER]}
+                chapters={storyContent.chapters.length > 0 ? storyContent.chapters : shouldUseFallbackContent ? [FALLBACK_CHAPTER] : []}
                 completedChapters={completedChapters}
                 skills={skills}
                 onSelectChapter={handleSelectChapter}
                 onBack={goBack}
               />
             )}
-            {currentScreen === 'review' && <ReviewScreen onBack={goBack} />}
+            {currentScreen === 'review' && <ReviewScreen onBack={goBack} onStartChallenge={openChallengeMenu} />}
             {currentScreen === 'profile' && <ProfileScreen onBack={goBack} />}
             {currentScreen === 'challenge' && challengeMode === 'grammar' && grammarQuestionsForSession.length > 0 && (
               <ChallengeScreen
                 type="grammar"
                 questions={grammarQuestionsForSession}
+                onBack={goBack}
                 onContinue={goBack}
               />
             )}
@@ -294,6 +392,7 @@ export function App() {
                 type="reading"
                 passage={readingPassageForChallenge}
                 readingQuestions={readingQuestionsForPassage}
+                onBack={goBack}
                 onContinue={goBack}
               />
             )}
@@ -301,6 +400,7 @@ export function App() {
               <ChallengeScreen
                 type="vocabulary"
                 vocabQuestions={vocabQuestionsForSession}
+                onBack={goBack}
                 onContinue={goBack}
               />
             )}
@@ -308,6 +408,7 @@ export function App() {
               <ChallengeScreen
                 type="cloze"
                 clozeQuestions={clozeQuestionsForSession}
+                onBack={goBack}
                 onContinue={goBack}
               />
             )}
@@ -315,6 +416,7 @@ export function App() {
               <ChallengeScreen
                 type="listening"
                 listeningQuestions={listeningQuestionsForSession}
+                onBack={goBack}
                 onContinue={goBack}
               />
             )}

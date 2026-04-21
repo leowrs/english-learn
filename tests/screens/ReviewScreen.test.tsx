@@ -316,7 +316,7 @@ describe('ReviewScreen', () => {
 
     expect(screen.getByText('Morning Meditation')).toBeInTheDocument();
     expect(screen.getByText('All caught up! No cards due for review right now. Keep exploring challenges to add new vocabulary to your review queue.')).toBeInTheDocument();
-    expect(screen.getByText('New words from vocabulary quizzes are automatically added for spaced repetition review.')).toBeInTheDocument();
+    expect(screen.getByText('Start in the Challenge Arena, learn new words, then return here to lock them in with spaced repetition.')).toBeInTheDocument();
   });
 
   it('renders the back button in the empty state when onBack is provided', () => {
@@ -325,6 +325,24 @@ describe('ReviewScreen', () => {
     render(<ReviewScreen onBack={vi.fn()} />);
 
     expect(screen.getByRole('button', { name: 'Back to Menu' })).toBeInTheDocument();
+  });
+
+  it('renders a challenge CTA in the empty state when provided', () => {
+    setEmptyVocabulary();
+
+    render(<ReviewScreen onBack={vi.fn()} onStartChallenge={vi.fn()} />);
+
+    expect(screen.getByRole('button', { name: 'Start a Challenge' })).toBeInTheDocument();
+  });
+
+  it('calls onStartChallenge from the empty-state CTA', () => {
+    const onStartChallenge = vi.fn();
+    setEmptyVocabulary();
+
+    render(<ReviewScreen onBack={vi.fn()} onStartChallenge={onStartChallenge} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Start a Challenge' }));
+
+    expect(onStartChallenge).toHaveBeenCalledTimes(1);
   });
 
   it('calls onBack when Escape is pressed in the empty state', () => {
@@ -388,6 +406,18 @@ describe('ReviewScreen', () => {
     expect(screen.getByText('progress:0/1')).toBeInTheDocument();
     expect(screen.getByText('alpha')).toBeInTheDocument();
     expect(screen.getByText('首字母')).toBeInTheDocument();
+  });
+
+  it('renders a visible back button during an active review session', () => {
+    const onBack = vi.fn();
+    reviewStore.reviewQueue = [makeCard('card-1', 'alpha', '首字母')];
+    reviewStore.isReviewActive = true;
+
+    render(<ReviewScreen onBack={onBack} />);
+
+    fireEvent.click(screen.getByRole('button', { name: 'Back to Menu' }));
+
+    expect(onBack).toHaveBeenCalledTimes(1);
   });
 
   it('records a correct review and awards XP', () => {

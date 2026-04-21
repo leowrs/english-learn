@@ -36,8 +36,8 @@ export interface SettingsScreenProps {
 
 export function SettingsScreen({ onBack }: SettingsScreenProps) {
   const {
-    musicVolume, sfxVolume, textSpeed, dailyNewWordLimit,
-    setMusicVolume, setSfxVolume, setTextSpeed, setDailyNewWordLimit,
+    musicVolume, sfxVolume, textSpeed, dailyNewWordLimit, autoPlayDialogue,
+    setMusicVolume, setSfxVolume, setTextSpeed, setDailyNewWordLimit, setAutoPlayDialogue,
   } = useSettingsStore();
 
   return (
@@ -78,6 +78,28 @@ export function SettingsScreen({ onBack }: SettingsScreenProps) {
                 </button>
               ))}
             </div>
+          </div>
+
+          <div className="flex items-center justify-between gap-4">
+            <div>
+              <label className="text-sm mb-1 block" style={{ color: 'var(--color-academy-muted)' }}>
+                Auto Advance Dialogue
+              </label>
+              <p className="text-xs" style={{ color: 'var(--color-academy-muted)' }}>
+                Automatically continue after each fully revealed story line.
+              </p>
+            </div>
+            <button
+              type="button"
+              className="px-3 py-1 rounded text-sm cursor-pointer"
+              style={{
+                backgroundColor: autoPlayDialogue ? 'var(--color-academy-primary)' : 'var(--color-academy-surface)',
+                color: autoPlayDialogue ? '#1a1a2e' : 'var(--color-academy-text)',
+              }}
+              onClick={() => setAutoPlayDialogue(!autoPlayDialogue)}
+            >
+              {autoPlayDialogue ? 'On' : 'Off'}
+            </button>
           </div>
 
           <div>

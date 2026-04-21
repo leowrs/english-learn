@@ -86,6 +86,7 @@ interface ListeningChallengeData {
 type ChallengeData = GrammarChallengeData | ReadingChallengeData | VocabChallengeData | ClozeChallengeData | ListeningChallengeData;
 
 export type ChallengeScreenProps = ChallengeData & {
+  readonly onBack: () => void;
   readonly onContinue: () => void;
 };
 
@@ -103,9 +104,11 @@ const CHALLENGE_TITLES: Record<string, string> = {
 
 function GrammarChallengeView({
   questions,
+  onBack,
   onContinue,
 }: {
   readonly questions: readonly GrammarQuestion[];
+  readonly onBack: () => void;
   readonly onContinue: () => void;
 }) {
   const flow = useChallengeFlow(
@@ -155,6 +158,7 @@ function GrammarChallengeView({
         title={CHALLENGE_TITLES.grammar!}
         total={questions.length}
         currentIndex={flow.currentIndex}
+        onBack={onBack}
       />
       <div className="flex-1 overflow-y-auto">
         <GrammarQuiz
@@ -170,10 +174,12 @@ function GrammarChallengeView({
 function ReadingChallengeView({
   passage,
   readingQuestions,
+  onBack,
   onContinue,
 }: {
   readonly passage: ReadingPassage;
   readonly readingQuestions: readonly ReadingQuestion[];
+  readonly onBack: () => void;
   readonly onContinue: () => void;
 }) {
   const recordPerformance = usePlayerStore((s) => s.recordPerformance);
@@ -247,12 +253,24 @@ function ReadingChallengeView({
         className="px-6 py-3"
         style={{ borderBottom: '1px solid var(--color-academy-secondary)' }}
       >
-        <span
-          className="text-sm font-semibold"
-          style={{ color: 'var(--color-academy-primary)' }}
-        >
-          Reading Comprehension
-        </span>
+        <div className="flex items-center gap-3">
+          <button
+            className="text-xs cursor-pointer px-3 py-1 rounded shrink-0"
+            style={{
+              backgroundColor: 'var(--color-academy-secondary)',
+              color: 'var(--color-academy-text)',
+            }}
+            onClick={onBack}
+          >
+            Back to Menu
+          </button>
+          <span
+            className="text-sm font-semibold"
+            style={{ color: 'var(--color-academy-primary)' }}
+          >
+            Reading Comprehension
+          </span>
+        </div>
       </div>
       <div className="flex-1 overflow-hidden">
         <ReadingChallenge
@@ -267,9 +285,11 @@ function ReadingChallengeView({
 
 function VocabChallengeView({
   vocabQuestions,
+  onBack,
   onContinue,
 }: {
   readonly vocabQuestions: readonly VocabQuizQuestion[];
+  readonly onBack: () => void;
   readonly onContinue: () => void;
 }) {
   const flow = useChallengeFlow(
@@ -317,6 +337,7 @@ function VocabChallengeView({
         title={CHALLENGE_TITLES.vocabulary!}
         total={vocabQuestions.length}
         currentIndex={flow.currentIndex}
+        onBack={onBack}
       />
       <div className="flex-1 overflow-y-auto">
         <VocabularyQuiz
@@ -331,9 +352,11 @@ function VocabChallengeView({
 
 function ClozeChallengeView({
   clozeQuestions,
+  onBack,
   onContinue,
 }: {
   readonly clozeQuestions: readonly ClozeQuestion[];
+  readonly onBack: () => void;
   readonly onContinue: () => void;
 }) {
   const flow = useChallengeFlow(
@@ -382,6 +405,7 @@ function ClozeChallengeView({
         title={CHALLENGE_TITLES.cloze!}
         total={clozeQuestions.length}
         currentIndex={flow.currentIndex}
+        onBack={onBack}
       />
       <div className="flex-1 overflow-y-auto">
         <ClozeQuiz
@@ -396,9 +420,11 @@ function ClozeChallengeView({
 
 function ListeningChallengeView({
   listeningQuestions,
+  onBack,
   onContinue,
 }: {
   readonly listeningQuestions: readonly ListeningQuestion[];
+  readonly onBack: () => void;
   readonly onContinue: () => void;
 }) {
   const flow = useChallengeFlow(
@@ -447,6 +473,7 @@ function ListeningChallengeView({
         title={CHALLENGE_TITLES.listening!}
         total={listeningQuestions.length}
         currentIndex={flow.currentIndex}
+        onBack={onBack}
       />
       <div className="flex-1 overflow-y-auto">
         <ListeningQuiz
@@ -462,10 +489,10 @@ function ListeningChallengeView({
 // --- Main Component ---
 
 export function ChallengeScreen(props: ChallengeScreenProps) {
-  const { type, onContinue } = props;
+  const { type, onBack, onContinue } = props;
 
   if (type === 'grammar' && props.questions) {
-    return <GrammarChallengeView questions={props.questions} onContinue={onContinue} />;
+    return <GrammarChallengeView questions={props.questions} onBack={onBack} onContinue={onContinue} />;
   }
 
   if (type === 'reading' && props.passage && props.readingQuestions) {
@@ -473,21 +500,22 @@ export function ChallengeScreen(props: ChallengeScreenProps) {
       <ReadingChallengeView
         passage={props.passage}
         readingQuestions={props.readingQuestions}
+        onBack={onBack}
         onContinue={onContinue}
       />
     );
   }
 
   if (type === 'vocabulary' && props.vocabQuestions) {
-    return <VocabChallengeView vocabQuestions={props.vocabQuestions} onContinue={onContinue} />;
+    return <VocabChallengeView vocabQuestions={props.vocabQuestions} onBack={onBack} onContinue={onContinue} />;
   }
 
   if (type === 'cloze' && props.clozeQuestions) {
-    return <ClozeChallengeView clozeQuestions={props.clozeQuestions} onContinue={onContinue} />;
+    return <ClozeChallengeView clozeQuestions={props.clozeQuestions} onBack={onBack} onContinue={onContinue} />;
   }
 
   if (type === 'listening' && props.listeningQuestions) {
-    return <ListeningChallengeView listeningQuestions={props.listeningQuestions} onContinue={onContinue} />;
+    return <ListeningChallengeView listeningQuestions={props.listeningQuestions} onBack={onBack} onContinue={onContinue} />;
   }
 
   return null;

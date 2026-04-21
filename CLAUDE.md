@@ -286,6 +286,7 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 - Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
 - E2E: 4 Playwright spec files, 25 tests, covering story, challenges, navigation, review, and writing
 - Run `npm run check:all` before every commit
+- For user-visible desktop changes, do not stop at `npm run check:all`: either give explicit manual test steps to validate the changed flow, or rebuild the Windows package. For Electron runtime, packaging, navigation, scroll, or other packaged-app behavior changes, prefer `npm run electron:verify` and report the output artifact paths.
 
 ## Known Limitations
 
