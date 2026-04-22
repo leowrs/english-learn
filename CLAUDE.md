@@ -30,6 +30,7 @@ npm run check:all
 # Electron
 npm run electron:dev
 npm run electron:build  # Production build (.exe)
+npm run electron:verify # Build + packaged smoke test
 ```
 
 ## Tech Stack
@@ -88,10 +89,12 @@ tools/            CLI tools (validate-content.ts)
 - **Background system:** SVG React components registered by string key in `src/assets/backgrounds/index.ts`
 - **Portrait system:** SVG components with expression props in `src/assets/portraits/index.ts`
 - **Scene transitions:** Background key stored per node in chapter JSON; tracked via React state in StoryScreen
-- **Keyboard navigation:** Space/Enter advances dialogue; 1-4 selects choices; Escape returns to menu
+- **Keyboard navigation:** Space/Enter advances dialogue; 1-4 selects choices; Escape triggers Save & Exit
 - **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz, VocabularyQuiz, ClozeQuiz, ListeningQuiz, or ReadingChallenge overlay via `useChallengeSession` hook (no screen navigation)
 - **Story persistence:** Progress saved to `storyStore` (chapterId, nodeId, visitedNodes, choicesMade, completedChapters)
+- **Story save/load UX:** StoryScreen exposes `Save & Exit`; ChapterSelectScreen shows `Continue Story` when active progress exists
 - **Chapter select:** ChapterSelectScreen shows all chapters with lock/unlock status based on completion and skill requirements
+- **Story settings routing:** Story mode can open Settings and return to the same chapter state
 - **Screen transitions:** AnimatePresence + motion.div fade transitions (300ms) on all screen changes
 - **Ending system:** Chapter 8 ending nodes display special "The End" screen with ending title, credits, and return-to-menu button
 - **Story arc (8 chapters):**
@@ -193,7 +196,7 @@ tools/            CLI tools (validate-content.ts)
 
 ### E2E Testing
 - Playwright configured in `playwright.config.ts` (Chromium desktop, auto-start dev server)
-- `e2e/story-playthrough.spec.ts` — story navigation, dialogue advancement, choice selection, Escape return
+- `e2e/story-playthrough.spec.ts` — story navigation, dialogue advancement, choice selection, Save & Exit / Continue Story, story settings return, Escape return
 - `e2e/challenge-session.spec.ts` — challenge type selection, answering, scoring, back navigation
 - `e2e/navigation.spec.ts` — all menu entries reachable, keyboard nav, empty states, achievements display
 - `e2e/review-writing.spec.ts` — review empty state, writing submission, keyboard shortcuts, menu return
@@ -260,7 +263,7 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 | Screen | Key | Action |
 |--------|-----|--------|
 | StoryScreen | Space/Enter | Advance dialogue |
-| StoryScreen | Escape | Return to menu |
+| StoryScreen | Escape | Save & Exit to menu |
 | ChoicePanel | 1-4 | Select choice |
 | GrammarQuiz | 1-4 | Select answer |
 | GrammarQuiz | Enter/Space | Continue after answering |
@@ -282,9 +285,9 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 
 ## Testing
 
-- 69 Vitest test files, 870 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
-- E2E: 4 Playwright spec files, 28 tests, covering story, challenges, navigation, review, and writing
+- 70 Vitest test files, 874 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, story save/load routing, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
+- E2E: 4 Playwright spec files, 30 tests, covering story, Save & Exit / Continue Story, story settings return, challenges, navigation, review, and writing
 - Run `npm run check:all` before every commit
 - For user-visible desktop changes, do not stop at `npm run check:all`: either give explicit manual test steps to validate the changed flow, or rebuild the Windows package. For Electron runtime, packaging, navigation, scroll, or other packaged-app behavior changes, prefer `npm run electron:verify` and report the output artifact paths.
 
@@ -296,3 +299,4 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 - E2E tests require dev server running (auto-started by Playwright config)
 - CI E2E coverage is Chromium-only
 - Listening uses SpeechSynthesis API (requires browser support, quality varies by device)
+- Story mode currently uses a single active save slot; there is no multi-slot save manager yet

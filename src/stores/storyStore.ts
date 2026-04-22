@@ -1,5 +1,6 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
+import type { StoryState } from '../types/story';
 import {
   asBoolean,
   asNonNegativeInteger,
@@ -23,6 +24,7 @@ interface StoryStoreActions {
   readonly startChapter: (chapterId: string, startNodeId: string) => void;
   readonly advanceToNode: (nodeId: string) => void;
   readonly makeChoice: (nodeId: string, choiceIndex: number, nextNodeId: string) => void;
+  readonly syncProgress: (state: StoryState) => void;
   readonly endDialogue: () => void;
   readonly resetChapter: () => void;
   readonly completeChapter: (chapterId: string) => void;
@@ -105,6 +107,15 @@ export const useStoryStore = create<StoryStoreState & StoryStoreActions>()(
             : [...state.visitedNodes, nextNodeId],
           choicesMade: { ...state.choicesMade, [nodeId]: choiceIndex },
         })),
+
+      syncProgress: (progress) =>
+        set({
+          currentChapterId: progress.currentChapterId,
+          currentNodeId: progress.currentNodeId,
+          visitedNodes: [...progress.visitedNodes],
+          choicesMade: { ...progress.choicesMade },
+          isDialogueActive: true,
+        }),
 
       endDialogue: () => set({ isDialogueActive: false }),
 

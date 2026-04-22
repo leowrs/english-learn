@@ -32,7 +32,7 @@ import type { VocabAnswerResult } from '../systems/scoring/vocabScorer';
 import type { ClozeAnswerResult } from '../systems/scoring/clozeScorer';
 import type { ListeningAnswerResult } from '../systems/scoring/listeningScorer';
 import type { ReadingAnswerResult } from '../systems/scoring/readingScorer';
-import type { ChapterData, Character } from '../types/story';
+import type { ChapterData, Character, StoryState } from '../types/story';
 import type { SkillDimension, SkillProfile } from '../types/game';
 import { usePlayerStore, type LearningHistoryEntry } from '../stores/playerStore';
 import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
@@ -45,6 +45,7 @@ export interface StoryScreenProps {
   readonly autoPlayDialogue?: boolean;
   readonly onChapterEnd: () => void;
   readonly onBack: () => void;
+  readonly onOpenSettings?: () => void;
 }
 
 type StoryPhase = 'dialogue' | 'choices' | 'challenge' | 'ended';
@@ -52,13 +53,21 @@ type StoryPhase = 'dialogue' | 'choices' | 'challenge' | 'ended';
 interface StoryResumeState {
   readonly currentChapterId: string;
   readonly currentNodeId: string;
+  readonly visitedNodes: readonly string[];
+  readonly choicesMade: Readonly<Record<string, number>>;
   readonly isDialogueActive: boolean;
 }
 
-function resolveStartNodeId(
+function resolveInitialStoryState(
   chapter: ChapterData,
   storyStore: StoryResumeState,
-): string {
+): StoryState | null {
+  const defaultStartNodeId = chapter.nodes[0]?.id ?? '';
+
+  if (!defaultStartNodeId) {
+    return null;
+  }
+
   if (
     storyStore.isDialogueActive
     && storyStore.currentChapterId === chapter.id
@@ -66,11 +75,16 @@ function resolveStartNodeId(
   ) {
     const savedNode = chapter.nodes.find((node) => node.id === storyStore.currentNodeId);
     if (savedNode) {
-      return storyStore.currentNodeId;
+      return {
+        currentChapterId: chapter.id,
+        currentNodeId: storyStore.currentNodeId,
+        visitedNodes: [...storyStore.visitedNodes],
+        choicesMade: { ...storyStore.choicesMade },
+      };
     }
   }
 
-  return chapter.nodes[0]?.id ?? '';
+  return createStoryState(chapter.id, defaultStartNodeId);
 }
 
 function resolveBackground(
@@ -107,6 +121,7 @@ export function StoryScreen({
   autoPlayDialogue = false,
   onChapterEnd,
   onBack,
+  onOpenSettings,
 }: StoryScreenProps) {
   const storyStore = useStoryStore();
   const challengeSession = useChallengeSession();
@@ -121,13 +136,22 @@ export function StoryScreen({
   const readingPassages = useReadingPassages();
   const readingQuestions = useReadingQuestions();
   const firstNodeId = chapter.nodes[0]?.id ?? '';
-  const startNodeId = useMemo(
-    () => resolveStartNodeId(chapter, {
+  const initialStoryState = useMemo(
+    () => resolveInitialStoryState(chapter, {
       currentChapterId: storyStore.currentChapterId,
       currentNodeId: storyStore.currentNodeId,
+      visitedNodes: storyStore.visitedNodes,
+      choicesMade: storyStore.choicesMade,
       isDialogueActive: storyStore.isDialogueActive,
     }),
-    [chapter, storyStore.currentChapterId, storyStore.currentNodeId, storyStore.isDialogueActive],
+    [
+      chapter,
+      storyStore.currentChapterId,
+      storyStore.currentNodeId,
+      storyStore.visitedNodes,
+      storyStore.choicesMade,
+      storyStore.isDialogueActive,
+    ],
   );
   const [currentResult, setCurrentResult] = useState<DialogueAdvanceResult | null>(null);
   const [phase, setPhase] = useState<StoryPhase>('dialogue');
@@ -146,14 +170,14 @@ export function StoryScreen({
   }, [characters]);
 
   const currentNode = currentResult?.node;
-  const currentState = currentResult?.state ?? createStoryState(chapter.id, startNodeId);
+  const currentState = currentResult?.state ?? initialStoryState ?? createStoryState(chapter.id, firstNodeId);
 
-  const initializeStory = useCallback((nodeId: string) => {
+  const initializeStory = useCallback((state: StoryState | null) => {
     prevNodeIdRef.current = undefined;
     setChallengeQuestionIndex(0);
     setChallengeCorrect(0);
 
-    if (!nodeId) {
+    if (!state?.currentNodeId) {
       setCurrentResult(null);
       setPhase('dialogue');
       setCurrentBackground('academy-hall');
@@ -161,26 +185,25 @@ export function StoryScreen({
       return;
     }
 
-    const initialState = createStoryState(chapter.id, nodeId);
-    const initialResult = advanceToNode(chapter, initialState, nodeId, skills);
+    const initialResult = advanceToNode(chapter, state, state.currentNodeId, skills);
 
     if (!initialResult) {
       setCurrentResult(null);
       setPhase('dialogue');
-      setCurrentBackground(resolveBackground(chapter.nodes, nodeId));
-      setStoryError(`Unable to load the saved story node "${nodeId}".`);
+      setCurrentBackground(resolveBackground(chapter.nodes, state.currentNodeId));
+      setStoryError(`Unable to load the saved story node "${state.currentNodeId}".`);
       return;
     }
 
     setCurrentResult(initialResult);
     setPhase(initialResult.availableChoices.length > 0 ? 'choices' : 'dialogue');
-    setCurrentBackground(resolveBackground(chapter.nodes, nodeId));
+    setCurrentBackground(resolveBackground(chapter.nodes, state.currentNodeId));
     setIsDialogueTextComplete(false);
     setStoryError(null);
   }, [chapter, skills]);
 
   useEffect(() => {
-    const initializationKey = `${chapter.id}:${startNodeId}`;
+    const initializationKey = `${chapter.id}:${initialStoryState?.currentNodeId ?? ''}:${initialStoryState?.visitedNodes.length ?? 0}:${Object.keys(initialStoryState?.choicesMade ?? {}).length}`;
 
     if (currentResult?.state.currentChapterId === chapter.id) {
       initializedStoryRef.current = initializationKey;
@@ -192,8 +215,8 @@ export function StoryScreen({
     }
 
     initializedStoryRef.current = initializationKey;
-    initializeStory(startNodeId);
-  }, [chapter.id, currentResult?.state.currentChapterId, startNodeId, storyError, initializeStory]);
+    initializeStory(initialStoryState);
+  }, [chapter.id, currentResult?.state.currentChapterId, initialStoryState, storyError, initializeStory]);
 
   const recordChallengeProgress = useCallback(({
     type,
@@ -246,17 +269,14 @@ export function StoryScreen({
     }
   }, [currentNode?.id, phase]);
 
-  // Persist progress to storyStore
+  // Persist the full dialogue state so chapter resume can restore choices and visits.
   useEffect(() => {
-    if (currentNode && currentNode.id !== prevNodeIdRef.current) {
-      prevNodeIdRef.current = currentNode.id;
-      if (storyStore.currentChapterId !== chapter.id) {
-        storyStore.startChapter(chapter.id, currentNode.id);
-      } else {
-        storyStore.advanceToNode(currentNode.id);
-      }
+    const nodeId = currentNode?.id;
+    if (currentResult && phase !== 'ended' && nodeId && nodeId !== prevNodeIdRef.current) {
+      prevNodeIdRef.current = nodeId;
+      storyStore.syncProgress(currentResult.state);
     }
-  }, [currentNode, chapter.id, storyStore]);
+  }, [currentNode, currentResult, phase, storyStore]);
 
   const speakingCharacter = currentNode?.characterId
     ? characterMap.get(currentNode.characterId)
@@ -304,7 +324,7 @@ export function StoryScreen({
       return;
     }
 
-      const nextResult = advanceNext(chapter, currentState, skills);
+    const nextResult = advanceNext(chapter, currentState, skills);
     if (nextResult) {
       playSfx(SFX_KEYS.PAGE_TURN);
       setCurrentResult(nextResult);
@@ -466,13 +486,20 @@ export function StoryScreen({
     challengeSession.completeChallenge(correct, total);
   }, [challengeReadingData.passage?.difficulty, challengeReadingData.questions, challengeSession, recordChallengeProgress]);
 
+  const handleSaveAndExit = useCallback(() => {
+    if (currentResult) {
+      storyStore.syncProgress(currentResult.state);
+    }
+    onBack();
+  }, [currentResult, onBack, storyStore]);
+
   // Keyboard navigation: Space/Enter to advance dialogue, Escape to go back
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       // Don't handle Escape during challenge — let the challenge UI handle it
       if (e.key === 'Escape' && phase !== 'challenge') {
         e.preventDefault();
-        onBack();
+        handleSaveAndExit();
         return;
       }
       if (phase === 'dialogue' && (e.key === ' ' || e.key === 'Enter')) {
@@ -482,12 +509,13 @@ export function StoryScreen({
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [phase, handleAdvance, onBack]);
+  }, [phase, handleAdvance, handleSaveAndExit]);
 
   const handleRestartChapter = useCallback(() => {
     storyStore.resetChapter();
-    initializedStoryRef.current = `${chapter.id}:${firstNodeId}`;
-    initializeStory(firstNodeId);
+    const restartState = firstNodeId ? createStoryState(chapter.id, firstNodeId) : null;
+    initializedStoryRef.current = `${chapter.id}:${firstNodeId}:1:0`;
+    initializeStory(restartState);
   }, [storyStore, initializeStory, chapter.id, firstNodeId]);
 
   if (storyError || !currentNode) {
@@ -549,17 +577,32 @@ export function StoryScreen({
 
       <CharacterDisplay characters={activeCharacters} />
 
-      <button
-        className="absolute top-4 left-4 z-50 px-3 py-1 rounded text-sm cursor-pointer"
-        style={{
-          backgroundColor: 'rgba(26, 26, 46, 0.8)',
-          color: 'var(--color-academy-muted)',
-          border: '1px solid rgba(100, 100, 100, 0.3)',
-        }}
-        onClick={onBack}
-      >
-        Menu
-      </button>
+      <div className="absolute top-4 left-4 right-4 z-50 flex items-center justify-between gap-3">
+        <button
+          className="px-3 py-1 rounded text-sm cursor-pointer"
+          style={{
+            backgroundColor: 'rgba(26, 26, 46, 0.8)',
+            color: 'var(--color-academy-muted)',
+            border: '1px solid rgba(100, 100, 100, 0.3)',
+          }}
+          onClick={handleSaveAndExit}
+        >
+          Save & Exit
+        </button>
+        {onOpenSettings && (
+          <button
+            className="px-3 py-1 rounded text-sm cursor-pointer"
+            style={{
+              backgroundColor: 'rgba(26, 26, 46, 0.8)',
+              color: 'var(--color-academy-muted)',
+              border: '1px solid rgba(100, 100, 100, 0.3)',
+            }}
+            onClick={onOpenSettings}
+          >
+            Settings
+          </button>
+        )}
+      </div>
 
       {phase === 'dialogue' && (
         <DialogueBox

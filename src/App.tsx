@@ -56,11 +56,14 @@ export function App() {
   const [currentScreen, setCurrentScreen] = useState<Screen>('main-menu');
   const [challengeMode, setChallengeMode] = useState<ChallengeMode>(null);
   const [selectedChapter, setSelectedChapter] = useState<ChapterData | null>(null);
+  const [settingsReturnScreen, setSettingsReturnScreen] = useState<Screen>('main-menu');
 
   const { dailyQuests, setQuests, streakDays, todayCheckedIn, lastCheckInDate, checkIn, setStreak } = useQuestStore();
   const playerLevel = usePlayerStore((s) => s.profile.level);
   const skills = usePlayerStore((s) => s.skills);
   const completedChapters = useStoryStore((s) => s.completedChapters);
+  const currentStoryChapterId = useStoryStore((s) => s.currentChapterId);
+  const isStoryActive = useStoryStore((s) => s.isDialogueActive);
   const dueToday = useSrsStore((s) => s.stats.dueToday);
   const recentPerformance = usePlayerStore((s) => s.recentPerformance);
   const learningHistory = usePlayerStore((s) => s.learningHistory);
@@ -217,6 +220,24 @@ export function App() {
     setSelectedChapter(null);
   }, []);
 
+  const openSettings = useCallback((returnScreen: Screen) => {
+    setSettingsReturnScreen(returnScreen);
+    setCurrentScreen('settings');
+  }, []);
+
+  const handleMainMenuNavigate = useCallback((screen: Screen) => {
+    if (screen === 'settings') {
+      openSettings('main-menu');
+      return;
+    }
+
+    setCurrentScreen(screen);
+  }, [openSettings]);
+
+  const handleSettingsBack = useCallback(() => {
+    setCurrentScreen(settingsReturnScreen);
+  }, [settingsReturnScreen]);
+
   const openChallenge = useCallback((mode: ChallengeMode) => {
     setChallengeMode(mode);
     setCurrentScreen('challenge');
@@ -231,6 +252,25 @@ export function App() {
     setSelectedChapter(chapter);
     setCurrentScreen('story');
   }, []);
+
+  const activeStoryChapter = useMemo(() => {
+    if (!isStoryActive || !currentStoryChapterId) {
+      return null;
+    }
+
+    return storyContent.chapters.find((item) => item.id === currentStoryChapterId)
+      ?? (shouldUseFallbackContent && FALLBACK_CHAPTER.id === currentStoryChapterId ? FALLBACK_CHAPTER : null);
+  }, [currentStoryChapterId, isStoryActive, shouldUseFallbackContent, storyContent.chapters]);
+
+  const handleContinueStory = useCallback(() => {
+    if (!activeStoryChapter) {
+      setCurrentScreen('chapter-select');
+      return;
+    }
+
+    setSelectedChapter(activeStoryChapter);
+    setCurrentScreen('story');
+  }, [activeStoryChapter]);
 
   // Pick a random reading passage for the challenge
   const readingPassageForChallenge = useMemo(() => {
@@ -343,7 +383,7 @@ export function App() {
           >
             {currentScreen === 'main-menu' && (
               <MainMenuScreen
-                onNavigate={setCurrentScreen}
+                onNavigate={handleMainMenuNavigate}
                 streakDays={streakDays}
                 dailyQuests={dailyQuests}
                 dueToday={dueToday}
@@ -366,6 +406,7 @@ export function App() {
                 autoPlayDialogue={autoPlayDialogue}
                 onChapterEnd={goBack}
                 onBack={goBack}
+                onOpenSettings={() => openSettings('story')}
               />
             )}
             {currentScreen === 'chapter-select' && (
@@ -374,6 +415,8 @@ export function App() {
                 completedChapters={completedChapters}
                 skills={skills}
                 onSelectChapter={handleSelectChapter}
+                activeStoryChapter={activeStoryChapter}
+                onContinueStory={activeStoryChapter ? handleContinueStory : undefined}
                 onBack={goBack}
               />
             )}
@@ -441,7 +484,7 @@ export function App() {
                 onBack={goBack}
               />
             )}
-            {currentScreen === 'settings' && <SettingsScreen onBack={goBack} />}
+            {currentScreen === 'settings' && <SettingsScreen onBack={handleSettingsBack} />}
             {currentScreen === 'stats' && <StatsScreen onBack={goBack} />}
           </motion.div>
         </AnimatePresence>

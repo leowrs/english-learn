@@ -79,4 +79,50 @@ test.describe('Story Playthrough', () => {
     // Should be back at main menu
     await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 5_000 });
   });
+
+  test('can open settings from story mode and return to the same story', async ({ page }) => {
+    await page.getByText('Story Chapters').click();
+    await page.getByTestId('chapter-card').first().click();
+    const dialogueBox = page.getByTestId('dialogue-box');
+    const dialogueText = page.locator('[data-testid="dialogue-box"] [aria-live="polite"]');
+    await expect(dialogueBox).toBeVisible({ timeout: 5_000 });
+    await dialogueBox.click();
+
+    const storyText = await dialogueText.textContent();
+
+    await page.getByRole('button', { name: 'Settings' }).click();
+    await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible({ timeout: 5_000 });
+
+    await page.getByRole('button', { name: /Back to Menu/i }).click();
+    await expect(dialogueBox).toBeVisible({ timeout: 5_000 });
+    await dialogueBox.click();
+    await expect(dialogueText).toContainText(storyText ?? '');
+  });
+
+  test('can save and continue a story from the chapter select screen', async ({ page }) => {
+    await page.getByText('Story Chapters').click();
+    await page.getByTestId('chapter-card').first().click();
+    const dialogueBox = page.getByTestId('dialogue-box');
+    const dialogueText = page.locator('[data-testid="dialogue-box"] [aria-live="polite"]');
+    await expect(dialogueBox).toBeVisible({ timeout: 5_000 });
+    await dialogueBox.click();
+
+    const initialText = (await dialogueText.textContent()) ?? '';
+
+    await page.keyboard.press('Space');
+    await expect.poll(async () => (await dialogueText.textContent()) ?? '').not.toBe(initialText);
+    await dialogueBox.click();
+
+    const resumedText = (await dialogueText.textContent()) ?? initialText;
+    expect(resumedText).not.toBe(initialText);
+
+    await page.getByRole('button', { name: 'Save & Exit' }).click();
+    await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 5_000 });
+
+    await page.getByText('Story Chapters').click();
+    await page.getByRole('button', { name: 'Continue Story' }).click();
+    await expect(dialogueBox).toBeVisible({ timeout: 5_000 });
+    await dialogueBox.click();
+    await expect(dialogueText).toContainText(resumedText);
+  });
 });

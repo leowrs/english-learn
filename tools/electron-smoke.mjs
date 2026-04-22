@@ -49,7 +49,8 @@ try {
   assertContentCounts(menuText);
 
   await window.getByRole('button', { name: /Story Chapters/i }).click();
-  await window.getByText(/Chapter 1:/i).waitFor({ timeout: 10000 });
+  await window.getByRole('heading', { name: 'Story Chapters' }).waitFor({ timeout: 10000 });
+  await window.getByTestId('chapter-card').first().waitFor({ timeout: 10000 });
   await window.getByRole('button', { name: /Back to Menu/i }).click();
   await window.getByRole('button', { name: /Challenge Arena/i }).click();
   await window.getByText('Grammar Quiz').waitFor({ timeout: 10000 });

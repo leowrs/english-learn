@@ -55,7 +55,7 @@ test.describe('Global Navigation', () => {
 
   test('profile screen Escape returns to menu', async ({ page }) => {
     await page.getByText('Scholar Profile').click();
-    await page.waitForTimeout(500);
+    await expect(page.getByText(/^Level \d+$/)).toBeVisible({ timeout: 5_000 });
     await page.keyboard.press('Escape');
     await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 5_000 });
   });

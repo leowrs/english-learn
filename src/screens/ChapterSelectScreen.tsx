@@ -13,6 +13,8 @@ export interface ChapterSelectScreenProps {
   readonly completedChapters: readonly string[];
   readonly skills: SkillProfile;
   readonly onSelectChapter: (chapter: ChapterData) => void;
+  readonly activeStoryChapter?: ChapterData | null;
+  readonly onContinueStory?: () => void;
   readonly onBack: () => void;
 }
 
@@ -44,6 +46,8 @@ export function ChapterSelectScreen({
   completedChapters,
   skills,
   onSelectChapter,
+  activeStoryChapter,
+  onContinueStory,
   onBack,
 }: ChapterSelectScreenProps) {
   const sortedChapters = [...chapters].sort((a, b) => a.number - b.number);
@@ -72,6 +76,30 @@ export function ChapterSelectScreen({
       </motion.p>
 
       <div className="flex flex-col gap-3 w-full max-w-md mb-6">
+        {activeStoryChapter && onContinueStory && (
+          <motion.button
+            type="button"
+            className="px-6 py-4 rounded-lg text-left cursor-pointer"
+            style={{
+              backgroundColor: 'var(--color-academy-surface)',
+              borderLeft: '3px solid var(--color-academy-success)',
+            }}
+            initial={{ opacity: 0, x: -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            whileHover={{ scale: 1.02 }}
+            onClick={() => {
+              playSfx(SFX_KEYS.BUTTON_CLICK);
+              onContinueStory();
+            }}
+          >
+            <div className="font-semibold" style={{ color: 'var(--color-academy-text)' }}>
+              Continue Story
+            </div>
+            <div className="text-sm" style={{ color: 'var(--color-academy-muted)' }}>
+              Resume Chapter {activeStoryChapter.number}: {activeStoryChapter.title}
+            </div>
+          </motion.button>
+        )}
         {sortedChapters.map((chapter, index) => {
           const isCompleted = completedChapters.includes(chapter.id);
           const unlocked = isChapterUnlocked(chapter, skills, completedChapters, sortedChapters);

@@ -68,8 +68,24 @@ vi.mock('../../src/components/story/DialogueBox', () => ({
 }));
 
 vi.mock('../../src/components/story/ChoicePanel', () => ({
-  ChoicePanel: ({ choices }: { choices: readonly { text: string }[] }) => (
-    <div data-testid="choice-panel">{choices.map((choice) => choice.text).join(', ')}</div>
+  ChoicePanel: ({
+    choices,
+    onChoose,
+  }: {
+    readonly choices: readonly { text: string }[];
+    readonly onChoose: (index: number) => void;
+  }) => (
+    <div data-testid="choice-panel">
+      {choices.map((choice, index) => (
+        <button
+          key={`${choice.text}-${index}`}
+          data-testid="choice-option"
+          onClick={() => onChoose(index)}
+        >
+          {choice.text}
+        </button>
+      ))}
+    </div>
   ),
 }));
 
@@ -227,6 +243,36 @@ const grammarChallengeChapter: ChapterData = {
       id: 'after-challenge',
       characterId: 'mentor',
       text: 'You passed the test.',
+    },
+  ],
+};
+
+const branchingChapter: ChapterData = {
+  id: 'chapter-choice',
+  number: 1,
+  title: 'Choice Chapter',
+  titleZh: '分支章节',
+  requiredSkills: {},
+  characters: ['mentor'],
+  nodes: [
+    {
+      id: 'choice-node',
+      characterId: 'mentor',
+      text: 'Choose your path.',
+      choices: [
+        { text: 'Path A', nextNodeId: 'path-a' },
+        { text: 'Path B', nextNodeId: 'path-b' },
+      ],
+    },
+    {
+      id: 'path-a',
+      characterId: 'mentor',
+      text: 'You chose path A.',
+    },
+    {
+      id: 'path-b',
+      characterId: 'mentor',
+      text: 'You chose path B.',
     },
   ],
 };
@@ -451,5 +497,49 @@ describe('StoryScreen', () => {
     }));
     expect(playerStore.addXp).toHaveBeenCalledWith(12);
     expect(playerStore.addSkillXp).toHaveBeenCalledWith('grammar', 6);
+  });
+
+  it('syncs branching progress into the story store after making a choice', () => {
+    render(
+      <StoryScreen
+        chapter={branchingChapter}
+        characters={characters}
+        skills={skills}
+        onChapterEnd={vi.fn()}
+        onBack={vi.fn()}
+      />,
+    );
+
+    fireEvent.click(screen.getAllByTestId('choice-option')[0]!);
+
+    expect(useStoryStore.getState()).toMatchObject({
+      currentChapterId: 'chapter-choice',
+      currentNodeId: 'path-a',
+      choicesMade: { 'choice-node': 0 },
+      visitedNodes: ['choice-node', 'path-a'],
+      isDialogueActive: true,
+    });
+  });
+
+  it('renders save and settings controls for story mode', () => {
+    const onBack = vi.fn();
+    const onOpenSettings = vi.fn();
+
+    render(
+      <StoryScreen
+        chapter={autoPlayChapter}
+        characters={characters}
+        skills={skills}
+        onChapterEnd={vi.fn()}
+        onBack={onBack}
+        onOpenSettings={onOpenSettings}
+      />,
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: 'Save & Exit' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Settings' }));
+
+    expect(onBack).toHaveBeenCalledTimes(1);
+    expect(onOpenSettings).toHaveBeenCalledTimes(1);
   });
 });
