@@ -3,7 +3,8 @@
  */
 
 import { create } from 'zustand';
-import { persist, createJSONStorage } from 'zustand/middleware';
+import { persist } from 'zustand/middleware';
+import { asStringArray, createVersionedStorage, isRecord, uniqueStrings } from './persistUtils';
 
 export interface AchievementNotification {
   readonly id: string;
@@ -21,6 +22,34 @@ interface AchievementStoreActions {
   readonly unlockAchievement: (notification: AchievementNotification) => void;
   readonly dismissNotification: () => void;
   readonly clearNotifications: () => void;
+}
+
+type AchievementStore = AchievementStoreState & AchievementStoreActions;
+type AchievementPersistedState = Pick<AchievementStoreState, 'unlockedIds'>;
+
+const ACHIEVEMENT_STORE_VERSION = 1;
+const DEFAULT_ACHIEVEMENT_PERSISTED_STATE: AchievementPersistedState = {
+  unlockedIds: [],
+};
+
+function normalizeAchievementPersistedState(value: unknown): AchievementPersistedState {
+  if (!isRecord(value)) {
+    return DEFAULT_ACHIEVEMENT_PERSISTED_STATE;
+  }
+
+  return {
+    unlockedIds: uniqueStrings(asStringArray(value.unlockedIds)),
+  };
+}
+
+function mergeAchievementState(
+  persistedState: unknown,
+  currentState: AchievementStore,
+): AchievementStore {
+  return {
+    ...currentState,
+    ...normalizeAchievementPersistedState(persistedState),
+  };
 }
 
 export const useAchievementStore = create<AchievementStoreState & AchievementStoreActions>()(
@@ -48,10 +77,13 @@ export const useAchievementStore = create<AchievementStoreState & AchievementSto
     }),
     {
       name: 'wkc-achievement-store',
-      storage: createJSONStorage(() => localStorage),
-      partialize: (state) => ({
+      version: ACHIEVEMENT_STORE_VERSION,
+      storage: createVersionedStorage<AchievementPersistedState>(),
+      partialize: (state): AchievementPersistedState => ({
         unlockedIds: state.unlockedIds,
       }),
+      migrate: (persistedState) => normalizeAchievementPersistedState(persistedState),
+      merge: (persistedState, currentState) => mergeAchievementState(persistedState, currentState),
     },
   ),
 );

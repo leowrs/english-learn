@@ -1,8 +1,17 @@
 import { create } from 'zustand';
-import { persist, createJSONStorage } from 'zustand/middleware';
+import { persist } from 'zustand/middleware';
 import type { AcademyRank, SkillDimension, SkillProfile, SkillState, PlayerProfile } from '../types/game';
 import { RANK_THRESHOLDS } from '../types/game';
 import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
+import {
+  asNonNegativeInteger,
+  asNullableString,
+  asNumber,
+  asString,
+  asStringArray,
+  createVersionedStorage,
+  isRecord,
+} from './persistUtils';
 
 /** A single learning history entry for stats tracking. */
 export interface LearningHistoryEntry {
@@ -16,6 +25,8 @@ export interface LearningHistoryEntry {
 
 const MAX_PERFORMANCE_RECORDS = 100;
 const MAX_LEARNING_HISTORY = 500;
+const XP_PER_LEVEL = 500;
+const PLAYER_STORE_VERSION = 1;
 
 interface PlayerStoreState {
   readonly profile: PlayerProfile;
@@ -35,16 +46,26 @@ interface PlayerStoreActions {
   readonly recordLearning: (entry: LearningHistoryEntry) => void;
 }
 
-const DEFAULT_SKILL: SkillState = { level: 1, xp: 0, maxXp: 100 };
+type PlayerStore = PlayerStoreState & PlayerStoreActions;
+type PlayerPersistedState = Pick<
+  PlayerStoreState,
+  'profile' | 'skills' | 'rank' | 'recentPerformance' | 'learningHistory'
+>;
 
-const DEFAULT_SKILLS: SkillProfile = {
-  hearing: DEFAULT_SKILL,
-  reading: DEFAULT_SKILL,
-  grammar: DEFAULT_SKILL,
-  lexicon: DEFAULT_SKILL,
-  expression: DEFAULT_SKILL,
-  synthesis: DEFAULT_SKILL,
-};
+function createDefaultSkillState(): SkillState {
+  return { level: 1, xp: 0, maxXp: 100 };
+}
+
+function createDefaultSkills(): SkillProfile {
+  return {
+    hearing: createDefaultSkillState(),
+    reading: createDefaultSkillState(),
+    grammar: createDefaultSkillState(),
+    lexicon: createDefaultSkillState(),
+    expression: createDefaultSkillState(),
+    synthesis: createDefaultSkillState(),
+  };
+}
 
 const DEFAULT_PROFILE: PlayerProfile = {
   id: 'default_user',
@@ -55,6 +76,14 @@ const DEFAULT_PROFILE: PlayerProfile = {
   streakDays: 0,
   lastLoginDate: null,
   createdAt: new Date().toISOString(),
+};
+
+const DEFAULT_PLAYER_PERSISTED_STATE: PlayerPersistedState = {
+  profile: DEFAULT_PROFILE,
+  skills: createDefaultSkills(),
+  rank: 'novice',
+  recentPerformance: [],
+  learningHistory: [],
 };
 
 function calculateRank(level: number): AcademyRank {
@@ -71,6 +100,141 @@ function getMaxXpForLevel(level: number): number {
   return 100 * level;
 }
 
+function normalizeSkillState(value: unknown): SkillState {
+  if (!isRecord(value)) {
+    return createDefaultSkillState();
+  }
+
+  const level = Math.max(1, asNonNegativeInteger(value.level, 1));
+  const xp = asNonNegativeInteger(value.xp, 0);
+
+  return {
+    level,
+    xp,
+    maxXp: Math.max(getMaxXpForLevel(level), asNonNegativeInteger(value.maxXp, getMaxXpForLevel(level))),
+  };
+}
+
+function normalizeSkills(value: unknown): SkillProfile {
+  const raw = isRecord(value) ? value : {};
+
+  return {
+    hearing: normalizeSkillState(raw.hearing),
+    reading: normalizeSkillState(raw.reading),
+    grammar: normalizeSkillState(raw.grammar),
+    lexicon: normalizeSkillState(raw.lexicon),
+    expression: normalizeSkillState(raw.expression),
+    synthesis: normalizeSkillState(raw.synthesis),
+  };
+}
+
+function normalizeLearningType(value: unknown): LearningHistoryEntry['type'] {
+  switch (value) {
+    case 'grammar':
+    case 'reading':
+    case 'vocabulary':
+    case 'cloze':
+    case 'writing':
+    case 'review':
+    case 'listening':
+      return value;
+    default:
+      return 'grammar';
+  }
+}
+
+function normalizePerformanceRecords(value: unknown): readonly PerformanceRecord[] {
+  if (!Array.isArray(value)) {
+    return [];
+  }
+
+  const normalized: PerformanceRecord[] = [];
+
+  for (const entry of value) {
+    if (!isRecord(entry) || typeof entry.isCorrect !== 'boolean') {
+      continue;
+    }
+
+    normalized.push({
+      isCorrect: entry.isCorrect,
+      difficulty: Math.min(5, Math.max(1, asNumber(entry.difficulty, 3))),
+      timestamp: asNumber(entry.timestamp, 0),
+      tags: asStringArray(entry.tags),
+    });
+  }
+
+  return normalized.slice(-MAX_PERFORMANCE_RECORDS);
+}
+
+function normalizeLearningHistory(value: unknown): readonly LearningHistoryEntry[] {
+  if (!Array.isArray(value)) {
+    return [];
+  }
+
+  const normalized: LearningHistoryEntry[] = [];
+
+  for (const entry of value) {
+    if (!isRecord(entry) || typeof entry.date !== 'string' || typeof entry.correct !== 'boolean') {
+      continue;
+    }
+
+    normalized.push({
+      date: entry.date,
+      type: normalizeLearningType(entry.type),
+      correct: entry.correct,
+      tags: asStringArray(entry.tags),
+      difficulty: Math.min(5, Math.max(1, asNumber(entry.difficulty, 1))),
+      score: asNumber(entry.score, 0),
+    });
+  }
+
+  return normalized.slice(-MAX_LEARNING_HISTORY);
+}
+
+function normalizeProfile(value: unknown): PlayerProfile {
+  if (!isRecord(value)) {
+    return DEFAULT_PLAYER_PERSISTED_STATE.profile;
+  }
+
+  const level = Math.max(1, asNonNegativeInteger(value.level, DEFAULT_PROFILE.level));
+  const xp = asNonNegativeInteger(value.xp, DEFAULT_PROFILE.xp) % XP_PER_LEVEL;
+  const minimumTotalXp = (level - 1) * XP_PER_LEVEL + xp;
+
+  return {
+    ...DEFAULT_PROFILE,
+    id: asString(value.id, DEFAULT_PROFILE.id),
+    name: asString(value.name, DEFAULT_PROFILE.name),
+    level,
+    xp,
+    totalXp: Math.max(minimumTotalXp, asNonNegativeInteger(value.totalXp, minimumTotalXp)),
+    streakDays: asNonNegativeInteger(value.streakDays, DEFAULT_PROFILE.streakDays),
+    lastLoginDate: asNullableString(value.lastLoginDate, DEFAULT_PROFILE.lastLoginDate),
+    createdAt: asString(value.createdAt, DEFAULT_PROFILE.createdAt),
+  };
+}
+
+function normalizePlayerPersistedState(value: unknown): PlayerPersistedState {
+  const raw = isRecord(value) ? value : {};
+  const profile = normalizeProfile(raw.profile);
+
+  return {
+    profile,
+    skills: normalizeSkills(raw.skills),
+    rank: calculateRank(profile.level),
+    recentPerformance: normalizePerformanceRecords(raw.recentPerformance),
+    learningHistory: normalizeLearningHistory(raw.learningHistory),
+  };
+}
+
+function mergePlayerState(persistedState: unknown, currentState: PlayerStore): PlayerStore {
+  const normalized = normalizePlayerPersistedState(persistedState);
+
+  return {
+    ...currentState,
+    ...normalized,
+  };
+}
+
 function levelUpSkill(skill: SkillState, xpToAdd: number): SkillState {
   let { level, xp, maxXp } = skill;
   xp += xpToAdd;
@@ -84,71 +248,74 @@ function levelUpSkill(skill: SkillState, xpToAdd: number): SkillState {
 
 export const usePlayerStore = create<PlayerStoreState & PlayerStoreActions>()(
   persist(
-  (set) => ({
-  profile: DEFAULT_PROFILE,
-  skills: DEFAULT_SKILLS,
-  rank: 'novice',
-  recentPerformance: [],
-  learningHistory: [],
+    (set) => ({
+      profile: DEFAULT_PROFILE,
+      skills: createDefaultSkills(),
+      rank: 'novice',
+      recentPerformance: [],
+      learningHistory: [],
 
-  setProfile: (profile) =>
-    set({ profile, rank: calculateRank(profile.level) }),
+      setProfile: (profile) =>
+        set({ profile, rank: calculateRank(profile.level) }),
 
-  addXp: (amount) =>
-    set((state) => {
-      const newXp = state.profile.xp + amount;
-      const newTotalXp = state.profile.totalXp + amount;
-      const xpPerLevel = 500;
-      const newLevel = Math.floor(newTotalXp / xpPerLevel) + 1;
-      return {
-        profile: {
-          ...state.profile,
-          xp: newXp % xpPerLevel,
-          totalXp: newTotalXp,
-          level: newLevel,
-        },
-        rank: calculateRank(newLevel),
-      };
+      addXp: (amount) =>
+        set((state) => {
+          const newXp = state.profile.xp + amount;
+          const newTotalXp = state.profile.totalXp + amount;
+          const newLevel = Math.floor(newTotalXp / XP_PER_LEVEL) + 1;
+
+          return {
+            profile: {
+              ...state.profile,
+              xp: newXp % XP_PER_LEVEL,
+              totalXp: newTotalXp,
+              level: newLevel,
+            },
+            rank: calculateRank(newLevel),
+          };
+        }),
+
+      addSkillXp: (dimension, amount) =>
+        set((state) => ({
+          skills: {
+            ...state.skills,
+            [dimension]: levelUpSkill(state.skills[dimension], amount),
+          },
+        })),
+
+      updateStreak: (days) =>
+        set((state) => ({
+          profile: { ...state.profile, streakDays: days },
+        })),
+
+      setLastLoginDate: (date) =>
+        set((state) => ({
+          profile: { ...state.profile, lastLoginDate: date },
+        })),
+
+      recordPerformance: (record) =>
+        set((state) => ({
+          recentPerformance: [...state.recentPerformance, record].slice(-MAX_PERFORMANCE_RECORDS),
+        })),
+
+      recordLearning: (entry) =>
+        set((state) => ({
+          learningHistory: [...state.learningHistory, entry].slice(-MAX_LEARNING_HISTORY),
+        })),
     }),
-
-  addSkillXp: (dimension, amount) =>
-    set((state) => ({
-      skills: {
-        ...state.skills,
-        [dimension]: levelUpSkill(state.skills[dimension], amount),
-      },
-    })),
-
-  updateStreak: (days) =>
-    set((state) => ({
-      profile: { ...state.profile, streakDays: days },
-    })),
-
-  setLastLoginDate: (date) =>
-    set((state) => ({
-      profile: { ...state.profile, lastLoginDate: date },
-    })),
-
-  recordPerformance: (record) =>
-    set((state) => ({
-      recentPerformance: [...state.recentPerformance, record].slice(-MAX_PERFORMANCE_RECORDS),
-    })),
-
-  recordLearning: (entry) =>
-    set((state) => ({
-      learningHistory: [...state.learningHistory, entry].slice(-MAX_LEARNING_HISTORY),
-    })),
-}),
     {
       name: 'wkc-player-store',
-      storage: createJSONStorage(() => localStorage),
-      partialize: (state) => ({
+      version: PLAYER_STORE_VERSION,
+      storage: createVersionedStorage<PlayerPersistedState>(),
+      partialize: (state): PlayerPersistedState => ({
         profile: state.profile,
         skills: state.skills,
         rank: state.rank,
         recentPerformance: state.recentPerformance,
         learningHistory: state.learningHistory,
       }),
+      migrate: (persistedState) => normalizePlayerPersistedState(persistedState),
+      merge: (persistedState, currentState) => mergePlayerState(persistedState, currentState),
     },
   ),
 );

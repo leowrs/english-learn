@@ -1,5 +1,14 @@
 import { create } from 'zustand';
-import { persist, createJSONStorage } from 'zustand/middleware';
+import { persist } from 'zustand/middleware';
+import {
+  asBoolean,
+  asNonNegativeInteger,
+  asString,
+  asStringArray,
+  createVersionedStorage,
+  isRecord,
+  uniqueStrings,
+} from './persistUtils';
 
 interface StoryStoreState {
   readonly currentChapterId: string;
@@ -19,62 +28,107 @@ interface StoryStoreActions {
   readonly completeChapter: (chapterId: string) => void;
 }
 
-export const useStoryStore = create<StoryStoreState & StoryStoreActions>()(
-  persist(
-  (set) => ({
+type StoryStore = StoryStoreState & StoryStoreActions;
+type StoryPersistedState = StoryStoreState;
+
+const STORY_STORE_VERSION = 1;
+const DEFAULT_STORY_STATE: StoryPersistedState = {
   currentChapterId: '',
   currentNodeId: '',
   visitedNodes: [],
   choicesMade: {},
   isDialogueActive: false,
   completedChapters: [],
+};
 
-  startChapter: (chapterId, startNodeId) =>
-    set({
-      currentChapterId: chapterId,
-      currentNodeId: startNodeId,
-      visitedNodes: [startNodeId],
-      choicesMade: {},
-      isDialogueActive: true,
+function normalizeChoicesMade(value: unknown): Readonly<Record<string, number>> {
+  if (!isRecord(value)) {
+    return {};
+  }
+
+  return Object.fromEntries(
+    Object.entries(value)
+      .filter(([, choiceIndex]) => typeof choiceIndex === 'number' && Number.isFinite(choiceIndex))
+      .map(([nodeId, choiceIndex]) => [nodeId, asNonNegativeInteger(choiceIndex, 0)]),
+  );
+}
+
+function normalizeStoryPersistedState(value: unknown): StoryPersistedState {
+  if (!isRecord(value)) {
+    return DEFAULT_STORY_STATE;
+  }
+
+  return {
+    currentChapterId: asString(value.currentChapterId, DEFAULT_STORY_STATE.currentChapterId),
+    currentNodeId: asString(value.currentNodeId, DEFAULT_STORY_STATE.currentNodeId),
+    visitedNodes: uniqueStrings(asStringArray(value.visitedNodes)),
+    choicesMade: normalizeChoicesMade(value.choicesMade),
+    isDialogueActive: asBoolean(value.isDialogueActive, DEFAULT_STORY_STATE.isDialogueActive),
+    completedChapters: uniqueStrings(asStringArray(value.completedChapters)),
+  };
+}
+
+function mergeStoryState(persistedState: unknown, currentState: StoryStore): StoryStore {
+  return {
+    ...currentState,
+    ...normalizeStoryPersistedState(persistedState),
+  };
+}
+
+export const useStoryStore = create<StoryStoreState & StoryStoreActions>()(
+  persist(
+    (set) => ({
+      ...DEFAULT_STORY_STATE,
+
+      startChapter: (chapterId, startNodeId) =>
+        set({
+          currentChapterId: chapterId,
+          currentNodeId: startNodeId,
+          visitedNodes: [startNodeId],
+          choicesMade: {},
+          isDialogueActive: true,
+        }),
+
+      advanceToNode: (nodeId) =>
+        set((state) => ({
+          currentNodeId: nodeId,
+          visitedNodes: state.visitedNodes.includes(nodeId)
+            ? state.visitedNodes
+            : [...state.visitedNodes, nodeId],
+        })),
+
+      makeChoice: (nodeId, choiceIndex, nextNodeId) =>
+        set((state) => ({
+          currentNodeId: nextNodeId,
+          visitedNodes: state.visitedNodes.includes(nextNodeId)
+            ? state.visitedNodes
+            : [...state.visitedNodes, nextNodeId],
+          choicesMade: { ...state.choicesMade, [nodeId]: choiceIndex },
+        })),
+
+      endDialogue: () => set({ isDialogueActive: false }),
+
+      resetChapter: () =>
+        set({
+          currentNodeId: '',
+          visitedNodes: [],
+          choicesMade: {},
+          isDialogueActive: false,
+        }),
+
+      completeChapter: (chapterId) =>
+        set((state) => ({
+          completedChapters: state.completedChapters.includes(chapterId)
+            ? state.completedChapters
+            : [...state.completedChapters, chapterId],
+        })),
     }),
-
-  advanceToNode: (nodeId) =>
-    set((state) => ({
-      currentNodeId: nodeId,
-      visitedNodes: state.visitedNodes.includes(nodeId)
-        ? state.visitedNodes
-        : [...state.visitedNodes, nodeId],
-    })),
-
-  makeChoice: (nodeId, choiceIndex, nextNodeId) =>
-    set((state) => ({
-      currentNodeId: nextNodeId,
-      visitedNodes: state.visitedNodes.includes(nextNodeId)
-        ? state.visitedNodes
-        : [...state.visitedNodes, nextNodeId],
-      choicesMade: { ...state.choicesMade, [nodeId]: choiceIndex },
-    })),
-
-  endDialogue: () => set({ isDialogueActive: false }),
-
-  resetChapter: () =>
-    set({
-      currentNodeId: '',
-      visitedNodes: [],
-      choicesMade: {},
-      isDialogueActive: false,
-    }),
-
-  completeChapter: (chapterId) =>
-    set((state) => ({
-      completedChapters: state.completedChapters.includes(chapterId)
-        ? state.completedChapters
-        : [...state.completedChapters, chapterId],
-    })),
-}),
     {
       name: 'wkc-story-store',
-      storage: createJSONStorage(() => localStorage),
+      version: STORY_STORE_VERSION,
+      storage: createVersionedStorage<StoryPersistedState>(),
+      migrate: (persistedState) => normalizeStoryPersistedState(persistedState),
+      merge: (persistedState, currentState) => mergeStoryState(persistedState, currentState),
     },
   ),
 );

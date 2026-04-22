@@ -1,5 +1,12 @@
 import { create } from 'zustand';
-import { persist, createJSONStorage } from 'zustand/middleware';
+import { persist } from 'zustand/middleware';
+import {
+  asBoolean,
+  asNumber,
+  clamp,
+  createVersionedStorage,
+  isRecord,
+} from './persistUtils';
 
 interface SettingsStoreState {
   readonly musicVolume: number;
@@ -19,26 +26,84 @@ interface SettingsStoreActions {
   readonly setAutoPlayDialogue: (auto: boolean) => void;
 }
 
-export const useSettingsStore = create<SettingsStoreState & SettingsStoreActions>()(
-  persist(
-  (set) => ({
+type SettingsStore = SettingsStoreState & SettingsStoreActions;
+type SettingsPersistedState = SettingsStoreState;
+
+const SETTINGS_STORE_VERSION = 1;
+const DEFAULT_SETTINGS_STATE: SettingsPersistedState = {
   musicVolume: 0.7,
   sfxVolume: 0.8,
   textSpeed: 'normal',
   language: 'zh',
   dailyNewWordLimit: 20,
   autoPlayDialogue: false,
+};
 
-  setMusicVolume: (volume) => set({ musicVolume: Math.max(0, Math.min(1, volume)) }),
-  setSfxVolume: (volume) => set({ sfxVolume: Math.max(0, Math.min(1, volume)) }),
-  setTextSpeed: (speed) => set({ textSpeed: speed }),
-  setLanguage: (lang) => set({ language: lang }),
-  setDailyNewWordLimit: (limit) => set({ dailyNewWordLimit: Math.max(5, Math.min(50, limit)) }),
-  setAutoPlayDialogue: (auto) => set({ autoPlayDialogue: auto }),
-}),
+function normalizeTextSpeed(value: unknown): SettingsStoreState['textSpeed'] {
+  switch (value) {
+    case 'slow':
+    case 'normal':
+    case 'fast':
+    case 'instant':
+      return value;
+    default:
+      return DEFAULT_SETTINGS_STATE.textSpeed;
+  }
+}
+
+function normalizeLanguage(value: unknown): SettingsStoreState['language'] {
+  switch (value) {
+    case 'zh':
+    case 'en':
+      return value;
+    default:
+      return DEFAULT_SETTINGS_STATE.language;
+  }
+}
+
+function normalizeSettingsPersistedState(value: unknown): SettingsPersistedState {
+  if (!isRecord(value)) {
+    return DEFAULT_SETTINGS_STATE;
+  }
+
+  return {
+    musicVolume: clamp(asNumber(value.musicVolume, DEFAULT_SETTINGS_STATE.musicVolume), 0, 1),
+    sfxVolume: clamp(asNumber(value.sfxVolume, DEFAULT_SETTINGS_STATE.sfxVolume), 0, 1),
+    textSpeed: normalizeTextSpeed(value.textSpeed),
+    language: normalizeLanguage(value.language),
+    dailyNewWordLimit: clamp(Math.floor(asNumber(value.dailyNewWordLimit, DEFAULT_SETTINGS_STATE.dailyNewWordLimit)), 5, 50),
+    autoPlayDialogue: asBoolean(value.autoPlayDialogue, DEFAULT_SETTINGS_STATE.autoPlayDialogue),
+  };
+}
+
+function mergeSettingsState(
+  persistedState: unknown,
+  currentState: SettingsStore,
+): SettingsStore {
+  return {
+    ...currentState,
+    ...normalizeSettingsPersistedState(persistedState),
+  };
+}
+
+export const useSettingsStore = create<SettingsStoreState & SettingsStoreActions>()(
+  persist(
+    (set) => ({
+      ...DEFAULT_SETTINGS_STATE,
+
+      setMusicVolume: (volume) => set({ musicVolume: clamp(volume, 0, 1) }),
+      setSfxVolume: (volume) => set({ sfxVolume: clamp(volume, 0, 1) }),
+      setTextSpeed: (speed) => set({ textSpeed: speed }),
+      setLanguage: (lang) => set({ language: lang }),
+      setDailyNewWordLimit: (limit) => set({ dailyNewWordLimit: clamp(limit, 5, 50) }),
+      setAutoPlayDialogue: (auto) => set({ autoPlayDialogue: auto }),
+    }),
     {
       name: 'wkc-settings-store',
-      storage: createJSONStorage(() => localStorage),
+      version: SETTINGS_STORE_VERSION,
+      storage: createVersionedStorage<SettingsPersistedState>(),
+      migrate: (persistedState) => normalizeSettingsPersistedState(persistedState),
+      merge: (persistedState, currentState) => mergeSettingsState(persistedState, currentState),
     },
   ),
 );

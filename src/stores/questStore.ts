@@ -1,6 +1,14 @@
 import { create } from 'zustand';
-import { persist, createJSONStorage } from 'zustand/middleware';
+import { persist } from 'zustand/middleware';
 import type { DailyQuest } from '../types/game';
+import {
+  asBoolean,
+  asNonNegativeInteger,
+  asNullableString,
+  asString,
+  createVersionedStorage,
+  isRecord,
+} from './persistUtils';
 
 interface QuestStoreState {
   readonly dailyQuests: readonly DailyQuest[];
@@ -17,43 +25,117 @@ interface QuestStoreActions {
   readonly setStreak: (days: number) => void;
 }
 
-export const useQuestStore = create<QuestStoreState & QuestStoreActions>()(
-  persist(
-  (set) => ({
+type QuestStore = QuestStoreState & QuestStoreActions;
+type QuestPersistedState = QuestStoreState;
+
+const QUEST_STORE_VERSION = 1;
+const DEFAULT_QUEST_STATE: QuestPersistedState = {
   dailyQuests: [],
   streakDays: 0,
   lastCheckInDate: null,
   todayCheckedIn: false,
+};
 
-  setQuests: (quests) => set({ dailyQuests: quests }),
+function normalizeQuestType(value: unknown): DailyQuest['type'] | null {
+  switch (value) {
+    case 'review':
+    case 'grammar':
+    case 'reading':
+    case 'vocabulary':
+    case 'story':
+      return value;
+    default:
+      return null;
+  }
+}
 
-  updateQuestProgress: (questId, progress) =>
-    set((state) => ({
-      dailyQuests: state.dailyQuests.map((q) =>
-        q.id === questId
-          ? { ...q, progress, completed: progress >= q.target }
-          : q,
-      ),
-    })),
+function normalizeDailyQuest(value: unknown): DailyQuest | null {
+  if (!isRecord(value)) {
+    return null;
+  }
 
-  completeQuest: (questId) =>
-    set((state) => ({
-      dailyQuests: state.dailyQuests.map((q) =>
-        q.id === questId ? { ...q, completed: true, progress: q.target } : q,
-      ),
-    })),
+  const id = asString(value.id, '');
+  const type = normalizeQuestType(value.type);
 
-  checkIn: (date) =>
-    set({
-      lastCheckInDate: date,
-      todayCheckedIn: true,
+  if (!id || !type) {
+    return null;
+  }
+
+  const target = Math.max(1, asNonNegativeInteger(value.target, 1));
+  const progress = asNonNegativeInteger(value.progress, 0);
+
+  return {
+    id,
+    type,
+    description: asString(value.description, ''),
+    target,
+    progress,
+    completed: asBoolean(value.completed, false) || progress >= target,
+    xpReward: asNonNegativeInteger(value.xpReward, 0),
+  };
+}
+
+function normalizeQuestPersistedState(value: unknown): QuestPersistedState {
+  if (!isRecord(value)) {
+    return DEFAULT_QUEST_STATE;
+  }
+
+  return {
+    dailyQuests: Array.isArray(value.dailyQuests)
+      ? value.dailyQuests
+          .map((quest) => normalizeDailyQuest(quest))
+          .filter((quest): quest is DailyQuest => quest !== null)
+      : [],
+    streakDays: asNonNegativeInteger(value.streakDays, DEFAULT_QUEST_STATE.streakDays),
+    lastCheckInDate: asNullableString(value.lastCheckInDate, DEFAULT_QUEST_STATE.lastCheckInDate),
+    todayCheckedIn: asBoolean(value.todayCheckedIn, DEFAULT_QUEST_STATE.todayCheckedIn),
+  };
+}
+
+function mergeQuestState(persistedState: unknown, currentState: QuestStore): QuestStore {
+  return {
+    ...currentState,
+    ...normalizeQuestPersistedState(persistedState),
+  };
+}
+
+export const useQuestStore = create<QuestStoreState & QuestStoreActions>()(
+  persist(
+    (set) => ({
+      ...DEFAULT_QUEST_STATE,
+
+      setQuests: (quests) => set({ dailyQuests: quests }),
+
+      updateQuestProgress: (questId, progress) =>
+        set((state) => ({
+          dailyQuests: state.dailyQuests.map((q) =>
+            q.id === questId
+              ? { ...q, progress, completed: progress >= q.target }
+              : q,
+          ),
+        })),
+
+      completeQuest: (questId) =>
+        set((state) => ({
+          dailyQuests: state.dailyQuests.map((q) =>
+            q.id === questId ? { ...q, completed: true, progress: q.target } : q,
+          ),
+        })),
+
+      checkIn: (date) =>
+        set({
+          lastCheckInDate: date,
+          todayCheckedIn: true,
+        }),
+
+      setStreak: (days) => set({ streakDays: days }),
     }),
-
-  setStreak: (days) => set({ streakDays: days }),
-}),
     {
       name: 'wkc-quest-store',
-      storage: createJSONStorage(() => localStorage),
+      version: QUEST_STORE_VERSION,
+      storage: createVersionedStorage<QuestPersistedState>(),
+      migrate: (persistedState) => normalizeQuestPersistedState(persistedState),
+      merge: (persistedState, currentState) => mergeQuestState(persistedState, currentState),
     },
   ),
 );

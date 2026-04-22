@@ -1,7 +1,17 @@
 import { create } from 'zustand';
-import { persist, createJSONStorage } from 'zustand/middleware';
-import type { SrsCard, ReviewResult, SrsStats } from '../types/srs';
+import { persist } from 'zustand/middleware';
+import type { ReviewGrade, SrsCard, ReviewResult, SrsStats } from '../types/srs';
 import { getDueCards } from '../systems/srs/reviewQueue';
+import {
+  asBoolean,
+  asNonNegativeInteger,
+  asNullableString,
+  asNumber,
+  asString,
+  asStringArray,
+  createVersionedStorage,
+  isRecord,
+} from './persistUtils';
 
 interface SrsStoreState {
   readonly cards: readonly SrsCard[];
@@ -40,6 +50,9 @@ interface SrsStoreActions {
   ) => void;
 }
 
+type SrsStore = SrsStoreState & SrsStoreActions;
+type SrsPersistedState = Pick<SrsStoreState, 'cards'>;
+
 const DEFAULT_STATS: SrsStats = {
   totalCards: 0,
   dueToday: 0,
@@ -47,6 +60,7 @@ const DEFAULT_STATS: SrsStats = {
   reviewedToday: 0,
   correctRate: 0,
 };
+const SRS_STORE_VERSION = 1;
 
 function getToday(): string {
   return new Date().toISOString().split('T')[0]!;
@@ -78,6 +92,71 @@ function dedupeCards(cards: readonly SrsCard[]): readonly SrsCard[] {
   }
 
   return unique;
+}
+
+function normalizeReviewGrade(value: unknown): ReviewGrade | null {
+  return typeof value === 'number' && Number.isInteger(value) && value >= 0 && value <= 5
+    ? (value as ReviewGrade)
+    : null;
+}
+
+function normalizeSrsCard(value: unknown): SrsCard | null {
+  if (!isRecord(value)) {
+    return null;
+  }
+
+  const id = asString(value.id, '');
+  const vocabularyId = asString(value.vocabularyId, '');
+  const nextReviewDate = asString(value.nextReviewDate, '');
+
+  if (!id || !vocabularyId || !nextReviewDate) {
+    return null;
+  }
+
+  const word = typeof value.word === 'string' ? value.word : undefined;
+  const definitionZh = typeof value.definitionZh === 'string' ? value.definitionZh : undefined;
+  const phonetic = typeof value.phonetic === 'string' ? value.phonetic : undefined;
+  const partOfSpeech = typeof value.partOfSpeech === 'string' ? value.partOfSpeech : undefined;
+  const examples = asStringArray(value.examples);
+
+  return {
+    id,
+    vocabularyId,
+    easeFactor: Math.max(1.3, asNumber(value.easeFactor, 2.5)),
+    interval: Math.max(1, asNonNegativeInteger(value.interval, 1)),
+    repetitions: asNonNegativeInteger(value.repetitions, 0),
+    nextReviewDate,
+    lastReviewDate: asNullableString(value.lastReviewDate, null),
+    lastGrade: normalizeReviewGrade(value.lastGrade),
+    isLeech: asBoolean(value.isLeech, false),
+    leechCount: asNonNegativeInteger(value.leechCount, 0),
+    ...(word ? { word } : {}),
+    ...(definitionZh ? { definitionZh } : {}),
+    ...(phonetic ? { phonetic } : {}),
+    ...(partOfSpeech ? { partOfSpeech } : {}),
+    ...(examples.length > 0 ? { examples } : {}),
+  };
+}
+
+function normalizeSrsPersistedState(value: unknown): SrsPersistedState {
+  if (!isRecord(value) || !Array.isArray(value.cards)) {
+    return { cards: [] };
+  }
+
+  return {
+    cards: dedupeCards(
+      value.cards
+        .map((card) => normalizeSrsCard(card))
+        .filter((card): card is SrsCard => card !== null),
+    ),
+  };
+}
+
+function mergeSrsState(persistedState: unknown, currentState: SrsStore): SrsStore {
+  return {
+    ...currentState,
+    ...normalizeSrsPersistedState(persistedState),
+  };
 }
 
 export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
@@ -159,10 +238,13 @@ export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
     }),
     {
       name: 'wkc-srs-store',
-      storage: createJSONStorage(() => localStorage),
-      partialize: (state) => ({
+      version: SRS_STORE_VERSION,
+      storage: createVersionedStorage<SrsPersistedState>(),
+      partialize: (state): SrsPersistedState => ({
         cards: state.cards,
       }),
+      migrate: (persistedState) => normalizeSrsPersistedState(persistedState),
+      merge: (persistedState, currentState) => mergeSrsState(persistedState, currentState),
       onRehydrateStorage: () => (state, error) => {
         if (!error) {
           state?.refreshStats();
