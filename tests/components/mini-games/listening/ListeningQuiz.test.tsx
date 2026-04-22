@@ -201,4 +201,47 @@ describe('ListeningQuiz', () => {
       replayTwo.resolve();
     });
   });
+
+  it('resets and replays when a same-id question changes content', async () => {
+    const autoplayOne = createDeferred();
+    const autoplayTwo = createDeferred();
+    mockSpeak
+      .mockReturnValueOnce(autoplayOne.promise)
+      .mockReturnValueOnce(autoplayTwo.promise);
+
+    const nextQuestion: ListeningQuestion = {
+      ...question,
+      sentence: 'Open the window.',
+      translation: '打开窗户。',
+      distractors: ['关上门。', '打开书。', '坐下。'],
+    };
+
+    const { rerender } = render(<ListeningQuiz question={question} onComplete={() => {}} />);
+
+    await act(async () => {
+      autoplayOne.resolve();
+    });
+
+    await waitFor(() => {
+      expect(screen.getByRole('button', { name: /replay/i })).toBeInTheDocument();
+    });
+
+    fireEvent.click(screen.getByRole('button', { name: /^A我饿了。$/i }));
+    expect(screen.getByText('Correct!')).toBeInTheDocument();
+
+    rerender(<ListeningQuiz question={nextQuestion} onComplete={() => {}} />);
+
+    expect(mockSpeak).toHaveBeenLastCalledWith('Open the window.', 'en-US', 0.85);
+
+    await act(async () => {
+      autoplayTwo.resolve();
+    });
+
+    await waitFor(() => {
+      expect(screen.getByRole('button', { name: /^A打开窗户。$/i })).toBeInTheDocument();
+    });
+
+    expect(screen.queryByText('Correct!')).not.toBeInTheDocument();
+    expect(screen.queryByText('× 1')).not.toBeInTheDocument();
+  });
 });

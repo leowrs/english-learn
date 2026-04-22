@@ -3,7 +3,7 @@
  */
 
 import { motion } from 'framer-motion';
-import type { ChapterData } from '../types/story';
+import type { ChapterData, StorySaveSlot } from '../types/story';
 import type { SkillProfile } from '../types/game';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
@@ -14,8 +14,23 @@ export interface ChapterSelectScreenProps {
   readonly skills: SkillProfile;
   readonly onSelectChapter: (chapter: ChapterData) => void;
   readonly activeStoryChapter?: ChapterData | null;
+  readonly saveSlots?: readonly StorySaveSlot[];
   readonly onContinueStory?: () => void;
+  readonly onLoadSave?: (slotId: string) => void;
+  readonly onDeleteSave?: (slotId: string) => void;
   readonly onBack: () => void;
+}
+
+function formatSaveTimestamp(savedAt: string): string {
+  const timestamp = new Date(savedAt);
+  if (Number.isNaN(timestamp.getTime())) {
+    return savedAt;
+  }
+
+  return `${timestamp.toLocaleDateString('en-CA')} ${timestamp.toLocaleTimeString('en-GB', {
+    hour: '2-digit',
+    minute: '2-digit',
+  })}`;
 }
 
 function isChapterUnlocked(
@@ -47,7 +62,10 @@ export function ChapterSelectScreen({
   skills,
   onSelectChapter,
   activeStoryChapter,
+  saveSlots = [],
   onContinueStory,
+  onLoadSave,
+  onDeleteSave,
   onBack,
 }: ChapterSelectScreenProps) {
   const sortedChapters = [...chapters].sort((a, b) => a.number - b.number);
@@ -76,6 +94,74 @@ export function ChapterSelectScreen({
       </motion.p>
 
       <div className="flex flex-col gap-3 w-full max-w-md mb-6">
+        {saveSlots.length > 0 && onLoadSave && (
+          <div className="flex flex-col gap-3">
+            <div className="text-xs uppercase tracking-wider px-1" style={{ color: 'var(--color-academy-primary)' }}>
+              Saved Progress
+            </div>
+            {saveSlots.map((slot) => (
+              <motion.div
+                key={slot.id}
+                className="px-4 py-4 rounded-lg flex flex-col gap-3"
+                style={{
+                  backgroundColor: 'var(--color-academy-surface)',
+                  borderLeft: '3px solid var(--color-academy-secondary)',
+                }}
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+              >
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <div className="font-semibold" style={{ color: 'var(--color-academy-text)' }}>
+                      {slot.chapterTitle || `Chapter ${slot.chapterNumber}`}
+                    </div>
+                    <div className="text-sm" style={{ color: 'var(--color-academy-muted)' }}>
+                      {`Slot ${slot.id.replace('slot-', '')} · Chapter ${slot.chapterNumber} · ${formatSaveTimestamp(slot.savedAt)}`}
+                    </div>
+                  </div>
+                  <div className="text-xs px-2 py-1 rounded-full" style={{
+                    backgroundColor: 'rgba(226, 179, 64, 0.12)',
+                    color: 'var(--color-academy-primary)',
+                  }}>
+                    {slot.currentNodeId}
+                  </div>
+                </div>
+                <div className="text-sm italic" style={{ color: 'var(--color-academy-muted)' }}>
+                  {slot.previewText || 'Saved progress'}
+                </div>
+                <div className="flex gap-2">
+                  <button
+                    type="button"
+                    className="px-3 py-2 rounded-lg text-sm cursor-pointer"
+                    style={{
+                      backgroundColor: 'var(--color-academy-primary)',
+                      color: 'var(--color-academy-bg)',
+                    }}
+                    onClick={() => {
+                      playSfx(SFX_KEYS.BUTTON_CLICK);
+                      onLoadSave(slot.id);
+                    }}
+                  >
+                    {`Load Slot ${slot.id.replace('slot-', '')}`}
+                  </button>
+                  {onDeleteSave && (
+                    <button
+                      type="button"
+                      className="px-3 py-2 rounded-lg text-sm cursor-pointer"
+                      style={{
+                        backgroundColor: 'var(--color-academy-secondary)',
+                        color: 'var(--color-academy-text)',
+                      }}
+                      onClick={() => onDeleteSave(slot.id)}
+                    >
+                      {`Delete Slot ${slot.id.replace('slot-', '')}`}
+                    </button>
+                  )}
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        )}
         {activeStoryChapter && onContinueStory && (
           <motion.button
             type="button"

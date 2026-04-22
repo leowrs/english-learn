@@ -1,15 +1,6 @@
-import { useState, useEffect, useCallback, useMemo } from 'react';
+import { Suspense, lazy, useState, useEffect, useCallback, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { StoryScreen } from './screens/StoryScreen';
-import { ReviewScreen } from './screens/ReviewScreen';
-import { ProfileScreen } from './screens/ProfileScreen';
-import { ChallengeScreen } from './screens/ChallengeScreen';
 import { MainMenuScreen } from './screens/MainMenuScreen';
-import { SettingsScreen } from './screens/SettingsScreen';
-import { ChallengeSelectScreen } from './screens/ChallengeSelectScreen';
-import { ChapterSelectScreen } from './screens/ChapterSelectScreen';
-import { WritingScreen } from './screens/WritingScreen';
-import { StatsScreen } from './screens/StatsScreen';
 import { LoadingScreen } from './components/ui/LoadingScreen';
 import { ContentErrorState } from './components/common/ContentErrorState';
 import { ErrorBoundary } from './components/common/ErrorBoundary';
@@ -41,6 +32,43 @@ import { useAchievementStore } from './stores/achievementStore';
 import { checkNewAchievements, buildAchievementStats } from './systems/achievement/achievementChecker';
 import { isPackagedDesktopApp } from './utils/runtime';
 
+const StoryScreen = lazy(async () => {
+  const module = await import('./screens/StoryScreen');
+  return { default: module.StoryScreen };
+});
+const ReviewScreen = lazy(async () => {
+  const module = await import('./screens/ReviewScreen');
+  return { default: module.ReviewScreen };
+});
+const ProfileScreen = lazy(async () => {
+  const module = await import('./screens/ProfileScreen');
+  return { default: module.ProfileScreen };
+});
+const ChallengeScreen = lazy(async () => {
+  const module = await import('./screens/ChallengeScreen');
+  return { default: module.ChallengeScreen };
+});
+const SettingsScreen = lazy(async () => {
+  const module = await import('./screens/SettingsScreen');
+  return { default: module.SettingsScreen };
+});
+const ChallengeSelectScreen = lazy(async () => {
+  const module = await import('./screens/ChallengeSelectScreen');
+  return { default: module.ChallengeSelectScreen };
+});
+const ChapterSelectScreen = lazy(async () => {
+  const module = await import('./screens/ChapterSelectScreen');
+  return { default: module.ChapterSelectScreen };
+});
+const WritingScreen = lazy(async () => {
+  const module = await import('./screens/WritingScreen');
+  return { default: module.WritingScreen };
+});
+const StatsScreen = lazy(async () => {
+  const module = await import('./screens/StatsScreen');
+  return { default: module.StatsScreen };
+});
+
 type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing' | 'stats';
 type ChallengeMode = 'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening' | null;
 type SupportedTextSpeed = 'slow' | 'normal' | 'fast' | 'instant';
@@ -64,6 +92,9 @@ export function App() {
   const completedChapters = useStoryStore((s) => s.completedChapters);
   const currentStoryChapterId = useStoryStore((s) => s.currentChapterId);
   const isStoryActive = useStoryStore((s) => s.isDialogueActive);
+  const saveSlots = useStoryStore((s) => s.saveSlots);
+  const loadSaveSlot = useStoryStore((s) => s.loadSaveSlot);
+  const deleteSaveSlot = useStoryStore((s) => s.deleteSaveSlot);
   const dueToday = useSrsStore((s) => s.stats.dueToday);
   const recentPerformance = usePlayerStore((s) => s.recentPerformance);
   const learningHistory = usePlayerStore((s) => s.learningHistory);
@@ -272,6 +303,31 @@ export function App() {
     setCurrentScreen('story');
   }, [activeStoryChapter]);
 
+  const resolveChapterById = useCallback((chapterId: string) => {
+    return storyContent.chapters.find((item) => item.id === chapterId)
+      ?? (shouldUseFallbackContent && FALLBACK_CHAPTER.id === chapterId ? FALLBACK_CHAPTER : null);
+  }, [shouldUseFallbackContent, storyContent.chapters]);
+
+  const handleLoadSaveSlot = useCallback((slotId: string) => {
+    const slot = saveSlots.find((entry) => entry.id === slotId);
+    if (!slot) {
+      return;
+    }
+
+    const chapterFromSave = resolveChapterById(slot.chapterId);
+    if (!chapterFromSave) {
+      return;
+    }
+
+    loadSaveSlot(slotId);
+    setSelectedChapter(chapterFromSave);
+    setCurrentScreen('story');
+  }, [loadSaveSlot, resolveChapterById, saveSlots]);
+
+  const handleDeleteSaveSlot = useCallback((slotId: string) => {
+    deleteSaveSlot(slotId);
+  }, [deleteSaveSlot]);
+
   // Pick a random reading passage for the challenge
   const readingPassageForChallenge = useMemo(() => {
     if (passagesContent.data.length === 0) return null;
@@ -381,111 +437,116 @@ export function App() {
             transition={{ duration: 0.3 }}
             className="flex-1 min-h-0 flex flex-col"
           >
-            {currentScreen === 'main-menu' && (
-              <MainMenuScreen
-                onNavigate={handleMainMenuNavigate}
-                streakDays={streakDays}
-                dailyQuests={dailyQuests}
-                dueToday={dueToday}
-                isLoading={isLoading}
-                grammarCount={grammarContent.data.length}
-                readingCount={passagesContent.data.length}
-                vocabularyCount={vocabularyContent.data.length}
-                clozeCount={clozeContent.data.length}
-                writingCount={writingContent.data.length}
-                listeningCount={listeningContent.data.length}
-                chapterCount={storyContent.chapters.length}
-              />
-            )}
-            {currentScreen === 'story' && (
-              <StoryScreen
-                chapter={selectedChapter ?? chapter}
-                characters={characters}
-                skills={skills}
-                textSpeed={STORY_TEXT_SPEED_MS[textSpeed as SupportedTextSpeed]}
-                autoPlayDialogue={autoPlayDialogue}
-                onChapterEnd={goBack}
-                onBack={goBack}
-                onOpenSettings={() => openSettings('story')}
-              />
-            )}
-            {currentScreen === 'chapter-select' && (
-              <ChapterSelectScreen
-                chapters={storyContent.chapters.length > 0 ? storyContent.chapters : shouldUseFallbackContent ? [FALLBACK_CHAPTER] : []}
-                completedChapters={completedChapters}
-                skills={skills}
-                onSelectChapter={handleSelectChapter}
-                activeStoryChapter={activeStoryChapter}
-                onContinueStory={activeStoryChapter ? handleContinueStory : undefined}
-                onBack={goBack}
-              />
-            )}
-            {currentScreen === 'review' && <ReviewScreen onBack={goBack} onStartChallenge={openChallengeMenu} />}
-            {currentScreen === 'profile' && <ProfileScreen onBack={goBack} />}
-            {currentScreen === 'challenge' && challengeMode === 'grammar' && grammarQuestionsForSession.length > 0 && (
-              <ChallengeScreen
-                type="grammar"
-                questions={grammarQuestionsForSession}
-                onBack={goBack}
-                onContinue={goBack}
-              />
-            )}
-            {currentScreen === 'challenge' && challengeMode === 'reading' && readingPassageForChallenge && readingQuestionsForPassage.length > 0 && (
-              <ChallengeScreen
-                type="reading"
-                passage={readingPassageForChallenge}
-                readingQuestions={readingQuestionsForPassage}
-                onBack={goBack}
-                onContinue={goBack}
-              />
-            )}
-            {currentScreen === 'challenge' && challengeMode === 'vocabulary' && vocabQuestionsForSession.length > 0 && (
-              <ChallengeScreen
-                type="vocabulary"
-                vocabQuestions={vocabQuestionsForSession}
-                onBack={goBack}
-                onContinue={goBack}
-              />
-            )}
-            {currentScreen === 'challenge' && challengeMode === 'cloze' && clozeQuestionsForSession.length > 0 && (
-              <ChallengeScreen
-                type="cloze"
-                clozeQuestions={clozeQuestionsForSession}
-                onBack={goBack}
-                onContinue={goBack}
-              />
-            )}
-            {currentScreen === 'challenge' && challengeMode === 'listening' && listeningQuestionsForSession.length > 0 && (
-              <ChallengeScreen
-                type="listening"
-                listeningQuestions={listeningQuestionsForSession}
-                onBack={goBack}
-                onContinue={goBack}
-              />
-            )}
-            {currentScreen === 'challenge' && !challengeMode && (
-              <ChallengeSelectScreen
-                onSelectGrammar={() => openChallenge('grammar')}
-                onSelectReading={() => openChallenge('reading')}
-                onSelectVocabulary={() => openChallenge('vocabulary')}
-                onSelectCloze={() => openChallenge('cloze')}
-                onSelectListening={() => openChallenge('listening')}
-                onBack={goBack}
-                grammarAvailable={grammarContent.data.length > 0}
-                readingAvailable={passagesContent.data.length > 0 && readingQContent.data.length > 0}
-                vocabularyAvailable={vocabularyContent.data.length >= 4}
-                clozeAvailable={clozeContent.data.length > 0}
-                listeningAvailable={listeningContent.data.length > 0}
-              />
-            )}
-            {currentScreen === 'writing' && (
-              <WritingScreen
-                prompts={writingPromptsForSession}
-                onBack={goBack}
-              />
-            )}
-            {currentScreen === 'settings' && <SettingsScreen onBack={handleSettingsBack} />}
-            {currentScreen === 'stats' && <StatsScreen onBack={goBack} />}
+            <Suspense fallback={<LoadingScreen message="Opening the Academy..." />}>
+              {currentScreen === 'main-menu' && (
+                <MainMenuScreen
+                  onNavigate={handleMainMenuNavigate}
+                  streakDays={streakDays}
+                  dailyQuests={dailyQuests}
+                  dueToday={dueToday}
+                  isLoading={isLoading}
+                  grammarCount={grammarContent.data.length}
+                  readingCount={passagesContent.data.length}
+                  vocabularyCount={vocabularyContent.data.length}
+                  clozeCount={clozeContent.data.length}
+                  writingCount={writingContent.data.length}
+                  listeningCount={listeningContent.data.length}
+                  chapterCount={storyContent.chapters.length}
+                />
+              )}
+              {currentScreen === 'story' && (
+                <StoryScreen
+                  chapter={selectedChapter ?? chapter}
+                  characters={characters}
+                  skills={skills}
+                  textSpeed={STORY_TEXT_SPEED_MS[textSpeed as SupportedTextSpeed]}
+                  autoPlayDialogue={autoPlayDialogue}
+                  onChapterEnd={goBack}
+                  onBack={goBack}
+                  onOpenSettings={() => openSettings('story')}
+                />
+              )}
+              {currentScreen === 'chapter-select' && (
+                <ChapterSelectScreen
+                  chapters={storyContent.chapters.length > 0 ? storyContent.chapters : shouldUseFallbackContent ? [FALLBACK_CHAPTER] : []}
+                  completedChapters={completedChapters}
+                  skills={skills}
+                  onSelectChapter={handleSelectChapter}
+                  activeStoryChapter={activeStoryChapter}
+                  saveSlots={saveSlots}
+                  onContinueStory={activeStoryChapter ? handleContinueStory : undefined}
+                  onLoadSave={handleLoadSaveSlot}
+                  onDeleteSave={handleDeleteSaveSlot}
+                  onBack={goBack}
+                />
+              )}
+              {currentScreen === 'review' && <ReviewScreen onBack={goBack} onStartChallenge={openChallengeMenu} />}
+              {currentScreen === 'profile' && <ProfileScreen onBack={goBack} />}
+              {currentScreen === 'challenge' && challengeMode === 'grammar' && grammarQuestionsForSession.length > 0 && (
+                <ChallengeScreen
+                  type="grammar"
+                  questions={grammarQuestionsForSession}
+                  onBack={goBack}
+                  onContinue={goBack}
+                />
+              )}
+              {currentScreen === 'challenge' && challengeMode === 'reading' && readingPassageForChallenge && readingQuestionsForPassage.length > 0 && (
+                <ChallengeScreen
+                  type="reading"
+                  passage={readingPassageForChallenge}
+                  readingQuestions={readingQuestionsForPassage}
+                  onBack={goBack}
+                  onContinue={goBack}
+                />
+              )}
+              {currentScreen === 'challenge' && challengeMode === 'vocabulary' && vocabQuestionsForSession.length > 0 && (
+                <ChallengeScreen
+                  type="vocabulary"
+                  vocabQuestions={vocabQuestionsForSession}
+                  onBack={goBack}
+                  onContinue={goBack}
+                />
+              )}
+              {currentScreen === 'challenge' && challengeMode === 'cloze' && clozeQuestionsForSession.length > 0 && (
+                <ChallengeScreen
+                  type="cloze"
+                  clozeQuestions={clozeQuestionsForSession}
+                  onBack={goBack}
+                  onContinue={goBack}
+                />
+              )}
+              {currentScreen === 'challenge' && challengeMode === 'listening' && listeningQuestionsForSession.length > 0 && (
+                <ChallengeScreen
+                  type="listening"
+                  listeningQuestions={listeningQuestionsForSession}
+                  onBack={goBack}
+                  onContinue={goBack}
+                />
+              )}
+              {currentScreen === 'challenge' && !challengeMode && (
+                <ChallengeSelectScreen
+                  onSelectGrammar={() => openChallenge('grammar')}
+                  onSelectReading={() => openChallenge('reading')}
+                  onSelectVocabulary={() => openChallenge('vocabulary')}
+                  onSelectCloze={() => openChallenge('cloze')}
+                  onSelectListening={() => openChallenge('listening')}
+                  onBack={goBack}
+                  grammarAvailable={grammarContent.data.length > 0}
+                  readingAvailable={passagesContent.data.length > 0 && readingQContent.data.length > 0}
+                  vocabularyAvailable={vocabularyContent.data.length >= 4}
+                  clozeAvailable={clozeContent.data.length > 0}
+                  listeningAvailable={listeningContent.data.length > 0}
+                />
+              )}
+              {currentScreen === 'writing' && (
+                <WritingScreen
+                  prompts={writingPromptsForSession}
+                  onBack={goBack}
+                />
+              )}
+              {currentScreen === 'settings' && <SettingsScreen onBack={handleSettingsBack} />}
+              {currentScreen === 'stats' && <StatsScreen onBack={goBack} />}
+            </Suspense>
           </motion.div>
         </AnimatePresence>
       </div>

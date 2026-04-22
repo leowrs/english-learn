@@ -29,7 +29,12 @@ const playerStore = vi.hoisted(() => ({
 }));
 
 const storyStore = vi.hoisted(() => ({
+  currentChapterId: '',
+  isDialogueActive: false,
   completedChapters: [],
+  saveSlots: [],
+  loadSaveSlot: vi.fn(),
+  deleteSaveSlot: vi.fn(),
 }));
 
 const srsStore = vi.hoisted(() => ({

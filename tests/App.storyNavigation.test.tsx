@@ -35,6 +35,19 @@ const storyStore = vi.hoisted(() => ({
   choicesMade: {},
   isDialogueActive: false,
   completedChapters: [],
+  saveSlots: [] as {
+    id: string;
+    chapterId: string;
+    chapterTitle: string;
+    currentNodeId: string;
+    previewText: string;
+    chapterNumber: number;
+    savedAt: string;
+    visitedNodes: readonly string[];
+    choicesMade: Readonly<Record<string, number>>;
+  }[],
+  loadSaveSlot: vi.fn(),
+  deleteSaveSlot: vi.fn(),
 }));
 
 const srsStore = vi.hoisted(() => ({
@@ -94,14 +107,18 @@ vi.mock('../src/screens/ChapterSelectScreen', () => ({
   ChapterSelectScreen: ({
     chapters,
     activeStoryChapter,
+    saveSlots,
     onSelectChapter,
     onContinueStory,
+    onLoadSave,
     onBack,
   }: {
     readonly chapters: readonly { id: string; title: string }[];
     readonly activeStoryChapter?: { id: string; title: string } | null;
+    readonly saveSlots?: readonly { id: string }[];
     readonly onSelectChapter: (chapter: { id: string; title: string }) => void;
     readonly onContinueStory?: () => void;
+    readonly onLoadSave?: (slotId: string) => void;
     readonly onBack: () => void;
   }) => (
     <div>
@@ -112,6 +129,11 @@ vi.mock('../src/screens/ChapterSelectScreen', () => ({
           continue-{activeStoryChapter.id}
         </button>
       )}
+      {saveSlots?.map((slot) => (
+        <button key={slot.id} onClick={() => onLoadSave?.(slot.id)}>
+          load-{slot.id}
+        </button>
+      ))}
       <button onClick={onBack}>chapter-back</button>
     </div>
   ),
@@ -213,6 +235,9 @@ describe('App story navigation', () => {
     storyStore.choicesMade = {};
     storyStore.isDialogueActive = false;
     storyStore.completedChapters = [];
+    storyStore.saveSlots = [];
+    storyStore.loadSaveSlot.mockReset();
+    storyStore.deleteSaveSlot.mockReset();
 
     contentHooks.useStoryContent.mockReturnValue({
       chapters: [
@@ -244,22 +269,22 @@ describe('App story navigation', () => {
     vi.clearAllMocks();
   });
 
-  it('returns to story after opening settings from story mode', () => {
+  it('returns to story after opening settings from story mode', async () => {
     render(<App />);
 
     fireEvent.click(screen.getByRole('button', { name: 'open-chapters' }));
-    fireEvent.click(screen.getByRole('button', { name: 'start-chapter' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'start-chapter' }));
 
-    expect(screen.getByText('story-screen')).toBeInTheDocument();
+    expect(await screen.findByText('story-screen')).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: 'story-settings' }));
-    expect(screen.getByText('settings-screen')).toBeInTheDocument();
+    expect(await screen.findByText('settings-screen')).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: 'settings-back' }));
-    expect(screen.getByText('story-screen')).toBeInTheDocument();
+    expect(await screen.findByText('story-screen')).toBeInTheDocument();
   });
 
-  it('offers a continue-story entry when active story progress exists', () => {
+  it('offers a continue-story entry when active story progress exists', async () => {
     storyStore.currentChapterId = 'chapter-01';
     storyStore.currentNodeId = 'chapter-01-mid';
     storyStore.visitedNodes = ['chapter-01-start', 'chapter-01-mid'];
@@ -269,9 +294,33 @@ describe('App story navigation', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'open-chapters' }));
 
-    expect(screen.getByRole('button', { name: 'continue-chapter-01' })).toBeInTheDocument();
+    expect(await screen.findByRole('button', { name: 'continue-chapter-01' })).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: 'continue-chapter-01' }));
-    expect(screen.getByText('story-screen')).toBeInTheDocument();
+    expect(await screen.findByText('story-screen')).toBeInTheDocument();
+  });
+
+  it('loads a manual save slot from chapter select', async () => {
+    storyStore.saveSlots = [
+      {
+        id: 'slot-1',
+        chapterId: 'chapter-01',
+        chapterTitle: 'Chapter One',
+        currentNodeId: 'chapter-01-mid',
+        previewText: 'Midpoint scene',
+        chapterNumber: 1,
+        savedAt: '2026-04-22T10:40:00.000Z',
+        visitedNodes: ['chapter-01-start', 'chapter-01-mid'],
+        choicesMade: {},
+      },
+    ];
+
+    render(<App />);
+
+    fireEvent.click(screen.getByRole('button', { name: 'open-chapters' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'load-slot-1' }));
+
+    expect(storyStore.loadSaveSlot).toHaveBeenCalledWith('slot-1');
+    expect(await screen.findByText('story-screen')).toBeInTheDocument();
   });
 });

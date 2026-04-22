@@ -285,6 +285,7 @@ function resetStoryStore() {
     choicesMade: {},
     isDialogueActive: false,
     completedChapters: [],
+    saveSlots: [],
   });
 }
 
@@ -541,5 +542,30 @@ describe('StoryScreen', () => {
 
     expect(onBack).toHaveBeenCalledTimes(1);
     expect(onOpenSettings).toHaveBeenCalledTimes(1);
+  });
+
+  it('saves the current story state into a manual slot', () => {
+    render(
+      <StoryScreen
+        chapter={branchingChapter}
+        characters={characters}
+        skills={skills}
+        onChapterEnd={vi.fn()}
+        onBack={vi.fn()}
+      />,
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: 'Save Slot' }));
+    fireEvent.click(screen.getByRole('button', { name: /Save to Slot 1/i }));
+
+    expect(useStoryStore.getState().saveSlots).toEqual([
+      expect.objectContaining({
+        id: 'slot-1',
+        chapterId: 'chapter-choice',
+        chapterTitle: 'Choice Chapter',
+        currentNodeId: 'choice-node',
+        previewText: 'Choose your path.',
+      }),
+    ]);
   });
 });

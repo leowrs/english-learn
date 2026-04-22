@@ -40,6 +40,7 @@ function resetStores(): void {
     choicesMade: {},
     isDialogueActive: false,
     completedChapters: [],
+    saveSlots: [],
   });
 
   useSettingsStore.setState({
@@ -212,10 +213,11 @@ describe('persisted store migrations', () => {
       choicesMade: { start: 1 },
       isDialogueActive: true,
       completedChapters: ['chapter-01', 'chapter-02'],
+      saveSlots: [],
     });
 
     const persisted = readPersistedStorageValue<unknown>('wkc-story-store');
-    expect(persisted.version).toBe(1);
+    expect(persisted.version).toBe(2);
   });
 
   it('migrates settings to valid in-range values', async () => {

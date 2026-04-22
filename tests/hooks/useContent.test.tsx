@@ -229,4 +229,31 @@ describe('useContent hooks load all on-disk content', () => {
       ]),
     );
   });
+
+  it('surfaces a missing listening file as a file-level error', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: string | URL) => {
+      const requestPath = typeof input === 'string' ? input : input.toString();
+      if (requestPath.includes('listening/listening-04.json')) {
+        return {
+          ok: false,
+          status: 404,
+          text: async () => '',
+        };
+      }
+      return createFetchResponse(requestPath);
+    }));
+
+    const { result } = renderHook(() => useListeningQuestions());
+
+    await waitFor(() => expect(result.current.loading).toBe(false));
+
+    expect(result.current.error).toContain('listening/listening-04.json');
+    expect(result.current.validationErrors).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          file: 'listening/listening-04.json',
+        }),
+      ]),
+    );
+  });
 });

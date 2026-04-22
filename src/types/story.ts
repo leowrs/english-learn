@@ -91,3 +91,15 @@ export interface StoryState {
   readonly visitedNodes: readonly string[];
   readonly choicesMade: Readonly<Record<string, number>>;
 }
+
+export interface StorySaveSlot {
+  readonly id: string;
+  readonly chapterId: string;
+  readonly chapterNumber: number;
+  readonly chapterTitle: string;
+  readonly currentNodeId: string;
+  readonly previewText: string;
+  readonly visitedNodes: readonly string[];
+  readonly choicesMade: Readonly<Record<string, number>>;
+  readonly savedAt: string;
+}

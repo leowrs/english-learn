@@ -125,4 +125,32 @@ test.describe('Story Playthrough', () => {
     await dialogueBox.click();
     await expect(dialogueText).toContainText(resumedText);
   });
+
+  test('can save to a manual slot and load it later', async ({ page }) => {
+    await page.getByText('Story Chapters').click();
+    await page.getByTestId('chapter-card').first().click();
+    const dialogueBox = page.getByTestId('dialogue-box');
+    const dialogueText = page.locator('[data-testid="dialogue-box"] [aria-live="polite"]');
+    await expect(dialogueBox).toBeVisible({ timeout: 5_000 });
+    await dialogueBox.click();
+
+    const initialText = (await dialogueText.textContent()) ?? '';
+
+    await page.keyboard.press('Space');
+    await expect.poll(async () => (await dialogueText.textContent()) ?? '').not.toBe(initialText);
+    await dialogueBox.click();
+
+    const savedText = (await dialogueText.textContent()) ?? initialText;
+
+    await page.getByRole('button', { name: 'Save Slot' }).click();
+    await page.getByRole('button', { name: /Save to Slot 1/i }).click();
+    await page.getByRole('button', { name: 'Save & Exit' }).click();
+    await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 5_000 });
+
+    await page.getByText('Story Chapters').click();
+    await page.getByRole('button', { name: /Load Slot 1/i }).click();
+    await expect(dialogueBox).toBeVisible({ timeout: 5_000 });
+    await dialogueBox.click();
+    await expect(dialogueText).toContainText(savedText);
+  });
 });

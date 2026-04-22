@@ -42,6 +42,7 @@ export function ListeningQuiz({ question, onComplete }: ListeningQuizProps) {
   const [isPlaying, setIsPlaying] = useState(false);
 
   const correctIndexRef = useRef(0);
+  const questionSignature = `${question.id}:${question.sentence}:${question.translation}:${question.distractors.join('|')}`;
 
   // Reset and shuffle when question changes
   useEffect(() => {
@@ -61,7 +62,7 @@ export function ListeningQuiz({ question, onComplete }: ListeningQuizProps) {
         .then(() => setIsPlaying(false))
         .catch(() => setIsPlaying(false));
     }
-  }, [question.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [questionSignature, question.sentence, question.translation, question.distractors]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const handleReplay = useCallback(() => {
     if (isPlaying || result !== null) return;

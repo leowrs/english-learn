@@ -8,6 +8,11 @@ type StoryPersistedState = {
   readonly choicesMade: Readonly<Record<string, number>>;
   readonly isDialogueActive: boolean;
   readonly completedChapters: readonly string[];
+  readonly saveSlots: readonly {
+    readonly id: string;
+    readonly chapterId: string;
+    readonly chapterTitle: string;
+  }[];
 };
 
 const initialState = useStoryStore.getState();
@@ -20,6 +25,7 @@ function resetStoryStore(): void {
     choicesMade: {},
     isDialogueActive: false,
     completedChapters: [],
+    saveSlots: [],
   });
 }
 
@@ -85,5 +91,43 @@ describe('useStoryStore', () => {
 
     const persisted = readPersistedStoryState();
     expect(persisted.completedChapters).toEqual(['chapter-03']);
+  });
+
+  it('saves, loads, and deletes manual story slots', () => {
+    const store = useStoryStore.getState();
+
+    store.startChapter('chapter-01', 'start');
+    store.makeChoice('start', 0, 'branch-a');
+    store.saveToSlot('slot-1', {
+      chapterNumber: 1,
+      chapterTitle: 'The First Word',
+      previewText: 'You chose path A.',
+      savedAt: '2026-04-22T10:30:00.000Z',
+    });
+
+    store.startChapter('chapter-02', 'intro');
+
+    expect(useStoryStore.getState().saveSlots).toEqual([
+      expect.objectContaining({
+        id: 'slot-1',
+        chapterId: 'chapter-01',
+        chapterTitle: 'The First Word',
+        currentNodeId: 'branch-a',
+        previewText: 'You chose path A.',
+      }),
+    ]);
+
+    store.loadSaveSlot('slot-1');
+
+    expect(useStoryStore.getState()).toMatchObject({
+      currentChapterId: 'chapter-01',
+      currentNodeId: 'branch-a',
+      visitedNodes: ['start', 'branch-a'],
+      choicesMade: { start: 0 },
+      isDialogueActive: true,
+    });
+
+    store.deleteSaveSlot('slot-1');
+    expect(useStoryStore.getState().saveSlots).toEqual([]);
   });
 });

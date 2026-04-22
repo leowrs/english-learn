@@ -49,6 +49,11 @@ export interface StoryScreenProps {
 }
 
 type StoryPhase = 'dialogue' | 'choices' | 'challenge' | 'ended';
+const MANUAL_SAVE_SLOTS = [
+  { id: 'slot-1', label: 'Slot 1' },
+  { id: 'slot-2', label: 'Slot 2' },
+  { id: 'slot-3', label: 'Slot 3' },
+] as const;
 
 interface StoryResumeState {
   readonly currentChapterId: string;
@@ -157,6 +162,7 @@ export function StoryScreen({
   const [phase, setPhase] = useState<StoryPhase>('dialogue');
   const [currentBackground, setCurrentBackground] = useState<string>('academy-hall');
   const [storyError, setStoryError] = useState<string | null>(null);
+  const [isSavePanelOpen, setIsSavePanelOpen] = useState(false);
   const prevNodeIdRef = useRef<string | undefined>(undefined);
   const initializedStoryRef = useRef<string>('');
   const [isDialogueTextComplete, setIsDialogueTextComplete] = useState(false);
@@ -490,8 +496,22 @@ export function StoryScreen({
     if (currentResult) {
       storyStore.syncProgress(currentResult.state);
     }
+    setIsSavePanelOpen(false);
     onBack();
   }, [currentResult, onBack, storyStore]);
+
+  const handleSaveToSlot = useCallback((slotId: string) => {
+    if (currentResult) {
+      storyStore.syncProgress(currentResult.state);
+    }
+
+    storyStore.saveToSlot(slotId, {
+      chapterNumber: chapter.number,
+      chapterTitle: chapter.title,
+      previewText: currentNode?.text ?? '',
+    });
+    setIsSavePanelOpen(false);
+  }, [chapter.number, chapter.title, currentNode?.text, currentResult, storyStore]);
 
   // Keyboard navigation: Space/Enter to advance dialogue, Escape to go back
   useEffect(() => {
@@ -578,17 +598,30 @@ export function StoryScreen({
       <CharacterDisplay characters={activeCharacters} />
 
       <div className="absolute top-4 left-4 right-4 z-50 flex items-center justify-between gap-3">
-        <button
-          className="px-3 py-1 rounded text-sm cursor-pointer"
-          style={{
-            backgroundColor: 'rgba(26, 26, 46, 0.8)',
-            color: 'var(--color-academy-muted)',
-            border: '1px solid rgba(100, 100, 100, 0.3)',
-          }}
-          onClick={handleSaveAndExit}
-        >
-          Save & Exit
-        </button>
+        <div className="flex items-center gap-2">
+          <button
+            className="px-3 py-1 rounded text-sm cursor-pointer"
+            style={{
+              backgroundColor: 'rgba(26, 26, 46, 0.8)',
+              color: 'var(--color-academy-muted)',
+              border: '1px solid rgba(100, 100, 100, 0.3)',
+            }}
+            onClick={() => setIsSavePanelOpen((currentValue) => !currentValue)}
+          >
+            Save Slot
+          </button>
+          <button
+            className="px-3 py-1 rounded text-sm cursor-pointer"
+            style={{
+              backgroundColor: 'rgba(26, 26, 46, 0.8)',
+              color: 'var(--color-academy-muted)',
+              border: '1px solid rgba(100, 100, 100, 0.3)',
+            }}
+            onClick={handleSaveAndExit}
+          >
+            Save & Exit
+          </button>
+        </div>
         {onOpenSettings && (
           <button
             className="px-3 py-1 rounded text-sm cursor-pointer"
@@ -603,6 +636,45 @@ export function StoryScreen({
           </button>
         )}
       </div>
+
+      {isSavePanelOpen && (
+        <div
+          className="absolute top-16 left-4 z-50 w-80 rounded-xl p-3 flex flex-col gap-2"
+          style={{
+            backgroundColor: 'rgba(26, 26, 46, 0.94)',
+            border: '1px solid rgba(226, 179, 64, 0.25)',
+          }}
+        >
+          <div className="text-xs uppercase tracking-wider" style={{ color: 'var(--color-academy-primary)' }}>
+            Manual Saves
+          </div>
+          {MANUAL_SAVE_SLOTS.map((slot) => {
+            const existingSlot = storyStore.saveSlots.find((entry) => entry.id === slot.id);
+
+            return (
+              <button
+                key={slot.id}
+                type="button"
+                className="rounded-lg px-3 py-3 text-left cursor-pointer"
+                style={{
+                  backgroundColor: 'rgba(15, 52, 96, 0.35)',
+                  border: '1px solid rgba(100, 100, 100, 0.25)',
+                }}
+                onClick={() => handleSaveToSlot(slot.id)}
+              >
+                <div className="font-semibold" style={{ color: 'var(--color-academy-text)' }}>
+                  {`Save to ${slot.label}`}
+                </div>
+                <div className="text-xs" style={{ color: 'var(--color-academy-muted)' }}>
+                  {existingSlot
+                    ? `Overwrite ${existingSlot.chapterTitle} @ ${existingSlot.currentNodeId}`
+                    : 'Empty slot'}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      )}
 
       {phase === 'dialogue' && (
         <DialogueBox
