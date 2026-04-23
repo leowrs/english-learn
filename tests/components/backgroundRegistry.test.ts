@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
+  getBackgroundAssetUrl,
   getBackgroundComponent,
   backgroundKeys,
 } from '../../src/assets/backgrounds';
@@ -32,5 +33,12 @@ describe('Background Registry', () => {
     const gate = getBackgroundComponent('gate-entrance');
     const court = getBackgroundComponent('courtyard');
     expect(gate).not.toBe(court);
+  });
+
+  it('returns generated asset URLs for supported story backgrounds', () => {
+    const gateAssetUrl = getBackgroundAssetUrl('gate-entrance');
+
+    expect(gateAssetUrl).toContain('art/backgrounds/gate-entrance.png');
+    expect(getBackgroundAssetUrl('unknown-place')).toBeUndefined();
   });
 });

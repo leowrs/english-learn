@@ -129,9 +129,11 @@ test.describe('Global Navigation', () => {
     await page.getByText('Story Chapters').click();
     await page.waitForTimeout(1_000);
 
-    // Should see chapter listings
-    const chapterCount = await page.getByText(/Chapter/i).count();
-    expect(chapterCount).toBeGreaterThan(0);
+    const chapterCards = page.getByTestId('chapter-card');
+
+    await expect(chapterCards).toHaveCount(8);
+    await expect(chapterCards.first()).toContainText('Chapter 1');
+    await expect(chapterCards.nth(1)).toBeDisabled();
   });
 
   test('achievements are displayed on profile page', async ({ page }) => {

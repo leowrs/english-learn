@@ -13,6 +13,7 @@ import { z } from 'zod';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 const contentDir = resolve(__dirname, '../content');
+const publicDir = resolve(__dirname, '../public');
 
 interface ValidationError {
   readonly file: string;
@@ -35,6 +36,15 @@ function readJson(filePath: string): unknown {
     addError(filePath, `Failed to parse JSON: ${message}`);
     return null;
   }
+}
+
+function resolvePublicAssetPath(assetPath: string): string {
+  return resolve(
+    publicDir,
+    assetPath
+      .replace(/^\.\//, '')
+      .replace(/^\/+/, ''),
+  );
 }
 
 // --- Schemas (inline for CLI independence) ---
@@ -287,6 +297,7 @@ function validateReading(): string[] {
 function validateStory(): void {
   const charactersPath = join(contentDir, 'story', 'characters.json');
   const characterIds = new Set<string>();
+  const storyBackgroundKeys = new Set<string>();
 
   if (existsSync(charactersPath)) {
     const data = readJson(charactersPath);
@@ -299,6 +310,27 @@ function validateStory(): void {
             addError(charactersPath, `Character ${i}: ${result.error.issues.map((e) => e.message).join(', ')}`);
           } else {
             characterIds.add(result.data.id);
+
+            for (const [expression, assetPath] of Object.entries(result.data.portraits)) {
+              if (assetPath.length === 0) {
+                continue;
+              }
+
+              if (
+                /^(?:[a-z]+:)?\/\//i.test(assetPath)
+                || assetPath.startsWith('data:')
+                || assetPath.startsWith('blob:')
+              ) {
+                continue;
+              }
+
+              if (!existsSync(resolvePublicAssetPath(assetPath))) {
+                addError(
+                  charactersPath,
+                  `Character "${result.data.id}" portrait "${expression}" references missing asset "${assetPath}"`,
+                );
+              }
+            }
           }
         }
       }
@@ -336,6 +368,10 @@ function validateStory(): void {
 
       // Check node cross-references
       for (const node of ch.nodes) {
+        if (node.background) {
+          storyBackgroundKeys.add(node.background);
+        }
+
         // Check characterId
         if (node.characterId && !characterIds.has(node.characterId)) {
           addError(filePath, `Node "${node.id}": references unknown character "${node.characterId}"`);
@@ -362,6 +398,13 @@ function validateStory(): void {
       }
 
       console.log(`  Story "${ch.id}": ${ch.nodes.length} nodes, ${ch.characters.length} characters`);
+    }
+  }
+
+  for (const backgroundKey of storyBackgroundKeys) {
+    const backgroundAssetPath = join(publicDir, 'art', 'backgrounds', `${backgroundKey}.png`);
+    if (!existsSync(backgroundAssetPath)) {
+      warnings.push(`Story background "${backgroundKey}" has no generated PNG asset at public/art/backgrounds/${backgroundKey}.png`);
     }
   }
 

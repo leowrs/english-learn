@@ -1,16 +1,19 @@
 /**
  * CharacterDisplay — shows character portrait/sprite in the visual novel.
  * Supports expression changes and enter/exit animations via Framer Motion.
- * Falls back to SVG portraits from registry when portraitUrl is empty.
+ * Prefers generated image portraits and falls back to legacy SVG registry.
  */
 
+import { useEffect, useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { getPortraitComponent } from '../../assets/portraits';
+import { resolveAssetUrl } from '../../utils/resolveAssetUrl';
 
 export interface CharacterSlot {
   readonly characterId: string;
   readonly expression: string;
   readonly portraitUrl: string;
+  readonly defaultPortraitUrl: string;
   readonly position: 'left' | 'center' | 'right';
   readonly isSpeaking: boolean;
 }
@@ -35,9 +38,41 @@ const PLACEHOLDER_COLORS: Record<string, string> = {
 };
 
 function CharacterPortrait({ slot }: { readonly slot: CharacterSlot }) {
-  const hasImageUrl = slot.portraitUrl && slot.portraitUrl.length > 0;
+  const portraitUrl = resolveAssetUrl(slot.portraitUrl);
+  const defaultPortraitUrl = resolveAssetUrl(slot.defaultPortraitUrl);
+  const [failedUrls, setFailedUrls] = useState<readonly string[]>([]);
 
-  // Try SVG portrait registry first
+  useEffect(() => {
+    setFailedUrls([]);
+  }, [defaultPortraitUrl, portraitUrl, slot.characterId, slot.expression]);
+
+  const candidateImageUrls = useMemo(() => {
+    const uniqueUrls = [portraitUrl, defaultPortraitUrl]
+      .filter((url) => url.length > 0)
+      .filter((url, index, urls) => urls.indexOf(url) === index);
+
+    return uniqueUrls.filter((url) => !failedUrls.includes(url));
+  }, [defaultPortraitUrl, failedUrls, portraitUrl]);
+
+  const activeImageUrl = candidateImageUrls[0] ?? '';
+
+  // Prefer generated sprite assets, then their default portrait fallback.
+  if (activeImageUrl.length > 0) {
+    return (
+      <img
+        src={activeImageUrl}
+        alt={slot.characterId}
+        className="h-[70vh] object-contain drop-shadow-lg"
+        draggable={false}
+        onError={() => {
+          setFailedUrls((previous) =>
+            previous.includes(activeImageUrl) ? previous : [...previous, activeImageUrl],
+          );
+        }}
+      />
+    );
+  }
+
   const portrait = getPortraitComponent(slot.characterId);
   if (portrait) {
     const PortraitComponent = portrait.component;
@@ -45,18 +80,6 @@ function CharacterPortrait({ slot }: { readonly slot: CharacterSlot }) {
       <div className="h-[70vh] w-auto aspect-1/2">
         <PortraitComponent expression={slot.expression} />
       </div>
-    );
-  }
-
-  // Fall back to image URL
-  if (hasImageUrl) {
-    return (
-      <img
-        src={slot.portraitUrl}
-        alt={slot.characterId}
-        className="h-[70vh] object-contain drop-shadow-lg"
-        draggable={false}
-      />
     );
   }
 

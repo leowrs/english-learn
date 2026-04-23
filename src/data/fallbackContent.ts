@@ -6,12 +6,30 @@ import type { ChapterData, Character } from '../types/story';
 
 export const FALLBACK_CHARACTERS: readonly Character[] = [
   {
+    id: 'player',
+    name: 'Player',
+    nameZh: '玩家',
+    role: 'protagonist',
+    description: 'The silent protagonist with a rare Resonance ability.',
+    portraits: {
+      default: '',
+      determined: '',
+      worried: '',
+    },
+  },
+  {
     id: 'shenhe',
     name: 'Shen He',
     nameZh: '\u6C88\u9E64',
     role: 'mentor',
     description: 'The youngest instructor at the Academy.',
-    portraits: { default: '', smile: '', serious: '' },
+    portraits: {
+      default: './art/portraits/shenhe-default.png',
+      smile: './art/portraits/shenhe-default.png',
+      serious: './art/portraits/shenhe-default.png',
+      surprised: './art/portraits/shenhe-default.png',
+      happy: './art/portraits/shenhe-default.png',
+    },
   },
   {
     id: 'luyan',
@@ -19,7 +37,54 @@ export const FALLBACK_CHARACTERS: readonly Character[] = [
     nameZh: '\u9646\u781A',
     role: 'rival',
     description: 'A talented student with exceptional listening skills.',
-    portraits: { default: '', excited: '', worried: '' },
+    portraits: {
+      default: './art/portraits/luyan-default.png',
+      excited: './art/portraits/luyan-default.png',
+      worried: './art/portraits/luyan-default.png',
+      angry: './art/portraits/luyan-default.png',
+      grin: './art/portraits/luyan-default.png',
+      happy: './art/portraits/luyan-default.png',
+      confident: './art/portraits/luyan-default.png',
+    },
+  },
+  {
+    id: 'suwan',
+    name: 'Su Wan',
+    nameZh: '苏晚',
+    role: 'senior',
+    description: 'A second-year senior with a cold exterior and analytical mind.',
+    portraits: {
+      default: './art/portraits/suwan-default.png',
+      thinking: './art/portraits/suwan-default.png',
+      smirk: './art/portraits/suwan-default.png',
+      stern: './art/portraits/suwan-default.png',
+      thoughtful: './art/portraits/suwan-default.png',
+    },
+  },
+  {
+    id: 'jibai',
+    name: 'Ji Bai',
+    nameZh: '季白',
+    role: 'antagonist',
+    description: 'The ace student of the rival Helix Academy.',
+    portraits: {
+      default: './art/portraits/jibai-default.png',
+      cold: './art/portraits/jibai-default.png',
+      interested: './art/portraits/jibai-default.png',
+      serious: './art/portraits/jibai-default.png',
+    },
+  },
+  {
+    id: 'peizheng',
+    name: 'Pei Zheng',
+    nameZh: '裴正',
+    role: 'mysterious',
+    description: 'A mysterious auditor whose motives remain unknown.',
+    portraits: {
+      default: './art/portraits/peizheng-default.png',
+      enigmatic: './art/portraits/peizheng-default.png',
+      neutral: './art/portraits/peizheng-default.png',
+    },
   },
 ];
 

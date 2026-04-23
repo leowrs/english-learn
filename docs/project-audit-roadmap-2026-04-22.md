@@ -1,38 +1,37 @@
 # english_learn 项目审计与下一步路线图
 
-更新日期：2026-04-22
+更新日期：2026-04-23
 
 说明：本文件作为当前项目规划清单。每完成一项，直接把对应复选框改为 `[x]`。
 
 ## 今日结论
 
 - 当前主流程健康度较高：`npm run check:all` 通过，包含 `typecheck + vitest + validate + playwright`。
-- Web 构建可用：`npm run build` 通过。
-- 覆盖率命令已恢复：`npm ci` 后 `npm run test:coverage` 可直接运行并生成报告。
-- Electron 打包链已稳定：`npm run electron:verify` 通过，安装包、便携版和 `win-unpacked` 产物都能生成，且不再出现内置 `rcedit` 的隐藏失败日志。
-- 持久化迁移已补齐：6 个 persisted store 现已统一带 `version` / `migrate`，并通过旧 `localStorage` 存档升级测试。
-- 故事模式的显式存档/读档与设置入口已完整补齐：现在支持 `Save & Exit`、章节页 `Continue Story`、3 个手动存档槽、存档预览、手动读档/删档，并能从故事内进入 `Settings` 后回到原剧情位置。
-- 内容与语音边界回归已补齐：`ListeningQuiz` 的同 id 刷新、`speechService` 的 `voiceschanged` 分支都已进入自动化。
-- 桌面验证已进入自动化链：`.github/workflows/ci.yml` 现已新增 Windows `desktop-smoke` job 执行 `npm run electron:verify`。
-- 包体问题已解除：顶层 screen 改为懒加载后，主入口 chunk 已降到 `211.86 kB`，不再触发 500 kB 警戒告警。
-- 当前阶段的缺陷修复已收口完成，下一步工作切换为可选增强和进一步架构优化。
+- Web 构建和桌面打包链可用：`npm run electron:verify` 通过，安装包、便携版和 `win-unpacked` 产物均已生成。
+- 故事模式已不再只有“资源存在就显示、资源坏了就炸”的脆弱路径。
+  - 角色立绘现在按“表达式图 -> 默认图 -> SVG 立绘 -> 占位符”顺序回退。
+  - 背景图在生成 PNG 失效时会自动回退到注册的 SVG 背景，而不是直接留下空白场景。
+- 故事内容回退链已真正接通：`useStoryContent` 在 `characters.json` 或全部章节文件失效时，会带着错误提示回退到内置角色和首章内容，而不是把故事模式直接降成空数据。
+- 故事美术资源进入了自动校验范围：`tools/validate-content.ts` 现在会检查角色立绘引用文件是否真实存在；缺失背景 PNG 会给出显式 warning。
+- E2E 启动链已做稳定化：Playwright 改为 `127.0.0.1 + --strictPort + 60s timeout`，避免本机负载波动时偶发卡死在 webServer 等待阶段。
+- 新增视觉回退测试后，当前自动化规模来到 72 个 Vitest 文件 / 887 个测试，Playwright 31 个场景。
+- 主入口包体仍保持在安全线以下：最新 build 主入口 JS chunk 为 `209.96 kB`。
 
 ## 本次核验结果
 
 - `npm run check:all`
-  - 70 个 Vitest 文件，878 个测试通过。
+  - 72 个 Vitest 文件，887 个测试通过。
   - 内容校验通过：vocabulary 4000 / grammar 200 / reading 20 / cloze 120 / writing 60 / listening 80。
   - 31 个 Playwright E2E 通过。
+- `npm run electron:verify`
+  - 通过。
+  - `electron:build` 与 `electron:smoke` 均通过。
+  - 安装包、便携版和 `win-unpacked` 已在 `release/` 下重新生成。
 - `npm run build`
   - 通过。
-  - 主入口 JS chunk 为 `211.86 kB`，已降回 Vite 默认 500 kB 警戒线以内。
+  - 主入口 JS chunk 为 `209.96 kB`。
 - `npm run test:coverage`
-  - 通过。
-  - 生成 V8 覆盖率报告，当前总覆盖率为 statements `60.55%` / branches `46.19%` / functions `62.38%` / lines `60.81%`。
-- `npm run electron:verify`
-  - 产物生成成功，`release/` 下已有安装包、便携版和 `win-unpacked`。
-  - `electron-smoke` 通过。
-  - 已通过 `afterPack` hook 接管 Windows `exe` 资源写入，构建日志中不再出现 `rcedit-x64.exe` 的 `Fatal error`。
+  - 上一轮已恢复可用，本轮未改动 coverage 管线。
 
 ## 已确认问题
 
@@ -52,7 +51,7 @@
 
 - [x] 内容加载对缺文件/抓取失败的报错过于宽松
   - 已修复：`useContent` 各 loader 和 `useStoryContent` 现在都会把 fetch / parse / validation 失败记录到文件级 `validationErrors`，并生成可见的汇总错误。
-  - 复验：已补 `useVocabulary` 和 `useStoryContent` 的缺文件测试，缺失文件会明确暴露文件名。
+  - 复验：已补 `useVocabulary`、`useStoryContent` 和 missing listening 文件测试，缺失文件会明确暴露文件名。
   - 关注文件：`src/hooks/useContent.ts`
 
 - [x] Zustand 持久化仓库缺少版本和迁移策略
@@ -75,6 +74,21 @@
   - 复验：本地 `npm run check:all` 与 `npm run electron:verify` 通过；CI 配置现已包含桌面 smoke 验证。
   - 关注文件：`tests/components/mini-games/listening/ListeningQuiz.test.tsx`、`tests/systems/audio/speechService.test.ts`、`tests/hooks/useContent.test.tsx`、`.github/workflows/ci.yml`
 
+- [x] 故事视觉资源接入缺少运行时回退
+  - 已修复：`CharacterDisplay` 现在支持“表达式 PNG -> 默认 PNG -> SVG -> 占位符”回退；`Background` 在生成 PNG 失效时会自动退回注册背景。
+  - 复验：新增 `tests/components/story/CharacterDisplay.test.tsx` 与 `tests/components/story/Background.test.tsx`，覆盖图像失效后的降级路径。
+  - 关注文件：`src/components/story/CharacterDisplay.tsx`、`src/components/story/Background.tsx`
+
+- [x] 故事内置 fallback 内容此前没有接入实际 loader
+  - 已修复：`useStoryContent` 现在在角色文件缺失时回退到内置角色，在所有章节都失效时回退到内置首章，并保留错误摘要。
+  - 复验：新增 `tests/hooks/useContent.test.tsx` 用例，覆盖 missing `story/characters.json` 和全部章节缺失时的回退。
+  - 关注文件：`src/hooks/useContent.ts`、`src/data/fallbackContent.ts`
+
+- [x] Playwright webServer 启动链对本机波动过于敏感
+  - 已修复：统一使用 `127.0.0.1`、`--strictPort` 和 `60_000ms` timeout，减少 dev server 偶发等待超时。
+  - 复验：本轮重新执行 `npm run e2e` 与 `npm run check:all` 均通过。
+  - 关注文件：`playwright.config.ts`
+
 ### P2
 
 - [x] 故事模式曾缺少多槽位管理和存档预览
@@ -84,7 +98,7 @@
 
 - [x] 首屏包体曾偏大，顶层仍是全量同步加载
   - 已修复：`App.tsx` 改为 screen 级 `lazy + Suspense` 懒加载拆包。
-  - 复验：`npm run build` 的主入口 JS chunk 已从 `619.57 kB` 降到 `211.86 kB`。
+  - 复验：`npm run build` 的主入口 JS chunk 已从 `619.57 kB` 降到 `209.96 kB`。
   - 关注文件：`src/App.tsx`
 
 - [x] 顶层路由装配复杂度曾持续堆积
@@ -92,8 +106,13 @@
   - 关注文件：`src/App.tsx`、`src/screens/StoryScreen.tsx`、`src/screens/ChallengeScreen.tsx`
 
 - [x] 项目文档与真实状态已经漂移
-  - 已修复：`CLAUDE.md` 已同步为当前实测测试数量，并移除“无应用图标”的过期描述。
+  - 已修复：`CLAUDE.md` 已同步为当前实测测试数量、故事视觉回退行为和桌面验证链状态。
   - 关注文件：`CLAUDE.md`
+
+- [x] 故事美术资源引用此前不在自动校验范围内
+  - 已修复：内容校验脚本现在会验证 `characters.json` 中的本地立绘路径；背景 PNG 缺失也会在校验阶段给出显式 warning。
+  - 复验：`npm run validate` 通过，故事美术引用已随内容校验链执行。
+  - 关注文件：`tools/validate-content.ts`
 
 ## 下一阶段需求列表
 
@@ -130,46 +149,40 @@
 - [x] 需求 11：故事模式支持多存档槽和存档预览
   - 验收：至少支持多个手动存档位，并在读档时显示章节、节点摘要和时间戳。
 
+- [x] 需求 12：故事视觉资源必须可容错降级
+  - 验收：表达式图损坏时会自动回退到默认图，再回退到 SVG 或占位符；背景 PNG 损坏时不会留下空白场景。
+
+- [x] 需求 13：故事内容缺失时仍需保留最小可玩回退
+  - 验收：`story/characters.json` 或全部章节文件失效时，故事模式仍能载入内置角色与首章，同时保留错误摘要。
+
+- [x] 需求 14：故事美术资源引用要进入自动校验
+  - 验收：立绘文件缺失会让 `npm run validate` 失败，背景 PNG 缺失会在校验输出中给出显式提示。
+
+- [x] 需求 15：本机 E2E 启动链不能依赖脆弱默认值
+  - 验收：Playwright 使用固定 host / strict port / 更宽容 timeout，在本机负载波动下仍能稳定起服。
+
 ## 执行计划
 
 ### 已完成
 
 - [x] 完成一次仓库深度审计。
-- [x] 跑通 `npm run check:all` 并记录实际测试/内容规模。
-- [x] 跑通 `npm run build` 并记录包体告警。
-- [x] 跑通 `npm run electron:verify` 并确认安装包产物和 smoke 结果。
+- [x] 复核当前工作树中新接入的故事视觉资源改动，并确认未提交改动的真实意图。
+- [x] 跑通 `npm run check:all`、`npm run validate`、`npm run e2e` 和 `npm run electron:verify`，记录实际结果。
 - [x] 将问题清单、需求列表和执行计划写入仓库文件。
 - [x] 审计并修复故事模式存档/读档、分支恢复和故事内设置返回链路。
 - [x] 为故事模式补齐单测、App 导航测试和 Playwright 回归场景。
-- [x] 修复 `electron-smoke` 对章节列表的脆弱文本定位，适配 `Continue Story` 新入口。
 - [x] 为故事模式加入 3 个手动存档槽、读档/删档和预览 UI。
 - [x] 为 `ListeningQuiz` 同 id 刷新、`speechService` voiceschanged 和 missing listening 文件补自动化测试。
 - [x] 将 Windows `desktop-smoke` job 接入 GitHub Actions。
 - [x] 将 `App` 改为 screen 级懒加载拆包，并验证主入口 chunk 回到 500 kB 以下。
+- [x] 为故事背景和立绘增加运行时回退，避免生成资源损坏时直接失效。
+- [x] 把 `useStoryContent` 的内置 fallback 内容重新接回实际加载路径。
+- [x] 把故事美术资源文件引用纳入 `npm run validate`。
+- [x] 稳定化 Playwright webServer 启动配置，并修复章节页的脆弱 E2E 断言。
 
-### 第一阶段：先修 P0
+### 下一轮建议顺序
 
-- [x] 修复 `electron-builder` 的 `rcedit` 失败，确认 Windows 可执行文件资源写入稳定。
-- [x] 修复 `npm run test:coverage`，并决定覆盖率继续作为独立质量命令保留在 `check:all` 之外。
-
-### 第二阶段：补齐 P1 可靠性
-
-- [x] 重构 `useContent` 的错误上报，让缺文件、解析失败、验证失败都保留文件级信息。
-- [x] 为所有 persisted store 增加 `version` / `migrate`，并补迁移测试。
-- [x] 为故事模式增加显式 Save & Exit / Continue Story，并恢复完整分支状态。
-- [x] 为 story -> settings -> story 增加导航状态管理和自动化回归测试。
-- [x] 为 `useVocabulary`、`useStoryContent`、listening 同 id 刷新、speech voiceschanged 分支补测试。
-- [x] 把 `electron:smoke` 纳入自动化验证链。
-
-### 第三阶段：控制技术债
-
-- [x] 为 `App` 和主要 screen 做按路由或按场景拆包。
-- [x] 完成 `App` 顶层职责收缩，后续 `StoryScreen` / `ChallengeScreen` 的进一步细拆转入优化项。
-- [x] 同步 `CLAUDE.md` 与测试、构建、内容规模的真实数据。
-
-## 建议的下一个执行顺序
-
-1. 将手动存档槽进一步增强为可重命名、可确认覆盖和按章节筛选的档案管理页。
+1. 将手动存档槽增强为真正的档案管理页，补“重命名、覆盖确认、按章节筛选”。
 2. 继续拆分 `StoryScreen` 的顶部控制、challenge overlay 和恢复逻辑，降低单文件心智负担。
-3. 为构建链增加 bundle budget/size regression 守卫，防止主入口 chunk 重新膨胀。
-4. 视发布节奏补桌面端的更细粒度 packaged-flow smoke，例如设置修改持久化与手动存档读档的打包态覆盖。
+3. 为故事视觉资源增加压缩/尺寸预算守卫，避免 `public/art` 继续膨胀影响发行包体。
+4. 为桌面端补更细粒度 packaged-flow smoke，重点覆盖手动存档读档、设置持久化和生成美术资源的回退行为。

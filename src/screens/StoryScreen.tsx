@@ -294,12 +294,14 @@ export function StoryScreen({
     if (!char) return [];
 
     const expression = currentNode.expression ?? 'default';
-    const portraitUrl = char.portraits[expression] ?? char.portraits['default'] ?? '';
+    const portraitUrl = char.portraits[expression] ?? '';
+    const defaultPortraitUrl = char.portraits['default'] ?? '';
 
     return [{
       characterId: char.id,
       expression,
       portraitUrl,
+      defaultPortraitUrl,
       position: 'center' as const,
       isSpeaking: true,
     }];

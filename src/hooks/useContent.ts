@@ -21,6 +21,7 @@ import {
   type ListeningQuestion,
   type ContentValidationError,
 } from '../data/contentLoader';
+import { FALLBACK_CHARACTERS, FALLBACK_CHAPTER } from '../data/fallbackContent';
 import { characterSchema, chapterSchema } from '../data/schemas/storySchema';
 import type { Character, ChapterData } from '../types/story';
 import { z } from 'zod';
@@ -431,6 +432,13 @@ export function useStoryContent(): StoryContentState {
           }
         }
 
+        if (characters.length === 0) {
+          characters = FALLBACK_CHARACTERS.map((character) => ({
+            ...character,
+            portraits: { ...character.portraits },
+          }));
+        }
+
         for (const file of chapterFiles) {
           let json: string | null = null;
 
@@ -476,6 +484,22 @@ export function useStoryContent(): StoryContentState {
               buildContentError(file, getErrorMessage(error, `Failed to parse ${file}`)),
             );
           }
+        }
+
+        if (chapters.length === 0) {
+          chapters.push({
+            ...FALLBACK_CHAPTER,
+            requiredSkills: { ...FALLBACK_CHAPTER.requiredSkills },
+            characters: [...FALLBACK_CHAPTER.characters],
+            nodes: FALLBACK_CHAPTER.nodes.map((node) => ({
+              ...node,
+              choices: node.choices ? [...node.choices] : undefined,
+              triggerChallenge: node.triggerChallenge
+                ? { ...node.triggerChallenge }
+                : undefined,
+              skillGate: node.skillGate ? { ...node.skillGate } : undefined,
+            })),
+          });
         }
 
         if (!cancelled) {

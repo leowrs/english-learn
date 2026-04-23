@@ -19,10 +19,11 @@
       "role": "mentor",
       "description": "The youngest instructor at the Academy. Warm and encouraging on the surface, but occasionally sharp when standards slip. Known for discovering hidden potential in students others overlook.",
       "portraits": {
-        "default": "",
-        "smile": "",
-        "serious": "",
-        "surprised": ""
+        "default": "./art/portraits/shenhe-default.png",
+        "smile": "./art/portraits/shenhe-default.png",
+        "serious": "./art/portraits/shenhe-default.png",
+        "surprised": "./art/portraits/shenhe-default.png",
+        "happy": "./art/portraits/shenhe-default.png"
       }
     },
     {
@@ -32,11 +33,13 @@
       "role": "rival-friend",
       "description": "A same-year student with natural linguistic talent but terrible grammar discipline. Hot-blooded, direct, and fiercely loyal once trust is earned. Speaks before thinking.",
       "portraits": {
-        "default": "",
-        "excited": "",
-        "worried": "",
-        "angry": "",
-        "grin": ""
+        "default": "./art/portraits/luyan-default.png",
+        "excited": "./art/portraits/luyan-default.png",
+        "worried": "./art/portraits/luyan-default.png",
+        "angry": "./art/portraits/luyan-default.png",
+        "grin": "./art/portraits/luyan-default.png",
+        "happy": "./art/portraits/luyan-default.png",
+        "confident": "./art/portraits/luyan-default.png"
       }
     },
     {
@@ -46,10 +49,11 @@
       "role": "senior",
       "description": "A second-year senior with a cold exterior and razor-sharp analytical mind. Rarely wastes words, but every sentence she speaks carries weight. Rumored to have the highest exam score in Academy history.",
       "portraits": {
-        "default": "",
-        "thinking": "",
-        "smirk": "",
-        "stern": ""
+        "default": "./art/portraits/suwan-default.png",
+        "thinking": "./art/portraits/suwan-default.png",
+        "smirk": "./art/portraits/suwan-default.png",
+        "stern": "./art/portraits/suwan-default.png",
+        "thoughtful": "./art/portraits/suwan-default.png"
       }
     },
     {
@@ -59,9 +63,10 @@
       "role": "antagonist",
       "description": "The ace student of the rival Helix Academy. A cold perfectionist who views language mastery as absolute precision. Sees Resonance users as cheaters who bypass true understanding.",
       "portraits": {
-        "default": "",
-        "cold": "",
-        "interested": ""
+        "default": "./art/portraits/jibai-default.png",
+        "cold": "./art/portraits/jibai-default.png",
+        "interested": "./art/portraits/jibai-default.png",
+        "serious": "./art/portraits/jibai-default.png"
       }
     },
     {
@@ -71,8 +76,9 @@
       "role": "mysterious",
       "description": "A mysterious auditor who appears at the Academy under unclear authority. His true purpose and allegiance remain unknown. Watches everything, reveals nothing.",
       "portraits": {
-        "default": "",
-        "enigmatic": ""
+        "default": "./art/portraits/peizheng-default.png",
+        "enigmatic": "./art/portraits/peizheng-default.png",
+        "neutral": "./art/portraits/peizheng-default.png"
       }
     }
   ]

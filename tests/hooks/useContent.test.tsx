@@ -230,6 +230,60 @@ describe('useContent hooks load all on-disk content', () => {
     );
   });
 
+  it('falls back to bundled story characters when story/characters.json is missing', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: string | URL) => {
+      const requestPath = typeof input === 'string' ? input : input.toString();
+      if (requestPath.includes('story/characters.json')) {
+        return {
+          ok: false,
+          status: 404,
+          text: async () => '',
+        };
+      }
+      return createFetchResponse(requestPath);
+    }));
+
+    const { result } = renderHook(() => useStoryContent());
+
+    await waitFor(() => expect(result.current.loading).toBe(false));
+
+    expect(result.current.error).toContain('story/characters.json');
+    expect(result.current.characters).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({ id: 'shenhe' }),
+        expect.objectContaining({ id: 'peizheng' }),
+      ]),
+    );
+  });
+
+  it('falls back to the bundled intro chapter when every story chapter is missing', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: string | URL) => {
+      const requestPath = typeof input === 'string' ? input : input.toString();
+      if (requestPath.includes('story/chapter-')) {
+        return {
+          ok: false,
+          status: 404,
+          text: async () => '',
+        };
+      }
+      return createFetchResponse(requestPath);
+    }));
+
+    const { result } = renderHook(() => useStoryContent());
+
+    await waitFor(() => expect(result.current.loading).toBe(false));
+
+    expect(result.current.error).toContain('story/chapter-01.json');
+    expect(result.current.chapters).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          id: 'chapter-01',
+          title: 'The First Word',
+        }),
+      ]),
+    );
+  });
+
   it('surfaces a missing listening file as a file-level error', async () => {
     vi.stubGlobal('fetch', vi.fn(async (input: string | URL) => {
       const requestPath = typeof input === 'string' ? input : input.toString();
