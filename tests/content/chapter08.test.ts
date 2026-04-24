@@ -58,4 +58,23 @@ describe('Chapter 8 content', () => {
       }
     }
   });
+
+  it('uses generated finale backgrounds for gate and chamber scenes', () => {
+    const nodes = data.chapters[0].nodes;
+    const expectedBackgrounds = new Map([
+      ['c08-013', 'subjunctive-gate'],
+      ['c08-014', 'subjunctive-gate'],
+      ['c08-017', 'subjunctive-gate'],
+      ['c08-020', 'subjunctive-gate'],
+      ['c08-022', 'final-word-chamber'],
+      ['c08-027', 'final-word-chamber'],
+      ['c08-032', 'final-word-chamber'],
+      ['c08-036', 'final-word-chamber'],
+    ]);
+
+    for (const [nodeId, background] of expectedBackgrounds) {
+      const node = nodes.find((candidate: { id: string }) => candidate.id === nodeId);
+      expect(node?.background).toBe(background);
+    }
+  });
 });

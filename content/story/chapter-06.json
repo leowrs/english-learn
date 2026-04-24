@@ -74,7 +74,7 @@
         {
           "id": "c06-010",
           "text": "The Academy garden at dusk is a different world from its daytime serenity. Shadows stretch long between the hedgerows, and the ancient stone arch stands wreathed in twilight wisteria. The air here feels thick with potential—every breath carries the faint hum of Resonance.",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": "c06-011"
         },
         {
@@ -94,7 +94,7 @@
         {
           "id": "c06-013",
           "text": "As you trace the carvings with your fingertips, faint light pulses beneath the stone. The grammatical patterns respond to your touch—the Resonance within you resonates with the arch's ancient power. The air between the pillars begins to shimmer.",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": "c06-014"
         },
         {
@@ -144,7 +144,7 @@
         {
           "id": "c06-020",
           "text": "The Gate's carvings blaze with golden light. The wisteria vines tremble as energy courses through the ancient stonework. Between the arch's pillars, the air splits open—revealing a shimmering veil that shows flickering images of places that never were and moments that might yet be.",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": "c06-021"
         },
         {
@@ -195,7 +195,7 @@
         {
           "id": "c06-027",
           "text": "Your grammatical mastery resonates with the Gate's framework. The shimmering veil steadies, and a low harmonic tone emanates from within—the Gate is speaking in patterns of sound, encoding meaning in pitch and rhythm.",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": "c06-028"
         },
         {
@@ -238,7 +238,7 @@
         {
           "id": "c06-032",
           "text": "You step through the veil. The world inverts—grammar becomes geometry, tense becomes terrain. You stand in a landscape built from conditional clauses, where every path branches into 'what if.' Behind you, the Gate begins to flicker. PeiZheng's voice echoes from the other side: 'You have sixty seconds before the connection destabilizes! Remember what you see!' The subjunctive realm stretches before you, vast and impossible, and somewhere in its depths, something ancient stirs—something that has been waiting for a Resonance speaker to arrive.",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": null
         },
         {
@@ -258,7 +258,7 @@
         {
           "id": "c06-035",
           "text": "Together, you weave a counter-pattern of indicative statements—firm declarations of what IS rather than what might be. The Gate shudders, its light dimming. But as the veil collapses, a shockwave of raw linguistic energy ripples outward. The wisteria crystallizes into glass. The stone arch cracks. And in the sudden silence that follows, you hear it—every student in the Academy, speaking in their sleep, murmuring subjunctive phrases they've never learned. The Gate is sealed, but its power has scattered like seeds in the wind. PeiZheng stares at the cracked arch, his face unreadable. 'It's not over,' he whispers. 'It's only changed form.'",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": null
         }
       ]

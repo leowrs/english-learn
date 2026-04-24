@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
+  backgroundAssetKeys,
   getBackgroundAssetUrl,
   getBackgroundComponent,
   backgroundKeys,
@@ -27,6 +28,9 @@ describe('Background Registry', () => {
     expect(backgroundKeys).toContain('academy-hall');
     expect(backgroundKeys).toContain('study-hall');
     expect(backgroundKeys).toContain('dormitory');
+    expect(backgroundKeys).toContain('forbidden-archive');
+    expect(backgroundKeys).toContain('subjunctive-gate');
+    expect(backgroundKeys).toContain('final-word-chamber');
   });
 
   it('returns different components for different keys', () => {
@@ -36,9 +40,19 @@ describe('Background Registry', () => {
   });
 
   it('returns generated asset URLs for supported story backgrounds', () => {
-    const gateAssetUrl = getBackgroundAssetUrl('gate-entrance');
+    for (const key of backgroundKeys) {
+      expect(getBackgroundAssetUrl(key)).toContain(`art/backgrounds/${key}.png`);
+    }
 
-    expect(gateAssetUrl).toContain('art/backgrounds/gate-entrance.png');
     expect(getBackgroundAssetUrl('unknown-place')).toBeUndefined();
+  });
+
+  it('includes late-story generated background keys', () => {
+    expect(backgroundAssetKeys).toContain('forbidden-archive');
+    expect(backgroundAssetKeys).toContain('subjunctive-gate');
+    expect(backgroundAssetKeys).toContain('final-word-chamber');
+    expect(getBackgroundAssetUrl('forbidden-archive')).toContain(
+      'art/backgrounds/forbidden-archive.png',
+    );
   });
 });

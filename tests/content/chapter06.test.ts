@@ -58,4 +58,14 @@ describe('Chapter 6 content', () => {
       }
     }
   });
+
+  it('uses the subjunctive gate generated background for gate scenes', () => {
+    const nodes = data.chapters[0].nodes;
+    const gateSceneIds = ['c06-010', 'c06-013', 'c06-020', 'c06-027', 'c06-032', 'c06-035'];
+
+    for (const nodeId of gateSceneIds) {
+      const node = nodes.find((candidate: { id: string }) => candidate.id === nodeId);
+      expect(node?.background).toBe('subjunctive-gate');
+    }
+  });
 });

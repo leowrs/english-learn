@@ -21,9 +21,15 @@
       "portraits": {
         "default": "./art/portraits/shenhe-default.png",
         "smile": "./art/portraits/shenhe-default.png",
-        "serious": "./art/portraits/shenhe-default.png",
+        "serious": "./art/portraits/shenhe-serious.png",
         "surprised": "./art/portraits/shenhe-default.png",
-        "happy": "./art/portraits/shenhe-default.png"
+        "happy": "./art/portraits/shenhe-default.png",
+        "determined": "./art/portraits/shenhe-serious.png",
+        "neutral": "./art/portraits/shenhe-default.png",
+        "sad": "./art/portraits/shenhe-serious.png",
+        "thinking": "./art/portraits/shenhe-serious.png",
+        "thoughtful": "./art/portraits/shenhe-serious.png",
+        "worried": "./art/portraits/shenhe-serious.png"
       }
     },
     {
@@ -34,12 +40,16 @@
       "description": "A same-year student with natural linguistic talent but terrible grammar discipline. Hot-blooded, direct, and fiercely loyal once trust is earned. Speaks before thinking.",
       "portraits": {
         "default": "./art/portraits/luyan-default.png",
-        "excited": "./art/portraits/luyan-default.png",
-        "worried": "./art/portraits/luyan-default.png",
-        "angry": "./art/portraits/luyan-default.png",
-        "grin": "./art/portraits/luyan-default.png",
-        "happy": "./art/portraits/luyan-default.png",
-        "confident": "./art/portraits/luyan-default.png"
+        "excited": "./art/portraits/luyan-excited.png",
+        "worried": "./art/portraits/luyan-worried.png",
+        "angry": "./art/portraits/luyan-angry.png",
+        "grin": "./art/portraits/luyan-excited.png",
+        "happy": "./art/portraits/luyan-excited.png",
+        "confident": "./art/portraits/luyan-excited.png",
+        "determined": "./art/portraits/luyan-angry.png",
+        "serious": "./art/portraits/luyan-angry.png",
+        "smile": "./art/portraits/luyan-default.png",
+        "surprised": "./art/portraits/luyan-excited.png"
       }
     },
     {
@@ -50,10 +60,18 @@
       "description": "A second-year senior with a cold exterior and razor-sharp analytical mind. Rarely wastes words, but every sentence she speaks carries weight. Rumored to have the highest exam score in Academy history.",
       "portraits": {
         "default": "./art/portraits/suwan-default.png",
-        "thinking": "./art/portraits/suwan-default.png",
+        "thinking": "./art/portraits/suwan-thoughtful.png",
         "smirk": "./art/portraits/suwan-default.png",
-        "stern": "./art/portraits/suwan-default.png",
-        "thoughtful": "./art/portraits/suwan-default.png"
+        "stern": "./art/portraits/suwan-stern.png",
+        "thoughtful": "./art/portraits/suwan-thoughtful.png",
+        "determined": "./art/portraits/suwan-stern.png",
+        "happy": "./art/portraits/suwan-happy.png",
+        "neutral": "./art/portraits/suwan-default.png",
+        "sad": "./art/portraits/suwan-stern.png",
+        "serious": "./art/portraits/suwan-stern.png",
+        "smile": "./art/portraits/suwan-happy.png",
+        "surprised": "./art/portraits/suwan-thoughtful.png",
+        "worried": "./art/portraits/suwan-stern.png"
       }
     },
     {
@@ -66,7 +84,15 @@
         "default": "./art/portraits/jibai-default.png",
         "cold": "./art/portraits/jibai-default.png",
         "interested": "./art/portraits/jibai-default.png",
-        "serious": "./art/portraits/jibai-default.png"
+        "serious": "./art/portraits/jibai-determined.png",
+        "angry": "./art/portraits/jibai-angry.png",
+        "confident": "./art/portraits/jibai-determined.png",
+        "determined": "./art/portraits/jibai-determined.png",
+        "happy": "./art/portraits/jibai-default.png",
+        "neutral": "./art/portraits/jibai-default.png",
+        "sad": "./art/portraits/jibai-default.png",
+        "surprised": "./art/portraits/jibai-determined.png",
+        "thoughtful": "./art/portraits/jibai-default.png"
       }
     },
     {
@@ -77,8 +103,14 @@
       "description": "A mysterious auditor who appears at the Academy under unclear authority. His true purpose and allegiance remain unknown. Watches everything, reveals nothing.",
       "portraits": {
         "default": "./art/portraits/peizheng-default.png",
-        "enigmatic": "./art/portraits/peizheng-default.png",
-        "neutral": "./art/portraits/peizheng-default.png"
+        "enigmatic": "./art/portraits/peizheng-enigmatic.png",
+        "neutral": "./art/portraits/peizheng-default.png",
+        "determined": "./art/portraits/peizheng-serious.png",
+        "happy": "./art/portraits/peizheng-enigmatic.png",
+        "sad": "./art/portraits/peizheng-serious.png",
+        "serious": "./art/portraits/peizheng-serious.png",
+        "thoughtful": "./art/portraits/peizheng-enigmatic.png",
+        "worried": "./art/portraits/peizheng-serious.png"
       }
     }
   ]

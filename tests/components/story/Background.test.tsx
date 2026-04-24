@@ -19,10 +19,12 @@ vi.mock('framer-motion', async () => {
 
 vi.mock('../../../src/assets/backgrounds', () => ({
   getBackgroundAssetUrl: (key: string) => (
-    key === 'library' ? '/art/backgrounds/library.png' : undefined
+    key === 'library' || key === 'forbidden-archive'
+      ? `/art/backgrounds/${key}.png`
+      : undefined
   ),
   getBackgroundComponent: (key: string) => (
-    key === 'library'
+    ['library', 'forbidden-archive'].includes(key)
       ? () => <div data-testid="registry-background">registry background</div>
       : undefined
   ),
@@ -40,6 +42,14 @@ describe('Background', () => {
 
   it('falls back to the registered background when generated art fails to load', () => {
     render(<Background imageUrl="library" />);
+
+    fireEvent.error(screen.getByTestId('story-background-image'));
+
+    expect(screen.getByTestId('registry-background')).toBeInTheDocument();
+  });
+
+  it('falls back for late-story generated backgrounds when generated art fails to load', () => {
+    render(<Background imageUrl="forbidden-archive" />);
 
     fireEvent.error(screen.getByTestId('story-background-image'));
 

@@ -39,6 +39,15 @@ describe('Chapter 3: The Forbidden Archive', () => {
     expect(backgrounds.has('garden')).toBe(true);
   });
 
+  it('uses the forbidden archive generated background for restricted-section scenes', () => {
+    const restrictedSceneIds = ['c03-016', 'c03-038'];
+
+    for (const nodeId of restrictedSceneIds) {
+      const node = chapter.nodes.find((candidate: { id: string }) => candidate.id === nodeId);
+      expect(node?.background).toBe('forbidden-archive');
+    }
+  });
+
   it('includes characters jibai and peizheng', () => {
     expect(chapter.characters).toContain('jibai');
     expect(chapter.characters).toContain('peizheng');

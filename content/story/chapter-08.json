@@ -93,13 +93,13 @@
         {
           "id": "c08-013",
           "text": "The five of you leave the library together. Outside, the Academy garden is transformed. The wisteria on the ancient stone arch blazes with cold white light, and the air between the pillars ripples like the surface of a vertical lake. The Subjunctive Gate is no longer hidden—it pulses openly, visible to anyone who looks, its energy warping the garden into something half-real.",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": "c08-014"
         },
         {
           "id": "c08-014",
           "text": "You stand before the Gate with your four companions. ShenHe on your left, her eyes reflecting the Gate's impossible light. LuYan at your right, fists clenched. SuWan behind you, whispering calculations. JiBai flanking wide, his Resonance crackling at his fingertips. And PeiZheng, standing apart, watching the Gate with the haunted eyes of its creator.",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": "c08-015"
         },
         {
@@ -119,7 +119,7 @@
         {
           "id": "c08-017",
           "text": "The arch's surface is covered in dense English text that shifts and rearranges as you watch. Passages describing the Gate's function are interwoven with fragments of poetry, philosophy, and linguistic theory. You must read carefully and extract the critical information.",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": "c08-018"
         },
         {
@@ -141,7 +141,7 @@
         {
           "id": "c08-020",
           "text": "The Gate begins to vibrate. A low harmonic tone fills the garden—not a sound exactly, but a sensation, as if the air itself is speaking in frequencies below human hearing. Words form at the edge of perception: conditional phrases, subjunctive pleas, voices from realities that almost existed. The Gate is calling out.",
-          "background": "garden",
+          "background": "subjunctive-gate",
           "nextNodeId": "c08-021"
         },
         {
@@ -156,7 +156,7 @@
         {
           "id": "c08-022",
           "text": "The Gate's message is clear now. It is neither malevolent nor benign—it is a mechanism, a grammatical engine that does exactly what it was built to do. It generates possibilities. And it will continue to generate them, endlessly, until someone decides its fate. The five of you stand in a circle of white light, the Gate's energy pressing against your skin like a living wind.",
-          "background": "garden",
+          "background": "final-word-chamber",
           "nextNodeId": "c08-023"
         },
         {
@@ -204,7 +204,7 @@
         {
           "id": "c08-027",
           "text": "You raise your voice against the Gate's howling subjunctive wind. 'This Gate IS closed. This boundary IS firm. These possibilities ARE ended.' Each indicative statement strikes the arch like a hammer blow. The outer ring—tense—cracks and goes dark. SuWan gasps as the energy backlash hits her, but she holds. The middle ring—mood—fractures next, its subjunctive glow replaced by cold stone. LuYan grits his teeth, channeling everything he has. The inner ring—voice—resists longest, screaming in passive constructions that try to rewrite your declarations. But JiBai is there, his Resonance burning fierce, forcing the ring to collapse.",
-          "background": "garden",
+          "background": "final-word-chamber",
           "nextNodeId": "c08-028"
         },
         {
@@ -238,7 +238,7 @@
         {
           "id": "c08-032",
           "text": "Your lexical mastery resonates with the Gate's inner workings. You reach out—not with hands, but with words. Each ring responds to a different register of language. The outer ring of tense yields to precise temporal vocabulary. The middle ring of mood bends under the weight of your subjunctive fluency. The inner ring of voice aligns as you shift seamlessly between active and passive constructions, commanding both with equal authority.",
-          "background": "garden",
+          "background": "final-word-chamber",
           "nextNodeId": "c08-033"
         },
         {
@@ -262,7 +262,7 @@
         {
           "id": "c08-036",
           "text": "The full power of sealing or mastering the Gate lies beyond your current reach—but that does not mean you are powerless. There is a third way: balance. SuWan's research and PeiZheng's experience together suggest a stabilization pattern—imperfect, demanding constant vigilance, but achievable with the combined Resonance of all five of you.",
-          "background": "garden",
+          "background": "final-word-chamber",
           "nextNodeId": "c08-037"
         },
         {

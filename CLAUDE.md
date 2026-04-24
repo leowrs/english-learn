@@ -94,7 +94,7 @@ public/           Generated story art assets (art/backgrounds/*.png, art/portrai
 - **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz, VocabularyQuiz, ClozeQuiz, ListeningQuiz, or ReadingChallenge overlay via `useChallengeSession` hook (no screen navigation)
 - **Story persistence:** Progress saved to `storyStore` (chapterId, nodeId, visitedNodes, choicesMade, completedChapters, manual save slots)
 - **Story save/load UX:** StoryScreen exposes `Save Slot` + `Save & Exit`; ChapterSelectScreen shows `Continue Story` and manual save previews with load/delete actions
-- **Generated story art:** Runtime prefers PNG portraits/backgrounds from `public/art/`, then falls back to SVG registries and placeholders when assets are missing or fail to load
+- **Generated story art:** Runtime prefers PNG portraits/backgrounds from `public/art/`, including asset-backed late-story backgrounds (`forbidden-archive`, `subjunctive-gate`, `final-word-chamber`), then falls back to SVG registries and placeholders when assets are missing or fail to load
 - **Chapter select:** ChapterSelectScreen shows all chapters with lock/unlock status based on completion and skill requirements
 - **Story settings routing:** Story mode can open Settings and return to the same chapter state
 - **Screen transitions:** AnimatePresence + motion.div fade transitions (300ms) on all screen changes
@@ -288,8 +288,8 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 
 ## Testing
 
-- 72 Vitest test files, 887 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, story save/load routing, multi-slot story saves, story visual asset fallback, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
+- 73 Vitest test files, 896 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, story save/load routing, multi-slot story saves, story visual asset fallback, story art file coverage, PNG structure checks, and size budgets, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
 - E2E: 4 Playwright spec files, 31 tests, covering story, Save & Exit / Continue Story, manual save/load, story settings return, challenges, navigation, review, and writing
 - Run `npm run check:all` before every commit
 - For user-visible desktop changes, do not stop at `npm run check:all`: either give explicit manual test steps to validate the changed flow, or rebuild the Windows package. For Electron runtime, packaging, navigation, scroll, or other packaged-app behavior changes, prefer `npm run electron:verify` and report the output artifact paths.

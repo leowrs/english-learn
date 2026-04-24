@@ -121,7 +121,7 @@
           "characterId": "shenhe",
           "text": "Focus, both of you. The book should be somewhere in this section. Look for anything with a subjunctive seal on the cover.",
           "expression": "default",
-          "background": "library",
+          "background": "forbidden-archive",
           "nextNodeId": "c03-017"
         },
         {
@@ -280,7 +280,7 @@
           "characterId": "shenhe",
           "text": "That's enough for today. You've made remarkable progress. Return the book to the restricted section and get some rest. Tomorrow, we begin practical applications.",
           "expression": "smile",
-          "background": "library",
+          "background": "forbidden-archive",
           "nextNodeId": "c03-end"
         },
         {

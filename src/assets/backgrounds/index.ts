@@ -19,6 +19,9 @@ const backgroundRegistry: Readonly<Record<string, ComponentType>> = {
   'dormitory': Dormitory,
   'library': Library,
   'garden': Garden,
+  'forbidden-archive': Library,
+  'subjunctive-gate': Garden,
+  'final-word-chamber': Garden,
 };
 
 const backgroundAssetBaseUrl = `${import.meta.env.BASE_URL}art/backgrounds`;
@@ -31,6 +34,9 @@ const backgroundAssetRegistry: Readonly<Record<string, string>> = {
   'dormitory': `${backgroundAssetBaseUrl}/dormitory.png`,
   'library': `${backgroundAssetBaseUrl}/library.png`,
   'garden': `${backgroundAssetBaseUrl}/garden.png`,
+  'forbidden-archive': `${backgroundAssetBaseUrl}/forbidden-archive.png`,
+  'subjunctive-gate': `${backgroundAssetBaseUrl}/subjunctive-gate.png`,
+  'final-word-chamber': `${backgroundAssetBaseUrl}/final-word-chamber.png`,
 };
 
 /**
@@ -51,3 +57,6 @@ export function getBackgroundAssetUrl(key: string): string | undefined {
 
 /** All registered background keys */
 export const backgroundKeys = Object.keys(backgroundRegistry) as readonly string[];
+
+/** All generated background asset keys */
+export const backgroundAssetKeys = Object.keys(backgroundAssetRegistry) as readonly string[];
