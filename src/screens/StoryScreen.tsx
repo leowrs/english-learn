@@ -17,6 +17,7 @@ import {
   type DialogueAdvanceResult,
 } from '../systems/dialogue/dialogueEngine';
 import { useStoryStore } from '../stores/storyStore';
+import { useSrsStore } from '../stores/srsStore';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
 import { useChallengeSession } from '../hooks/useChallengeSession';
@@ -134,6 +135,7 @@ export function StoryScreen({
   const addSkillXp = usePlayerStore((s) => s.addSkillXp);
   const recordPerformance = usePlayerStore((s) => s.recordPerformance);
   const recordLearning = usePlayerStore((s) => s.recordLearning);
+  const captureVocabulary = useSrsStore((s) => s.captureVocabulary);
   const grammarContent = useGrammarQuestions();
   const vocabularyContent = useVocabulary();
   const clozeContent = useClozeQuestions();
@@ -307,6 +309,11 @@ export function StoryScreen({
     }];
   }, [currentNode, characterMap]);
 
+  const challengeVocabEntries = useMemo(() => {
+    if (vocabularyContent.data.length < 4) return [];
+    return shuffle(vocabularyContent.data).slice(0, 5);
+  }, [vocabularyContent.data]);
+
   const handleAdvance = useCallback(() => {
     if (!currentResult) return;
 
@@ -323,6 +330,14 @@ export function StoryScreen({
       const { type, challengeId } = currentNode.triggerChallenge;
       playSfx(SFX_KEYS.CHALLENGE_START);
       challengeSession.startChallenge(type, challengeId ?? '');
+      if (type === 'vocabulary' && challengeVocabEntries.length > 0) {
+        captureVocabulary(challengeVocabEntries, {
+          type: 'story',
+          chapterId: chapter.id,
+          ...(challengeId ? { challengeId } : {}),
+          label: chapter.title,
+        });
+      }
       setPhase('challenge');
       return;
     }
@@ -338,7 +353,7 @@ export function StoryScreen({
       setCurrentResult(nextResult);
       setPhase(nextResult.availableChoices.length > 0 ? 'choices' : 'dialogue');
     }
-  }, [currentResult, currentNode, currentState, chapter, skills, onChapterEnd]);
+  }, [captureVocabulary, challengeSession, challengeVocabEntries, chapter, currentNode, currentResult, currentState, onChapterEnd, skills, storyStore]);
 
   const handleChoice = useCallback((index: number) => {
     const nextResult = makeChoice(chapter, currentState, index, skills);
@@ -370,9 +385,8 @@ export function StoryScreen({
 
   // Build vocab quiz questions for inline challenges
   const challengeVocabQuestions = useMemo((): readonly VocabQuizQuestion[] => {
-    if (vocabularyContent.data.length < 4) return [];
-    const entries = shuffle(vocabularyContent.data).slice(0, 5);
-    return entries.map((entry) => {
+    if (challengeVocabEntries.length === 0) return [];
+    return challengeVocabEntries.map((entry) => {
       const others = vocabularyContent.data.filter((e) => e.id !== entry.id);
       const shuffledOthers = shuffle(others).slice(0, 3);
       const options = [entry.definitionZh, ...shuffledOthers.map((o) => o.definitionZh)];
@@ -388,7 +402,7 @@ export function StoryScreen({
         mode: 'word-to-def' as const,
       };
     });
-  }, [vocabularyContent.data]);
+  }, [challengeVocabEntries, vocabularyContent.data]);
 
   // Pick cloze questions for inline challenges
   const challengeClozeQuestions = useMemo(() => {

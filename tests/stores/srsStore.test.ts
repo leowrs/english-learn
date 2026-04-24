@@ -144,6 +144,70 @@ describe('useSrsStore', () => {
     });
   });
 
+  it('captures explicit vocabulary entries by vocabulary id and keeps source context persisted', () => {
+    const store = useSrsStore.getState();
+
+    store.setCards([makeCard('existing', { vocabularyId: 'v-001' })], '2026-04-18');
+    store.captureVocabulary(
+      [
+        {
+          id: 'v-001',
+          word: 'abandon',
+          phonetic: '/əˈbændən/',
+          partOfSpeech: 'verb',
+          definitionZh: '放弃',
+          examples: ['He abandoned the project.'],
+          difficulty: 1,
+        },
+        {
+          id: 'v-002',
+          word: 'benevolent',
+          phonetic: '/bɪˈnevələnt/',
+          partOfSpeech: 'adjective',
+          definitionZh: '仁慈的',
+          examples: ['A benevolent leader.'],
+          difficulty: 3,
+        },
+      ],
+      {
+        type: 'story',
+        chapterId: 'chapter-02',
+        challengeId: 'vocab-story-1',
+        label: 'Library vocabulary challenge',
+      },
+      '2026-04-18',
+    );
+
+    const state = useSrsStore.getState();
+    expect(state.cards.map((card) => card.vocabularyId)).toEqual(['v-001', 'v-002']);
+    expect(state.cards[1]).toMatchObject({
+      id: 'srs-v-002',
+      nextReviewDate: '2026-04-18',
+      word: 'benevolent',
+      sourceContext: {
+        type: 'story',
+        chapterId: 'chapter-02',
+        challengeId: 'vocab-story-1',
+        label: 'Library vocabulary challenge',
+        sentence: 'A benevolent leader.',
+      },
+    });
+    expect(state.stats).toMatchObject({
+      totalCards: 2,
+      dueToday: 2,
+      newToday: 2,
+    });
+
+    const persisted = readPersistedSrsState();
+    expect(persisted.cards[1]?.sourceContext).toEqual({
+      type: 'story',
+      chapterId: 'chapter-02',
+      challengeId: 'vocab-story-1',
+      label: 'Library vocabulary challenge',
+      sentence: 'A benevolent leader.',
+    });
+  });
+
   it('persists cards only and rebuilds due stats after a fresh hydration', () => {
     const store = useSrsStore.getState();
     store.setCards([

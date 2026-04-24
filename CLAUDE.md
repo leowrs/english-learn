@@ -121,8 +121,9 @@ public/           Generated story art assets (art/backgrounds/*.png, art/portrai
 
 ### SRS (Spaced Repetition)
 - SM-2 algorithm in `src/systems/srs/sm2.ts` (pure functions)
-- Review queue managed by `srsStore` with `addCards()` for batch seeding
-- `cardSeeder.ts` auto-seeds cards from vocabulary, sorted by difficulty
+- Review queue managed by `srsStore` with `addCards()` for batch seeding and `captureVocabulary()` for explicit story/challenge captures
+- `cardSeeder.ts` auto-seeds cards from vocabulary, sorted by difficulty, and can create ordered cards from vocabulary entries the learner just encountered
+- Story vocabulary challenges capture the displayed words into SRS with source context (`chapterId`, `challengeId`, label, example sentence) and dedupe by `vocabularyId`
 - Cards graded 0-5; grade >= 3 = correct
 - XP: grade 5/4 = 15xp, grade 3 = 10xp, grade < 3 = 0xp
 
@@ -288,8 +289,8 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 
 ## Testing
 
-- 73 Vitest test files, 896 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, story save/load routing, multi-slot story saves, story visual asset fallback, story art file coverage, PNG structure checks, and size budgets, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
+- 74 Vitest test files, 901 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, story save/load routing, multi-slot story saves, story-to-SRS vocabulary capture, story visual asset fallback, story art file coverage, PNG structure checks, and size budgets, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
 - E2E: 4 Playwright spec files, 31 tests, covering story, Save & Exit / Continue Story, manual save/load, story settings return, challenges, navigation, review, and writing
 - Run `npm run check:all` before every commit
 - For user-visible desktop changes, do not stop at `npm run check:all`: either give explicit manual test steps to validate the changed flow, or rebuild the Windows package. For Electron runtime, packaging, navigation, scroll, or other packaged-app behavior changes, prefer `npm run electron:verify` and report the output artifact paths.

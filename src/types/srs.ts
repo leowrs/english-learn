@@ -3,6 +3,26 @@
 /** SM-2 grade scale: 0 = complete blackout, 5 = perfect response */
 export type ReviewGrade = 0 | 1 | 2 | 3 | 4 | 5;
 
+/** Lightweight vocabulary shape used when creating new SRS cards */
+export interface SrsSeedEntry {
+  readonly id: string;
+  readonly word: string;
+  readonly phonetic: string;
+  readonly partOfSpeech: string;
+  readonly definitionZh: string;
+  readonly examples: readonly string[];
+  readonly difficulty: number;
+}
+
+/** Where a card was first introduced to the learner */
+export interface SrsCardSourceContext {
+  readonly type: 'story';
+  readonly chapterId?: string;
+  readonly challengeId?: string;
+  readonly label?: string;
+  readonly sentence?: string;
+}
+
 /** SRS card state tracked per vocabulary item */
 export interface SrsCard {
   readonly id: string;
@@ -21,6 +41,7 @@ export interface SrsCard {
   readonly phonetic?: string;
   readonly partOfSpeech?: string;
   readonly examples?: readonly string[];
+  readonly sourceContext?: SrsCardSourceContext;
 }
 
 /** Result of a single review */

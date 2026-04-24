@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { seedNewCards } from '../../../src/systems/srs/cardSeeder';
+import { createSrsCardsFromVocabulary, seedNewCards } from '../../../src/systems/srs/cardSeeder';
 
 const MOCK_VOCAB = [
   {
@@ -149,6 +149,58 @@ describe('cardSeeder', () => {
       seedNewCards(MOCK_VOCAB, emptyIds, 5);
 
       expect(MOCK_VOCAB).toEqual(vocabCopy);
+    });
+  });
+
+  describe('createSrsCardsFromVocabulary', () => {
+    it('creates due SRS cards from explicit vocabulary entries without reordering them', () => {
+      const cards = createSrsCardsFromVocabulary(
+        [MOCK_VOCAB[4]!, MOCK_VOCAB[0]!],
+        new Set<string>(),
+        {
+          today: '2026-04-24',
+          sourceContext: {
+            type: 'story',
+            chapterId: 'chapter-02',
+            challengeId: 'vocab-story-1',
+            label: 'Library vocabulary challenge',
+          },
+        },
+      );
+
+      expect(cards.map((card) => card.vocabularyId)).toEqual(['v-005', 'v-001']);
+      expect(cards[0]).toMatchObject({
+        id: 'srs-v-005',
+        word: 'ephemeral',
+        definitionZh: '短暂的',
+        phonetic: '/ɪˈfemərəl/',
+        partOfSpeech: 'adjective',
+        examples: ['Ephemeral beauty.'],
+        easeFactor: 2.5,
+        interval: 0,
+        repetitions: 0,
+        nextReviewDate: '2026-04-24',
+        lastReviewDate: null,
+        isLeech: false,
+        leechCount: 0,
+        sourceContext: {
+          type: 'story',
+          chapterId: 'chapter-02',
+          challengeId: 'vocab-story-1',
+          label: 'Library vocabulary challenge',
+          sentence: 'Ephemeral beauty.',
+        },
+      });
+    });
+
+    it('dedupes explicit entries by vocabulary id and existing vocabulary ids', () => {
+      const cards = createSrsCardsFromVocabulary(
+        [MOCK_VOCAB[0]!, MOCK_VOCAB[1]!, MOCK_VOCAB[1]!, MOCK_VOCAB[2]!],
+        new Set(['v-001']),
+        { today: '2026-04-24' },
+      );
+
+      expect(cards.map((card) => card.vocabularyId)).toEqual(['v-002', 'v-003']);
     });
   });
 });

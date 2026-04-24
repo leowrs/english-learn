@@ -9,6 +9,7 @@ import { useStoryStore } from '../../src/stores/storyStore';
 import type { ChapterData, Character } from '../../src/types/story';
 import type { SkillProfile } from '../../src/types/game';
 import type { GrammarQuestion } from '../../src/data/schemas/grammarSchema';
+import type { VocabularyEntry } from '../../src/types/content';
 
 type MockChallengeSessionState =
   | { readonly phase: 'idle' }
@@ -29,8 +30,19 @@ const playerStore = vi.hoisted(() => ({
   recordLearning: vi.fn(),
 }));
 
+const srsStore = vi.hoisted(() => ({
+  captureVocabulary: vi.fn(),
+}));
+
 const grammarContentState = vi.hoisted(() => ({
   data: [] as readonly GrammarQuestion[],
+  loading: false,
+  error: null as string | null,
+  validationErrors: [] as readonly unknown[],
+}));
+
+const vocabularyContentState = vi.hoisted(() => ({
+  data: [] as readonly VocabularyEntry[],
   loading: false,
   error: null as string | null,
   validationErrors: [] as readonly unknown[],
@@ -140,7 +152,7 @@ vi.mock('../../src/hooks/useChallengeSession', () => ({
 
 vi.mock('../../src/hooks/useContent', () => ({
   useGrammarQuestions: () => grammarContentState,
-  useVocabulary: () => ({ data: [], loading: false, error: null, validationErrors: [] }),
+  useVocabulary: () => vocabularyContentState,
   useClozeQuestions: () => ({ data: [], loading: false, error: null, validationErrors: [] }),
   useListeningQuestions: () => ({ data: [], loading: false, error: null, validationErrors: [] }),
   useReadingPassages: () => ({ data: [], loading: false, error: null, validationErrors: [] }),
@@ -153,6 +165,10 @@ vi.mock('../../src/systems/audio/audioManager', () => ({
 
 vi.mock('../../src/stores/playerStore', () => ({
   usePlayerStore: (selector?: (state: typeof playerStore) => unknown) => (selector ? selector(playerStore) : playerStore),
+}));
+
+vi.mock('../../src/stores/srsStore', () => ({
+  useSrsStore: (selector?: (state: typeof srsStore) => unknown) => (selector ? selector(srsStore) : srsStore),
 }));
 
 const skills: SkillProfile = {
@@ -247,6 +263,32 @@ const grammarChallengeChapter: ChapterData = {
   ],
 };
 
+const vocabularyChallengeChapter: ChapterData = {
+  id: 'chapter-vocabulary',
+  number: 2,
+  title: 'Vocabulary Trial',
+  titleZh: '词汇试炼',
+  requiredSkills: {},
+  characters: ['mentor'],
+  nodes: [
+    {
+      id: 'vocabulary-node',
+      characterId: 'mentor',
+      text: 'Name the echoing words.',
+      triggerChallenge: {
+        type: 'vocabulary',
+        challengeId: 'vocab-story-1',
+      },
+      nextNodeId: 'after-vocabulary',
+    },
+    {
+      id: 'after-vocabulary',
+      characterId: 'mentor',
+      text: 'The words settle into memory.',
+    },
+  ],
+};
+
 const branchingChapter: ChapterData = {
   id: 'chapter-choice',
   number: 1,
@@ -276,6 +318,23 @@ const branchingChapter: ChapterData = {
     },
   ],
 };
+
+function makeVocabularyEntry(id: string, word: string): VocabularyEntry {
+  return {
+    id,
+    word,
+    phonetic: `/${word}/`,
+    partOfSpeech: 'noun',
+    definitionEn: `${word} definition`,
+    definitionZh: `${word} 中文`,
+    examples: [`Example for ${word}.`],
+    collocations: [],
+    difficulty: 2,
+    tags: ['story'],
+    source: 'manual',
+    chapterIds: [],
+  };
+}
 
 function resetStoryStore() {
   useStoryStore.setState({
@@ -313,6 +372,7 @@ describe('StoryScreen', () => {
     challengeSession.dismissChallenge.mockImplementation(() => {
       challengeSession.session = { phase: 'idle' };
     });
+    vocabularyContentState.data = [];
     grammarContentState.data = [
       {
         id: 'grammar-1',
@@ -498,6 +558,45 @@ describe('StoryScreen', () => {
     }));
     expect(playerStore.addXp).toHaveBeenCalledWith(12);
     expect(playerStore.addSkillXp).toHaveBeenCalledWith('grammar', 6);
+  });
+
+  it('captures vocabulary challenge words into the SRS queue when story challenge starts', () => {
+    vocabularyContentState.data = [
+      makeVocabularyEntry('v-001', 'accord'),
+      makeVocabularyEntry('v-002', 'benevolent'),
+      makeVocabularyEntry('v-003', 'cascade'),
+      makeVocabularyEntry('v-004', 'diligent'),
+      makeVocabularyEntry('v-005', 'ephemeral'),
+    ];
+
+    render(
+      <StoryScreen
+        chapter={vocabularyChallengeChapter}
+        characters={characters}
+        skills={skills}
+        onChapterEnd={vi.fn()}
+        onBack={vi.fn()}
+      />,
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: 'advance-dialogue' }));
+
+    expect(srsStore.captureVocabulary).toHaveBeenCalledTimes(1);
+    const [capturedEntries, sourceContext] = srsStore.captureVocabulary.mock.calls[0]!;
+    expect(capturedEntries).toHaveLength(5);
+    expect(capturedEntries.map((entry: VocabularyEntry) => entry.id).sort()).toEqual([
+      'v-001',
+      'v-002',
+      'v-003',
+      'v-004',
+      'v-005',
+    ]);
+    expect(sourceContext).toEqual({
+      type: 'story',
+      chapterId: 'chapter-vocabulary',
+      challengeId: 'vocab-story-1',
+      label: 'Vocabulary Trial',
+    });
   });
 
   it('syncs branching progress into the story store after making a choice', () => {

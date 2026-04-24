@@ -1,7 +1,15 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { ReviewGrade, SrsCard, ReviewResult, SrsStats } from '../types/srs';
+import type {
+  ReviewGrade,
+  SrsCard,
+  SrsCardSourceContext,
+  SrsSeedEntry,
+  ReviewResult,
+  SrsStats,
+} from '../types/srs';
 import { getDueCards } from '../systems/srs/reviewQueue';
+import { createSrsCardsFromVocabulary } from '../systems/srs/cardSeeder';
 import {
   asBoolean,
   asNonNegativeInteger,
@@ -31,6 +39,11 @@ interface SrsStoreActions {
   readonly getDueCards: (today?: string) => readonly SrsCard[];
   readonly setCards: (cards: readonly SrsCard[], today?: string) => void;
   readonly addCards: (cards: readonly SrsCard[], today?: string) => void;
+  readonly captureVocabulary: (
+    entries: readonly SrsSeedEntry[],
+    sourceContext?: SrsCardSourceContext,
+    today?: string,
+  ) => void;
   readonly updateCard: (
     cardId: string,
     updates: Partial<
@@ -100,6 +113,30 @@ function normalizeReviewGrade(value: unknown): ReviewGrade | null {
     : null;
 }
 
+function normalizeSourceContext(value: unknown): SrsCardSourceContext | undefined {
+  if (!isRecord(value)) {
+    return undefined;
+  }
+
+  const type = asString(value.type, '');
+  if (type !== 'story') {
+    return undefined;
+  }
+
+  const chapterId = asString(value.chapterId, '');
+  const challengeId = asString(value.challengeId, '');
+  const label = asString(value.label, '');
+  const sentence = asString(value.sentence, '');
+
+  return {
+    type,
+    ...(chapterId ? { chapterId } : {}),
+    ...(challengeId ? { challengeId } : {}),
+    ...(label ? { label } : {}),
+    ...(sentence ? { sentence } : {}),
+  };
+}
+
 function normalizeSrsCard(value: unknown): SrsCard | null {
   if (!isRecord(value)) {
     return null;
@@ -118,6 +155,7 @@ function normalizeSrsCard(value: unknown): SrsCard | null {
   const phonetic = typeof value.phonetic === 'string' ? value.phonetic : undefined;
   const partOfSpeech = typeof value.partOfSpeech === 'string' ? value.partOfSpeech : undefined;
   const examples = asStringArray(value.examples);
+  const sourceContext = normalizeSourceContext(value.sourceContext);
 
   return {
     id,
@@ -135,6 +173,7 @@ function normalizeSrsCard(value: unknown): SrsCard | null {
     ...(phonetic ? { phonetic } : {}),
     ...(partOfSpeech ? { partOfSpeech } : {}),
     ...(examples.length > 0 ? { examples } : {}),
+    ...(sourceContext ? { sourceContext } : {}),
   };
 }
 
@@ -216,6 +255,21 @@ export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
         set((state) => {
           const existingIds = new Set(state.cards.map((card) => card.id));
           const newCards = cards.filter((card) => !existingIds.has(card.id));
+          const nextCards = newCards.length > 0 ? [...state.cards, ...newCards] : state.cards;
+
+          return {
+            cards: nextCards,
+            stats: deriveStats(nextCards, today),
+          };
+        }),
+
+      captureVocabulary: (entries, sourceContext, today = getToday()) =>
+        set((state) => {
+          const existingVocabularyIds = new Set(state.cards.map((card) => card.vocabularyId));
+          const newCards = createSrsCardsFromVocabulary(entries, existingVocabularyIds, {
+            today,
+            sourceContext,
+          });
           const nextCards = newCards.length > 0 ? [...state.cards, ...newCards] : state.cards;
 
           return {

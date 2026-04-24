@@ -14,14 +14,14 @@
 - 故事内容回退链已真正接通：`useStoryContent` 在 `characters.json` 或全部章节文件失效时，会带着错误提示回退到内置角色和首章内容，而不是把故事模式直接降成空数据。
 - 故事美术资源进入了自动校验范围：`tools/validate-content.ts` 现在会检查角色立绘引用文件是否真实存在；缺失背景 PNG 会给出显式 warning。
 - E2E 启动链已做稳定化：Playwright 改为 `127.0.0.1 + --strictPort + 60s timeout`，避免本机负载波动时偶发卡死在 webServer 等待阶段。
-- 新增故事美术覆盖与资源预算测试后，当前自动化规模来到 73 个 Vitest 文件 / 896 个测试，Playwright 31 个场景。
+- 新增故事美术覆盖、资源预算测试和 story-to-SRS 捕获测试后，当前自动化规模来到 74 个 Vitest 文件 / 901 个测试，Playwright 31 个场景。
 - 主入口包体仍保持在安全线以下：最新 build 主入口 JS chunk 为 `209.96 kB`。
-- 竞品调研已记录到 `docs/competitive-language-learning-games-2026-04-24.md`，下一轮产品优先级建议收敛为 story-to-SRS capture、adaptive story-language reveal 和 chapter replay/listen mode。
+- 竞品调研已记录到 `docs/competitive-language-learning-games-2026-04-24.md`，story-to-SRS capture 已完成第一阶段：剧情 vocabulary challenge 中实际展示过的词会进入 SRS；下一轮产品优先级建议继续推进 adaptive story-language reveal 和 chapter replay/listen mode。
 
 ## 本次核验结果
 
 - `npm run check:all`
-  - 73 个 Vitest 文件，896 个测试通过。
+  - 74 个 Vitest 文件，901 个测试通过。
   - 内容校验通过：vocabulary 4000 / grammar 200 / reading 20 / cloze 120 / writing 60 / listening 80。
   - 31 个 Playwright E2E 通过。
 - `npm run electron:verify`
@@ -32,7 +32,7 @@
   - 通过。
   - 主入口 JS chunk 为 `209.96 kB`。
 - `npm run test:coverage`
-  - 73 个 Vitest 文件，896 个测试通过。
+  - 74 个 Vitest 文件，901 个测试通过。
   - 当前 coverage summary：Statements 64.38% / Branches 50.98% / Functions 66.59% / Lines 64.75%。
 
 ## 已确认问题
@@ -126,6 +126,12 @@
   - 复验：focused `npx vitest run tests/content/storyAssets.test.ts --reporter=verbose` 通过。
   - 关注文件：`tests/content/storyAssets.test.ts`
 
+- [x] 剧情里出现过的词汇没有进入 SRS 复习闭环
+  - 已修复：`StoryScreen` 在 inline vocabulary challenge 启动时，会将本次实际展示的词汇通过 `srsStore.captureVocabulary()` 加入 SRS，并保留章节、challenge、来源标签和例句上下文。
+  - 决策：当前 `content/vocabulary` 没有非空 `chapterIds`，因此本轮不做章节完成时的空数据捕获；后续需要先补 authored chapter vocabulary mapping。
+  - 复验：新增 `cardSeeder`、`srsStore`、`StoryScreen` focused 测试和 `storyToSrsReview` 集成测试，覆盖显式词条建卡、按 `vocabularyId` 去重、来源上下文持久化、剧情 challenge 入口以及 ReviewScreen 可立即复习。
+  - 关注文件：`src/systems/srs/cardSeeder.ts`、`src/stores/srsStore.ts`、`src/screens/StoryScreen.tsx`
+
 ## 下一阶段需求列表
 
 - [x] 需求 1：发布链必须“无隐藏失败”完成
@@ -182,6 +188,9 @@
 - [x] 需求 18：竞品调研必须沉淀为下一轮产品优先级
   - 验收：调研文档记录可复用模式、来源和本仓库下一步候选增量。
 
+- [x] 需求 19：剧情词汇必须能进入 SRS 复习闭环
+  - 验收：玩家在剧情 vocabulary challenge 中实际遇到的词会被加入 SRS，按 `vocabularyId` 去重，并在持久化卡片中保留故事来源上下文。
+
 ## 执行计划
 
 ### 已完成
@@ -203,12 +212,13 @@
 - [x] 完成语言学习游戏竞品调研，并写入 `docs/competitive-language-learning-games-2026-04-24.md`。
 - [x] 接入后半段故事专属背景和更多角色表情 PNG 映射。
 - [x] 为生成故事美术新增存在性、PNG chunk/CRC 结构校验、尺寸预算和章节关键节点背景锁定测试。
+- [x] 接入剧情 vocabulary challenge 到 SRS 的显式捕获链路，并补 focused 回归测试。
 
 ### 下一轮建议顺序
 
-1. 做 story-to-SRS capture：从剧情台词、选项和 inline challenge 中捕获词汇/例句，带章节、角色、句子和 TTS 上下文进入复习。
-2. 做 adaptive story-language reveal：根据 SRS 和挑战掌握度，在剧情中逐步显示更高密度的英文表达，并为未掌握内容保留点击释义。
-3. 做 chapter replay/listen mode：完成章节后可复听剧情句子并进行简短跟读或自评。
+1. 做 adaptive story-language reveal：根据 SRS 和挑战掌握度，在剧情中逐步显示更高密度的英文表达，并为未掌握内容保留点击释义。
+2. 做 chapter replay/listen mode：完成章节后可复听剧情句子并进行简短跟读或自评。
+3. 为 story-to-SRS 补 authored chapter vocabulary mapping 和章节完成 recap UI，把剧情台词/选项中的目标词从内容层显式标注出来。
 4. 将手动存档槽增强为真正的档案管理页，补“重命名、覆盖确认、按章节筛选”。
 5. 继续拆分 `StoryScreen` 的顶部控制、challenge overlay 和恢复逻辑，降低单文件心智负担。
 6. 为桌面端补更细粒度 packaged-flow smoke，重点覆盖手动存档读档、设置持久化和生成美术资源的回退行为。

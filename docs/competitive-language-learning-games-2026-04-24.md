@@ -32,11 +32,13 @@ This note compares current language-learning games and story-first learning prod
 
 ## Local Execution Decision
 
-The current worktree already contained an unfinished story-art expansion: new late-story backgrounds, richer portrait expression mappings, and an art coverage test. Based on the research above, this run finished and verified that visual immersion work, then added package-size and PNG-structure guardrails so future art expansion remains sustainable.
+The current worktree already contained an unfinished story-art expansion: new late-story backgrounds, richer portrait expression mappings, and an art coverage test. Based on the research above, the first run finished and verified that visual immersion work, then added package-size and PNG-structure guardrails so future art expansion remains sustainable.
+
+The follow-up run implemented the first reliable story-to-SRS bridge: vocabulary words that actually appear in an inline story vocabulary challenge are captured into the SRS queue with chapter/challenge/source context. The current vocabulary content has no non-empty `chapterIds`, so chapter-completion capture remains a future content-model task rather than a useful runtime path today.
 
 ## Next Product Increments
 
-1. **Story vocabulary capture and recap after each chapter.** Combine LangoPlay's short chapter test with this repo's existing SRS seeding and `speechService`.
+1. **Story vocabulary capture and recap after each chapter.** Phase 1 is done for inline vocabulary challenges; the next step is a recap surface and authored chapter-level vocabulary mapping.
 2. **Adaptive story-language reveal for mastered words and grammar.** Borrow the Hiragana Forbidden Speech idea of letting mastery change how much target-language text appears directly inside the narrative.
 3. **Chapter replay/listen mode.** Use existing story text and TTS as a lightweight LingoStories-style listening loop after chapter completion.
 4. **In-world challenge wrappers.** Keep the current scorers, but frame grammar, cloze, vocabulary, listening, and writing tasks as academy actions: deciphering clues, repairing gates, debating rivals, or negotiating with NPCs.
