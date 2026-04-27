@@ -9,7 +9,9 @@ import { useState, useCallback, useRef } from 'react';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
 import { usePlayerStore, type LearningHistoryEntry } from '../stores/playerStore';
+import { useQuestStore } from '../stores/questStore';
 import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
+import type { DailyQuest, SkillDimension } from '../types/game';
 
 export interface QuestionRecord {
   readonly questionIndex: number;
@@ -28,6 +30,24 @@ export interface AnswerInput {
 }
 
 export type ChallengeType = 'grammar' | 'vocabulary' | 'cloze' | 'listening' | 'reading' | 'review' | 'writing';
+
+const CHALLENGE_SKILL_MAP: Partial<Record<ChallengeType, SkillDimension>> = {
+  grammar: 'grammar',
+  vocabulary: 'lexicon',
+  cloze: 'grammar',
+  listening: 'hearing',
+  reading: 'reading',
+  review: 'lexicon',
+  writing: 'expression',
+};
+
+const CHALLENGE_QUEST_MAP: Partial<Record<ChallengeType, DailyQuest['type']>> = {
+  grammar: 'grammar',
+  vocabulary: 'vocabulary',
+  cloze: 'grammar',
+  reading: 'reading',
+  review: 'review',
+};
 
 interface SessionScorer<TSession> {
   (results: readonly { readonly isCorrect: boolean; readonly difficulty: number }[]): TSession;
@@ -56,6 +76,9 @@ export function useChallengeFlow<TSession>(
 
   const recordPerformance = usePlayerStore((s) => s.recordPerformance);
   const recordLearning = usePlayerStore((s) => s.recordLearning);
+  const addXp = usePlayerStore((s) => s.addXp);
+  const addSkillXp = usePlayerStore((s) => s.addSkillXp);
+  const progressQuestByType = useQuestStore((s) => s.progressQuestByType);
 
   const handleAnswer = useCallback(
     (input: AnswerInput) => {
@@ -91,6 +114,22 @@ export function useChallengeFlow<TSession>(
       };
       recordLearning(learningEntry);
 
+      if (input.score > 0) {
+        const skillDimension = CHALLENGE_SKILL_MAP[challengeType];
+        addXp(input.score);
+        if (skillDimension) {
+          addSkillXp(skillDimension, Math.max(1, Math.ceil(input.score / 2)));
+        }
+      }
+
+      const questType = CHALLENGE_QUEST_MAP[challengeType];
+      if (questType) {
+        const questReward = progressQuestByType(questType, 1);
+        if (questReward > 0) {
+          addXp(questReward);
+        }
+      }
+
       // Audio feedback
       playSfx(input.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
 
@@ -108,7 +147,18 @@ export function useChallengeFlow<TSession>(
         setCurrentIndex((prev) => prev + 1);
       }
     },
-    [currentIndex, records, totalQuestions, challengeType, sessionScorer, recordPerformance, recordLearning],
+    [
+      currentIndex,
+      records,
+      totalQuestions,
+      challengeType,
+      sessionScorer,
+      recordPerformance,
+      recordLearning,
+      addXp,
+      addSkillXp,
+      progressQuestByType,
+    ],
   );
 
   return {

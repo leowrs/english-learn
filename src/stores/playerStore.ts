@@ -3,6 +3,7 @@ import { persist } from 'zustand/middleware';
 import type { AcademyRank, SkillDimension, SkillProfile, SkillState, PlayerProfile } from '../types/game';
 import { RANK_THRESHOLDS } from '../types/game';
 import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
+import { calculateLevelFromTotalXp, getXpProgressInLevel } from '../systems/progression/xpCalculator';
 import {
   asNonNegativeInteger,
   asNullableString,
@@ -25,7 +26,6 @@ export interface LearningHistoryEntry {
 
 const MAX_PERFORMANCE_RECORDS = 100;
 const MAX_LEARNING_HISTORY = 500;
-const XP_PER_LEVEL = 500;
 const PLAYER_STORE_VERSION = 1;
 
 interface PlayerStoreState {
@@ -196,17 +196,22 @@ function normalizeProfile(value: unknown): PlayerProfile {
     return DEFAULT_PLAYER_PERSISTED_STATE.profile;
   }
 
-  const level = Math.max(1, asNonNegativeInteger(value.level, DEFAULT_PROFILE.level));
-  const xp = asNonNegativeInteger(value.xp, DEFAULT_PROFILE.xp) % XP_PER_LEVEL;
-  const minimumTotalXp = (level - 1) * XP_PER_LEVEL + xp;
+  const legacyLevel = Math.max(1, asNonNegativeInteger(value.level, DEFAULT_PROFILE.level));
+  const legacyXp = asNonNegativeInteger(value.xp, DEFAULT_PROFILE.xp);
+  const fallbackTotalXp = ((legacyLevel - 1) * legacyLevel * 500) / 2 + legacyXp;
+  const totalXp = typeof value.totalXp === 'number' && Number.isFinite(value.totalXp)
+    ? Math.max(0, Math.floor(value.totalXp))
+    : fallbackTotalXp;
+  const level = calculateLevelFromTotalXp(totalXp);
+  const progress = getXpProgressInLevel(totalXp);
 
   return {
     ...DEFAULT_PROFILE,
     id: asString(value.id, DEFAULT_PROFILE.id),
     name: asString(value.name, DEFAULT_PROFILE.name),
     level,
-    xp,
-    totalXp: Math.max(minimumTotalXp, asNonNegativeInteger(value.totalXp, minimumTotalXp)),
+    xp: progress.currentLevelXp,
+    totalXp,
     streakDays: asNonNegativeInteger(value.streakDays, DEFAULT_PROFILE.streakDays),
     lastLoginDate: asNullableString(value.lastLoginDate, DEFAULT_PROFILE.lastLoginDate),
     createdAt: asString(value.createdAt, DEFAULT_PROFILE.createdAt),
@@ -255,19 +260,21 @@ export const usePlayerStore = create<PlayerStoreState & PlayerStoreActions>()(
       recentPerformance: [],
       learningHistory: [],
 
-      setProfile: (profile) =>
-        set({ profile, rank: calculateRank(profile.level) }),
+      setProfile: (profile) => {
+        const normalizedProfile = normalizeProfile(profile);
+        set({ profile: normalizedProfile, rank: calculateRank(normalizedProfile.level) });
+      },
 
       addXp: (amount) =>
         set((state) => {
-          const newXp = state.profile.xp + amount;
-          const newTotalXp = state.profile.totalXp + amount;
-          const newLevel = Math.floor(newTotalXp / XP_PER_LEVEL) + 1;
+          const newTotalXp = Math.max(0, state.profile.totalXp + amount);
+          const newLevel = calculateLevelFromTotalXp(newTotalXp);
+          const progress = getXpProgressInLevel(newTotalXp);
 
           return {
             profile: {
               ...state.profile,
-              xp: newXp % XP_PER_LEVEL,
+              xp: progress.currentLevelXp,
               totalXp: newTotalXp,
               level: newLevel,
             },

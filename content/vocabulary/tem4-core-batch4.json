@@ -117,7 +117,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-refute",
@@ -453,7 +453,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-rigid",
@@ -837,7 +837,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01"]
   },
   {
     "id": "vocab-subordinate",

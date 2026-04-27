@@ -69,6 +69,46 @@ describe('useQuestStore', () => {
     });
   });
 
+  it('increments quests by type and returns newly earned rewards only once', () => {
+    const store = useQuestStore.getState();
+    const reviewQuest = makeQuest({
+      id: 'quest-review',
+      type: 'review',
+      target: 2,
+      xpReward: 30,
+    });
+    const grammarQuest = makeQuest({
+      id: 'quest-grammar',
+      type: 'grammar',
+      target: 3,
+      xpReward: 40,
+    });
+
+    store.setQuests([reviewQuest, grammarQuest]);
+
+    expect(store.progressQuestByType('grammar')).toBe(0);
+    expect(useQuestStore.getState().dailyQuests[1]).toMatchObject({
+      progress: 1,
+      completed: false,
+    });
+
+    expect(store.progressQuestByType('grammar', 2)).toBe(40);
+    expect(useQuestStore.getState().dailyQuests[1]).toMatchObject({
+      progress: 3,
+      completed: true,
+    });
+
+    expect(store.progressQuestByType('grammar')).toBe(0);
+    expect(useQuestStore.getState().dailyQuests[1]).toMatchObject({
+      progress: 3,
+      completed: true,
+    });
+    expect(useQuestStore.getState().dailyQuests[0]).toMatchObject({
+      progress: 0,
+      completed: false,
+    });
+  });
+
   it('supports explicit completion, check-in, and streak updates', () => {
     const store = useQuestStore.getState();
     const quest = makeQuest();

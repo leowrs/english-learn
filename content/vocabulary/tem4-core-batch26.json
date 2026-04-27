@@ -1653,7 +1653,7 @@
       "entertainment"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06"]
   },
   {
     "id": "vocab-illuminate-b4",
@@ -1677,7 +1677,7 @@
       "entertainment"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-08"]
   },
   {
     "id": "vocab-rehearse",
@@ -1893,7 +1893,7 @@
       "entertainment"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01", "chapter-05", "chapter-08"]
   },
   {
     "id": "vocab-ornament",

@@ -837,7 +837,7 @@
       "management"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-corporate-b4",
@@ -1101,7 +1101,7 @@
       "economics"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01"]
   },
   {
     "id": "vocab-manufacturer",
@@ -1701,7 +1701,7 @@
       "negotiation"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-counteroffer",
@@ -2037,7 +2037,7 @@
       "management"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-intermediary",

@@ -14,12 +14,24 @@ vi.mock('../../src/systems/audio/audioManager', () => ({
 // Mock playerStore
 const mockRecordPerformance = vi.fn();
 const mockRecordLearning = vi.fn();
+const mockAddXp = vi.fn();
+const mockAddSkillXp = vi.fn();
+const mockProgressQuestByType = vi.fn();
 
 vi.mock('../../src/stores/playerStore', () => ({
   usePlayerStore: (selector: (s: Record<string, unknown>) => unknown) =>
     selector({
       recordPerformance: mockRecordPerformance,
       recordLearning: mockRecordLearning,
+      addXp: mockAddXp,
+      addSkillXp: mockAddSkillXp,
+    }),
+}));
+
+vi.mock('../../src/stores/questStore', () => ({
+  useQuestStore: (selector: (s: Record<string, unknown>) => unknown) =>
+    selector({
+      progressQuestByType: mockProgressQuestByType,
     }),
 }));
 
@@ -35,6 +47,7 @@ function mockSessionScorer(results: readonly { readonly isCorrect: boolean; read
 describe('useChallengeFlow', () => {
   beforeEach(() => {
     vi.clearAllMocks();
+    mockProgressQuestByType.mockReturnValue(0);
   });
 
   it('initializes with playing phase and index 0', () => {
@@ -142,6 +155,29 @@ describe('useChallengeFlow', () => {
         score: 0,
       }),
     );
+  });
+
+  it('awards challenge XP, skill XP, and daily quest rewards for mapped challenge types', () => {
+    mockProgressQuestByType.mockReturnValueOnce(35);
+
+    const { result } = renderHook(() =>
+      useChallengeFlow(2, 'cloze', mockSessionScorer),
+    );
+
+    act(() => {
+      result.current.handleAnswer({
+        isCorrect: true,
+        score: 10,
+        maxScore: 10,
+        difficulty: 3,
+        tags: ['grammar'],
+      });
+    });
+
+    expect(mockAddXp).toHaveBeenCalledWith(10);
+    expect(mockAddSkillXp).toHaveBeenCalledWith('grammar', 5);
+    expect(mockProgressQuestByType).toHaveBeenCalledWith('grammar', 1);
+    expect(mockAddXp).toHaveBeenCalledWith(35);
   });
 
   it('computes totalTimeMs on completion', () => {

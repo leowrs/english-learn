@@ -20,6 +20,7 @@ interface QuestStoreState {
 interface QuestStoreActions {
   readonly setQuests: (quests: readonly DailyQuest[]) => void;
   readonly updateQuestProgress: (questId: string, progress: number) => void;
+  readonly progressQuestByType: (type: DailyQuest['type'], progressDelta?: number) => number;
   readonly completeQuest: (questId: string) => void;
   readonly checkIn: (date: string) => void;
   readonly setStreak: (days: number) => void;
@@ -114,6 +115,34 @@ export const useQuestStore = create<QuestStoreState & QuestStoreActions>()(
               : q,
           ),
         })),
+
+      progressQuestByType: (type, progressDelta = 1) => {
+        if (progressDelta <= 0) {
+          return 0;
+        }
+
+        let earnedXp = 0;
+        set((state) => ({
+          dailyQuests: state.dailyQuests.map((quest) => {
+            if (quest.type !== type || quest.completed) {
+              return quest;
+            }
+
+            const progress = Math.min(quest.target, quest.progress + progressDelta);
+            const completed = progress >= quest.target;
+            if (completed && !quest.completed) {
+              earnedXp += quest.xpReward;
+            }
+
+            return {
+              ...quest,
+              progress,
+              completed,
+            };
+          }),
+        }));
+        return earnedXp;
+      },
 
       completeQuest: (questId) =>
         set((state) => ({

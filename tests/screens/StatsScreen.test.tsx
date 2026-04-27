@@ -3,8 +3,23 @@
  */
 
 import { describe, it, expect } from 'vitest';
+import { beforeEach } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { StatsScreen } from '@/screens/StatsScreen';
+import { usePlayerStore } from '@/stores/playerStore';
+
+const initialPlayerState = usePlayerStore.getState();
+
+beforeEach(() => {
+  localStorage.clear();
+  usePlayerStore.setState({
+    profile: initialPlayerState.profile,
+    skills: initialPlayerState.skills,
+    rank: initialPlayerState.rank,
+    recentPerformance: [],
+    learningHistory: [],
+  });
+});
 
 describe('StatsScreen', () => {
   it('renders the title', () => {
@@ -33,5 +48,25 @@ describe('StatsScreen', () => {
   it('renders overall accuracy section', () => {
     render(<StatsScreen />);
     expect(screen.getByText('Overall Accuracy')).toBeTruthy();
+  });
+
+  it('includes listening records in accuracy by type', () => {
+    usePlayerStore.setState({
+      learningHistory: [
+        {
+          date: new Date().toISOString().split('T')[0]!,
+          type: 'listening',
+          correct: true,
+          tags: ['daily'],
+          difficulty: 2,
+          score: 10,
+        },
+      ],
+    });
+
+    render(<StatsScreen />);
+
+    expect(screen.getByText('Listening')).toBeTruthy();
+    expect(screen.getByText('(1)')).toBeTruthy();
   });
 });

@@ -20,6 +20,7 @@ import { useChallengeFlow } from '../hooks/useChallengeFlow';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
 import { usePlayerStore } from '../stores/playerStore';
+import { useQuestStore } from '../stores/questStore';
 import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
 import type { GrammarQuestion } from '../data/schemas/grammarSchema';
 import type { ReadingPassage, ReadingQuestion } from '../data/schemas/readingSchema';
@@ -184,6 +185,9 @@ function ReadingChallengeView({
 }) {
   const recordPerformance = usePlayerStore((s) => s.recordPerformance);
   const recordLearning = usePlayerStore((s) => s.recordLearning);
+  const addXp = usePlayerStore((s) => s.addXp);
+  const addSkillXp = usePlayerStore((s) => s.addSkillXp);
+  const progressQuestByType = useQuestStore((s) => s.progressQuestByType);
   const [readingRecords, setReadingRecords] = useState<readonly { readonly questionIndex: number; readonly isCorrect: boolean; readonly score: number; readonly maxScore: number }[]>([]);
   const [readingSession, setReadingSession] = useState<ReadingSessionResult | null>(null);
   const [phase, setPhase] = useState<'playing' | 'summary'>('playing');
@@ -218,6 +222,16 @@ function ReadingChallengeView({
         });
       }
 
+      const totalScore = results.reduce((sum, result) => sum + result.score, 0);
+      if (totalScore > 0) {
+        addXp(totalScore);
+        addSkillXp('reading', Math.max(1, Math.ceil(totalScore / 2)));
+      }
+      const questReward = progressQuestByType('reading', 1);
+      if (questReward > 0) {
+        addXp(questReward);
+      }
+
       const sessionResults = results.map((r, i) => ({
         isCorrect: r.isCorrect,
         questionType: readingQuestions[i]?.questionType ?? 'detail',
@@ -227,7 +241,7 @@ function ReadingChallengeView({
       playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
       setPhase('summary');
     },
-    [readingQuestions, recordPerformance, recordLearning],
+    [readingQuestions, recordPerformance, recordLearning, addXp, addSkillXp, progressQuestByType],
   );
 
   if (phase === 'summary') {

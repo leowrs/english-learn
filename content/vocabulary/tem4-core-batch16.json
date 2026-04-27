@@ -235,7 +235,7 @@
     "difficulty": 2,
     "tags": ["society", "culture"],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-ceremony",
@@ -456,7 +456,7 @@
     "difficulty": 2,
     "tags": ["society", "culture"],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-dynasty",
@@ -1408,7 +1408,7 @@
     "difficulty": 3,
     "tags": ["society", "culture"],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-ritual",
@@ -1595,7 +1595,7 @@
     "difficulty": 3,
     "tags": ["society", "culture"],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-temple",

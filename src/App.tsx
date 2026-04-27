@@ -60,6 +60,10 @@ const ChapterSelectScreen = lazy(async () => {
   const module = await import('./screens/ChapterSelectScreen');
   return { default: module.ChapterSelectScreen };
 });
+const ChapterReplayScreen = lazy(async () => {
+  const module = await import('./screens/ChapterReplayScreen');
+  return { default: module.ChapterReplayScreen };
+});
 const WritingScreen = lazy(async () => {
   const module = await import('./screens/WritingScreen');
   return { default: module.WritingScreen };
@@ -69,7 +73,7 @@ const StatsScreen = lazy(async () => {
   return { default: module.StatsScreen };
 });
 
-type Screen = 'main-menu' | 'story' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing' | 'stats';
+type Screen = 'main-menu' | 'story' | 'chapter-replay' | 'challenge' | 'review' | 'profile' | 'settings' | 'chapter-select' | 'writing' | 'stats';
 type ChallengeMode = 'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening' | null;
 type SupportedTextSpeed = 'slow' | 'normal' | 'fast' | 'instant';
 
@@ -201,12 +205,15 @@ export function App() {
 
   // Initialize daily quests on first render
   useEffect(() => {
-    if (dailyQuests.length === 0) {
-      const today = new Date().toISOString().split('T')[0]!;
+    const today = new Date().toISOString().split('T')[0]!;
+    const hasTodayQuests = dailyQuests.length > 0
+      && dailyQuests.every((quest) => quest.id.endsWith(today));
+
+    if (!hasTodayQuests) {
       const quests = generateDailyQuests(playerLevel, today);
       setQuests(quests);
     }
-  }, [dailyQuests.length, playerLevel, setQuests]);
+  }, [dailyQuests, playerLevel, setQuests]);
 
   // Auto check-in on load
   useEffect(() => {
@@ -282,6 +289,15 @@ export function App() {
   const handleSelectChapter = useCallback((chapter: ChapterData) => {
     setSelectedChapter(chapter);
     setCurrentScreen('story');
+  }, []);
+
+  const handleReplayChapter = useCallback((chapter: ChapterData) => {
+    setSelectedChapter(chapter);
+    setCurrentScreen('chapter-replay');
+  }, []);
+
+  const handleReplayBack = useCallback(() => {
+    setCurrentScreen('chapter-select');
   }, []);
 
   const activeStoryChapter = useMemo(() => {
@@ -475,9 +491,16 @@ export function App() {
                   activeStoryChapter={activeStoryChapter}
                   saveSlots={saveSlots}
                   onContinueStory={activeStoryChapter ? handleContinueStory : undefined}
+                  onReplayChapter={handleReplayChapter}
                   onLoadSave={handleLoadSaveSlot}
                   onDeleteSave={handleDeleteSaveSlot}
                   onBack={goBack}
+                />
+              )}
+              {currentScreen === 'chapter-replay' && selectedChapter && (
+                <ChapterReplayScreen
+                  chapter={selectedChapter}
+                  onBack={handleReplayBack}
                 />
               )}
               {currentScreen === 'review' && <ReviewScreen onBack={goBack} onStartChallenge={openChallengeMenu} />}

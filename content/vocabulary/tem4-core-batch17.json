@@ -69,7 +69,7 @@
       "culture"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-08"]
   },
   {
     "id": "vocab-anecdote",
@@ -525,7 +525,7 @@
       "culture"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-02"]
   },
   {
     "id": "vocab-conversion",
@@ -717,7 +717,7 @@
       "culture"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-02"]
   },
   {
     "id": "vocab-discourse-b4",

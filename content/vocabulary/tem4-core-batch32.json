@@ -480,7 +480,7 @@
       "geography"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06", "chapter-07"]
   },
   {
     "id": "vocab-frontier",
@@ -1446,7 +1446,7 @@
       "geography"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06"]
   },
   {
     "id": "vocab-scenery",

@@ -10,11 +10,10 @@ import { usePlayerStore } from '../stores/playerStore';
 import { useAchievementStore } from '../stores/achievementStore';
 import { getAllAchievementsWithStatus } from '../systems/achievement/achievementChecker';
 import { SkillRadar } from '../components/ui/SkillRadar';
+import { getXpProgressInLevel } from '../systems/progression/xpCalculator';
 import type { AcademyRank, SkillDimension, SkillState } from '../types/game';
 
 /* ---------- Constants ---------- */
-
-const XP_PER_LEVEL = 500;
 
 const RANK_DISPLAY: Readonly<Record<AcademyRank, { en: string; zh: string }>> = {
   novice: { en: 'Novice', zh: '\u65b0\u624b' },
@@ -153,8 +152,9 @@ export function ProfileScreen({ onBack }: ProfileScreenProps) {
   }, [handleKeyDown]);
 
   const rankInfo = RANK_DISPLAY[rank];
-  const levelXp = profile.xp;
-  const nextLevelXp = XP_PER_LEVEL;
+  const levelProgress = getXpProgressInLevel(profile.totalXp);
+  const levelXp = levelProgress.currentLevelXp;
+  const nextLevelXp = levelProgress.neededForNext;
   const streakLabel = profile.streakDays === 1
     ? '1 Day Streak'
     : String(profile.streakDays) + ' Day Streak';

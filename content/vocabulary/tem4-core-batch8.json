@@ -646,7 +646,7 @@
       "clothing"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-fare",
@@ -1248,7 +1248,7 @@
       "clothing"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-raincoat",
@@ -2067,7 +2067,7 @@
       "shopping"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-apron-clothing",
@@ -2331,7 +2331,7 @@
       "transport"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-hood",

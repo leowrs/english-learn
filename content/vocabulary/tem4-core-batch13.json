@@ -137,7 +137,7 @@
         "difficulty": 3,
         "tags": ["technology", "innovation"],
         "source": "ai-generated",
-        "chapterIds": []
+        "chapterIds": ["chapter-05"]
     },
     {
         "id": "vocab-compress",
@@ -291,7 +291,7 @@
         "difficulty": 3,
         "tags": ["technology", "innovation"],
         "source": "ai-generated",
-        "chapterIds": []
+        "chapterIds": ["chapter-08"]
     },
     {
         "id": "vocab-engineer",
@@ -333,7 +333,7 @@
         "difficulty": 3,
         "tags": ["technology", "innovation"],
         "source": "ai-generated",
-        "chapterIds": []
+        "chapterIds": ["chapter-03", "chapter-06"]
     },
     {
         "id": "vocab-fabricate",
@@ -403,7 +403,7 @@
         "difficulty": 3,
         "tags": ["technology", "innovation"],
         "source": "ai-generated",
-        "chapterIds": []
+        "chapterIds": ["chapter-06"]
     },
     {
         "id": "vocab-gravity",

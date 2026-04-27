@@ -398,7 +398,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03", "chapter-07"]
   },
   {
     "id": "vocab-colloquium",
@@ -542,7 +542,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-curriculum-vitae",

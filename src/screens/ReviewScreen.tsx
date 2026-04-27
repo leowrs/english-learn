@@ -13,6 +13,7 @@ import { ProgressBar } from '../components/ui/ProgressBar';
 import { useSrsStore } from '../stores/srsStore';
 import { usePlayerStore } from '../stores/playerStore';
 import { useSettingsStore } from '../stores/settingsStore';
+import { useQuestStore } from '../stores/questStore';
 import { calculateSm2 } from '../systems/srs/sm2';
 import { seedNewCards } from '../systems/srs/cardSeeder';
 import { playSfx } from '../systems/audio/audioManager';
@@ -76,6 +77,7 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
   const addXp = usePlayerStore((s) => s.addXp);
   const addSkillXp = usePlayerStore((s) => s.addSkillXp);
   const recordLearning = usePlayerStore((s) => s.recordLearning);
+  const progressQuestByType = useQuestStore((s) => s.progressQuestByType);
   const dailyNewWordLimit = useSettingsStore((s) => s.dailyNewWordLimit);
   const vocabContent = useVocabulary();
 
@@ -190,6 +192,11 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
         score: xp,
       });
 
+      const questReward = progressQuestByType('review', 1);
+      if (questReward > 0) {
+        addXp(questReward);
+      }
+
       // Advance to next card or finish
       if (currentIndex + 1 < activeCards.length) {
         advanceCard();
@@ -199,7 +206,21 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
         endReview();
       }
     },
-    [currentCard, cardStartTime, today, updateCard, recordResult, addXp, addSkillXp, recordLearning, currentIndex, activeCards.length, advanceCard, endReview],
+    [
+      currentCard,
+      cardStartTime,
+      today,
+      updateCard,
+      recordResult,
+      addXp,
+      addSkillXp,
+      recordLearning,
+      progressQuestByType,
+      currentIndex,
+      activeCards.length,
+      advanceCard,
+      endReview,
+    ],
   );
 
   const summary = useMemo(

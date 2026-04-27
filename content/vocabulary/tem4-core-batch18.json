@@ -541,7 +541,7 @@
     "difficulty": 3,
     "tags": ["business", "finance", "stock-market"],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-corporate",
@@ -983,7 +983,7 @@
     "difficulty": 4,
     "tags": ["economics", "finance"],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-capitalization",
@@ -1187,7 +1187,7 @@
     "difficulty": 3,
     "tags": ["economics"],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06", "chapter-08"]
   },
   {
     "id": "vocab-depression",

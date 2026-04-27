@@ -142,7 +142,7 @@
       "furniture"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-02"]
   },
   {
     "id": "vocab-broom",
@@ -239,7 +239,7 @@
       "housing"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-02"]
   },
   {
     "id": "vocab-cellar",
@@ -361,7 +361,7 @@
       "neighborhood"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01", "chapter-05"]
   },
   {
     "id": "vocab-cupboard",
@@ -410,7 +410,7 @@
       "housing"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-cushion",
@@ -774,7 +774,7 @@
       "household"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01"]
   },
   {
     "id": "vocab-landlord",
@@ -1257,7 +1257,7 @@
       "furniture"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-shutter-b4",

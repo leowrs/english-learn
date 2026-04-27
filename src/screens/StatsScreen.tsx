@@ -90,7 +90,7 @@ export function StatsScreen({ onBack }: StatsScreenProps) {
 
   // Per-type accuracy
   const typeAccuracy = useMemo(() => {
-    const types: ChallengeType[] = ['grammar', 'reading', 'vocabulary', 'cloze', 'writing', 'review'];
+    const types: ChallengeType[] = ['grammar', 'reading', 'vocabulary', 'cloze', 'writing', 'review', 'listening'];
     return types.map((type) => {
       const entries = learningHistory.filter((e) => e.type === type);
       const correct = entries.filter((e) => e.correct).length;

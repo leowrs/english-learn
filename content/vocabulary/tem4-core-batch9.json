@@ -236,7 +236,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01"]
   },
   {
     "id": "vocab-certificate",
@@ -332,7 +332,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-conference",
@@ -500,7 +500,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-dissertation",
@@ -548,7 +548,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04", "chapter-05"]
   },
   {
     "id": "vocab-draft-b4",
@@ -692,7 +692,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-02", "chapter-04"]
   },
   {
     "id": "vocab-excerpt-b4",
@@ -716,7 +716,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-faculty",
@@ -932,7 +932,7 @@
       "research"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-laboratory",
@@ -980,7 +980,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06"]
   },
   {
     "id": "vocab-lecturer",
@@ -1076,7 +1076,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01"]
   },
   {
     "id": "vocab-methodology",
@@ -1340,7 +1340,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-02"]
   },
   {
     "id": "vocab-registrar",
@@ -1436,7 +1436,7 @@
       "education"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-seminar",
@@ -2156,7 +2156,7 @@
       "research"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-expulsion",

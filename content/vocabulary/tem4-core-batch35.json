@@ -333,7 +333,7 @@
       "heritage"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06"]
   },
   {
     "id": "vocab-empire",
@@ -741,7 +741,7 @@
       "heritage"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-08"]
   },
   {
     "id": "vocab-conqueror",
@@ -933,7 +933,7 @@
       "heritage"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-citadel",
@@ -1653,7 +1653,7 @@
       "heritage"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01", "chapter-07"]
   },
   {
     "id": "vocab-pact-b4",

@@ -377,7 +377,7 @@
       "phase8-refresh"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06", "chapter-07"]
   },
   {
     "id": "vocab-climb",
@@ -1259,7 +1259,7 @@
       "phase8-refresh"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-08"]
   },
   {
     "id": "vocab-snowboard",
@@ -1471,7 +1471,7 @@
       "phase8-refresh"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-windsurf",
@@ -1727,7 +1727,7 @@
       "phase8-refresh"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-b40-trajectory",
@@ -2363,7 +2363,7 @@
       "general"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-phase8-concept",
@@ -2411,7 +2411,7 @@
       "general"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-02", "chapter-05"]
   },
   {
     "id": "vocab-phase8-determine",
@@ -2435,7 +2435,7 @@
       "general"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-phase8-develop",
@@ -2651,7 +2651,7 @@
       "general"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06"]
   },
   {
     "id": "vocab-phase8-mention",

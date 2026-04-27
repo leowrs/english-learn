@@ -189,7 +189,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-transparent",
@@ -357,7 +357,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01"]
   },
   {
     "id": "vocab-unprecedented",
@@ -957,7 +957,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01", "chapter-06"]
   },
   {
     "id": "vocab-trigger",

@@ -16,6 +16,7 @@ export interface ChapterSelectScreenProps {
   readonly activeStoryChapter?: ChapterData | null;
   readonly saveSlots?: readonly StorySaveSlot[];
   readonly onContinueStory?: () => void;
+  readonly onReplayChapter?: (chapter: ChapterData) => void;
   readonly onLoadSave?: (slotId: string) => void;
   readonly onDeleteSave?: (slotId: string) => void;
   readonly onBack: () => void;
@@ -64,11 +65,15 @@ export function ChapterSelectScreen({
   activeStoryChapter,
   saveSlots = [],
   onContinueStory,
+  onReplayChapter,
   onLoadSave,
   onDeleteSave,
   onBack,
 }: ChapterSelectScreenProps) {
   const sortedChapters = [...chapters].sort((a, b) => a.number - b.number);
+  const replayChapters = onReplayChapter
+    ? sortedChapters.filter((chapter) => completedChapters.includes(chapter.id))
+    : [];
 
   return (
     <div
@@ -185,6 +190,39 @@ export function ChapterSelectScreen({
               Resume Chapter {activeStoryChapter.number}: {activeStoryChapter.title}
             </div>
           </motion.button>
+        )}
+        {replayChapters.length > 0 && onReplayChapter && (
+          <div className="flex flex-col gap-3">
+            <div className="text-xs uppercase tracking-wider px-1" style={{ color: 'var(--color-academy-primary)' }}>
+              Chapter Replay
+            </div>
+            {replayChapters.map((chapter) => (
+              <motion.button
+                key={`replay-${chapter.id}`}
+                type="button"
+                className="px-4 py-3 rounded-lg text-left cursor-pointer"
+                style={{
+                  backgroundColor: 'var(--color-academy-surface)',
+                  borderLeft: '3px solid var(--color-academy-success)',
+                }}
+                aria-label={`Listen to Chapter ${chapter.number}`}
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
+                whileHover={{ scale: 1.02 }}
+                onClick={() => {
+                  playSfx(SFX_KEYS.BUTTON_CLICK);
+                  onReplayChapter(chapter);
+                }}
+              >
+                <div className="font-semibold" style={{ color: 'var(--color-academy-text)' }}>
+                  Listen to Chapter {chapter.number}
+                </div>
+                <div className="text-sm" style={{ color: 'var(--color-academy-muted)' }}>
+                  {chapter.title}
+                </div>
+              </motion.button>
+            ))}
+          </div>
         )}
         {sortedChapters.map((chapter, index) => {
           const isCompleted = completedChapters.includes(chapter.id);

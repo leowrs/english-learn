@@ -93,7 +93,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-mature",
@@ -549,7 +549,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-08"]
   },
   {
     "id": "vocab-oblige",
@@ -813,7 +813,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-08"]
   },
   {
     "id": "vocab-parallel",
@@ -1389,7 +1389,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06", "chapter-08"]
   },
   {
     "id": "vocab-merit",
@@ -1413,7 +1413,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-migrate-b4",

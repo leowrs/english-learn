@@ -1,6 +1,6 @@
 # english_learn 项目审计与下一步路线图
 
-更新日期：2026-04-24
+更新日期：2026-04-25
 
 说明：本文件作为当前项目规划清单。每完成一项，直接把对应复选框改为 `[x]`。
 
@@ -8,20 +8,21 @@
 
 - 当前主流程健康度较高：`npm run check:all` 通过，包含 `typecheck + vitest + validate + playwright`。
 - Web 构建和桌面打包链可用：`npm run electron:verify` 通过，安装包、便携版和 `win-unpacked` 产物均已生成。
+- 本轮游戏系统缺口已补齐：daily quest 会从学习动作推进并一次性发奖；玩家等级统一走共享 XP 曲线；Stats 已纳入 listening；章节完成会捕获目标词到 SRS 并展示 recap；已完成章节可进入轻量 replay/listen mode。
 - 故事模式已不再只有“资源存在就显示、资源坏了就炸”的脆弱路径。
   - 角色立绘现在按“表达式图 -> 默认图 -> SVG 立绘 -> 占位符”顺序回退。
   - 背景图在生成 PNG 失效时会自动回退到注册的 SVG 背景，而不是直接留下空白场景。
 - 故事内容回退链已真正接通：`useStoryContent` 在 `characters.json` 或全部章节文件失效时，会带着错误提示回退到内置角色和首章内容，而不是把故事模式直接降成空数据。
 - 故事美术资源进入了自动校验范围：`tools/validate-content.ts` 现在会检查角色立绘引用文件是否真实存在；缺失背景 PNG 会给出显式 warning。
 - E2E 启动链已做稳定化：Playwright 改为 `127.0.0.1 + --strictPort + 60s timeout`，避免本机负载波动时偶发卡死在 webServer 等待阶段。
-- 新增故事美术覆盖、资源预算测试和 story-to-SRS 捕获测试后，当前自动化规模来到 74 个 Vitest 文件 / 901 个测试，Playwright 31 个场景。
-- 主入口包体仍保持在安全线以下：最新 build 主入口 JS chunk 为 `209.96 kB`。
-- 竞品调研已记录到 `docs/competitive-language-learning-games-2026-04-24.md`，story-to-SRS capture 已完成第一阶段：剧情 vocabulary challenge 中实际展示过的词会进入 SRS；下一轮产品优先级建议继续推进 adaptive story-language reveal 和 chapter replay/listen mode。
+- 新增任务闭环、XP 曲线、章节词汇映射、章节 recap 和 replay/listen 测试后，当前自动化规模来到 78 个 Vitest 文件 / 911 个测试，Playwright 31 个场景。
+- 主入口包体仍保持在安全线以下：最新 build 主入口 JS chunk 为 `209.04 kB`。
+- 竞品调研已记录到 `docs/competitive-language-learning-games-2026-04-24.md`，story-to-SRS 已从 challenge capture 扩展到章节完成捕获；下一轮产品优先级建议继续推进 adaptive story-language reveal 和 replay 跟读/自评增强。
 
 ## 本次核验结果
 
 - `npm run check:all`
-  - 74 个 Vitest 文件，901 个测试通过。
+  - 78 个 Vitest 文件，911 个测试通过。
   - 内容校验通过：vocabulary 4000 / grammar 200 / reading 20 / cloze 120 / writing 60 / listening 80。
   - 31 个 Playwright E2E 通过。
 - `npm run electron:verify`
@@ -30,10 +31,10 @@
   - 安装包、便携版和 `win-unpacked` 已在 `release/` 下重新生成。
 - `npm run build`
   - 通过。
-  - 主入口 JS chunk 为 `209.96 kB`。
+  - 主入口 JS chunk 为 `209.04 kB`。
 - `npm run test:coverage`
-  - 74 个 Vitest 文件，901 个测试通过。
-  - 当前 coverage summary：Statements 64.38% / Branches 50.98% / Functions 66.59% / Lines 64.75%。
+  - 78 个 Vitest 文件，911 个测试通过。
+  - 当前 coverage summary：Statements 67.13% / Branches 53.42% / Functions 70.31% / Lines 67.25%。
 
 ## 已确认问题
 
@@ -128,9 +129,9 @@
 
 - [x] 剧情里出现过的词汇没有进入 SRS 复习闭环
   - 已修复：`StoryScreen` 在 inline vocabulary challenge 启动时，会将本次实际展示的词汇通过 `srsStore.captureVocabulary()` 加入 SRS，并保留章节、challenge、来源标签和例句上下文。
-  - 决策：当前 `content/vocabulary` 没有非空 `chapterIds`，因此本轮不做章节完成时的空数据捕获；后续需要先补 authored chapter vocabulary mapping。
-  - 复验：新增 `cardSeeder`、`srsStore`、`StoryScreen` focused 测试和 `storyToSrsReview` 集成测试，覆盖显式词条建卡、按 `vocabularyId` 去重、来源上下文持久化、剧情 challenge 入口以及 ReviewScreen 可立即复习。
-  - 关注文件：`src/systems/srs/cardSeeder.ts`、`src/stores/srsStore.ts`、`src/screens/StoryScreen.tsx`
+  - 已扩展：`content/vocabulary` 现在包含按故事文本匹配生成的 `chapterIds`；章节完成时会捕获映射词汇进入 SRS，并在返回菜单前显示 target-word recap。
+  - 复验：新增 `cardSeeder`、`srsStore`、`StoryScreen` focused 测试、`storyToSrsReview` 集成测试和 `chapterVocabularyMapping` 内容测试，覆盖显式词条建卡、按 `vocabularyId` 去重、来源上下文持久化、剧情 challenge 入口、章节完成捕获以及 ReviewScreen 可立即复习。
+  - 关注文件：`content/vocabulary/*.json`、`src/systems/srs/cardSeeder.ts`、`src/stores/srsStore.ts`、`src/screens/StoryScreen.tsx`
 
 ## 下一阶段需求列表
 
@@ -191,6 +192,21 @@
 - [x] 需求 19：剧情词汇必须能进入 SRS 复习闭环
   - 验收：玩家在剧情 vocabulary challenge 中实际遇到的词会被加入 SRS，按 `vocabularyId` 去重，并在持久化卡片中保留故事来源上下文。
 
+- [x] 需求 20：日常任务必须由真实学习动作推进
+  - 验收：grammar / vocabulary / cloze / reading / review / story 等学习行为会推进对应 daily quest，并且任务 XP 只发放一次。
+
+- [x] 需求 21：玩家等级必须使用单一 XP 曲线
+  - 验收：`playerStore`、旧存档迁移和 `ProfileScreen` 都使用 `xpCalculator` 的渐进等级曲线，不再混用固定 500 XP 档。
+
+- [x] 需求 22：统计页必须覆盖 listening 学习记录
+  - 验收：`StatsScreen` 的 accuracy by type 包含 listening，并有测试覆盖。
+
+- [x] 需求 23：章节完成必须形成目标词复盘
+  - 验收：每个故事章节至少映射 5 个目标词，章节完成时展示 recap，并将这些词带章节上下文捕获进 SRS。
+
+- [x] 需求 24：已完成章节必须可复听
+  - 验收：章节选择页对已完成章节显示 `Listen to Chapter` 入口，`ChapterReplayScreen` 可逐句调用 `speechService` 播放剧情文本。
+
 ## 执行计划
 
 ### 已完成
@@ -213,12 +229,18 @@
 - [x] 接入后半段故事专属背景和更多角色表情 PNG 映射。
 - [x] 为生成故事美术新增存在性、PNG chunk/CRC 结构校验、尺寸预算和章节关键节点背景锁定测试。
 - [x] 接入剧情 vocabulary challenge 到 SRS 的显式捕获链路，并补 focused 回归测试。
+- [x] 完成 `docs/game-system-gap-completion-plan-2026-04-25.md` 中的游戏系统缺口收口计划。
+- [x] 将 daily quest 接入挑战、剧情和复习动作，并补任务发奖回归测试。
+- [x] 统一玩家 XP / level 计算，修正旧存档迁移和 Profile 进度显示。
+- [x] 将 listening 学习记录纳入 Stats accuracy by type。
+- [x] 为故事章节生成词汇 `chapterIds` 映射，加入章节完成 recap 和 SRS 捕获。
+- [x] 新增已完成章节的 ChapterReplayScreen 逐句复听入口。
 
 ### 下一轮建议顺序
 
 1. 做 adaptive story-language reveal：根据 SRS 和挑战掌握度，在剧情中逐步显示更高密度的英文表达，并为未掌握内容保留点击释义。
-2. 做 chapter replay/listen mode：完成章节后可复听剧情句子并进行简短跟读或自评。
-3. 为 story-to-SRS 补 authored chapter vocabulary mapping 和章节完成 recap UI，把剧情台词/选项中的目标词从内容层显式标注出来。
+2. 将 chapter replay/listen mode 增强为跟读/自评：记录播放次数、跟读自评分，并把复听行为纳入 learning history。
+3. 将自动生成的 `chapterIds` 升级为人工 authored mapping，明确每章核心目标词和释义顺序。
 4. 将手动存档槽增强为真正的档案管理页，补“重命名、覆盖确认、按章节筛选”。
 5. 继续拆分 `StoryScreen` 的顶部控制、challenge overlay 和恢复逻辑，降低单文件心智负担。
-6. 为桌面端补更细粒度 packaged-flow smoke，重点覆盖手动存档读档、设置持久化和生成美术资源的回退行为。
+6. 为桌面端补更细粒度 packaged-flow smoke，重点覆盖手动存档读档、设置持久化、章节 recap/replay 和生成美术资源的回退行为。

@@ -151,7 +151,7 @@ describe('persisted store migrations', () => {
       name: 'Legacy Scholar',
       level: 3,
       xp: 120,
-      totalXp: 1120,
+      totalXp: 1620,
       streakDays: 4,
       lastLoginDate: '2026-04-17',
       createdAt: initialPlayerState.profile.createdAt,

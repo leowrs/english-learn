@@ -549,7 +549,7 @@
       "innovation"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-diagnostic",
@@ -861,7 +861,7 @@
       "innovation"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05", "chapter-07", "chapter-08"]
   },
   {
     "id": "vocab-fusion-b4",

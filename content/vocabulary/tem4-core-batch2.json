@@ -21,7 +21,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-04"]
   },
   {
     "id": "vocab-grant",
@@ -69,7 +69,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-guarantee",
@@ -957,7 +957,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05", "chapter-06"]
   },
   {
     "id": "vocab-irony",
@@ -1173,7 +1173,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06"]
   },
   {
     "id": "vocab-linger",
@@ -1245,7 +1245,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03", "chapter-06"]
   },
   {
     "id": "vocab-grave",
@@ -1365,7 +1365,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01"]
   },
   {
     "id": "vocab-humble",
@@ -1821,7 +1821,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-01"]
   },
   {
     "id": "vocab-lure",

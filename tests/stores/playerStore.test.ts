@@ -41,29 +41,30 @@ beforeEach(() => {
 });
 
 describe('usePlayerStore', () => {
-  it('updates xp, level, rank, and persists the profile state', () => {
+  it('updates xp, level, rank, and persists the profile state with the shared level curve', () => {
     const store = usePlayerStore.getState();
 
     store.setProfile({
       ...store.profile,
-      level: 4,
-      xp: 120,
-      totalXp: 1570,
+      level: 2,
+      xp: 990,
+      totalXp: 1490,
       streakDays: 2,
       lastLoginDate: '2026-04-18',
     });
-    store.addXp(750);
+    store.addXp(20);
 
     const state = usePlayerStore.getState();
-    expect(state.profile.level).toBe(5);
-    expect(state.profile.xp).toBe(370);
-    expect(state.profile.totalXp).toBe(2320);
-    expect(state.rank).toBe('master');
+    expect(state.profile.level).toBe(3);
+    expect(state.profile.xp).toBe(10);
+    expect(state.profile.totalXp).toBe(1510);
+    expect(state.rank).toBe('scholar');
 
     const persisted = readPersistedPlayerState();
-    expect(persisted.profile.level).toBe(5);
-    expect(persisted.profile.totalXp).toBe(2320);
-    expect(persisted.rank).toBe('master');
+    expect(persisted.profile.level).toBe(3);
+    expect(persisted.profile.xp).toBe(10);
+    expect(persisted.profile.totalXp).toBe(1510);
+    expect(persisted.rank).toBe('scholar');
   });
 
   it('levels skills independently without affecting other dimensions', () => {

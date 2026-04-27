@@ -55,7 +55,8 @@ src/
     backgrounds/  SVG scene backgrounds (GateEntrance, Courtyard, AcademyHall, StudyHall, Dormitory, Library, Garden)
     portraits/    SVG character portraits with expression variants (ShenHe, LuYan, SuWan, JiBai, PeiZheng)
   screens/        Page-level components (StoryScreen, ReviewScreen, ChallengeScreen, ProfileScreen,
-                  MainMenuScreen, SettingsScreen, ChallengeSelectScreen, ChapterSelectScreen, WritingScreen, StatsScreen)
+                  MainMenuScreen, SettingsScreen, ChallengeSelectScreen, ChapterSelectScreen,
+                  ChapterReplayScreen, WritingScreen, StatsScreen)
   components/
     common/       Shared UI (FlashCard with TTS pronunciation, ErrorBoundary, ContentErrorState)
     story/        Visual novel (DialogueBox, CharacterDisplay, ChoicePanel, Background)
@@ -94,8 +95,10 @@ public/           Generated story art assets (art/backgrounds/*.png, art/portrai
 - **Inline challenges:** `triggerChallenge` nodes launch GrammarQuiz, VocabularyQuiz, ClozeQuiz, ListeningQuiz, or ReadingChallenge overlay via `useChallengeSession` hook (no screen navigation)
 - **Story persistence:** Progress saved to `storyStore` (chapterId, nodeId, visitedNodes, choicesMade, completedChapters, manual save slots)
 - **Story save/load UX:** StoryScreen exposes `Save Slot` + `Save & Exit`; ChapterSelectScreen shows `Continue Story` and manual save previews with load/delete actions
+- **Chapter completion loop:** Completing a chapter captures mapped `chapterIds` vocabulary into SRS and shows a target-word recap before returning to menu
+- **Chapter replay/listen mode:** Completed chapters expose `Listen to Chapter` entries in ChapterSelectScreen; ChapterReplayScreen plays individual story lines through `speechService`
 - **Generated story art:** Runtime prefers PNG portraits/backgrounds from `public/art/`, including asset-backed late-story backgrounds (`forbidden-archive`, `subjunctive-gate`, `final-word-chamber`), then falls back to SVG registries and placeholders when assets are missing or fail to load
-- **Chapter select:** ChapterSelectScreen shows all chapters with lock/unlock status based on completion and skill requirements
+- **Chapter select:** ChapterSelectScreen shows all chapters with lock/unlock status based on completion, skill requirements, save previews, and completed-chapter replay entries
 - **Story settings routing:** Story mode can open Settings and return to the same chapter state
 - **Screen transitions:** AnimatePresence + motion.div fade transitions (300ms) on all screen changes
 - **Ending system:** Chapter 8 ending nodes display special "The End" screen with ending title, credits, and return-to-menu button
@@ -124,6 +127,7 @@ public/           Generated story art assets (art/backgrounds/*.png, art/portrai
 - Review queue managed by `srsStore` with `addCards()` for batch seeding and `captureVocabulary()` for explicit story/challenge captures
 - `cardSeeder.ts` auto-seeds cards from vocabulary, sorted by difficulty, and can create ordered cards from vocabulary entries the learner just encountered
 - Story vocabulary challenges capture the displayed words into SRS with source context (`chapterId`, `challengeId`, label, example sentence) and dedupe by `vocabularyId`
+- Chapter completion captures vocabulary entries mapped by `chapterIds` into SRS with chapter source context
 - Cards graded 0-5; grade >= 3 = correct
 - XP: grade 5/4 = 15xp, grade 3 = 10xp, grade < 3 = 0xp
 
@@ -175,7 +179,7 @@ public/           Generated story art assets (art/backgrounds/*.png, art/portrai
 ### Stats Dashboard
 - `src/screens/StatsScreen.tsx` — learning stats with summary cards, accuracy charts, activity calendar
 - `src/components/ui/StatsChart.tsx` — pure SVG components (BarChart, AccuracyBar, ActivityCalendar)
-- Data sourced from `playerStore.learningHistory`; no third-party chart libraries
+- Data sourced from `playerStore.learningHistory`; includes grammar, reading, vocabulary, cloze, listening, and writing accuracy; no third-party chart libraries
 
 ### Performance Recording
 - `playerStore.recordPerformance(record)` — feeds adaptive difficulty engine (max 100 records)
@@ -185,7 +189,7 @@ public/           Generated story art assets (art/backgrounds/*.png, art/portrai
 ### Challenge System
 - `src/components/challenge/ProgressHeader.tsx` — reusable progress dots bar for all challenge types
 - `src/components/challenge/ChallengeSummary.tsx` — result display after challenge completion (score circle, stats, breakdown)
-- `src/hooks/useChallengeFlow.ts` — generic hook for challenge question cycling, performance/learning recording
+- `src/hooks/useChallengeFlow.ts` — generic hook for challenge question cycling, performance/learning recording, XP rewards, skill XP, and daily quest progress
 - `src/screens/ChallengeScreen.tsx` — container with GrammarChallengeView, ReadingChallengeView, VocabChallengeView, ClozeChallengeView, ListeningChallengeView
 - ChallengeSelectScreen offers 5 challenge types: Grammar, Reading, Vocabulary, Cloze, Listening
 
@@ -289,8 +293,8 @@ triggerChallenge types: grammar, reading, vocabulary, cloze, listening
 
 ## Testing
 
-- 74 Vitest test files, 901 tests, all passing
-- Key test areas: SM-2 algorithm, dialogue engine, story save/load routing, multi-slot story saves, story-to-SRS vocabulary capture, story visual asset fallback, story art file coverage, PNG structure checks, and size budgets, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
+- 78 Vitest test files, 911 tests, all passing
+- Key test areas: SM-2 algorithm, dialogue engine, story save/load routing, multi-slot story saves, story-to-SRS vocabulary capture, chapter vocabulary mapping and recap, chapter replay/listen mode, story visual asset fallback, story art file coverage, PNG structure checks, and size budgets, content loader, scoring (grammar, reading, vocab, cloze, writing, listening), quest system, quest reward progress, shared XP level curve, card seeder, registries, audio, speechService, schemas, adaptive difficulty, achievement checker, stats dashboard including listening accuracy, chapter 4-8 content validation, expanded writing/listening/cloze/vocabulary content validation, useContent hook coverage, ProgressHeader, ChallengeSummary, useChallengeFlow, formatTime
 - E2E: 4 Playwright spec files, 31 tests, covering story, Save & Exit / Continue Story, manual save/load, story settings return, challenges, navigation, review, and writing
 - Run `npm run check:all` before every commit
 - For user-visible desktop changes, do not stop at `npm run check:all`: either give explicit manual test steps to validate the changed flow, or rebuild the Windows package. For Electron runtime, packaging, navigation, scroll, or other packaged-app behavior changes, prefer `npm run electron:verify` and report the output artifact paths.

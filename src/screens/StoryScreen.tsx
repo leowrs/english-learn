@@ -18,6 +18,7 @@ import {
 } from '../systems/dialogue/dialogueEngine';
 import { useStoryStore } from '../stores/storyStore';
 import { useSrsStore } from '../stores/srsStore';
+import { useQuestStore } from '../stores/questStore';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
 import { useChallengeSession } from '../hooks/useChallengeSession';
@@ -119,6 +120,13 @@ const STORY_CHALLENGE_SKILL_MAP: Record<'grammar' | 'reading' | 'vocabulary' | '
   listening: 'hearing',
 };
 
+const STORY_CHALLENGE_QUEST_MAP: Partial<Record<'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening', 'grammar' | 'reading' | 'vocabulary'>> = {
+  grammar: 'grammar',
+  reading: 'reading',
+  vocabulary: 'vocabulary',
+  cloze: 'grammar',
+};
+
 export function StoryScreen({
   chapter,
   characters,
@@ -136,6 +144,7 @@ export function StoryScreen({
   const recordPerformance = usePlayerStore((s) => s.recordPerformance);
   const recordLearning = usePlayerStore((s) => s.recordLearning);
   const captureVocabulary = useSrsStore((s) => s.captureVocabulary);
+  const progressQuestByType = useQuestStore((s) => s.progressQuestByType);
   const grammarContent = useGrammarQuestions();
   const vocabularyContent = useVocabulary();
   const clozeContent = useClozeQuestions();
@@ -262,7 +271,15 @@ export function StoryScreen({
       addXp(score);
       addSkillXp(STORY_CHALLENGE_SKILL_MAP[type], Math.max(1, Math.ceil(score / 2)));
     }
-  }, [addSkillXp, addXp, recordLearning, recordPerformance]);
+
+    const questType = STORY_CHALLENGE_QUEST_MAP[type];
+    if (questType) {
+      const questReward = progressQuestByType(questType, 1);
+      if (questReward > 0) {
+        addXp(questReward);
+      }
+    }
+  }, [addSkillXp, addXp, recordLearning, recordPerformance, progressQuestByType]);
 
   // Update background when node changes
   useEffect(() => {
@@ -314,6 +331,11 @@ export function StoryScreen({
     return shuffle(vocabularyContent.data).slice(0, 5);
   }, [vocabularyContent.data]);
 
+  const chapterVocabularyEntries = useMemo(
+    () => vocabularyContent.data.filter((entry) => entry.chapterIds.includes(chapter.id)),
+    [chapter.id, vocabularyContent.data],
+  );
+
   const handleAdvance = useCallback(() => {
     if (!currentResult) return;
 
@@ -322,7 +344,17 @@ export function StoryScreen({
       playSfx(SFX_KEYS.LEVEL_UP);
       storyStore.endDialogue();
       storyStore.completeChapter(chapter.id);
-      onChapterEnd();
+      if (chapterVocabularyEntries.length > 0) {
+        captureVocabulary(chapterVocabularyEntries, {
+          type: 'story',
+          chapterId: chapter.id,
+          label: chapter.title,
+        });
+      }
+      const questReward = progressQuestByType('story', 1);
+      if (questReward > 0) {
+        addXp(questReward);
+      }
       return;
     }
 
@@ -353,7 +385,20 @@ export function StoryScreen({
       setCurrentResult(nextResult);
       setPhase(nextResult.availableChoices.length > 0 ? 'choices' : 'dialogue');
     }
-  }, [captureVocabulary, challengeSession, challengeVocabEntries, chapter, currentNode, currentResult, currentState, onChapterEnd, skills, storyStore]);
+  }, [
+    addXp,
+    captureVocabulary,
+    challengeSession,
+    challengeVocabEntries,
+    chapter,
+    chapterVocabularyEntries,
+    currentNode,
+    currentResult,
+    currentState,
+    progressQuestByType,
+    skills,
+    storyStore,
+  ]);
 
   const handleChoice = useCallback((index: number) => {
     const nextResult = makeChoice(chapter, currentState, index, skills);
@@ -732,7 +777,7 @@ export function StoryScreen({
                     backgroundColor: 'var(--color-academy-primary)',
                     color: 'var(--color-academy-bg)',
                   }}
-                  onClick={onBack}
+                  onClick={onChapterEnd}
                 >
                   Return to Menu
                 </button>
@@ -743,13 +788,30 @@ export function StoryScreen({
                     style={{ color: 'var(--color-academy-primary)' }}>
                   Chapter Complete
                 </h2>
+                {chapterVocabularyEntries.length > 0 && (
+                  <div className="mb-5 text-left rounded-xl p-4"
+                       style={{ backgroundColor: 'rgba(15, 52, 96, 0.55)' }}>
+                    <h3 className="text-sm font-semibold mb-3"
+                        style={{ color: 'var(--color-academy-primary)' }}>
+                      Target Words
+                    </h3>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                      {chapterVocabularyEntries.slice(0, 12).map((entry) => (
+                        <div key={entry.id} className="text-sm">
+                          <span className="font-semibold text-gray-100">{entry.word}</span>
+                          <span className="text-gray-400"> - {entry.definitionZh}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
                 <button
                   className="px-6 py-3 rounded-lg cursor-pointer"
                   style={{
                     backgroundColor: 'var(--color-academy-primary)',
                     color: 'var(--color-academy-bg)',
                   }}
-                  onClick={onBack}
+                  onClick={onChapterEnd}
                 >
                   Return to Menu
                 </button>

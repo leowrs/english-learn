@@ -141,7 +141,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-advocate",
@@ -645,7 +645,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-07"]
   },
   {
     "id": "vocab-conceive",
@@ -1005,7 +1005,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-deficiency",
@@ -1842,7 +1842,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06"]
   },
   {
     "id": "vocab-facilitate",
@@ -2058,7 +2058,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-accelerate",
@@ -2418,7 +2418,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-06"]
   },
   {
     "id": "vocab-commence",
@@ -2994,7 +2994,7 @@
       "academic"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-expel",

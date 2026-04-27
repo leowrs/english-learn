@@ -196,3 +196,54 @@ describe('App desktop content errors', () => {
     expect(screen.queryByText('main-menu-screen')).not.toBeInTheDocument();
   });
 });
+
+describe('App daily quest initialization', () => {
+  beforeEach(() => {
+    delete window.electronAPI;
+    vi.useFakeTimers();
+    vi.setSystemTime(new Date('2026-04-25T04:00:00.000Z'));
+    questStore.dailyQuests = [
+      {
+        id: 'quest-story-2026-04-24',
+        type: 'story',
+        description: 'Progress through the story',
+        target: 1,
+        progress: 0,
+        completed: false,
+        xpReward: 50,
+      },
+    ];
+    questStore.setQuests.mockClear();
+    contentHooks.useStoryContent.mockReturnValue({
+      characters: [{ id: 'mentor' }],
+      chapters: [{ id: 'chapter-01' }],
+      loading: false,
+      error: null,
+      validationErrors: [],
+    });
+    contentHooks.useGrammarQuestions.mockReturnValue({ data: [], loading: false, error: null, validationErrors: [] });
+    contentHooks.useReadingPassages.mockReturnValue({ data: [], loading: false, error: null, validationErrors: [] });
+    contentHooks.useReadingQuestions.mockReturnValue({ data: [], loading: false, error: null, validationErrors: [] });
+    contentHooks.useVocabulary.mockReturnValue({ data: [], loading: false, error: null, validationErrors: [] });
+    contentHooks.useClozeQuestions.mockReturnValue({ data: [], loading: false, error: null, validationErrors: [] });
+    contentHooks.useWritingPrompts.mockReturnValue({ data: [], loading: false, error: null, validationErrors: [] });
+    contentHooks.useListeningQuestions.mockReturnValue({ data: [], loading: false, error: null, validationErrors: [] });
+  });
+
+  afterEach(() => {
+    vi.useRealTimers();
+    vi.clearAllMocks();
+  });
+
+  it('replaces persisted daily quests when they belong to a previous date', () => {
+    render(<App />);
+
+    expect(questStore.setQuests).toHaveBeenCalledWith(
+      expect.arrayContaining([
+        expect.objectContaining({
+          id: expect.stringContaining('2026-04-25'),
+        }),
+      ]),
+    );
+  });
+});

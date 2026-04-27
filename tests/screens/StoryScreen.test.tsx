@@ -319,6 +319,22 @@ const branchingChapter: ChapterData = {
   ],
 };
 
+const completionChapter: ChapterData = {
+  id: 'chapter-complete',
+  number: 3,
+  title: 'Completion Chapter',
+  titleZh: '完成章节',
+  requiredSkills: {},
+  characters: ['mentor'],
+  nodes: [
+    {
+      id: 'final-node',
+      characterId: 'mentor',
+      text: 'The chapter resolves.',
+    },
+  ],
+};
+
 function makeVocabularyEntry(id: string, word: string): VocabularyEntry {
   return {
     id,
@@ -333,6 +349,13 @@ function makeVocabularyEntry(id: string, word: string): VocabularyEntry {
     tags: ['story'],
     source: 'manual',
     chapterIds: [],
+  };
+}
+
+function makeChapterVocabularyEntry(id: string, word: string, chapterId: string): VocabularyEntry {
+  return {
+    ...makeVocabularyEntry(id, word),
+    chapterIds: [chapterId],
   };
 }
 
@@ -666,5 +689,44 @@ describe('StoryScreen', () => {
         previewText: 'Choose your path.',
       }),
     ]);
+  });
+
+  it('shows a chapter recap and captures mapped chapter vocabulary before returning to menu', () => {
+    const onChapterEnd = vi.fn();
+    vocabularyContentState.data = [
+      makeChapterVocabularyEntry('v-101', 'threshold', 'chapter-complete'),
+      makeChapterVocabularyEntry('v-102', 'inscription', 'chapter-complete'),
+      makeVocabularyEntry('v-103', 'unmapped'),
+    ];
+
+    render(
+      <StoryScreen
+        chapter={completionChapter}
+        characters={characters}
+        skills={skills}
+        onChapterEnd={onChapterEnd}
+        onBack={vi.fn()}
+      />,
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: 'advance-dialogue' }));
+
+    expect(onChapterEnd).not.toHaveBeenCalled();
+    expect(screen.getByText('Chapter Complete')).toBeInTheDocument();
+    expect(screen.getByText('Target Words')).toBeInTheDocument();
+    expect(screen.getByText('threshold')).toBeInTheDocument();
+    expect(screen.getByText('inscription')).toBeInTheDocument();
+    expect(srsStore.captureVocabulary).toHaveBeenCalledWith(
+      [vocabularyContentState.data[0], vocabularyContentState.data[1]],
+      {
+        type: 'story',
+        chapterId: 'chapter-complete',
+        label: 'Completion Chapter',
+      },
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: 'Return to Menu' }));
+
+    expect(onChapterEnd).toHaveBeenCalledTimes(1);
   });
 });

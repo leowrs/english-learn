@@ -141,7 +141,7 @@
       "entertainment"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-08"]
   },
   {
     "id": "vocab-column",
@@ -885,7 +885,7 @@
       "entertainment"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-03"]
   },
   {
     "id": "vocab-proofread",
@@ -1197,7 +1197,7 @@
       "entertainment"
     ],
     "source": "ai-generated",
-    "chapterIds": []
+    "chapterIds": ["chapter-05"]
   },
   {
     "id": "vocab-plagiarism",
