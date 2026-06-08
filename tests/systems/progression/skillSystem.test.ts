@@ -50,6 +50,13 @@ describe('skillSystem', () => {
       expect(calculateSkillXpGain('hearing', true, 0)).toBe(0);
       expect(calculateSkillXpGain('hearing', false, 0)).toBe(0);
     });
+
+    it('normalizes malformed difficulty before calculating XP', () => {
+      expect(calculateSkillXpGain('hearing', true, Number.NaN)).toBe(5);
+      expect(calculateSkillXpGain('reading', false, Number.POSITIVE_INFINITY)).toBe(1);
+      expect(calculateSkillXpGain('grammar', true, -3)).toBe(5);
+      expect(calculateSkillXpGain('lexicon', true, 2.8)).toBe(10);
+    });
   });
 
   describe('calculateSkillLevelUp', () => {
@@ -89,6 +96,25 @@ describe('skillSystem', () => {
     it('returns null when xp is 0', () => {
       const state: SkillState = { level: 1, xp: 0, maxXp: 100 };
       expect(calculateSkillLevelUp(state)).toBeNull();
+    });
+
+    it('normalizes malformed skill state boundaries before leveling up', () => {
+      expect(calculateSkillLevelUp({ level: Number.NaN, xp: 100, maxXp: 100 })).toEqual({
+        level: 2,
+        xp: 0,
+        maxXp: 200,
+      });
+      expect(calculateSkillLevelUp({ level: 2.8, xp: 300, maxXp: 300 })).toEqual({
+        level: 3,
+        xp: 0,
+        maxXp: 300,
+      });
+      expect(calculateSkillLevelUp({ level: -4, xp: Number.POSITIVE_INFINITY, maxXp: 100 })).toEqual({
+        level: 2,
+        xp: 0,
+        maxXp: 200,
+      });
+      expect(calculateSkillLevelUp({ level: 2, xp: 100, maxXp: Number.NaN })).toBeNull();
     });
   });
 

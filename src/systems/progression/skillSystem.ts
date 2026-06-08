@@ -16,6 +16,42 @@ const ALL_DIMENSIONS: readonly SkillDimension[] = [
   'synthesis',
 ] as const;
 
+function normalizeDifficulty(value: number): number {
+  if (value === 0) {
+    return 0;
+  }
+
+  if (!Number.isFinite(value) || value < 0) {
+    return 1;
+  }
+
+  return Math.max(1, Math.floor(value));
+}
+
+function normalizePositiveInteger(value: number): number {
+  if (!Number.isFinite(value) || value < 1) {
+    return 1;
+  }
+
+  return Math.floor(value);
+}
+
+function normalizeNonNegativeFinite(value: number): number {
+  if (!Number.isFinite(value) || value < 0) {
+    return 0;
+  }
+
+  return value;
+}
+
+function normalizeSkillXp(value: number, maxXp: number): number {
+  if (value === Number.POSITIVE_INFINITY) {
+    return maxXp;
+  }
+
+  return normalizeNonNegativeFinite(value);
+}
+
 /**
  * Calculate XP gain for a specific skill dimension.
  * Base: correct = 5 * difficulty, wrong = 1 * difficulty.
@@ -26,7 +62,8 @@ export function calculateSkillXpGain(
   isCorrect: boolean,
   difficulty: number,
 ): number {
-  return isCorrect ? 5 * difficulty : 1 * difficulty;
+  const normalizedDifficulty = normalizeDifficulty(difficulty);
+  return isCorrect ? 5 * normalizedDifficulty : normalizedDifficulty;
 }
 
 /**
@@ -38,15 +75,23 @@ export function calculateSkillXpGain(
 export function calculateSkillLevelUp(
   currentState: SkillState,
 ): SkillState | null {
-  if (currentState.xp < currentState.maxXp) {
+  if (!Number.isFinite(currentState.maxXp) || currentState.maxXp < 1) {
     return null;
   }
 
-  const newLevel = currentState.level + 1;
+  const level = normalizePositiveInteger(currentState.level);
+  const maxXp = Math.floor(currentState.maxXp);
+  const xp = normalizeSkillXp(currentState.xp, maxXp);
+
+  if (xp < maxXp) {
+    return null;
+  }
+
+  const newLevel = level + 1;
 
   return {
     level: newLevel,
-    xp: currentState.xp - currentState.maxXp,
+    xp: xp - maxXp,
     maxXp: 100 * newLevel,
   };
 }
