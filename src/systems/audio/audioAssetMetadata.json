@@ -1,0 +1,140 @@
+{
+  "source": "mixed",
+  "note": "BGM files are Gemini web Lyria downloads. SFX files are local procedural assets. Run this script with --include-bgm only when you intentionally want to replace Gemini BGM with local fallback BGM.",
+  "bgm": [
+    {
+      "key": "bgm-main-menu",
+      "id": "main-menu",
+      "title": "The Scholar's Window",
+      "file": "./bgm/main-menu.mp3",
+      "prompt": "Create a 30-second instrumental loop for a fantasy English-learning visual novel game main menu. Warm academy dawn mood, celesta, soft strings, light bells, gentle curiosity, no vocals, no lyrics, seamless loop, high quality.",
+      "source": "gemini-web-lyria",
+      "programmaticTrack": "main-menu"
+    },
+    {
+      "key": "bgm-story",
+      "id": "story",
+      "title": "The Midnight Archives",
+      "file": "./bgm/story.mp3",
+      "prompt": "Create a 60-second instrumental background track for a fantasy English-learning visual novel story scene. Moonlit academy corridors, ancient library, soft strings, piano, subtle harp, mysterious but warm, cinematic ambience, no vocals, no lyrics, seamless loop, high quality.",
+      "source": "gemini-web-lyria",
+      "programmaticTrack": "story"
+    },
+    {
+      "key": "bgm-challenge",
+      "id": "challenge",
+      "title": "The Archival Hour",
+      "file": "./bgm/challenge.mp3",
+      "prompt": "Create a 60-second instrumental loop for quiz and challenge battles in a fantasy English-learning game. Focused rhythmic pulse, light percussion, plucked synth, clockwork academy trial mood, energetic but not distracting, no vocals, no lyrics, seamless loop, high quality.",
+      "source": "gemini-web-lyria",
+      "programmaticTrack": "challenge"
+    },
+    {
+      "key": "bgm-review",
+      "id": "review",
+      "title": "The Paper Orchard",
+      "file": "./bgm/review.mp3",
+      "prompt": "Create a 60-second instrumental loop for vocabulary review and spaced repetition in a fantasy English-learning game. Calm memory garden mood, gentle pads, sparse bells, soft piano, relaxed concentration, no vocals, no lyrics, seamless loop, high quality.",
+      "source": "gemini-web-lyria",
+      "programmaticTrack": "review"
+    }
+  ],
+  "sfx": [
+    {
+      "key": "sfx-page-turn",
+      "id": "page-turn",
+      "file": "./sfx/page-turn.wav",
+      "prompt": "paper page turn with a small magic shimmer",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-choice-select",
+      "id": "choice-select",
+      "file": "./sfx/choice-select.wav",
+      "prompt": "short UI selection chime",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-correct",
+      "id": "correct",
+      "file": "./sfx/correct.wav",
+      "prompt": "positive correct answer bell motif",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-incorrect",
+      "id": "incorrect",
+      "file": "./sfx/incorrect.wav",
+      "prompt": "soft incorrect answer low cue",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-level-up",
+      "id": "level-up",
+      "file": "./sfx/level-up.wav",
+      "prompt": "bright level up arpeggio",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-button-click",
+      "id": "button-click",
+      "file": "./sfx/button-click.wav",
+      "prompt": "subtle wooden UI click",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-challenge-start",
+      "id": "challenge-start",
+      "file": "./sfx/challenge-start.wav",
+      "prompt": "challenge start rising whoosh",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-challenge-complete",
+      "id": "challenge-complete",
+      "file": "./sfx/challenge-complete.wav",
+      "prompt": "challenge complete short fanfare",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-card-reveal",
+      "id": "card-reveal",
+      "file": "./sfx/card-reveal.wav",
+      "prompt": "flashcard reveal shimmer",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-achievement-unlock",
+      "id": "achievement-unlock",
+      "file": "./sfx/achievement-unlock.wav",
+      "prompt": "achievement unlock bright sparkle",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-save-slot",
+      "id": "save-slot",
+      "file": "./sfx/save-slot.wav",
+      "prompt": "manual save confirmation chime",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    },
+    {
+      "key": "sfx-quest-reward",
+      "id": "quest-reward",
+      "file": "./sfx/quest-reward.wav",
+      "prompt": "daily quest reward sparkle",
+      "source": "local-procedural-generator",
+      "programmaticFallback": true
+    }
+  ]
+}

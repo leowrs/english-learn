@@ -161,3 +161,31 @@ export function playChallengeComplete(volume: number): void {
     scheduleTone(i * 100, freq, 0.2, 'sine', volume * 0.25);
   });
 }
+
+/** Card reveal — small paper-and-magic shimmer */
+export function playCardReveal(volume: number): void {
+  playTone(740, 0.07, 'triangle', volume * 0.18);
+  scheduleTone(45, 988, 0.08, 'triangle', volume * 0.16);
+  scheduleTone(90, 1319, 0.1, 'sine', volume * 0.12);
+}
+
+/** Achievement unlock — bright sparkle flourish */
+export function playAchievementUnlock(volume: number): void {
+  const notes = [659, 831, 988, 1319];
+  notes.forEach((freq, i) => {
+    scheduleTone(i * 80, freq, 0.16, 'sine', volume * 0.22);
+  });
+}
+
+/** Save slot — compact confirmation chime */
+export function playSaveSlot(volume: number): void {
+  playTone(392, 0.08, 'sine', volume * 0.16);
+  scheduleTone(70, 784, 0.12, 'sine', volume * 0.18);
+}
+
+/** Quest reward — short daily reward sparkle */
+export function playQuestReward(volume: number): void {
+  playTone(523, 0.08, 'triangle', volume * 0.16);
+  scheduleTone(55, 659, 0.08, 'triangle', volume * 0.16);
+  scheduleTone(115, 880, 0.14, 'sine', volume * 0.2);
+}

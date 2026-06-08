@@ -4,25 +4,28 @@
 
 import { describe, expect, it } from 'vitest';
 import { existsSync, readdirSync, readFileSync, statSync } from 'fs';
-import { resolve } from 'path';
+import { relative, resolve } from 'path';
 import { backgroundAssetKeys } from '../../src/assets/backgrounds';
 import { portraitCharacterIds } from '../../src/assets/portraits';
+import { mainMenuChibiCompanions, mainMenuHeroAsset } from '../../src/screens/mainMenuAssets';
 
 const MAX_BACKGROUND_ASSET_BYTES = 3_000_000;
 const MAX_PORTRAIT_ASSET_BYTES = 1_500_000;
 const MAX_TOTAL_STORY_ART_BYTES = 42_000_000;
 const PNG_SIGNATURE = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
-const CRC_TABLE = Array.from({ length: 256 }, (_, index) => {
+const CRC_TABLE = new Uint32Array(256);
+
+for (let index = 0; index < CRC_TABLE.length; index += 1) {
   let value = index;
 
-  for (let bit = 0; bit < 8; bit++) {
+  for (let bit = 0; bit < 8; bit += 1) {
     value = (value & 1) === 1
       ? 0xedb88320 ^ (value >>> 1)
       : value >>> 1;
   }
 
-  return value >>> 0;
-});
+  CRC_TABLE[index] = value >>> 0;
+}
 
 interface StoryNode {
   readonly characterId?: string;
@@ -41,6 +44,14 @@ interface ChapterWrapper {
 interface StoryCharacter {
   readonly id: string;
   readonly portraits: Readonly<Record<string, string>>;
+}
+
+interface ArtManifest {
+  readonly ui: readonly string[];
+  readonly chibi: readonly string[];
+  readonly portraits: readonly string[];
+  readonly backgrounds: readonly string[];
+  readonly storyPortraits: readonly string[];
 }
 
 function readJson<T>(path: string): T {
@@ -65,6 +76,11 @@ function resolvePublicAsset(assetPath: string): string {
   return resolve(__dirname, '../../public', normalizedPath);
 }
 
+function resolvePublicArtAsset(assetPath: string): string {
+  const normalizedPath = assetPath.startsWith('./') ? assetPath.slice(2) : assetPath;
+  return resolve(__dirname, '../../public/art', normalizedPath);
+}
+
 function listPublicArtAssets(kind: 'backgrounds' | 'portraits'): readonly string[] {
   const artDir = resolve(__dirname, `../../public/art/${kind}`);
 
@@ -74,11 +90,20 @@ function listPublicArtAssets(kind: 'backgrounds' | 'portraits'): readonly string
     .map((fileName) => resolve(artDir, fileName));
 }
 
+function listPublicSvgAssets(kind: 'chibi' | 'portraits' | 'ui'): readonly string[] {
+  const artDir = resolve(__dirname, `../../public/art/${kind}`);
+
+  return readdirSync(artDir)
+    .filter((fileName) => fileName.endsWith('.svg'))
+    .sort()
+    .map((fileName) => resolve(artDir, fileName));
+}
+
 function calculatePngCrc(bytes: Buffer): number {
   let crc = 0xffffffff;
 
   for (const byte of bytes) {
-    crc = CRC_TABLE[(crc ^ byte) & 0xff] ^ (crc >>> 8);
+    crc = (CRC_TABLE[(crc ^ byte) & 0xff] ?? 0) ^ (crc >>> 8);
   }
 
   return (crc ^ 0xffffffff) >>> 0;
@@ -165,6 +190,8 @@ describe('Story art coverage', () => {
 
       const portraitPath = character?.portraits[expression];
       expect(portraitPath, `${characterId}.${expression} should map to a portrait`).toBeTruthy();
+      expect(portraitPath, `${characterId}.${expression} should use a full-resolution PNG story portrait`)
+        .toMatch(/\.png$/);
       expect(existsSync(resolvePublicAsset(portraitPath ?? ''))).toBe(true);
     }
   });
@@ -172,7 +199,12 @@ describe('Story art coverage', () => {
   it('keeps generated story art within desktop package budgets', () => {
     const backgroundAssets = listPublicArtAssets('backgrounds');
     const portraitAssets = listPublicArtAssets('portraits');
-    const allAssets = [...backgroundAssets, ...portraitAssets];
+    const svgAssets = [
+      ...listPublicSvgAssets('chibi'),
+      ...listPublicSvgAssets('portraits'),
+      ...listPublicSvgAssets('ui'),
+    ];
+    const allAssets = [...backgroundAssets, ...portraitAssets, ...svgAssets];
 
     for (const assetPath of backgroundAssets) {
       expect(statSync(assetPath).size, `${assetPath} should stay below the background budget`)
@@ -198,6 +230,87 @@ describe('Story art coverage', () => {
       const dimensions = readPngDimensions(assetPath);
       expect(dimensions.width, `${assetPath} should have a positive width`).toBeGreaterThan(0);
       expect(dimensions.height, `${assetPath} should have a positive height`).toBeGreaterThan(0);
+    }
+  });
+
+  it('uses structurally valid SVG files for expanded UI and character art', () => {
+    const allAssets = [
+      ...listPublicSvgAssets('chibi'),
+      ...listPublicSvgAssets('portraits'),
+      ...listPublicSvgAssets('ui'),
+    ];
+
+    expect(allAssets.length).toBeGreaterThanOrEqual(25);
+
+    for (const assetPath of allAssets) {
+      const svg = readFileSync(assetPath, 'utf-8');
+      expect(svg, `${assetPath} should contain an SVG root`).toContain('<svg');
+      expect(svg, `${assetPath} should define a viewBox`).toContain('viewBox=');
+      expect(svg, `${assetPath} should not be empty`).toMatch(/<\/svg>\s*$/);
+    }
+  });
+
+  it('keeps the visual art manifest in sync with generated SVG files', () => {
+    const artRoot = resolve(__dirname, '../../public/art');
+    const manifest = readJson<ArtManifest>(resolve(artRoot, 'manifest.json'));
+    const referencedAssets = [
+      ...manifest.ui,
+      ...manifest.chibi,
+      ...manifest.portraits,
+    ].sort();
+    const actualAssets = [
+      ...listPublicSvgAssets('chibi'),
+      ...listPublicSvgAssets('portraits'),
+      ...listPublicSvgAssets('ui'),
+    ]
+      .map((assetPath) => `./${relative(artRoot, assetPath).replace(/\\/g, '/')}`)
+      .sort();
+
+    expect(referencedAssets).toEqual(actualAssets);
+    for (const assetPath of referencedAssets) {
+      expect(existsSync(resolvePublicArtAsset(assetPath)), `${assetPath} should exist`).toBe(true);
+    }
+  });
+
+  it('keeps story runtime PNG art in sync with the visual art manifest', () => {
+    const artRoot = resolve(__dirname, '../../public/art');
+    const manifest = readJson<ArtManifest>(resolve(artRoot, 'manifest.json'));
+    const expectedBackgrounds = backgroundAssetKeys
+      .map((backgroundKey) => `./backgrounds/${backgroundKey}.png`)
+      .sort();
+    const expectedStoryPortraits = Array.from(new Set(
+      characters.flatMap((character) => Object.values(character.portraits))
+        .filter((assetPath) => assetPath.endsWith('.png'))
+        .map((assetPath) => assetPath.replace(/^\.\/art\//, './')),
+    )).sort();
+
+    expect(manifest.backgrounds).toEqual(expectedBackgrounds);
+    expect(manifest.storyPortraits).toEqual(expectedStoryPortraits);
+
+    for (const assetPath of [...manifest.backgrounds, ...manifest.storyPortraits]) {
+      const filePath = resolvePublicArtAsset(assetPath);
+      expect(existsSync(filePath), `${assetPath} should exist`).toBe(true);
+      expect(statSync(filePath).size, `${assetPath} should not be empty`).toBeGreaterThan(0);
+    }
+  });
+
+  it('keeps main menu runtime art in sync with the visual art manifest', () => {
+    const artRoot = resolve(__dirname, '../../public/art');
+    const manifest = readJson<ArtManifest>(resolve(artRoot, 'manifest.json'));
+    const manifestAssets = new Set([
+      ...manifest.ui,
+      ...manifest.chibi,
+      ...manifest.portraits,
+    ]);
+    const runtimeAssets = [
+      mainMenuHeroAsset.src.replace(/^\.\/art\//, './'),
+      ...mainMenuChibiCompanions.map((companion) => companion.src.replace(/^\.\/art\//, './')),
+    ];
+
+    for (const assetPath of runtimeAssets) {
+      expect(manifestAssets.has(assetPath), `${assetPath} should be declared in public/art/manifest.json`)
+        .toBe(true);
+      expect(existsSync(resolvePublicArtAsset(assetPath)), `${assetPath} should exist`).toBe(true);
     }
   });
 });

@@ -1,0 +1,69 @@
+{
+  "source": "local-svg-generator",
+  "note": "Paths are relative to this manifest file under public/art.",
+  "ui": [
+    "./ui/main-menu-hero.svg"
+  ],
+  "chibi": [
+    "./chibi/shenhe.svg",
+    "./chibi/luyan.svg",
+    "./chibi/suwan.svg",
+    "./chibi/jibai.svg",
+    "./chibi/peizheng.svg"
+  ],
+  "portraits": [
+    "./portraits/shenhe-smile.svg",
+    "./portraits/shenhe-happy.svg",
+    "./portraits/shenhe-worried.svg",
+    "./portraits/shenhe-thinking.svg",
+    "./portraits/shenhe-surprised.svg",
+    "./portraits/luyan-grin.svg",
+    "./portraits/luyan-confident.svg",
+    "./portraits/luyan-surprised.svg",
+    "./portraits/luyan-smile.svg",
+    "./portraits/suwan-smirk.svg",
+    "./portraits/suwan-surprised.svg",
+    "./portraits/suwan-worried.svg",
+    "./portraits/suwan-sad.svg",
+    "./portraits/jibai-cold.svg",
+    "./portraits/jibai-interested.svg",
+    "./portraits/jibai-happy.svg",
+    "./portraits/jibai-sad.svg",
+    "./portraits/jibai-surprised.svg",
+    "./portraits/jibai-thoughtful.svg",
+    "./portraits/peizheng-happy.svg",
+    "./portraits/peizheng-sad.svg",
+    "./portraits/peizheng-thoughtful.svg",
+    "./portraits/peizheng-worried.svg"
+  ],
+  "backgrounds": [
+    "./backgrounds/academy-hall.png",
+    "./backgrounds/courtyard.png",
+    "./backgrounds/dormitory.png",
+    "./backgrounds/final-word-chamber.png",
+    "./backgrounds/forbidden-archive.png",
+    "./backgrounds/garden.png",
+    "./backgrounds/gate-entrance.png",
+    "./backgrounds/library.png",
+    "./backgrounds/study-hall.png",
+    "./backgrounds/subjunctive-gate.png"
+  ],
+  "storyPortraits": [
+    "./portraits/jibai-angry.png",
+    "./portraits/jibai-default.png",
+    "./portraits/jibai-determined.png",
+    "./portraits/luyan-angry.png",
+    "./portraits/luyan-default.png",
+    "./portraits/luyan-excited.png",
+    "./portraits/luyan-worried.png",
+    "./portraits/peizheng-default.png",
+    "./portraits/peizheng-enigmatic.png",
+    "./portraits/peizheng-serious.png",
+    "./portraits/shenhe-default.png",
+    "./portraits/shenhe-serious.png",
+    "./portraits/suwan-default.png",
+    "./portraits/suwan-happy.png",
+    "./portraits/suwan-stern.png",
+    "./portraits/suwan-thoughtful.png"
+  ]
+}

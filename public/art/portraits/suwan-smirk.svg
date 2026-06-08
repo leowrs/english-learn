@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 400" role="img" aria-label="Su Wan smirk portrait">
+  <defs>
+    <linearGradient id="robe" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#294970"/>
+      <stop offset="1" stop-color="#161b2d"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#405187"/>
+      <stop offset="0.55" stop-color="#22263d"/>
+      <stop offset="1" stop-color="#11131a"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="400" fill="none"/>
+  <ellipse cx="100" cy="376" rx="64" ry="12" fill="#000" opacity="0.25"/>
+  <path d="M46 384 C52 270 58 222 100 222 C142 222 148 270 154 384 Z" fill="url(#robe)"/>
+  <path d="M62 252 C48 286 43 325 36 372" fill="none" stroke="#91c8dc" stroke-width="9" stroke-linecap="round" opacity="0.75"/>
+  <path d="M138 252 C152 286 157 325 164 372" fill="none" stroke="#91c8dc" stroke-width="9" stroke-linecap="round" opacity="0.75"/>
+  <path d="M77 221 L100 273 L123 221" fill="#f5e7bf" opacity="0.95"/>
+  <path d="M67 106 C67 55 133 55 133 106 L132 142 C132 184 68 184 68 142 Z" fill="#f1c2b4"/>
+  <path d="M57 119 C55 72 74 42 104 42 C139 42 154 72 141 125 C136 98 124 86 100 83 C78 86 67 99 57 119 Z" fill="url(#hair)"/>
+  <path d="M64 93 C76 112 92 120 111 121 C92 103 81 84 78 63" fill="#22263d" opacity="0.85"/>
+  <path d="M136 94 C128 114 113 125 94 127 C114 105 125 83 124 62" fill="#405187" opacity="0.55"/>
+  <g fill="none" stroke="#211d25" stroke-width="4" stroke-linecap="round"><path d="M63 127 L91 133" /><path d="M109 133 L137 127" /></g>
+  <g stroke="#211d25" stroke-width="3" stroke-linecap="round"><ellipse cx="80" cy="143" rx="8" ry="6" fill="#fff"/><circle cx="83" cy="143" r="3.5" fill="#273b6f"/><ellipse cx="120" cy="143" rx="8" ry="6" fill="#fff"/><circle cx="123" cy="143" r="3.5" fill="#273b6f"/></g>
+  <path d="M84 164 Q100 176 118 160" fill="none" stroke="#7b3542" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="63" cy="160" r="5" fill="#e89295" opacity="0.22"/>
+  <circle cx="137" cy="160" r="5" fill="#e89295" opacity="0.22"/>
+  <path d="M74 235 Q100 253 126 235" fill="none" stroke="#91c8dc" stroke-width="5" stroke-linecap="round"/>
+</svg>

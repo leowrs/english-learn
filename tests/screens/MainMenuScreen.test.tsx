@@ -6,8 +6,10 @@ import type { PropsWithChildren } from 'react';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { MainMenuScreen } from '../../src/screens/MainMenuScreen';
+import { mainMenuChibiCompanions, mainMenuHeroAsset } from '../../src/screens/mainMenuAssets';
 import { SFX_KEYS } from '../../src/systems/audio/audioKeys';
 import type { DailyQuest } from '../../src/types/game';
+import { resolveAssetUrl } from '../../src/utils/resolveAssetUrl';
 
 const { mockPlaySfx } = vi.hoisted(() => ({
   mockPlaySfx: vi.fn(),
@@ -93,6 +95,22 @@ describe('MainMenuScreen', () => {
 
     expect(screen.getByText("The Word Keeper's Chronicle")).toBeInTheDocument();
     expect(screen.getByText('Academy of Linguistic Arts')).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'Academy main view' })).toHaveAttribute(
+      'src',
+      resolveAssetUrl(mainMenuHeroAsset.src),
+    );
+  });
+
+  it('renders chibi companion artwork for the academy cast', () => {
+    renderMenu();
+
+    expect(screen.getByLabelText('Academy companions')).toBeInTheDocument();
+    for (const companion of mainMenuChibiCompanions) {
+      expect(screen.getByRole('img', { name: `${companion.name} chibi companion` })).toHaveAttribute(
+        'src',
+        resolveAssetUrl(companion.src),
+      );
+    }
   });
 
   it('shows the streak banner for an active streak', () => {
