@@ -28,6 +28,10 @@ function daysBetween(a: Date, b: Date): number {
   return Math.round((utcB - utcA) / msPerDay);
 }
 
+function normalizeStreakDays(streakDays: number): number {
+  return Number.isFinite(streakDays) && streakDays > 0 ? Math.floor(streakDays) : 0;
+}
+
 /**
  * Check streak status based on last check-in date and today's date.
  *
@@ -88,8 +92,9 @@ export function checkStreak(
  * @returns The milestone number if exactly hit, or null
  */
 export function getStreakMilestone(streakDays: number): number | null {
-  if (STREAK_MILESTONES.includes(streakDays)) {
-    return streakDays;
+  const normalizedStreakDays = normalizeStreakDays(streakDays);
+  if (normalizedStreakDays === streakDays && STREAK_MILESTONES.includes(normalizedStreakDays)) {
+    return normalizedStreakDays;
   }
   return null;
 }
@@ -107,16 +112,17 @@ export function getStreakMilestone(streakDays: number): number | null {
  * @returns Bonus XP amount
  */
 export function getStreakBonusXp(streakDays: number): number {
-  if (streakDays >= 100) {
+  const normalizedStreakDays = normalizeStreakDays(streakDays);
+  if (normalizedStreakDays >= 100) {
     return 100;
   }
-  if (streakDays >= 30) {
+  if (normalizedStreakDays >= 30) {
     return 50;
   }
-  if (streakDays >= 7) {
+  if (normalizedStreakDays >= 7) {
     return 25;
   }
-  if (streakDays >= 2) {
+  if (normalizedStreakDays >= 2) {
     return 10;
   }
   return 0;

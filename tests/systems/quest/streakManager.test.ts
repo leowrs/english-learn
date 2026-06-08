@@ -109,6 +109,13 @@ describe('getStreakMilestone', () => {
   it('should return null for 0', () => {
     expect(getStreakMilestone(0)).toBeNull();
   });
+
+  it('should return null for non-finite and fractional streak values', () => {
+    expect(getStreakMilestone(Number.NaN)).toBeNull();
+    expect(getStreakMilestone(Number.POSITIVE_INFINITY)).toBeNull();
+    expect(getStreakMilestone(Number.NEGATIVE_INFINITY)).toBeNull();
+    expect(getStreakMilestone(7.5)).toBeNull();
+  });
 });
 
 describe('getStreakBonusXp', () => {
@@ -143,5 +150,18 @@ describe('getStreakBonusXp', () => {
     expect(getStreakBonusXp(200)).toBe(100);
     expect(getStreakBonusXp(365)).toBe(100);
     expect(getStreakBonusXp(1000)).toBe(100);
+  });
+
+  it('should return 0 for non-finite and negative streak values', () => {
+    expect(getStreakBonusXp(Number.NaN)).toBe(0);
+    expect(getStreakBonusXp(Number.POSITIVE_INFINITY)).toBe(0);
+    expect(getStreakBonusXp(Number.NEGATIVE_INFINITY)).toBe(0);
+    expect(getStreakBonusXp(-7)).toBe(0);
+  });
+
+  it('should floor positive fractional streak values before awarding bonus XP', () => {
+    expect(getStreakBonusXp(1.9)).toBe(0);
+    expect(getStreakBonusXp(6.9)).toBe(10);
+    expect(getStreakBonusXp(29.9)).toBe(25);
   });
 });
