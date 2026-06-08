@@ -35,6 +35,7 @@ export function scoreWritingAnswer(
   keywords: readonly string[],
   minLength: number = MIN_LENGTH_CHARS,
 ): WritingAnswerResult {
+  const normalizedMinLength = normalizeMinLength(minLength);
   const normalizedAnswer = userAnswer.trim().toLowerCase();
   const validKeywords = keywords
     .map((keyword) => keyword.trim())
@@ -56,7 +57,7 @@ export function scoreWritingAnswer(
     normalizedAnswer.includes(keyword.toLowerCase()),
   );
 
-  const meetsLengthRequirement = normalizedAnswer.length >= minLength;
+  const meetsLengthRequirement = normalizedAnswer.length >= normalizedMinLength;
   const keywordScore = matchedKeywords.length * KEYWORD_POINTS;
   const lengthScore = meetsLengthRequirement ? LENGTH_BONUS : 0;
 
@@ -69,6 +70,14 @@ export function scoreWritingAnswer(
   };
 }
 
+function normalizeMinLength(minLength: number): number {
+  return Number.isFinite(minLength) && minLength > 0 ? minLength : MIN_LENGTH_CHARS;
+}
+
+function normalizeSessionScore(score: number): number {
+  return Number.isFinite(score) && score > 0 ? score : 0;
+}
+
 export function scoreWritingSession(
   results: readonly { readonly score: number; readonly maxScore: number }[],
 ): WritingSessionResult {
@@ -77,8 +86,8 @@ export function scoreWritingSession(
   }
 
   const total = results.length;
-  const totalScore = results.reduce((sum, r) => sum + r.score, 0);
-  const maxTotalScore = results.reduce((sum, r) => sum + r.maxScore, 0);
+  const totalScore = results.reduce((sum, r) => sum + normalizeSessionScore(r.score), 0);
+  const maxTotalScore = results.reduce((sum, r) => sum + normalizeSessionScore(r.maxScore), 0);
   const averageScore = totalScore / total;
 
   return { total, totalScore, maxTotalScore, averageScore };

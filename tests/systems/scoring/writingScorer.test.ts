@@ -58,6 +58,38 @@ describe('scoreWritingAnswer', () => {
     expect(result.score).toBe(10); // keyword match only, no length bonus
   });
 
+  it('should preserve positive fractional minLength thresholds', () => {
+    const tenCharacterAnswer = scoreWritingAnswer('1234567890', [], 10.5);
+    expect(tenCharacterAnswer.meetsLengthRequirement).toBe(false);
+    expect(tenCharacterAnswer.score).toBe(0);
+
+    const elevenCharacterAnswer = scoreWritingAnswer('12345678901', [], 10.5);
+    expect(elevenCharacterAnswer.meetsLengthRequirement).toBe(true);
+    expect(elevenCharacterAnswer.score).toBe(5);
+  });
+
+  it('should use the default length requirement for malformed minLength values', () => {
+    const shortWithNegativeLength = scoreWritingAnswer('short', ['short'], -1);
+    expect(shortWithNegativeLength.meetsLengthRequirement).toBe(false);
+    expect(shortWithNegativeLength.score).toBe(10);
+
+    const longWithNanLength = scoreWritingAnswer(
+      'this answer mentions keyword clearly',
+      ['keyword'],
+      Number.NaN,
+    );
+    expect(longWithNanLength.meetsLengthRequirement).toBe(true);
+    expect(longWithNanLength.score).toBe(15);
+
+    const longWithInfiniteLength = scoreWritingAnswer(
+      'this answer mentions keyword clearly',
+      ['keyword'],
+      Number.POSITIVE_INFINITY,
+    );
+    expect(longWithInfiniteLength.meetsLengthRequirement).toBe(true);
+    expect(longWithInfiniteLength.score).toBe(15);
+  });
+
   it('should return partial score for partial keyword matches', () => {
     const result = scoreWritingAnswer(
       'the cat sat on the mat and it was fine',
@@ -159,5 +191,20 @@ describe('scoreWritingSession', () => {
     expect(session.totalScore).toBe(60);
     expect(session.maxTotalScore).toBe(60);
     expect(session.averageScore).toBe(30);
+  });
+
+  it('should treat malformed session scores as zero without dropping attempts', () => {
+    const session = scoreWritingSession([
+      { score: 20, maxScore: 35 },
+      { score: Number.NaN, maxScore: 25 },
+      { score: Number.POSITIVE_INFINITY, maxScore: Number.POSITIVE_INFINITY },
+      { score: -10, maxScore: -5 },
+      { score: 10, maxScore: 20 },
+    ]);
+
+    expect(session.total).toBe(5);
+    expect(session.totalScore).toBe(30);
+    expect(session.maxTotalScore).toBe(80);
+    expect(session.averageScore).toBe(6);
   });
 });
