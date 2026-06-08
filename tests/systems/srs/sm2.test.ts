@@ -192,6 +192,40 @@ describe('calculateSm2', () => {
       const result = calculateSm2(card, 4, '2024-02-28');
       expect(result.nextReviewDate).toBe('2024-02-29');
     });
+
+    it('normalizes malformed card state before scheduling reviews', () => {
+      const malformed: SrsCardState = {
+        easeFactor: Number.NaN,
+        interval: Number.POSITIVE_INFINITY,
+        repetitions: Number.NaN,
+      };
+      const result = calculateSm2(malformed, 5, '2024-06-01');
+
+      expect(result.easeFactor).toBeGreaterThanOrEqual(1.3);
+      expect(result.interval).toBe(1);
+      expect(result.repetitions).toBe(1);
+      expect(result.nextReviewDate).toBe('2024-06-02');
+    });
+
+    it('floors fractional state values and clamps negative state values', () => {
+      const fractional = calculateSm2(
+        { easeFactor: 2.9, interval: 6.8, repetitions: 2.9 },
+        4,
+        '2024-06-01',
+      );
+      expect(fractional.interval).toBe(17);
+      expect(fractional.repetitions).toBe(3);
+
+      const negative = calculateSm2(
+        { easeFactor: -3, interval: -6, repetitions: -2 },
+        4,
+        '2024-06-01',
+      );
+      expect(negative.easeFactor).toBe(1.3);
+      expect(negative.interval).toBe(1);
+      expect(negative.repetitions).toBe(1);
+      expect(negative.nextReviewDate).toBe('2024-06-02');
+    });
   });
 
   // ---- All grade levels --------------------------------------------------

@@ -41,6 +41,14 @@ function clampMin(value: number, min: number): number {
   return value < min ? min : value;
 }
 
+function normalizeEaseFactor(easeFactor: number): number {
+  return Number.isFinite(easeFactor) && easeFactor > 0 ? easeFactor : 1.3;
+}
+
+function normalizeNonNegativeInteger(value: number): number {
+  return Number.isFinite(value) && value > 0 ? Math.floor(value) : 0;
+}
+
 // ---- public API ---------------------------------------------
 
 /**
@@ -56,7 +64,9 @@ export function calculateSm2(
   grade: ReviewGrade,
   reviewDate: string,
 ): Sm2Result {
-  let { easeFactor, interval, repetitions } = card;
+  let easeFactor = normalizeEaseFactor(card.easeFactor);
+  let interval = normalizeNonNegativeInteger(card.interval);
+  let repetitions = normalizeNonNegativeInteger(card.repetitions);
 
   if (grade < 3) {
     // ---- fail: reset ----
@@ -69,7 +79,7 @@ export function calculateSm2(
     } else if (repetitions === 1) {
       interval = 6;
     } else {
-      interval = Math.round(card.interval * easeFactor);
+      interval = Math.round(interval * easeFactor);
     }
 
     // Update ease factor (SM-2 formula)
@@ -79,7 +89,7 @@ export function calculateSm2(
     // Floor at 1.3
     easeFactor = clampMin(easeFactor, 1.3);
 
-    repetitions = card.repetitions + 1;
+    repetitions += 1;
   }
 
   const nextReviewDate = addDays(reviewDate, interval);
