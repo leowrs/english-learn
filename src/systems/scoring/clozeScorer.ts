@@ -32,18 +32,23 @@ export function scoreClozeAnswer(
   timeSpentMs: number,
   difficulty: number,
 ): ClozeAnswerResult {
+  const normalizedDifficulty = normalizeDifficulty(difficulty);
   const isCorrect = selectedIndex === correctIndex;
-  const maxTimeBonus = TIME_BONUS_PER_DIFFICULTY * difficulty;
-  const maxScore = BASE_POINTS * difficulty + maxTimeBonus;
+  const maxTimeBonus = TIME_BONUS_PER_DIFFICULTY * normalizedDifficulty;
+  const maxScore = BASE_POINTS * normalizedDifficulty + maxTimeBonus;
 
   if (!isCorrect) {
     return { isCorrect: false, score: 0, maxScore, timeBonus: 0 };
   }
 
-  const baseScore = BASE_POINTS * difficulty;
+  const baseScore = BASE_POINTS * normalizedDifficulty;
   const timeBonus = timeSpentMs < TIME_BONUS_THRESHOLD_MS ? maxTimeBonus : 0;
 
   return { isCorrect: true, score: baseScore + timeBonus, maxScore, timeBonus };
+}
+
+function normalizeDifficulty(difficulty: number): number {
+  return Number.isFinite(difficulty) && difficulty > 0 ? difficulty : 0;
 }
 
 /**
@@ -57,6 +62,7 @@ export function scoreMultiBlankCloze(
   timeSpentMs: number,
   difficulty: number,
 ): ClozeAnswerResult {
+  const normalizedDifficulty = normalizeDifficulty(difficulty);
   const blankCount = correctIndices.length;
   if (blankCount === 0) {
     return { isCorrect: true, score: 0, maxScore: 0, timeBonus: 0 };
@@ -70,8 +76,8 @@ export function scoreMultiBlankCloze(
   }
 
   const allCorrect = correctCount === blankCount;
-  const perBlankBase = BASE_POINTS * difficulty;
-  const perBlankTimeBonus = TIME_BONUS_PER_DIFFICULTY * difficulty;
+  const perBlankBase = BASE_POINTS * normalizedDifficulty;
+  const perBlankTimeBonus = TIME_BONUS_PER_DIFFICULTY * normalizedDifficulty;
   const maxScore = blankCount * (perBlankBase + perBlankTimeBonus);
   const baseScore = correctCount * perBlankBase;
   const timeBonus = allCorrect && timeSpentMs < TIME_BONUS_THRESHOLD_MS
@@ -96,8 +102,12 @@ export function scoreClozeSession(
   const total = results.length;
   const correct = results.filter((r) => r.isCorrect).length;
   const accuracy = correct / total;
-  const averageDifficulty =
-    results.reduce((sum, r) => sum + r.difficulty, 0) / total;
+  const validDifficulties = results
+    .map((result) => normalizeDifficulty(result.difficulty))
+    .filter((difficulty) => difficulty > 0);
+  const averageDifficulty = validDifficulties.length === 0
+    ? 0
+    : validDifficulties.reduce((sum, difficulty) => sum + difficulty, 0) / validDifficulties.length;
 
   return { total, correct, accuracy, averageDifficulty };
 }
