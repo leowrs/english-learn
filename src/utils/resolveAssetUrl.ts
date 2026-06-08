@@ -4,6 +4,7 @@
  */
 
 const ABSOLUTE_URL_PATTERN = /^(?:[a-z]+:)?\/\//i;
+const PUBLIC_ASSET_ROOTS = ['art/', 'assets/'] as const;
 
 export function resolveAssetUrl(assetPath: string): string {
   if (assetPath.length === 0) {
@@ -26,6 +27,10 @@ export function resolveAssetUrl(assetPath: string): string {
 
   if (assetPath.startsWith('/')) {
     return `${baseUrl}${assetPath.replace(/^\/+/, '')}`;
+  }
+
+  if (PUBLIC_ASSET_ROOTS.some((root) => assetPath.startsWith(root))) {
+    return `${baseUrl}${assetPath}`;
   }
 
   return assetPath;
