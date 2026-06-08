@@ -30,6 +30,38 @@ describe('generateDailyQuests', () => {
     expect(quests.length).toBe(4);
   });
 
+  it('should normalize malformed player levels before selecting and scoring quests', () => {
+    const invalidLevels = [
+      0,
+      -1,
+      Number.NaN,
+      Number.POSITIVE_INFINITY,
+      Number.NEGATIVE_INFINITY,
+    ];
+
+    for (const level of invalidLevels) {
+      const quests = generateDailyQuests(level, 'level-boundary');
+      const storyQuest = quests.find((q) => q.type === 'story')!;
+
+      expect(quests.length).toBe(3);
+      expect(storyQuest.xpReward).toBe(50);
+      for (const quest of quests) {
+        expect(Number.isFinite(quest.target), `${quest.type} target should be finite`).toBe(true);
+        expect(Number.isFinite(quest.xpReward), `${quest.type} XP should be finite`).toBe(true);
+        expect(quest.target).toBeGreaterThan(0);
+        expect(quest.xpReward).toBeGreaterThan(0);
+      }
+    }
+  });
+
+  it('should floor positive fractional player levels for quest thresholds', () => {
+    const quests = generateDailyQuests(2.9, 'fractional-level');
+    const storyQuest = quests.find((q) => q.type === 'story')!;
+
+    expect(quests.length).toBe(3);
+    expect(storyQuest.xpReward).toBe(60);
+  });
+
   it('should produce deterministic results with the same seed', () => {
     const a = generateDailyQuests(3, 'test-seed');
     const b = generateDailyQuests(3, 'test-seed');

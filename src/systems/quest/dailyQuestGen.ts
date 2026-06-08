@@ -23,6 +23,10 @@ function clamp(value: number, min: number, max: number): number {
   return Math.min(Math.max(value, min), max);
 }
 
+function normalizePlayerLevel(level: number): number {
+  return Number.isFinite(level) && level > 0 ? Math.floor(level) : 1;
+}
+
 /** Generate a unique quest id from type and seed. */
 function questId(type: string, seed: string): string {
   return `quest-${type}-${seed}`;
@@ -114,11 +118,12 @@ export function generateDailyQuests(
   seed?: string,
 ): readonly DailyQuest[] {
   const effectiveSeed = seed ?? new Date().toISOString().slice(0, 10);
+  const normalizedPlayerLevel = normalizePlayerLevel(playerLevel);
   const rng = createRng(effectiveSeed);
 
   // Story quest is always included (index 4 is guaranteed by the array literal above)
   const storyTemplate = QUEST_TEMPLATES[4]!;
-  const storyQuest = buildQuest(storyTemplate, playerLevel, effectiveSeed);
+  const storyQuest = buildQuest(storyTemplate, normalizedPlayerLevel, effectiveSeed);
 
   // Select 2-3 from the non-story templates
   const pool = [...QUEST_TEMPLATES.slice(0, 4)];
@@ -132,11 +137,11 @@ export function generateDailyQuests(
   }
 
   // Pick 2 or 3 quests (higher levels get 3)
-  const pickCount = playerLevel >= 3 ? 3 : 2;
+  const pickCount = normalizedPlayerLevel >= 3 ? 3 : 2;
   const selectedTemplates = pool.slice(0, pickCount);
 
   const quests = selectedTemplates.map((template) =>
-    buildQuest(template, playerLevel, effectiveSeed),
+    buildQuest(template, normalizedPlayerLevel, effectiveSeed),
   );
 
   return [...quests, storyQuest];
