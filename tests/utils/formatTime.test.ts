@@ -29,4 +29,11 @@ describe('formatTime', () => {
     expect(formatTime(1500)).toBe('1s');
     expect(formatTime(999)).toBe('0s');
   });
+
+  it('clamps negative and non-finite values to zero', () => {
+    expect(formatTime(-1)).toBe('0s');
+    expect(formatTime(-65000)).toBe('0s');
+    expect(formatTime(Number.NaN)).toBe('0s');
+    expect(formatTime(Number.POSITIVE_INFINITY)).toBe('0s');
+  });
 });
