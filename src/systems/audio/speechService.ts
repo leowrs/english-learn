@@ -4,25 +4,51 @@
  */
 
 let voicesLoaded = false;
+let voicesLoadingPromise: Promise<void> | null = null;
+let resolveVoicesLoading: (() => void) | null = null;
+let voiceChangeHandler: EventListener | null = null;
+
+function markVoicesLoaded(speechSynthesis: SpeechSynthesis): void {
+  voicesLoaded = true;
+
+  if (voiceChangeHandler) {
+    speechSynthesis.removeEventListener?.('voiceschanged', voiceChangeHandler);
+    voiceChangeHandler = null;
+  }
+
+  if (resolveVoicesLoading) {
+    const resolve = resolveVoicesLoading;
+    resolveVoicesLoading = null;
+    voicesLoadingPromise = null;
+    resolve();
+  }
+}
 
 function ensureVoices(): Promise<void> {
   if (voicesLoaded || typeof window === 'undefined' || !window.speechSynthesis) {
     return Promise.resolve();
   }
 
-  return new Promise<void>((resolve) => {
-    const voices = window.speechSynthesis.getVoices();
-    if (voices.length > 0) {
-      voicesLoaded = true;
-      resolve();
-      return;
-    }
+  const speechSynthesis = window.speechSynthesis;
+  const voices = speechSynthesis.getVoices();
+  if (voices.length > 0) {
+    markVoicesLoaded(speechSynthesis);
+    return Promise.resolve();
+  }
 
-    window.speechSynthesis.addEventListener('voiceschanged', () => {
-      voicesLoaded = true;
-      resolve();
-    }, { once: true });
+  if (voicesLoadingPromise) {
+    return voicesLoadingPromise;
+  }
+
+  voicesLoadingPromise = new Promise<void>((resolve) => {
+    resolveVoicesLoading = resolve;
+    voiceChangeHandler = () => {
+      markVoicesLoaded(speechSynthesis);
+    };
+    speechSynthesis.addEventListener('voiceschanged', voiceChangeHandler, { once: true });
   });
+
+  return voicesLoadingPromise;
 }
 
 export function getVoices(lang?: string): SpeechSynthesisVoice[] {

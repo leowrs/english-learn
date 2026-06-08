@@ -43,8 +43,7 @@ beforeEach(() => {
 
 afterEach(() => {
   vi.restoreAllMocks();
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  delete (window as any).speechSynthesis;
+  Reflect.deleteProperty(window, 'speechSynthesis');
 });
 
 describe('speechService', () => {
@@ -98,7 +97,7 @@ describe('speechService', () => {
 
   it('waits for voiceschanged before speaking when voices load asynchronously', async () => {
     const voices: SpeechSynthesisVoice[] = [];
-    let onVoicesChanged: (() => void) | null = null;
+    const listeners: Partial<Record<'voiceschanged', () => void>> = {};
     const speakMock = vi.fn((utterance: MockSpeechSynthesisUtterance) => {
       utterance.onend?.();
     });
@@ -110,7 +109,7 @@ describe('speechService', () => {
         cancel: vi.fn(),
         addEventListener: vi.fn((event: string, listener: () => void) => {
           if (event === 'voiceschanged') {
-            onVoicesChanged = listener;
+            listeners.voiceschanged = listener;
           }
         }),
       },
@@ -124,7 +123,7 @@ describe('speechService', () => {
     expect(speakMock).not.toHaveBeenCalled();
 
     voices.push({ lang: 'en-US', name: 'Async English' } as SpeechSynthesisVoice);
-    onVoicesChanged?.();
+    listeners.voiceschanged?.();
 
     await expect(speechPromise).resolves.toBeUndefined();
 
@@ -134,5 +133,73 @@ describe('speechService', () => {
     expect(utterance.lang).toBe('en-US');
     expect(utterance.rate).toBe(0.8);
     expect(utterance.voice).toEqual(voices[0]);
+  });
+
+  it('shares a single voiceschanged wait across concurrent speak calls', async () => {
+    const voices: SpeechSynthesisVoice[] = [];
+    const listeners: Array<() => void> = [];
+    const speakMock = vi.fn((utterance: MockSpeechSynthesisUtterance) => {
+      utterance.onend?.();
+    });
+    const addEventListenerMock = vi.fn((event: string, listener: () => void) => {
+      if (event === 'voiceschanged') {
+        listeners.push(listener);
+      }
+    });
+
+    Object.defineProperty(window, 'speechSynthesis', {
+      value: {
+        getVoices: () => voices,
+        speak: speakMock,
+        cancel: vi.fn(),
+        addEventListener: addEventListenerMock,
+      },
+      writable: true,
+      configurable: true,
+    });
+
+    const { speak } = await loadSpeechModule();
+    const firstSpeech = speak('first', 'en-US');
+    const secondSpeech = speak('second', 'en-US');
+
+    expect(speakMock).not.toHaveBeenCalled();
+    expect(addEventListenerMock).toHaveBeenCalledTimes(1);
+    expect(listeners).toHaveLength(1);
+
+    voices.push({ lang: 'en-US', name: 'Async English' } as SpeechSynthesisVoice);
+    listeners[0]?.();
+
+    await expect(Promise.all([firstSpeech, secondSpeech])).resolves.toEqual([undefined, undefined]);
+    expect(speakMock).toHaveBeenCalledTimes(2);
+  });
+
+  it('resolves an existing voice wait when a later call observes loaded voices', async () => {
+    const voices: SpeechSynthesisVoice[] = [];
+    const speakMock = vi.fn((utterance: MockSpeechSynthesisUtterance) => {
+      utterance.onend?.();
+    });
+
+    Object.defineProperty(window, 'speechSynthesis', {
+      value: {
+        getVoices: () => voices,
+        speak: speakMock,
+        cancel: vi.fn(),
+        addEventListener: vi.fn(),
+      },
+      writable: true,
+      configurable: true,
+    });
+
+    const { speak } = await loadSpeechModule();
+    const firstSpeech = speak('first', 'en-US');
+
+    voices.push({ lang: 'en-US', name: 'Late English' } as SpeechSynthesisVoice);
+    await expect(speak('second', 'en-US')).resolves.toBeUndefined();
+
+    await expect(Promise.race([
+      firstSpeech.then(() => 'resolved'),
+      new Promise<string>((resolve) => setTimeout(() => resolve('pending'), 0)),
+    ])).resolves.toBe('resolved');
+    expect(speakMock).toHaveBeenCalledTimes(2);
   });
 });
