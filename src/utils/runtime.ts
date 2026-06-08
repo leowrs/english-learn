@@ -10,11 +10,27 @@ function normalizeRelativePath(relativePath: string): string {
     .split('/')
     .filter((segment) => segment.length > 0 && segment !== '.');
 
-  if (segments.length === 0 || segments.some((segment) => segment === '..')) {
+  if (segments.length === 0 || segments.some(isUnsafePathSegment)) {
     throw new Error(`Invalid content path: ${relativePath}`);
   }
 
   return segments.join('/');
+}
+
+function isUnsafePathSegment(segment: string): boolean {
+  let decodedSegment: string;
+  try {
+    decodedSegment = decodeURIComponent(segment);
+  } catch {
+    return true;
+  }
+
+  return (
+    segment === '..'
+    || decodedSegment === '.'
+    || decodedSegment === '..'
+    || /[\\/]/.test(decodedSegment)
+  );
 }
 
 function getElectronRuntimeApi(): ElectronRuntimeApi | undefined {
