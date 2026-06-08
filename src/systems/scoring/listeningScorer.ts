@@ -10,6 +10,14 @@
 const BASE_POINTS = 10;
 const REPLAY_PENALTY = 2;
 
+function normalizeReplayCount(replaysUsed: number): number {
+  if (!Number.isFinite(replaysUsed)) {
+    return 0;
+  }
+
+  return Math.max(0, Math.floor(replaysUsed));
+}
+
 export interface ListeningAnswerResult {
   readonly isCorrect: boolean;
   readonly score: number;
@@ -30,18 +38,19 @@ export function scoreListeningAnswer(
   replaysUsed: number,
   difficulty: number,
 ): ListeningAnswerResult {
+  const normalizedReplaysUsed = normalizeReplayCount(replaysUsed);
   const maxScore = BASE_POINTS * difficulty;
   const isCorrect = selectedIndex === correctIndex;
 
   if (!isCorrect) {
-    return { isCorrect: false, score: 0, maxScore, replaysUsed };
+    return { isCorrect: false, score: 0, maxScore, replaysUsed: normalizedReplaysUsed };
   }
 
   // First play is free, penalty for additional replays
-  const penalty = Math.max(0, replaysUsed - 1) * REPLAY_PENALTY;
+  const penalty = Math.max(0, normalizedReplaysUsed - 1) * REPLAY_PENALTY;
   const score = Math.max(1, maxScore - penalty);
 
-  return { isCorrect: true, score, maxScore, replaysUsed };
+  return { isCorrect: true, score, maxScore, replaysUsed: normalizedReplaysUsed };
 }
 
 export function scoreListeningSession(

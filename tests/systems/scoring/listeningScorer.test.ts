@@ -37,6 +37,30 @@ describe('scoreListeningAnswer', () => {
     expect(result.score).toBe(1);
   });
 
+  it('treats invalid replay counts as zero replays', () => {
+    const negativeReplayResult = scoreListeningAnswer(0, 0, -3, 2);
+    expect(negativeReplayResult.isCorrect).toBe(true);
+    expect(negativeReplayResult.score).toBe(20);
+    expect(negativeReplayResult.replaysUsed).toBe(0);
+
+    const nonFiniteReplayResult = scoreListeningAnswer(0, 0, Number.NaN, 2);
+    expect(nonFiniteReplayResult.isCorrect).toBe(true);
+    expect(nonFiniteReplayResult.score).toBe(20);
+    expect(nonFiniteReplayResult.replaysUsed).toBe(0);
+
+    const infiniteReplayResult = scoreListeningAnswer(0, 0, Number.POSITIVE_INFINITY, 2);
+    expect(infiniteReplayResult.isCorrect).toBe(true);
+    expect(infiniteReplayResult.score).toBe(20);
+    expect(infiniteReplayResult.replaysUsed).toBe(0);
+  });
+
+  it('rounds fractional replay counts down before scoring', () => {
+    const result = scoreListeningAnswer(0, 0, 2.9, 2);
+    expect(result.isCorrect).toBe(true);
+    expect(result.score).toBe(18);
+    expect(result.replaysUsed).toBe(2);
+  });
+
   it('returns 0 for incorrect answers', () => {
     const result = scoreListeningAnswer(1, 2, 0, 5);
     expect(result.isCorrect).toBe(false);
