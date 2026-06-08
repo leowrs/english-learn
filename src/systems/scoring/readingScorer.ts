@@ -39,10 +39,15 @@ export interface ReadingSessionResult {
  * Get the max score for a given question type.
  */
 function maxScoreForType(questionType: string): number {
-  if (questionType === 'inference' || questionType === 'main-idea') {
+  const normalizedQuestionType = normalizeQuestionType(questionType);
+  if (normalizedQuestionType === 'inference' || normalizedQuestionType === 'main-idea') {
     return INFERENCE_SCORE;
   }
   return BASE_SCORE;
+}
+
+function normalizeQuestionType(questionType: string): string {
+  return questionType.trim().toLowerCase();
 }
 
 /**
@@ -100,14 +105,15 @@ export function scoreReadingSession(
   const byType: Record<string, { total: number; correct: number }> = {};
 
   for (const result of results) {
-    const existing = byType[result.questionType];
+    const questionType = normalizeQuestionType(result.questionType);
+    const existing = byType[questionType];
     if (existing === undefined) {
-      byType[result.questionType] = {
+      byType[questionType] = {
         total: 1,
         correct: result.isCorrect ? 1 : 0,
       };
     } else {
-      byType[result.questionType] = {
+      byType[questionType] = {
         total: existing.total + 1,
         correct: existing.correct + (result.isCorrect ? 1 : 0),
       };

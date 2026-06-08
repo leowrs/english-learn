@@ -40,6 +40,12 @@ describe('scoreReadingAnswer', () => {
     expect(result.maxScore).toBe(15);
   });
 
+  it('should normalize question type casing and whitespace before weighting', () => {
+    expect(scoreReadingAnswer(1, 1, ' Inference ').maxScore).toBe(15);
+    expect(scoreReadingAnswer(1, 1, ' MAIN-IDEA ').score).toBe(15);
+    expect(scoreReadingAnswer(1, 1, ' Detail ').maxScore).toBe(10);
+  });
+
   it('should treat unknown question types as standard (10 points)', () => {
     const result = scoreReadingAnswer(2, 2, 'some-future-type');
     expect(result.isCorrect).toBe(true);
@@ -87,6 +93,23 @@ describe('scoreReadingSession', () => {
     expect(session.byType['detail']).toEqual({ total: 2, correct: 1 });
     expect(session.byType['inference']).toEqual({ total: 1, correct: 1 });
     expect(session.byType['main-idea']).toEqual({ total: 1, correct: 1 });
+  });
+
+  it('should group equivalent question types under normalized keys', () => {
+    const results = [
+      { isCorrect: true, questionType: ' detail ' },
+      { isCorrect: false, questionType: 'Detail' },
+      { isCorrect: true, questionType: ' INFERENCE ' },
+      { isCorrect: true, questionType: 'main-idea' },
+      { isCorrect: false, questionType: 'MAIN-IDEA' },
+    ];
+    const session = scoreReadingSession(results);
+
+    expect(session.byType).toEqual({
+      detail: { total: 2, correct: 1 },
+      inference: { total: 1, correct: 1 },
+      'main-idea': { total: 2, correct: 1 },
+    });
   });
 
   it('should handle all correct answers', () => {
