@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { SFX_KEYS } from '../../../src/systems/audio/audioKeys';
 
 // Mock programmaticSfx before importing audioManager
 vi.mock('../../../src/systems/audio/programmaticSfx', () => ({
@@ -11,6 +12,7 @@ vi.mock('../../../src/systems/audio/programmaticSfx', () => ({
   playButtonClick: vi.fn(),
   playChallengeStart: vi.fn(),
   playChallengeComplete: vi.fn(),
+  stopProgrammaticSfx: vi.fn(),
 }));
 
 // Mock howler module
@@ -44,6 +46,7 @@ import {
   playSfx,
   setGlobalVolume,
   initAudioManager,
+  stopSfx,
 } from '../../../src/systems/audio/audioManager';
 
 describe('audioManager', () => {
@@ -55,12 +58,19 @@ describe('audioManager', () => {
     expect(() => unlockAudio()).not.toThrow();
   });
 
-  it('playSfx does not throw for valid keys', () => {
+  it('playSfx routes valid keys to their programmatic handlers', async () => {
+    const programmaticSfx = await import('../../../src/systems/audio/programmaticSfx');
+
     unlockAudio();
-    expect(() => playSfx('page-turn')).not.toThrow();
-    expect(() => playSfx('choice-select')).not.toThrow();
-    expect(() => playSfx('correct')).not.toThrow();
-    expect(() => playSfx('incorrect')).not.toThrow();
+    expect(() => playSfx(SFX_KEYS.PAGE_TURN)).not.toThrow();
+    expect(() => playSfx(SFX_KEYS.CHOICE_SELECT)).not.toThrow();
+    expect(() => playSfx(SFX_KEYS.CORRECT)).not.toThrow();
+    expect(() => playSfx(SFX_KEYS.INCORRECT)).not.toThrow();
+
+    expect(programmaticSfx.playPageTurn).toHaveBeenCalledWith(0.8);
+    expect(programmaticSfx.playChoiceSelect).toHaveBeenCalledWith(0.8);
+    expect(programmaticSfx.playCorrect).toHaveBeenCalledWith(0.8);
+    expect(programmaticSfx.playIncorrect).toHaveBeenCalledWith(0.8);
   });
 
   it('setGlobalVolume calls Howler.volume', async () => {
@@ -77,5 +87,12 @@ describe('audioManager', () => {
   it('initAudioManager unsubscribe does not throw', () => {
     const unsubscribe = initAudioManager();
     expect(() => unsubscribe()).not.toThrow();
+  });
+
+  it('stops pending programmatic SFX', async () => {
+    const programmaticSfx = await import('../../../src/systems/audio/programmaticSfx');
+
+    stopSfx();
+    expect(programmaticSfx.stopProgrammaticSfx).toHaveBeenCalledTimes(1);
   });
 });

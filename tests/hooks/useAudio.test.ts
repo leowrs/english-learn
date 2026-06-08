@@ -6,13 +6,22 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderHook, fireEvent } from '@testing-library/react';
 import { useAudio } from '../../src/hooks/useAudio';
 
-const { mockUnlockAudio, mockPlayBgm, mockStopBgm, mockPlaySfx, mockInitAudioManager, mockUnsubscribe } = vi.hoisted(() => {
+const {
+  mockUnlockAudio,
+  mockPlayBgm,
+  mockStopBgm,
+  mockPlaySfx,
+  mockStopSfx,
+  mockInitAudioManager,
+  mockUnsubscribe,
+} = vi.hoisted(() => {
   const mockUnsubscribe = vi.fn();
   return {
     mockUnlockAudio: vi.fn(),
     mockPlayBgm: vi.fn(),
     mockStopBgm: vi.fn(),
     mockPlaySfx: vi.fn(),
+    mockStopSfx: vi.fn(),
     mockInitAudioManager: vi.fn(() => mockUnsubscribe),
     mockUnsubscribe,
   };
@@ -23,6 +32,7 @@ vi.mock('../../src/systems/audio/audioManager', () => ({
   playBgm: mockPlayBgm,
   stopBgm: mockStopBgm,
   playSfx: mockPlaySfx,
+  stopSfx: mockStopSfx,
   initAudioManager: mockInitAudioManager,
 }));
 
@@ -51,6 +61,7 @@ describe('useAudio', () => {
     unmount();
 
     expect(mockUnsubscribe).toHaveBeenCalledTimes(1);
+    expect(mockStopSfx).toHaveBeenCalledTimes(1);
     expect(mockStopBgm).toHaveBeenCalledTimes(1);
     expect(removeEventListenerSpy).toHaveBeenCalledWith('click', expect.any(Function));
     expect(removeEventListenerSpy).toHaveBeenCalledWith('keydown', expect.any(Function));

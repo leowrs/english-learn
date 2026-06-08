@@ -4,6 +4,8 @@
  */
 
 let audioCtx: AudioContext | null = null;
+const pendingToneTimeouts = new Set<ReturnType<typeof setTimeout>>();
+const activeSources = new Set<AudioScheduledSourceNode>();
 
 function getContext(): AudioContext {
   if (!audioCtx) {
@@ -18,6 +20,45 @@ export function resumeAudioContext(): void {
   if (ctx.state === 'suspended') {
     ctx.resume();
   }
+}
+
+function trackSource(source: AudioScheduledSourceNode): void {
+  activeSources.add(source);
+  const previousOnEnded = source.onended;
+  source.onended = function handleEnded(event) {
+    activeSources.delete(source);
+    previousOnEnded?.call(this, event);
+  };
+}
+
+function scheduleTone(
+  delayMs: number,
+  frequency: number,
+  duration: number,
+  type: OscillatorType,
+  volume: number,
+): void {
+  const timeout = setTimeout(() => {
+    pendingToneTimeouts.delete(timeout);
+    playTone(frequency, duration, type, volume);
+  }, delayMs);
+  pendingToneTimeouts.add(timeout);
+}
+
+export function stopProgrammaticSfx(): void {
+  for (const timeout of pendingToneTimeouts) {
+    clearTimeout(timeout);
+  }
+  pendingToneTimeouts.clear();
+
+  for (const source of activeSources) {
+    try {
+      source.stop();
+    } catch {
+      // A source can already be stopped by its scheduled end time.
+    }
+  }
+  activeSources.clear();
 }
 
 function playTone(
@@ -43,6 +84,7 @@ function playTone(
   gain.connect(ctx.destination);
   osc.start(ctx.currentTime);
   osc.stop(ctx.currentTime + duration);
+  trackSource(osc);
 }
 
 /** Page turn — soft swoosh */
@@ -70,32 +112,33 @@ export function playPageTurn(volume: number): void {
   filter.connect(gain);
   gain.connect(ctx.destination);
   source.start();
+  trackSource(source);
 }
 
 /** Choice select — bright click */
 export function playChoiceSelect(volume: number): void {
   playTone(800, 0.08, 'sine', volume * 0.3);
-  setTimeout(() => playTone(1200, 0.06, 'sine', volume * 0.2), 40);
+  scheduleTone(40, 1200, 0.06, 'sine', volume * 0.2);
 }
 
 /** Correct answer — ascending chime */
 export function playCorrect(volume: number): void {
   playTone(523, 0.15, 'sine', volume * 0.25);
-  setTimeout(() => playTone(659, 0.15, 'sine', volume * 0.25), 100);
-  setTimeout(() => playTone(784, 0.2, 'sine', volume * 0.3), 200);
+  scheduleTone(100, 659, 0.15, 'sine', volume * 0.25);
+  scheduleTone(200, 784, 0.2, 'sine', volume * 0.3);
 }
 
 /** Incorrect answer — descending buzz */
 export function playIncorrect(volume: number): void {
   playTone(300, 0.2, 'square', volume * 0.15);
-  setTimeout(() => playTone(250, 0.25, 'square', volume * 0.12), 150);
+  scheduleTone(150, 250, 0.25, 'square', volume * 0.12);
 }
 
 /** Level up — triumphant fanfare */
 export function playLevelUp(volume: number): void {
   const notes = [523, 659, 784, 1047];
   notes.forEach((freq, i) => {
-    setTimeout(() => playTone(freq, 0.25, 'sine', volume * 0.3), i * 120);
+    scheduleTone(i * 120, freq, 0.25, 'sine', volume * 0.3);
   });
 }
 
@@ -107,14 +150,14 @@ export function playButtonClick(volume: number): void {
 /** Challenge start — dramatic build */
 export function playChallengeStart(volume: number): void {
   playTone(262, 0.3, 'sine', volume * 0.2);
-  setTimeout(() => playTone(330, 0.3, 'sine', volume * 0.25), 200);
-  setTimeout(() => playTone(392, 0.4, 'sine', volume * 0.3), 400);
+  scheduleTone(200, 330, 0.3, 'sine', volume * 0.25);
+  scheduleTone(400, 392, 0.4, 'sine', volume * 0.3);
 }
 
 /** Challenge complete — celebration */
 export function playChallengeComplete(volume: number): void {
   const notes = [523, 659, 784, 659, 784, 1047];
   notes.forEach((freq, i) => {
-    setTimeout(() => playTone(freq, 0.2, 'sine', volume * 0.25), i * 100);
+    scheduleTone(i * 100, freq, 0.2, 'sine', volume * 0.25);
   });
 }

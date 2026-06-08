@@ -18,6 +18,7 @@ import {
   playButtonClick,
   playChallengeStart,
   playChallengeComplete,
+  stopProgrammaticSfx,
 } from './programmaticSfx';
 import {
   startProgrammaticBgm,
@@ -130,6 +131,10 @@ export function playSfx(key: SfxKey): void {
   if (handler) {
     handler(sfxVolume);
   }
+}
+
+export function stopSfx(): void {
+  stopProgrammaticSfx();
 }
 
 /** Update BGM volume in real-time. Called when settings change. */

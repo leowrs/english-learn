@@ -9,6 +9,7 @@ import {
   playBgm,
   stopBgm,
   playSfx,
+  stopSfx,
   initAudioManager,
 } from '../systems/audio/audioManager';
 import type { BgmKey, SfxKey } from '../systems/audio/audioKeys';
@@ -36,6 +37,7 @@ export function useAudio() {
       unsubscribeRef.current?.();
       document.removeEventListener('click', handleInteraction);
       document.removeEventListener('keydown', handleInteraction);
+      stopSfx();
       stopBgm();
     };
   }, []);
