@@ -193,6 +193,19 @@ describe('checkSkillGate', () => {
     const result = checkSkillGate(node!, skills);
     expect(result.passed).toBe(true);
   });
+
+  it('should normalize malformed skill gate levels before comparison', () => {
+    const node = findNode(sampleChapter, 'gate-node');
+
+    expect(checkSkillGate(node!, makeSkills({ grammar: { level: Number.POSITIVE_INFINITY } })).passed)
+      .toBe(false);
+    expect(checkSkillGate(node!, makeSkills({ grammar: { level: Number.NaN } })).passed)
+      .toBe(false);
+    expect(checkSkillGate(node!, makeSkills({ grammar: { level: -2 } })).passed)
+      .toBe(false);
+    expect(checkSkillGate(node!, makeSkills({ grammar: { level: 3.9 } })).passed)
+      .toBe(true);
+  });
 });
 
 describe('filterAvailableChoices', () => {
@@ -227,6 +240,19 @@ describe('filterAvailableChoices', () => {
     const result = filterAvailableChoices(choices, skills);
     expect(result.find((c) => c.text === 'Option A')).toBeDefined();
   });
+
+  it('should normalize malformed choice requirement levels before filtering', () => {
+    const hiddenChoice: DialogueChoice = {
+      text: 'Hidden malformed',
+      nextNodeId: 'hidden',
+      requiredSkill: 'grammar',
+      requiredLevel: Number.POSITIVE_INFINITY,
+      isHidden: true,
+    };
+
+    expect(filterAvailableChoices([hiddenChoice], makeSkills({ grammar: { level: 10 } }))).toHaveLength(0);
+    expect(filterAvailableChoices([{ ...hiddenChoice, requiredLevel: Number.NaN }], makeSkills())).toHaveLength(1);
+  });
 });
 
 describe('isChoiceAvailable', () => {
@@ -249,6 +275,20 @@ describe('isChoiceAvailable', () => {
       requiredSkill: 'reading', requiredLevel: 5,
     };
     expect(isChoiceAvailable(choice, makeSkills({ reading: { level: 3 } }))).toBe(false);
+  });
+
+  it('should normalize malformed choice levels before availability checks', () => {
+    const choice: DialogueChoice = {
+      text: 'Advanced',
+      nextNodeId: 'next',
+      requiredSkill: 'reading',
+      requiredLevel: 4,
+    };
+
+    expect(isChoiceAvailable(choice, makeSkills({ reading: { level: Number.POSITIVE_INFINITY } })))
+      .toBe(false);
+    expect(isChoiceAvailable(choice, makeSkills({ reading: { level: 4.8 } }))).toBe(true);
+    expect(isChoiceAvailable({ ...choice, requiredLevel: Number.NaN }, makeSkills())).toBe(true);
   });
 });
 

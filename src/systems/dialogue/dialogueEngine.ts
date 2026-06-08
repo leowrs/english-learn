@@ -53,6 +53,18 @@ export function findNode(
   return chapter.nodes.find((n) => n.id === nodeId);
 }
 
+function normalizePlayerSkillLevel(level: number | undefined): number {
+  return Number.isFinite(level) && level! > 0 ? Math.floor(level!) : 0;
+}
+
+function normalizeRequiredLevel(requiredLevel: number | undefined): number {
+  if (requiredLevel === Number.POSITIVE_INFINITY) {
+    return Number.POSITIVE_INFINITY;
+  }
+
+  return Number.isFinite(requiredLevel) && requiredLevel! > 0 ? Math.floor(requiredLevel!) : 0;
+}
+
 /**
  * Check if player meets skill requirements for a chapter.
  */
@@ -64,8 +76,10 @@ export function checkChapterRequirements(
 
   for (const [dimension, requiredLevel] of Object.entries(chapter.requiredSkills)) {
     const skill = skills[dimension as keyof SkillProfile];
-    if (skill && skill.level < (requiredLevel ?? 0)) {
-      unmet.push(`${dimension} requires level ${requiredLevel}, current: ${skill.level}`);
+    const currentLevel = normalizePlayerSkillLevel(skill?.level);
+    const normalizedRequiredLevel = normalizeRequiredLevel(requiredLevel);
+    if (currentLevel < normalizedRequiredLevel) {
+      unmet.push(`${dimension} requires level ${requiredLevel}, current: ${currentLevel}`);
     }
   }
 
@@ -85,9 +99,10 @@ export function checkSkillGate(
 
   const { skill, minLevel, failNodeId } = node.skillGate;
   const playerSkill = skills[skill];
-  const currentLevel = playerSkill?.level ?? 0;
+  const currentLevel = normalizePlayerSkillLevel(playerSkill?.level);
+  const requiredLevel = normalizeRequiredLevel(minLevel);
 
-  if (currentLevel >= minLevel) {
+  if (currentLevel >= requiredLevel) {
     return { passed: true, redirectNodeId: null };
   }
 
@@ -107,8 +122,9 @@ export function filterAvailableChoices(
     if (!choice.requiredSkill) return true;
 
     const playerSkill = skills[choice.requiredSkill];
-    const currentLevel = playerSkill?.level ?? 0;
-    const meetsRequirement = currentLevel >= (choice.requiredLevel ?? 0);
+    const currentLevel = normalizePlayerSkillLevel(playerSkill?.level);
+    const requiredLevel = normalizeRequiredLevel(choice.requiredLevel);
+    const meetsRequirement = currentLevel >= requiredLevel;
 
     if (choice.isHidden && !meetsRequirement) return false;
 
@@ -126,8 +142,9 @@ export function isChoiceAvailable(
   if (!choice.requiredSkill) return true;
 
   const playerSkill = skills[choice.requiredSkill];
-  const currentLevel = playerSkill?.level ?? 0;
-  return currentLevel >= (choice.requiredLevel ?? 0);
+  const currentLevel = normalizePlayerSkillLevel(playerSkill?.level);
+  const requiredLevel = normalizeRequiredLevel(choice.requiredLevel);
+  return currentLevel >= requiredLevel;
 }
 
 /**
