@@ -27,6 +27,7 @@ export function useTypewriter({
   const [isComplete, setIsComplete] = useState(false);
   const indexRef = useRef(0);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const isCompleteRef = useRef(false);
   const onCompleteRef = useRef(onComplete);
   onCompleteRef.current = onComplete;
 
@@ -40,6 +41,11 @@ export function useTypewriter({
   const skip = useCallback(() => {
     clearTimer();
     setDisplayedText(text);
+    if (isCompleteRef.current) {
+      setIsComplete(true);
+      return;
+    }
+    isCompleteRef.current = true;
     setIsComplete(true);
     onCompleteRef.current?.();
   }, [text, clearTimer]);
@@ -47,16 +53,19 @@ export function useTypewriter({
   const reset = useCallback(() => {
     clearTimer();
     indexRef.current = 0;
+    isCompleteRef.current = false;
     setDisplayedText('');
     setIsComplete(false);
   }, [clearTimer]);
 
   useEffect(() => {
     indexRef.current = 0;
+    isCompleteRef.current = false;
     setDisplayedText('');
     setIsComplete(false);
 
     if (text.length === 0) {
+      isCompleteRef.current = true;
       setIsComplete(true);
       return;
     }
@@ -68,6 +77,7 @@ export function useTypewriter({
 
       if (indexRef.current >= text.length) {
         clearTimer();
+        isCompleteRef.current = true;
         setIsComplete(true);
         onCompleteRef.current?.();
       }
