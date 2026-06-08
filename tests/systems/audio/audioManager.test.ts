@@ -5,6 +5,7 @@ import { BGM_KEYS, SFX_KEYS } from '../../../src/systems/audio/audioKeys';
 import {
   buildPublicAudioManifest,
   getBgmAudioSources,
+  getProgrammaticBgmTrack,
   getProgrammaticSfxFallbackKeys,
   getSfxAudioSources,
 } from '../../../src/systems/audio/audioAssets';
@@ -188,6 +189,25 @@ describe('audioManager', () => {
     expect(audioMocks.startProgrammaticBgm).toHaveBeenCalledWith('story', 0.7);
   });
 
+  it('does not fall back to a hardcoded BGM track when canonical metadata has none', async () => {
+    vi.doMock('../../../src/systems/audio/audioAssets', () => ({
+      getBgmAudioSources: vi.fn(() => []),
+      getProgrammaticBgmTrack: vi.fn(() => null),
+      getSfxAudioSources: vi.fn(() => []),
+    }));
+
+    try {
+      const { unlockAudio, playBgm } = await loadAudioManager();
+
+      unlockAudio();
+      playBgm(BGM_KEYS.MAIN_MENU);
+
+      expect(audioMocks.startProgrammaticBgm).not.toHaveBeenCalled();
+    } finally {
+      vi.doUnmock('../../../src/systems/audio/audioAssets');
+    }
+  });
+
   it('plays packaged SFX files for interaction feedback', async () => {
     const { unlockAudio, playSfx } = await loadAudioManager();
     const { Howl } = await import('howler');
@@ -274,6 +294,13 @@ describe('audioManager', () => {
       const filePath = resolvePublicAsset(assetPath);
       expect(existsSync(filePath), `${assetPath} should exist`).toBe(true);
       expect(statSync(filePath).size, `${assetPath} should not be empty`).toBeGreaterThan(0);
+    }
+  });
+
+  it('keeps every BGM key backed by both a packaged file and a canonical programmatic fallback', () => {
+    for (const key of Object.values(BGM_KEYS)) {
+      expect(getBgmAudioSources(key), `${key} should have a packaged file`).not.toHaveLength(0);
+      expect(getProgrammaticBgmTrack(key), `${key} should have a programmatic fallback`).not.toBeNull();
     }
   });
 

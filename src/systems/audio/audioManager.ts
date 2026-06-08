@@ -8,7 +8,7 @@ import { Howl, Howler } from 'howler';
 import { useSettingsStore } from '../../stores/settingsStore';
 import { resolveAssetUrl } from '../../utils/resolveAssetUrl';
 import type { BgmKey, SfxKey } from './audioKeys';
-import { BGM_KEYS, SFX_KEYS } from './audioKeys';
+import { SFX_KEYS } from './audioKeys';
 import {
   resumeAudioContext,
   playPageTurn,
@@ -29,21 +29,12 @@ import {
   startProgrammaticBgm,
   stopProgrammaticBgm,
   updateProgrammaticBgmVolume,
-  type BgmTrack,
 } from './programmaticBgm';
 import {
   getBgmAudioSources,
   getProgrammaticBgmTrack,
   getSfxAudioSources,
 } from './audioAssets';
-
-/** Map BGM keys to programmatic track names */
-const BGM_TRACK_MAP: Record<BgmKey, BgmTrack> = {
-  [BGM_KEYS.MAIN_MENU]: 'main-menu',
-  [BGM_KEYS.STORY]: 'story',
-  [BGM_KEYS.CHALLENGE]: 'challenge',
-  [BGM_KEYS.REVIEW]: 'review',
-};
 
 /** SFX handler mapping */
 const SFX_HANDLERS: Partial<Record<SfxKey, (volume: number) => void>> = {
@@ -106,7 +97,7 @@ export function playBgm(key: BgmKey): void {
 }
 
 function playProgrammaticBgm(key: BgmKey, volume: number): void {
-  const track = getProgrammaticBgmTrack(key) ?? BGM_TRACK_MAP[key];
+  const track = getProgrammaticBgmTrack(key);
   if (!track) return;
 
   startProgrammaticBgm(track, volume);
