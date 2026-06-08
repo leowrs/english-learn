@@ -31,6 +31,15 @@ describe('isLeech', () => {
     expect(isLeech({ repetitions: 100, leechCount: 5 })).toBe(true);
     expect(isLeech({ repetitions: 100, leechCount: 3 })).toBe(false);
   });
+
+  it('normalizes malformed leech counts before threshold checks', () => {
+    expect(isLeech({ repetitions: 0, leechCount: Number.NaN })).toBe(false);
+    expect(isLeech({ repetitions: 0, leechCount: Number.POSITIVE_INFINITY })).toBe(false);
+    expect(isLeech({ repetitions: 0, leechCount: Number.NEGATIVE_INFINITY })).toBe(false);
+    expect(isLeech({ repetitions: 0, leechCount: -3 })).toBe(false);
+    expect(isLeech({ repetitions: 0, leechCount: 4.9 })).toBe(false);
+    expect(isLeech({ repetitions: 0, leechCount: 5.1 })).toBe(true);
+  });
 });
 
 // ---------------------------------------------------------------------------
@@ -58,6 +67,25 @@ describe('updateLeechStatus', () => {
       const result = updateLeechStatus(card, 1);
       expect(result.leechCount).toBe(8);
       expect(result.isLeech).toBe(true);
+    });
+
+    it('normalizes malformed leech counts before incrementing', () => {
+      expect(updateLeechStatus({ repetitions: 0, leechCount: Number.NaN }, 0)).toEqual({
+        isLeech: false,
+        leechCount: 1,
+      });
+      expect(updateLeechStatus({ repetitions: 0, leechCount: Number.POSITIVE_INFINITY }, 0)).toEqual({
+        isLeech: false,
+        leechCount: 1,
+      });
+      expect(updateLeechStatus({ repetitions: 0, leechCount: -2 }, 0)).toEqual({
+        isLeech: false,
+        leechCount: 1,
+      });
+      expect(updateLeechStatus({ repetitions: 0, leechCount: 4.9 }, 0)).toEqual({
+        isLeech: true,
+        leechCount: 5,
+      });
     });
   });
 

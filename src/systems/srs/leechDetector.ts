@@ -13,13 +13,17 @@ export interface LeechInfo {
 /** Threshold: a card becomes a leech after this many consecutive failures. */
 const LEECH_THRESHOLD = 5;
 
+function normalizeLeechCount(leechCount: number): number {
+  return Number.isFinite(leechCount) && leechCount > 0 ? Math.floor(leechCount) : 0;
+}
+
 /**
  * Determine whether a card is currently a leech.
  * A card is a leech if it has failed (leechCount) >= LEECH_THRESHOLD times
  * consecutively.
  */
 export function isLeech(card: LeechInfo): boolean {
-  return card.leechCount >= LEECH_THRESHOLD;
+  return normalizeLeechCount(card.leechCount) >= LEECH_THRESHOLD;
 }
 
 /**
@@ -34,7 +38,7 @@ export function updateLeechStatus(
   card: LeechInfo,
   grade: ReviewGrade,
 ): { isLeech: boolean; leechCount: number } {
-  const newLeechCount = grade < 3 ? card.leechCount + 1 : 0;
+  const newLeechCount = grade < 3 ? normalizeLeechCount(card.leechCount) + 1 : 0;
   return {
     isLeech: newLeechCount >= LEECH_THRESHOLD,
     leechCount: newLeechCount,
