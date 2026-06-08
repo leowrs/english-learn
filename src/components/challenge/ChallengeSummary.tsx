@@ -3,7 +3,7 @@
  * Shows score circle, session stats, per-question breakdown, and continue button.
  */
 
-import { useEffect } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { formatTime } from '../../utils/formatTime';
 
@@ -41,17 +41,23 @@ export function ChallengeSummary({
   const percentage = maxPossibleScore > 0
     ? Math.round((totalScore / maxPossibleScore) * 100)
     : 0;
+  const hasContinuedRef = useRef(false);
+  const continueOnce = useCallback(() => {
+    if (hasContinuedRef.current) return;
+    hasContinuedRef.current = true;
+    onContinue();
+  }, [onContinue]);
 
   // Escape key to continue/go back from summary
   useEffect(() => {
     function handleKeyDown(e: KeyboardEvent) {
       if (e.key === 'Escape') {
-        onContinue();
+        continueOnce();
       }
     }
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [onContinue]);
+  }, [continueOnce]);
 
   return (
     <div
@@ -218,7 +224,7 @@ export function ChallengeSummary({
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6 }}
           whileHover={{ scale: 1.05 }}
-          onClick={onContinue}
+          onClick={continueOnce}
         >
           Continue
         </motion.button>

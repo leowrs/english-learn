@@ -142,6 +142,27 @@ describe('ChallengeSummary', () => {
     expect(onContinue).toHaveBeenCalledOnce();
   });
 
+  it('only continues once across repeated keyboard and button actions', () => {
+    const onContinue = vi.fn();
+    render(
+      <ChallengeSummary
+        title="Test"
+        totalScore={10}
+        maxPossibleScore={20}
+        totalTimeMs={5000}
+        session={null}
+        records={[{ questionIndex: 0, isCorrect: true, score: 10, maxScore: 20 }]}
+        onContinue={onContinue}
+      />,
+    );
+
+    fireEvent.keyDown(window, { key: 'Escape' });
+    fireEvent.keyDown(window, { key: 'Escape' });
+    fireEvent.click(screen.getByText('Continue'));
+
+    expect(onContinue).toHaveBeenCalledOnce();
+  });
+
   it('handles zero maxPossibleScore gracefully', () => {
     render(
       <ChallengeSummary
