@@ -12,7 +12,7 @@ export function updateQuestProgress(
   quest: DailyQuest,
   progressDelta: number,
 ): DailyQuest {
-  if (progressDelta < 0) {
+  if (!Number.isFinite(progressDelta) || progressDelta < 0) {
     return quest;
   }
 

@@ -56,6 +56,14 @@ describe('updateQuestProgress', () => {
     expect(updated).toBe(quest); // exact same reference
   });
 
+  it('should return the same quest for non-finite deltas', () => {
+    const quest = makeQuest({ progress: 5 });
+
+    expect(updateQuestProgress(quest, Number.NaN)).toBe(quest);
+    expect(updateQuestProgress(quest, Number.POSITIVE_INFINITY)).toBe(quest);
+    expect(updateQuestProgress(quest, Number.NEGATIVE_INFINITY)).toBe(quest);
+  });
+
   it('should return a new object (not mutate the original)', () => {
     const quest = makeQuest({ progress: 0 });
     const updated = updateQuestProgress(quest, 3);
