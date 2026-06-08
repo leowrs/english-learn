@@ -137,6 +137,25 @@ describe('sortReviewQueue', () => {
     expect(sorted.map((c) => c.vocabularyId)).toEqual(['hard', 'medium', 'easy']);
   });
 
+  it('sorts non-finite ease factors after valid finite ease factors for the same date', () => {
+    const cards: SrsCard[] = [
+      makeCard({ vocabularyId: 'nan', nextReviewDate: '2024-06-01', easeFactor: Number.NaN }),
+      makeCard({ vocabularyId: 'easy', nextReviewDate: '2024-06-01', easeFactor: 2.8 }),
+      makeCard({ vocabularyId: 'negative-infinity', nextReviewDate: '2024-06-01', easeFactor: Number.NEGATIVE_INFINITY }),
+      makeCard({ vocabularyId: 'hard', nextReviewDate: '2024-06-01', easeFactor: 1.5 }),
+      makeCard({ vocabularyId: 'positive-infinity', nextReviewDate: '2024-06-01', easeFactor: Number.POSITIVE_INFINITY }),
+    ];
+
+    const sorted = sortReviewQueue(cards);
+    expect(sorted.map((c) => c.vocabularyId)).toEqual([
+      'hard',
+      'easy',
+      'nan',
+      'negative-infinity',
+      'positive-infinity',
+    ]);
+  });
+
   it('does not mutate the input array', () => {
     const cards: SrsCard[] = [
       makeCard({ vocabularyId: 'b', nextReviewDate: '2024-06-02' }),

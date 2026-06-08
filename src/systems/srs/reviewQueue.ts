@@ -53,6 +53,10 @@ function normalizeCardLimit(limit: number): number {
   return Math.floor(limit);
 }
 
+function normalizeEaseFactorForSort(easeFactor: number): number {
+  return Number.isFinite(easeFactor) ? easeFactor : Number.POSITIVE_INFINITY;
+}
+
 /**
  * Sort a review queue so that:
  *   1. Overdue cards come first (earlier nextReviewDate = more overdue).
@@ -65,6 +69,6 @@ export function sortReviewQueue(cards: readonly SrsCard[]): SrsCard[] {
   return [...cards].sort((a, b) => {
     const dateCompare = a.nextReviewDate.localeCompare(b.nextReviewDate);
     if (dateCompare !== 0) return dateCompare;
-    return a.easeFactor - b.easeFactor;
+    return normalizeEaseFactorForSort(a.easeFactor) - normalizeEaseFactorForSort(b.easeFactor);
   });
 }
