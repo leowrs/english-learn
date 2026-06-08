@@ -36,7 +36,10 @@ export function scoreWritingAnswer(
   minLength: number = MIN_LENGTH_CHARS,
 ): WritingAnswerResult {
   const normalizedAnswer = userAnswer.trim().toLowerCase();
-  const totalKeywords = keywords.length;
+  const validKeywords = keywords
+    .map((keyword) => keyword.trim())
+    .filter((keyword) => keyword.length > 0);
+  const totalKeywords = validKeywords.length;
   const maxScore = totalKeywords * KEYWORD_POINTS + LENGTH_BONUS;
 
   if (normalizedAnswer.length === 0) {
@@ -49,8 +52,8 @@ export function scoreWritingAnswer(
     };
   }
 
-  const matchedKeywords = keywords.filter((kw) =>
-    normalizedAnswer.includes(kw.toLowerCase()),
+  const matchedKeywords = validKeywords.filter((keyword) =>
+    normalizedAnswer.includes(keyword.toLowerCase()),
   );
 
   const meetsLengthRequirement = normalizedAnswer.length >= minLength;

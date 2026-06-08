@@ -95,6 +95,18 @@ describe('scoreWritingAnswer', () => {
     );
     expect(result.matchedKeywords).toEqual(['hello', 'padded']);
   });
+
+  it('should ignore blank keywords when scoring', () => {
+    const result = scoreWritingAnswer(
+      'this answer mentions fox with enough detail',
+      ['', '   ', 'fox'],
+    );
+
+    expect(result.totalKeywords).toBe(1);
+    expect(result.matchedKeywords).toEqual(['fox']);
+    expect(result.score).toBe(15);
+    expect(result.maxScore).toBe(15);
+  });
 });
 
 describe('scoreWritingSession', () => {
