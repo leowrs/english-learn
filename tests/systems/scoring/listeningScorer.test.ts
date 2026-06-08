@@ -67,6 +67,26 @@ describe('scoreListeningAnswer', () => {
     expect(result.score).toBe(0);
     expect(result.maxScore).toBe(50);
   });
+
+  it('treats malformed difficulty values as zero difficulty', () => {
+    const invalidResults = [
+      scoreListeningAnswer(0, 0, 0, Number.NaN),
+      scoreListeningAnswer(0, 0, 0, Number.POSITIVE_INFINITY),
+      scoreListeningAnswer(0, 0, 0, Number.NEGATIVE_INFINITY),
+      scoreListeningAnswer(0, 0, 0, -2),
+    ];
+
+    for (const result of invalidResults) {
+      expect(result.isCorrect).toBe(true);
+      expect(result.score).toBe(0);
+      expect(result.maxScore).toBe(0);
+    }
+
+    const incorrectResult = scoreListeningAnswer(0, 1, 0, Number.NaN);
+    expect(incorrectResult.isCorrect).toBe(false);
+    expect(incorrectResult.score).toBe(0);
+    expect(incorrectResult.maxScore).toBe(0);
+  });
 });
 
 describe('scoreListeningSession', () => {
@@ -98,5 +118,35 @@ describe('scoreListeningSession', () => {
     ];
     const session = scoreListeningSession(results);
     expect(session.accuracy).toBe(1);
+  });
+
+  it('excludes malformed difficulty values from the average difficulty denominator', () => {
+    const session = scoreListeningSession([
+      { isCorrect: true, difficulty: 2 },
+      { isCorrect: false, difficulty: Number.NaN },
+      { isCorrect: true, difficulty: Number.POSITIVE_INFINITY },
+      { isCorrect: true, difficulty: -1 },
+      { isCorrect: false, difficulty: 4 },
+    ]);
+
+    expect(session.total).toBe(5);
+    expect(session.correct).toBe(3);
+    expect(session.accuracy).toBe(0.6);
+    expect(session.averageDifficulty).toBe(3);
+  });
+
+  it('keeps averageDifficulty at zero when no valid difficulties are present', () => {
+    const session = scoreListeningSession([
+      { isCorrect: true, difficulty: 0 },
+      { isCorrect: false, difficulty: -1 },
+      { isCorrect: true, difficulty: Number.NaN },
+      { isCorrect: false, difficulty: Number.POSITIVE_INFINITY },
+      { isCorrect: true, difficulty: Number.NEGATIVE_INFINITY },
+    ]);
+
+    expect(session.total).toBe(5);
+    expect(session.correct).toBe(3);
+    expect(session.accuracy).toBe(0.6);
+    expect(session.averageDifficulty).toBe(0);
   });
 });

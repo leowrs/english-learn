@@ -18,6 +18,10 @@ function normalizeReplayCount(replaysUsed: number): number {
   return Math.max(0, Math.floor(replaysUsed));
 }
 
+function normalizeDifficulty(difficulty: number): number {
+  return Number.isFinite(difficulty) && difficulty > 0 ? difficulty : 0;
+}
+
 export interface ListeningAnswerResult {
   readonly isCorrect: boolean;
   readonly score: number;
@@ -39,7 +43,8 @@ export function scoreListeningAnswer(
   difficulty: number,
 ): ListeningAnswerResult {
   const normalizedReplaysUsed = normalizeReplayCount(replaysUsed);
-  const maxScore = BASE_POINTS * difficulty;
+  const normalizedDifficulty = normalizeDifficulty(difficulty);
+  const maxScore = BASE_POINTS * normalizedDifficulty;
   const isCorrect = selectedIndex === correctIndex;
 
   if (!isCorrect) {
@@ -48,7 +53,7 @@ export function scoreListeningAnswer(
 
   // First play is free, penalty for additional replays
   const penalty = Math.max(0, normalizedReplaysUsed - 1) * REPLAY_PENALTY;
-  const score = Math.max(1, maxScore - penalty);
+  const score = maxScore <= 0 ? 0 : Math.max(1, maxScore - penalty);
 
   return { isCorrect: true, score, maxScore, replaysUsed: normalizedReplaysUsed };
 }
@@ -63,8 +68,12 @@ export function scoreListeningSession(
   const total = results.length;
   const correct = results.filter((r) => r.isCorrect).length;
   const accuracy = correct / total;
-  const averageDifficulty =
-    results.reduce((sum, r) => sum + r.difficulty, 0) / total;
+  const validDifficulties = results
+    .map((result) => normalizeDifficulty(result.difficulty))
+    .filter((difficulty) => difficulty > 0);
+  const averageDifficulty = validDifficulties.length === 0
+    ? 0
+    : validDifficulties.reduce((sum, difficulty) => sum + difficulty, 0) / validDifficulties.length;
 
   return { total, correct, accuracy, averageDifficulty };
 }
