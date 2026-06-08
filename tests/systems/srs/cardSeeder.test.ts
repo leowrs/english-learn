@@ -80,6 +80,20 @@ describe('cardSeeder', () => {
       expect(cards[4]!.word).toBe('ephemeral');      // difficulty 4
     });
 
+    it('sorts malformed difficulty entries after valid finite difficulties', () => {
+      const malformedFirst = [
+        { ...MOCK_VOCAB[1]!, id: 'bad-nan', difficulty: Number.NaN },
+        { ...MOCK_VOCAB[0]!, id: 'valid-easy', difficulty: 1 },
+        { ...MOCK_VOCAB[2]!, id: 'bad-infinity', difficulty: Number.POSITIVE_INFINITY },
+        { ...MOCK_VOCAB[4]!, id: 'valid-hard', difficulty: 4 },
+        { ...MOCK_VOCAB[3]!, id: 'bad-negative', difficulty: -2 },
+      ];
+
+      const cards = seedNewCards(malformedFirst, emptyIds, 2);
+
+      expect(cards.map((card) => card.vocabularyId)).toEqual(['valid-easy', 'valid-hard']);
+    });
+
     it('respects the limit parameter', () => {
       const cards = seedNewCards(MOCK_VOCAB, emptyIds, 3);
 
@@ -111,6 +125,24 @@ describe('cardSeeder', () => {
       const cards = seedNewCards(MOCK_VOCAB, emptyIds, -5);
 
       expect(cards).toHaveLength(0);
+    });
+
+    it('returns empty array for non-finite negative or NaN limits', () => {
+      expect(seedNewCards(MOCK_VOCAB, emptyIds, Number.NaN)).toHaveLength(0);
+      expect(seedNewCards(MOCK_VOCAB, emptyIds, Number.NEGATIVE_INFINITY)).toHaveLength(0);
+    });
+
+    it('treats positive infinity as an unbounded limit', () => {
+      const cards = seedNewCards(MOCK_VOCAB, emptyIds, Number.POSITIVE_INFINITY);
+
+      expect(cards).toHaveLength(MOCK_VOCAB.length);
+    });
+
+    it('floors fractional limits before selecting cards', () => {
+      const cards = seedNewCards(MOCK_VOCAB, emptyIds, 2.9);
+
+      expect(cards).toHaveLength(2);
+      expect(cards.map((card) => card.vocabularyId)).toEqual(['v-001', 'v-003']);
     });
 
     it('generates unique card IDs with srs- prefix', () => {

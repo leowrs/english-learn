@@ -14,6 +14,10 @@ function getToday(): string {
   return new Date().toISOString().split('T')[0]!;
 }
 
+function normalizeDifficultyForSort(difficulty: number): number {
+  return Number.isFinite(difficulty) && difficulty > 0 ? difficulty : Number.POSITIVE_INFINITY;
+}
+
 function buildCard(
   entry: SrsSeedEntry,
   today: string,
@@ -63,7 +67,9 @@ export function seedNewCards(
 
   const newEntries = vocabulary.filter((v) => !existingIds.has(v.id));
 
-  const sorted = [...newEntries].sort((a, b) => a.difficulty - b.difficulty);
+  const sorted = [...newEntries].sort(
+    (a, b) => normalizeDifficultyForSort(a.difficulty) - normalizeDifficultyForSort(b.difficulty),
+  );
 
   const selected = sorted.slice(0, Math.max(0, limit));
 
