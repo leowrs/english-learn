@@ -94,6 +94,20 @@ describe('getNewCards', () => {
   it('handles limit of 0', () => {
     expect(getNewCards(['a', 'b'], [], 0)).toEqual([]);
   });
+
+  it('returns empty for NaN, negative infinity, and negative limits', () => {
+    expect(getNewCards(['a', 'b'], [], Number.NaN)).toEqual([]);
+    expect(getNewCards(['a', 'b'], [], Number.NEGATIVE_INFINITY)).toEqual([]);
+    expect(getNewCards(['a', 'b'], [], -1)).toEqual([]);
+  });
+
+  it('treats positive infinity as an unbounded limit', () => {
+    expect(getNewCards(['a', 'b', 'c'], ['b'], Number.POSITIVE_INFINITY)).toEqual(['a', 'c']);
+  });
+
+  it('floors fractional limits before selecting new card IDs', () => {
+    expect(getNewCards(['a', 'b', 'c'], [], 1.8)).toEqual(['a']);
+  });
 });
 
 // ---------------------------------------------------------------------------

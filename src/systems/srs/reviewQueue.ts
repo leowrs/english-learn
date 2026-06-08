@@ -27,17 +27,30 @@ export function getNewCards(
   existingCardIds: readonly string[],
   limit: number,
 ): string[] {
+  const normalizedLimit = normalizeCardLimit(limit);
   const existing = new Set(existingCardIds);
   const result: string[] = [];
 
   for (const id of allVocabIds) {
-    if (result.length >= limit) break;
+    if (result.length >= normalizedLimit) break;
     if (!existing.has(id)) {
       result.push(id);
     }
   }
 
   return result;
+}
+
+function normalizeCardLimit(limit: number): number {
+  if (Number.isNaN(limit) || limit <= 0) {
+    return 0;
+  }
+
+  if (limit === Number.POSITIVE_INFINITY) {
+    return limit;
+  }
+
+  return Math.floor(limit);
 }
 
 /**
