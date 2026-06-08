@@ -153,12 +153,43 @@ describe('electron-smoke helpers', () => {
 
     expect(() =>
       buildAssetChecksFromManifests({
-        audioManifest: { bgm: [] },
+        audioManifest: { bgm: [], sfx: [] },
         audioManifestUrl: 'file:///app/assets/audio/manifest.json',
         artManifest: { ui: [42] },
         artManifestUrl: 'file:///app/art/manifest.json',
       }),
     ).toThrow(/Invalid packaged art manifest entry at ui\[0\]/);
+  });
+
+  it('rejects packaged manifests that are missing expected asset sections', () => {
+    expect(() =>
+      buildAssetChecksFromManifests({
+        audioManifest: { bgm: [] },
+        audioManifestUrl: 'file:///app/assets/audio/manifest.json',
+        artManifest: {
+          backgrounds: [],
+          chibi: [],
+          portraits: [],
+          storyPortraits: [],
+          ui: [],
+        },
+        artManifestUrl: 'file:///app/art/manifest.json',
+      }),
+    ).toThrow(/Invalid packaged audio manifest: missing sfx section/);
+
+    expect(() =>
+      buildAssetChecksFromManifests({
+        audioManifest: { bgm: [], sfx: [] },
+        audioManifestUrl: 'file:///app/assets/audio/manifest.json',
+        artManifest: {
+          chibi: [],
+          portraits: [],
+          storyPortraits: [],
+          ui: [],
+        },
+        artManifestUrl: 'file:///app/art/manifest.json',
+      }),
+    ).toThrow(/Invalid packaged art manifest: missing backgrounds section/);
   });
 
   it('formats failed packaged asset loads with the exact path, status, byte count, and URL', () => {
@@ -383,8 +414,10 @@ describe('electron-smoke helpers', () => {
       },
       'file:///app/art/manifest.json': {
         body: JSON.stringify({
+          backgrounds: [],
           chibi: [],
           portraits: [],
+          storyPortraits: [],
           ui: [],
         }),
         ok: true,

@@ -41,7 +41,7 @@ function readArraySection(manifest, sectionName, manifestLabel) {
 
   const section = manifest[sectionName];
   if (section === undefined) {
-    return [];
+    throw new Error(`Invalid packaged ${manifestLabel} manifest: missing ${sectionName} section`);
   }
 
   if (!Array.isArray(section)) {
