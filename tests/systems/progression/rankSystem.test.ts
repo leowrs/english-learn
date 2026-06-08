@@ -42,6 +42,18 @@ describe('rankSystem', () => {
       expect(calculateRank(0)).toBe('novice');
       expect(calculateRank(-1)).toBe('novice');
     });
+
+    it('returns novice for non-finite levels', () => {
+      expect(calculateRank(Number.NaN)).toBe('novice');
+      expect(calculateRank(Number.POSITIVE_INFINITY)).toBe('novice');
+      expect(calculateRank(Number.NEGATIVE_INFINITY)).toBe('novice');
+    });
+
+    it('floors positive fractional levels before ranking', () => {
+      expect(calculateRank(1.9)).toBe('novice');
+      expect(calculateRank(2.9)).toBe('apprentice');
+      expect(calculateRank(5.9)).toBe('master');
+    });
   });
 
   describe('getRankDisplayName', () => {
@@ -107,6 +119,12 @@ describe('rankSystem', () => {
 
     it('detects rank down as a rank change', () => {
       expect(isRankUp(3, 1)).toBe(true);
+    });
+
+    it('uses normalized levels when comparing rank changes', () => {
+      expect(isRankUp(Number.NaN, Number.POSITIVE_INFINITY)).toBe(false);
+      expect(isRankUp(1.2, 1.9)).toBe(false);
+      expect(isRankUp(1.9, 2.1)).toBe(true);
     });
   });
 });

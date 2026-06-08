@@ -28,15 +28,20 @@ const RANK_DISPLAY_NAMES: Readonly<
   wordKeeper: { en: 'Word Keeper', zh: '词语守护者' },
 } as const;
 
+function normalizePlayerLevel(playerLevel: number): number {
+  return Number.isFinite(playerLevel) && playerLevel > 0 ? Math.floor(playerLevel) : 1;
+}
+
 /**
  * Determine the academy rank for a given player level.
  * Finds the highest rank whose threshold is <= playerLevel.
  */
 export function calculateRank(playerLevel: number): AcademyRank {
+  const normalizedPlayerLevel = normalizePlayerLevel(playerLevel);
   const reversed = [...RANK_ORDER].reverse();
 
   for (const rank of reversed) {
-    if (playerLevel >= RANK_THRESHOLDS[rank]) {
+    if (normalizedPlayerLevel >= RANK_THRESHOLDS[rank]) {
       return rank;
     }
   }
