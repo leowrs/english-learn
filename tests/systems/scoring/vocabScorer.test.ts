@@ -70,6 +70,22 @@ describe('scoreVocabAnswer', () => {
     expect(result.timeBonus).toBe(0);
   });
 
+  it('should treat malformed difficulty values as zero difficulty', () => {
+    const invalidResults = [
+      scoreVocabAnswer(0, 0, 5000, Number.NaN),
+      scoreVocabAnswer(0, 0, 5000, Number.POSITIVE_INFINITY),
+      scoreVocabAnswer(0, 0, 5000, Number.NEGATIVE_INFINITY),
+      scoreVocabAnswer(0, 0, 5000, -2),
+    ];
+
+    for (const result of invalidResults) {
+      expect(result.isCorrect).toBe(true);
+      expect(result.score).toBe(0);
+      expect(result.maxScore).toBe(0);
+      expect(result.timeBonus).toBe(0);
+    }
+  });
+
   it('should return correct maxScore regardless of correctness', () => {
     const correct = scoreVocabAnswer(1, 1, 5000, 2);
     const wrong = scoreVocabAnswer(0, 1, 5000, 2);
@@ -138,5 +154,35 @@ describe('scoreVocabSession', () => {
     expect(session.correct).toBe(1);
     expect(session.accuracy).toBe(1);
     expect(session.averageDifficulty).toBe(4);
+  });
+
+  it('should exclude malformed difficulty values from the average difficulty denominator', () => {
+    const session = scoreVocabSession([
+      { isCorrect: true, difficulty: 2 },
+      { isCorrect: false, difficulty: Number.NaN },
+      { isCorrect: true, difficulty: Number.POSITIVE_INFINITY },
+      { isCorrect: true, difficulty: -1 },
+      { isCorrect: false, difficulty: 4 },
+    ]);
+
+    expect(session.total).toBe(5);
+    expect(session.correct).toBe(3);
+    expect(session.accuracy).toBe(0.6);
+    expect(session.averageDifficulty).toBe(3);
+  });
+
+  it('should keep averageDifficulty at zero when no valid difficulties are present', () => {
+    const session = scoreVocabSession([
+      { isCorrect: true, difficulty: 0 },
+      { isCorrect: false, difficulty: -1 },
+      { isCorrect: true, difficulty: Number.NaN },
+      { isCorrect: false, difficulty: Number.POSITIVE_INFINITY },
+      { isCorrect: true, difficulty: Number.NEGATIVE_INFINITY },
+    ]);
+
+    expect(session.total).toBe(5);
+    expect(session.correct).toBe(3);
+    expect(session.accuracy).toBe(0.6);
+    expect(session.averageDifficulty).toBe(0);
   });
 });
