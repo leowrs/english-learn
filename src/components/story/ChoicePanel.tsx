@@ -18,19 +18,25 @@ export interface ChoicePanelProps {
 }
 
 export function ChoicePanel({ choices, skills, onChoose }: ChoicePanelProps) {
+  const choose = useCallback(
+    (index: number) => {
+      const choice = choices[index];
+      if (!choice || !isChoiceAvailable(choice, skills)) return;
+
+      playSfx(SFX_KEYS.CHOICE_SELECT);
+      onChoose(index);
+    },
+    [choices, skills, onChoose],
+  );
+
   const handleKeyDown = useCallback(
     (e: KeyboardEvent) => {
       const num = parseInt(e.key, 10);
       if (num >= 1 && num <= choices.length) {
-        const index = num - 1;
-        const choice = choices[index];
-        if (choice && isChoiceAvailable(choice, skills)) {
-          playSfx(SFX_KEYS.CHOICE_SELECT);
-          onChoose(index);
-        }
+        choose(num - 1);
       }
     },
-    [choices, skills, onChoose],
+    [choices.length, choose],
   );
 
   useEffect(() => {
@@ -69,7 +75,7 @@ export function ChoicePanel({ choices, skills, onChoose }: ChoicePanelProps) {
                     : '1px solid rgba(226, 179, 64, 0.3)'
                   : '1px solid rgba(100, 100, 100, 0.3)',
               }}
-              onClick={() => available && onChoose(index)}
+              onClick={() => choose(index)}
               disabled={!available}
             >
               <div className="flex items-center justify-between">
