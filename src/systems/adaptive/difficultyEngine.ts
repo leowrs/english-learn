@@ -37,6 +37,36 @@ const ACCURACY_LOWER_THRESHOLD = 0.5;
 const DIFFICULTY_STEP = 1;
 const RANGE_SPREAD = 1;
 
+function normalizeDifficulty(difficulty: number): number {
+  if (!Number.isFinite(difficulty)) {
+    return DEFAULT_TARGET;
+  }
+
+  return Math.max(MIN_DIFFICULTY, Math.min(MAX_DIFFICULTY, difficulty));
+}
+
+function isValidDifficulty(difficulty: number): boolean {
+  return (
+    Number.isFinite(difficulty)
+    && difficulty >= MIN_DIFFICULTY
+    && difficulty <= MAX_DIFFICULTY
+  );
+}
+
+function closestItemsByDifficulty<T extends { readonly difficulty: number }>(
+  items: readonly T[],
+  target: number,
+): readonly T[] {
+  return items
+    .map((item) => ({
+      item,
+      distance: Math.abs(item.difficulty - target),
+    }))
+    .sort((a, b) => a.distance - b.distance)
+    .slice(0, Math.min(items.length, 10))
+    .map((entry) => entry.item);
+}
+
 /**
  * Calculate the accuracy rate from recent performance records.
  * Only considers the most recent `window` records.
@@ -91,7 +121,8 @@ export function computeTargetDifficulty(
 
   // Calculate average difficulty of recent attempts
   const recent = records.slice(-HISTORY_WINDOW);
-  const avgDifficulty = recent.reduce((sum, r) => sum + r.difficulty, 0) / recent.length;
+  const avgDifficulty =
+    recent.reduce((sum, r) => sum + normalizeDifficulty(r.difficulty), 0) / recent.length;
 
   let target = avgDifficulty;
 
@@ -129,20 +160,14 @@ export function filterByDifficulty<T extends { readonly difficulty: number }>(
   items: readonly T[],
   recommendation: DifficultyRecommendation,
 ): readonly T[] {
-  const filtered = items.filter(
+  const validItems = items.filter((item) => isValidDifficulty(item.difficulty));
+  const filtered = validItems.filter(
     (item) => item.difficulty >= recommendation.min && item.difficulty <= recommendation.max,
   );
 
   // If too few items match, expand range incrementally
-  if (filtered.length < 3 && items.length >= 3) {
-    return items
-      .map((item) => ({
-        item,
-        distance: Math.abs(item.difficulty - recommendation.target),
-      }))
-      .sort((a, b) => a.distance - b.distance)
-      .slice(0, Math.min(items.length, 10))
-      .map((entry) => entry.item);
+  if (filtered.length < 3) {
+    return closestItemsByDifficulty(validItems, recommendation.target);
   }
 
   return filtered;

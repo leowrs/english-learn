@@ -120,6 +120,21 @@ describe('computeTargetDifficulty', () => {
     const veryHard = Array.from({ length: 10 }, () => makeRecord(true, 5));
     expect(computeTargetDifficulty(veryHard)).toBeLessThanOrEqual(5);
   });
+
+  it('ignores invalid recorded difficulty values when computing the target', () => {
+    const records = [
+      makeRecord(true, Number.NaN),
+      makeRecord(true, Number.POSITIVE_INFINITY),
+      makeRecord(false, 0),
+      makeRecord(true, 9),
+    ];
+
+    const target = computeTargetDifficulty(records);
+
+    expect(Number.isFinite(target)).toBe(true);
+    expect(target).toBeGreaterThanOrEqual(1);
+    expect(target).toBeLessThanOrEqual(5);
+  });
 });
 
 describe('recommendDifficulty', () => {
@@ -138,6 +153,20 @@ describe('recommendDifficulty', () => {
     expect(rec.target).toBe(3);
     expect(rec.min).toBe(2);
     expect(rec.max).toBe(4);
+  });
+
+  it('keeps recommendations finite when records contain invalid difficulties', () => {
+    const rec = recommendDifficulty([
+      makeRecord(true, Number.NaN),
+      makeRecord(false, Number.NEGATIVE_INFINITY),
+      makeRecord(true, 999),
+    ]);
+
+    expect(Number.isFinite(rec.target)).toBe(true);
+    expect(rec.min).toBeGreaterThanOrEqual(1);
+    expect(rec.max).toBeLessThanOrEqual(5);
+    expect(rec.target).toBeGreaterThanOrEqual(rec.min);
+    expect(rec.target).toBeLessThanOrEqual(rec.max);
   });
 });
 
@@ -166,16 +195,43 @@ describe('filterByDifficulty', () => {
     ];
     const rec = { min: 3, max: 3, target: 3 };
     const filtered = filterByDifficulty(narrowItems, rec);
-    // Should return items sorted by distance from target
-    expect(filtered.length).toBeGreaterThanOrEqual(3);
+    expect(filtered.map((item) => item.id)).toEqual(['a', 'b', 'c', 'd']);
+  });
+
+  it('excludes malformed item difficulties from fallback recommendations', () => {
+    const mixedItems = [
+      { id: 'nan', difficulty: Number.NaN },
+      { id: 'infinite', difficulty: Number.POSITIVE_INFINITY },
+      { id: 'too-low', difficulty: 0 },
+      { id: 'too-high', difficulty: 9 },
+      { id: 'near-low', difficulty: 2 },
+      { id: 'target', difficulty: 3 },
+      { id: 'near-high', difficulty: 4 },
+    ];
+    const rec = { min: 3, max: 3, target: 3 };
+    const filtered = filterByDifficulty(mixedItems, rec);
+
+    expect(filtered.map((item) => item.id)).toEqual(['target', 'near-low', 'near-high']);
+  });
+
+  it('returns valid fallback items even when fewer than three valid candidates remain', () => {
+    const mixedItems = [
+      { id: 'nan', difficulty: Number.NaN },
+      { id: 'too-low', difficulty: 0 },
+      { id: 'near-low', difficulty: 2 },
+      { id: 'near-high', difficulty: 4 },
+    ];
+    const rec = { min: 5, max: 5, target: 3 };
+    const filtered = filterByDifficulty(mixedItems, rec);
+
+    expect(filtered.map((item) => item.id)).toEqual(['near-low', 'near-high']);
   });
 
   it('returns original items if fewer than 3 in pool', () => {
     const fewItems = [{ id: 'a', difficulty: 1 }];
     const rec = { min: 3, max: 5, target: 4 };
     const filtered = filterByDifficulty(fewItems, rec);
-    // Only 1 item total (< 3), no range expansion, returns normal filter result (empty)
-    expect(filtered.length).toBe(0);
+    expect(filtered.map((item) => item.id)).toEqual(['a']);
   });
 
   it('returns all items when pool matches range', () => {
