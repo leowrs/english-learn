@@ -10,6 +10,8 @@ import {
   runAudioAssetGeneration,
   writeAudioAssetManifest,
 } from '../../tools/generate-audio-assets.mjs';
+import { buildPublicAudioManifest } from '../../src/systems/audio/audioAssets';
+import audioAssetMetadata from '../../src/systems/audio/audioAssetMetadata.json';
 
 function withTempDir<T>(callback: (directory: string) => T): T {
   const directory = mkdtempSync(join(tmpdir(), 'wkc-audio-assets-'));
@@ -43,6 +45,12 @@ const metadata = {
 };
 
 describe('generate-audio-assets helpers', () => {
+  it('builds the same default manifest as the canonical runtime audio metadata', () => {
+    expect(buildAudioAssetManifest(audioAssetMetadata)).toEqual(
+      buildPublicAudioManifest({ includeBgm: false }),
+    );
+  });
+
   it('builds the public manifest without replacing Gemini BGM sources by default', () => {
     expect(buildAudioAssetManifest(metadata)).toEqual({
       source: 'mixed',
