@@ -10,6 +10,21 @@ export interface UnlockedAchievement {
   readonly unlockedAt: string;
 }
 
+function normalizeNonNegativeInteger(value: number): number {
+  return Number.isFinite(value) && value > 0 ? Math.floor(value) : 0;
+}
+
+function normalizeSkillLevels(
+  skillLevels: Readonly<Record<string, number>>,
+): Readonly<Record<string, number>> {
+  return Object.fromEntries(
+    Object.entries(skillLevels).map(([skill, level]) => [
+      skill,
+      normalizeNonNegativeInteger(level),
+    ]),
+  );
+}
+
 /**
  * Check which new achievements have been unlocked.
  * Returns only newly unlocked achievements (not previously in unlockedIds).
@@ -42,9 +57,9 @@ export function buildAchievementStats(params: {
   return {
     totalAnswered: learningHistory.length,
     totalCorrect: learningHistory.filter((e) => e.correct).length,
-    streakDays,
+    streakDays: normalizeNonNegativeInteger(streakDays),
     completedChapters,
-    skillLevels,
+    skillLevels: normalizeSkillLevels(skillLevels),
     grammarAnswered: learningHistory.filter((e) => e.type === 'grammar' && e.correct).length,
     readingAnswered: learningHistory.filter((e) => e.type === 'reading').length,
     vocabularyAnswered: learningHistory.filter((e) => e.type === 'vocabulary' && e.correct).length,

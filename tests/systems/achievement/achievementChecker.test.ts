@@ -112,6 +112,53 @@ describe('buildAchievementStats', () => {
     expect(stats.totalAnswered).toBe(0);
     expect(stats.totalCorrect).toBe(0);
   });
+
+  it('normalizes malformed streak days before achievement checks', () => {
+    expect(buildAchievementStats({
+      learningHistory: [],
+      streakDays: Number.POSITIVE_INFINITY,
+      completedChapters: [],
+      skillLevels: {},
+    }).streakDays).toBe(0);
+
+    expect(buildAchievementStats({
+      learningHistory: [],
+      streakDays: Number.NaN,
+      completedChapters: [],
+      skillLevels: {},
+    }).streakDays).toBe(0);
+
+    expect(buildAchievementStats({
+      learningHistory: [],
+      streakDays: 7.9,
+      completedChapters: [],
+      skillLevels: {},
+    }).streakDays).toBe(7);
+  });
+
+  it('normalizes malformed skill levels before achievement checks', () => {
+    const stats = buildAchievementStats({
+      learningHistory: [],
+      streakDays: 0,
+      completedChapters: [],
+      skillLevels: {
+        grammar: Number.POSITIVE_INFINITY,
+        lexicon: Number.NaN,
+        hearing: -2,
+        reading: 4.9,
+      },
+    });
+
+    expect(stats.skillLevels).toEqual({
+      grammar: 0,
+      lexicon: 0,
+      hearing: 0,
+      reading: 4,
+    });
+
+    const unlocked = checkNewAchievements(stats, []);
+    expect(unlocked.find((achievement) => achievement.id === 'skill-level-5')).toBeUndefined();
+  });
 });
 
 describe('getAllAchievementsWithStatus', () => {
