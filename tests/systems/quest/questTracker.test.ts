@@ -64,6 +64,46 @@ describe('updateQuestProgress', () => {
     expect(updateQuestProgress(quest, Number.NEGATIVE_INFINITY)).toBe(quest);
   });
 
+  it('should normalize malformed persisted progress before applying valid deltas', () => {
+    const invalidProgressValues = [
+      Number.NaN,
+      Number.POSITIVE_INFINITY,
+      Number.NEGATIVE_INFINITY,
+      -4,
+    ];
+
+    for (const progress of invalidProgressValues) {
+      const updated = updateQuestProgress(makeQuest({ progress }), 2);
+
+      expect(updated.progress).toBe(2);
+      expect(updated.completed).toBe(false);
+    }
+  });
+
+  it('should floor fractional persisted progress before applying valid deltas', () => {
+    const updated = updateQuestProgress(makeQuest({ progress: 3.8, target: 10 }), 2);
+
+    expect(updated.progress).toBe(5);
+    expect(updated.completed).toBe(false);
+  });
+
+  it('should normalize malformed persisted targets to a minimum positive target', () => {
+    const invalidTargetValues = [
+      Number.NaN,
+      Number.POSITIVE_INFINITY,
+      Number.NEGATIVE_INFINITY,
+      0,
+      -3,
+    ];
+
+    for (const target of invalidTargetValues) {
+      const updated = updateQuestProgress(makeQuest({ progress: 0, target }), 1);
+
+      expect(updated.progress).toBe(1);
+      expect(updated.completed).toBe(true);
+    }
+  });
+
   it('should return a new object (not mutate the original)', () => {
     const quest = makeQuest({ progress: 0 });
     const updated = updateQuestProgress(quest, 3);

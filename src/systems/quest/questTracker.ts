@@ -1,5 +1,13 @@
 import type { DailyQuest } from '../../types/game';
 
+function normalizePositiveInteger(value: number, fallback: number): number {
+  return Number.isFinite(value) && value > 0 ? Math.max(1, Math.floor(value)) : fallback;
+}
+
+function normalizeNonNegativeInteger(value: number): number {
+  return Number.isFinite(value) && value > 0 ? Math.floor(value) : 0;
+}
+
 /**
  * Update quest progress by a given delta. Returns a new quest object.
  * If progress reaches or exceeds the target, the quest is marked as completed.
@@ -16,11 +24,14 @@ export function updateQuestProgress(
     return quest;
   }
 
-  const newProgress = Math.min(quest.progress + progressDelta, quest.target);
-  const completed = newProgress >= quest.target;
+  const target = normalizePositiveInteger(quest.target, 1);
+  const currentProgress = Math.min(normalizeNonNegativeInteger(quest.progress), target);
+  const newProgress = Math.min(currentProgress + progressDelta, target);
+  const completed = newProgress >= target;
 
   return {
     ...quest,
+    target,
     progress: newProgress,
     completed,
   };
