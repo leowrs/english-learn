@@ -159,6 +159,21 @@ describe('buildAchievementStats', () => {
     const unlocked = checkNewAchievements(stats, []);
     expect(unlocked.find((achievement) => achievement.id === 'skill-level-5')).toBeUndefined();
   });
+
+  it('normalizes completed chapter IDs before achievement checks', () => {
+    const stats = buildAchievementStats({
+      learningHistory: [],
+      streakDays: 0,
+      completedChapters: [' Chapter-01 ', 'chapter-01', '', ' CHAPTER-02 '],
+      skillLevels: {},
+    });
+
+    expect(stats.completedChapters).toEqual(['chapter-01', 'chapter-02']);
+
+    const unlocked = checkNewAchievements(stats, []);
+    expect(unlocked.find((achievement) => achievement.id === 'chapter-1-complete')).toBeDefined();
+    expect(unlocked.find((achievement) => achievement.id === 'chapter-2-complete')).toBeDefined();
+  });
 });
 
 describe('getAllAchievementsWithStatus', () => {

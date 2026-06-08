@@ -25,6 +25,14 @@ function normalizeSkillLevels(
   );
 }
 
+function normalizeCompletedChapters(completedChapters: readonly string[]): readonly string[] {
+  return Array.from(new Set(
+    completedChapters
+      .map((chapterId) => chapterId.trim().toLowerCase())
+      .filter((chapterId) => chapterId.length > 0),
+  ));
+}
+
 /**
  * Check which new achievements have been unlocked.
  * Returns only newly unlocked achievements (not previously in unlockedIds).
@@ -58,7 +66,7 @@ export function buildAchievementStats(params: {
     totalAnswered: learningHistory.length,
     totalCorrect: learningHistory.filter((e) => e.correct).length,
     streakDays: normalizeNonNegativeInteger(streakDays),
-    completedChapters,
+    completedChapters: normalizeCompletedChapters(completedChapters),
     skillLevels: normalizeSkillLevels(skillLevels),
     grammarAnswered: learningHistory.filter((e) => e.type === 'grammar' && e.correct).length,
     readingAnswered: learningHistory.filter((e) => e.type === 'reading').length,
