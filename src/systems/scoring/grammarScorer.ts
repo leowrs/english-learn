@@ -54,9 +54,10 @@ export function scoreGrammarAnswer(
   timeSpentMs: number,
   difficulty: number,
 ): GrammarAnswerResult {
+  const normalizedDifficulty = normalizeDifficulty(difficulty);
   const isCorrect = selectedIndex === correctIndex;
-  const maxTimeBonus = TIME_BONUS_PER_DIFFICULTY * difficulty;
-  const maxScore = BASE_POINTS * difficulty + maxTimeBonus;
+  const maxTimeBonus = TIME_BONUS_PER_DIFFICULTY * normalizedDifficulty;
+  const maxScore = BASE_POINTS * normalizedDifficulty + maxTimeBonus;
 
   if (!isCorrect) {
     return {
@@ -67,7 +68,7 @@ export function scoreGrammarAnswer(
     };
   }
 
-  const baseScore = BASE_POINTS * difficulty;
+  const baseScore = BASE_POINTS * normalizedDifficulty;
   const timeBonus =
     timeSpentMs < TIME_BONUS_THRESHOLD_MS ? maxTimeBonus : 0;
 
@@ -77,6 +78,10 @@ export function scoreGrammarAnswer(
     maxScore,
     timeBonus,
   };
+}
+
+function normalizeDifficulty(difficulty: number): number {
+  return Number.isFinite(difficulty) && difficulty > 0 ? difficulty : 0;
 }
 
 /**
@@ -100,8 +105,12 @@ export function scoreGrammarSession(
   const total = results.length;
   const correct = results.filter((r) => r.isCorrect).length;
   const accuracy = correct / total;
-  const averageDifficulty =
-    results.reduce((sum, r) => sum + r.difficulty, 0) / total;
+  const validDifficulties = results
+    .map((result) => normalizeDifficulty(result.difficulty))
+    .filter((difficulty) => difficulty > 0);
+  const averageDifficulty = validDifficulties.length === 0
+    ? 0
+    : validDifficulties.reduce((sum, difficulty) => sum + difficulty, 0) / validDifficulties.length;
 
   return {
     total,
