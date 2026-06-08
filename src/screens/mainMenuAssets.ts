@@ -21,3 +21,14 @@ export const mainMenuChibiCompanions: readonly MainMenuChibiCompanion[] = [
   { id: 'jibai', name: 'Ji Bai', src: './art/chibi/jibai.svg' },
   { id: 'peizheng', name: 'Pei Zheng', src: './art/chibi/peizheng.svg' },
 ];
+
+function toArtManifestPath(assetPath: string): string {
+  return assetPath.replace(/^\.\/art\//, './');
+}
+
+export function getMainMenuArtManifestPaths(): readonly string[] {
+  return [
+    toArtManifestPath(mainMenuHeroAsset.src),
+    ...mainMenuChibiCompanions.map((companion) => toArtManifestPath(companion.src)),
+  ];
+}

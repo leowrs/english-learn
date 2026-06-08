@@ -1,5 +1,5 @@
 import { pathToFileURL } from 'node:url';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -21,6 +21,27 @@ function withTempDir<T>(callback: (directory: string) => T): T {
   } finally {
     rmSync(directory, { recursive: true, force: true });
   }
+}
+
+interface PublicAudioManifest {
+  readonly bgm: readonly { readonly file: string }[];
+  readonly sfx: readonly { readonly file: string }[];
+}
+
+interface PublicArtManifest {
+  readonly ui: readonly string[];
+  readonly chibi: readonly string[];
+  readonly portraits: readonly string[];
+  readonly backgrounds: readonly string[];
+  readonly storyPortraits: readonly string[];
+}
+
+function readJson<T>(filePath: string): T {
+  return JSON.parse(readFileSync(filePath, 'utf-8')) as T;
+}
+
+function normalizeManifestPath(assetPath: string): string {
+  return assetPath.replace(/^\.\//, '');
 }
 
 describe('electron-smoke helpers', () => {
@@ -93,6 +114,31 @@ describe('electron-smoke helpers', () => {
         url: 'file:///app/art/portraits/shenhe-default.png',
       },
     ]);
+  });
+
+  it('enumerates every asset declared by the public audio and art manifests', () => {
+    const audioManifest = readJson<PublicAudioManifest>(
+      resolve('public/assets/audio/manifest.json'),
+    );
+    const artManifest = readJson<PublicArtManifest>(resolve('public/art/manifest.json'));
+    const checks = buildAssetChecksFromManifests({
+      audioManifest,
+      audioManifestUrl: 'file:///app/assets/audio/manifest.json',
+      artManifest,
+      artManifestUrl: 'file:///app/art/manifest.json',
+    });
+    const expectedAssetPaths = [
+      ...audioManifest.bgm.map((entry) => `./assets/audio/${normalizeManifestPath(entry.file)}`),
+      ...audioManifest.sfx.map((entry) => `./assets/audio/${normalizeManifestPath(entry.file)}`),
+      ...artManifest.ui.map((entry) => `./art/${normalizeManifestPath(entry)}`),
+      ...artManifest.chibi.map((entry) => `./art/${normalizeManifestPath(entry)}`),
+      ...artManifest.portraits.map((entry) => `./art/${normalizeManifestPath(entry)}`),
+      ...artManifest.backgrounds.map((entry) => `./art/${normalizeManifestPath(entry)}`),
+      ...artManifest.storyPortraits.map((entry) => `./art/${normalizeManifestPath(entry)}`),
+    ].sort();
+
+    expect(checks.map((check) => check.assetPath).sort()).toEqual(expectedAssetPaths);
+    expect(new Set(checks.map((check) => check.url)).size).toBe(checks.length);
   });
 
   it('rejects malformed manifest asset entries before fetch diagnostics get ambiguous', () => {

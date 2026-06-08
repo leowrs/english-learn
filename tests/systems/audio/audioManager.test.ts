@@ -2,8 +2,11 @@ import { existsSync, readFileSync, statSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { BGM_KEYS, SFX_KEYS } from '../../../src/systems/audio/audioKeys';
+import type { SfxKey } from '../../../src/systems/audio/audioKeys';
 import {
   buildPublicAudioManifest,
+  getCanonicalBgmAudioAssets,
+  getCanonicalSfxAudioAssets,
   getBgmAudioSources,
   getProgrammaticBgmTrack,
   getProgrammaticSfxFallbackKeys,
@@ -39,6 +42,21 @@ const audioMocks = vi.hoisted(() => ({
   howlerVolume: vi.fn(),
   howlOptions: [] as unknown[],
 }));
+
+const sfxHandlerMocks = {
+  [SFX_KEYS.PAGE_TURN]: audioMocks.playPageTurn,
+  [SFX_KEYS.CHOICE_SELECT]: audioMocks.playChoiceSelect,
+  [SFX_KEYS.CORRECT]: audioMocks.playCorrect,
+  [SFX_KEYS.INCORRECT]: audioMocks.playIncorrect,
+  [SFX_KEYS.LEVEL_UP]: audioMocks.playLevelUp,
+  [SFX_KEYS.BUTTON_CLICK]: audioMocks.playButtonClick,
+  [SFX_KEYS.CHALLENGE_START]: audioMocks.playChallengeStart,
+  [SFX_KEYS.CHALLENGE_COMPLETE]: audioMocks.playChallengeComplete,
+  [SFX_KEYS.CARD_REVEAL]: audioMocks.playCardReveal,
+  [SFX_KEYS.ACHIEVEMENT_UNLOCK]: audioMocks.playAchievementUnlock,
+  [SFX_KEYS.SAVE_SLOT]: audioMocks.playSaveSlot,
+  [SFX_KEYS.QUEST_REWARD]: audioMocks.playQuestReward,
+} satisfies Record<SfxKey, typeof audioMocks.playPageTurn>;
 
 vi.mock('../../../src/systems/audio/programmaticSfx', () => ({
   resumeAudioContext: audioMocks.resumeAudioContext,
@@ -282,6 +300,15 @@ describe('audioManager', () => {
     expect(manifest).toEqual(buildPublicAudioManifest({ includeBgm: false }));
   });
 
+  it('keeps canonical audio metadata keyed exactly to the runtime audio constants', () => {
+    expect(getCanonicalBgmAudioAssets().map((asset) => asset.key).sort()).toEqual(
+      Object.values(BGM_KEYS).sort(),
+    );
+    expect(getCanonicalSfxAudioAssets().map((asset) => asset.key).sort()).toEqual(
+      Object.values(SFX_KEYS).sort(),
+    );
+  });
+
   it('points every runtime BGM and SFX source at a non-empty public file', () => {
     const runtimeSources = [
       ...Object.values(BGM_KEYS).flatMap((key) => getBgmAudioSources(key)),
@@ -311,5 +338,22 @@ describe('audioManager', () => {
       expect(getSfxAudioSources(key), `${key} should have a packaged file`).not.toHaveLength(0);
       expect(fallbackKeys.has(key), `${key} should have a fallback handler`).toBe(true);
     }
+  });
+
+  it('routes every SFX fallback key to a real programmatic handler', async () => {
+    const { unlockAudio, playSfx } = await loadAudioManager();
+    const fallbackKeys = getProgrammaticSfxFallbackKeys();
+
+    unlockAudio();
+
+    fallbackKeys.forEach((key, index) => {
+      playSfx(key);
+      const options = audioMocks.howlOptions[index] as {
+        readonly onplayerror?: () => void;
+      };
+
+      options.onplayerror?.();
+      expect(sfxHandlerMocks[key], `${key} should call its programmatic fallback`).toHaveBeenCalledWith(0.8);
+    });
   });
 });

@@ -7,7 +7,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from 'fs';
 import { relative, resolve } from 'path';
 import { backgroundAssetKeys } from '../../src/assets/backgrounds';
 import { portraitCharacterIds } from '../../src/assets/portraits';
-import { mainMenuChibiCompanions, mainMenuHeroAsset } from '../../src/screens/mainMenuAssets';
+import { getMainMenuArtManifestPaths } from '../../src/screens/mainMenuAssets';
 
 const MAX_BACKGROUND_ASSET_BYTES = 3_000_000;
 const MAX_PORTRAIT_ASSET_BYTES = 1_500_000;
@@ -294,23 +294,18 @@ describe('Story art coverage', () => {
     }
   });
 
-  it('keeps main menu runtime art in sync with the visual art manifest', () => {
+  it('keeps main menu runtime art exactly aligned with the visual art manifest', () => {
     const artRoot = resolve(__dirname, '../../public/art');
     const manifest = readJson<ArtManifest>(resolve(artRoot, 'manifest.json'));
-    const manifestAssets = new Set([
-      ...manifest.ui,
-      ...manifest.chibi,
-      ...manifest.portraits,
-    ]);
-    const runtimeAssets = [
-      mainMenuHeroAsset.src.replace(/^\.\/art\//, './'),
-      ...mainMenuChibiCompanions.map((companion) => companion.src.replace(/^\.\/art\//, './')),
-    ];
+    const manifestAssets = [...manifest.ui, ...manifest.chibi].sort();
+    const runtimeAssets = [...getMainMenuArtManifestPaths()].sort();
+
+    expect(runtimeAssets).toEqual(manifestAssets);
 
     for (const assetPath of runtimeAssets) {
-      expect(manifestAssets.has(assetPath), `${assetPath} should be declared in public/art/manifest.json`)
-        .toBe(true);
-      expect(existsSync(resolvePublicArtAsset(assetPath)), `${assetPath} should exist`).toBe(true);
+      const filePath = resolvePublicArtAsset(assetPath);
+      expect(existsSync(filePath), `${assetPath} should exist`).toBe(true);
+      expect(statSync(filePath).size, `${assetPath} should not be empty`).toBeGreaterThan(0);
     }
   });
 });
