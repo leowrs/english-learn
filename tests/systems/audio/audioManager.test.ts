@@ -120,6 +120,11 @@ function resolvePublicAsset(assetPath: string): string {
   return resolve(__dirname, '../../../public', normalizedPath);
 }
 
+function resolvePublicAudioManifestAsset(assetPath: string): string {
+  const normalizedPath = assetPath.startsWith('./') ? assetPath.slice(2) : assetPath;
+  return resolve(__dirname, '../../../public/assets/audio', normalizedPath);
+}
+
 describe('audioManager', () => {
   beforeEach(() => {
     vi.resetModules();
@@ -319,6 +324,24 @@ describe('audioManager', () => {
 
     for (const assetPath of runtimeSources) {
       const filePath = resolvePublicAsset(assetPath);
+      expect(existsSync(filePath), `${assetPath} should exist`).toBe(true);
+      expect(statSync(filePath).size, `${assetPath} should not be empty`).toBeGreaterThan(0);
+    }
+  });
+
+  it('points every public audio manifest entry at a non-empty packaged file', () => {
+    const manifest = JSON.parse(
+      readFileSync(resolve(__dirname, '../../../public/assets/audio/manifest.json'), 'utf-8'),
+    ) as ReturnType<typeof buildPublicAudioManifest>;
+    const manifestSources = [
+      ...manifest.bgm.map((entry) => entry.file),
+      ...manifest.sfx.map((entry) => entry.file),
+    ];
+
+    expect(manifestSources.length).toBeGreaterThan(0);
+
+    for (const assetPath of manifestSources) {
+      const filePath = resolvePublicAudioManifestAsset(assetPath);
       expect(existsSync(filePath), `${assetPath} should exist`).toBe(true);
       expect(statSync(filePath).size, `${assetPath} should not be empty`).toBeGreaterThan(0);
     }
