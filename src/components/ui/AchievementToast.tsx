@@ -5,6 +5,8 @@
 import { useCallback, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useAchievementStore } from '../../stores/achievementStore';
+import { playSfx } from '../../systems/audio/audioManager';
+import { SFX_KEYS } from '../../systems/audio/audioKeys';
 
 const AUTO_DISMISS_MS = 4000;
 
@@ -19,6 +21,7 @@ export function AchievementToast() {
 
   useEffect(() => {
     if (!current) return;
+    playSfx(SFX_KEYS.ACHIEVEMENT_UNLOCK);
     const timer = setTimeout(handleDismiss, AUTO_DISMISS_MS);
     return () => clearTimeout(timer);
   }, [current, handleDismiss]);
