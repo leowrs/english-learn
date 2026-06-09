@@ -1,4 +1,5 @@
 import { getDatabase } from '../database';
+import { readSqlRow, type SqlRowFromSchema } from './sqlRow';
 
 export interface ChapterProgress {
   readonly chapterId: string;
@@ -9,13 +10,19 @@ export interface ChapterProgress {
   readonly currentNodeId: string | null;
 }
 
-interface ChapterRow {
-  readonly chapter_id: string;
-  readonly chapter_number: number;
-  readonly unlocked: number;
-  readonly completed: number;
-  readonly completed_at: string | null;
-  readonly current_node_id: string | null;
+const chapterRowSchema = {
+  chapter_id: 'string',
+  chapter_number: 'number',
+  unlocked: 'number',
+  completed: 'number',
+  completed_at: 'nullable-string',
+  current_node_id: 'nullable-string',
+} as const;
+
+type ChapterRow = SqlRowFromSchema<typeof chapterRowSchema>;
+
+function readChapterRow(source: Record<string, unknown>): ChapterRow {
+  return readSqlRow(source, chapterRowSchema, 'chapter_progress');
 }
 
 function mapRow(row: ChapterRow): ChapterProgress {
@@ -37,7 +44,7 @@ export function getChapter(chapterId: string): ChapterProgress | null {
     if (!stmt.step()) {
       return null;
     }
-    return mapRow(stmt.getAsObject() as unknown as ChapterRow);
+    return mapRow(readChapterRow(stmt.getAsObject()));
   } finally {
     stmt.free();
   }
@@ -51,7 +58,7 @@ export function getAllChapters(): readonly ChapterProgress[] {
   try {
     const results: ChapterProgress[] = [];
     while (stmt.step()) {
-      results.push(mapRow(stmt.getAsObject() as unknown as ChapterRow));
+      results.push(mapRow(readChapterRow(stmt.getAsObject())));
     }
     return results;
   } finally {

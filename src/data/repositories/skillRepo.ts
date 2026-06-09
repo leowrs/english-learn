@@ -1,4 +1,5 @@
 import { getDatabase } from '../database';
+import { readSqlRow, type SqlRowFromSchema } from './sqlRow';
 
 export interface SkillData {
   readonly dimension: string;
@@ -7,11 +8,17 @@ export interface SkillData {
   readonly maxXp: number;
 }
 
-interface SkillRow {
-  readonly dimension: string;
-  readonly level: number;
-  readonly xp: number;
-  readonly max_xp: number;
+const skillRowSchema = {
+  dimension: 'string',
+  level: 'number',
+  xp: 'number',
+  max_xp: 'number',
+} as const;
+
+type SkillRow = SqlRowFromSchema<typeof skillRowSchema>;
+
+function readSkillRow(source: Record<string, unknown>): SkillRow {
+  return readSqlRow(source, skillRowSchema, 'user_skills');
 }
 
 function mapRow(row: SkillRow): SkillData {
@@ -31,7 +38,7 @@ export function getSkill(dimension: string): SkillData | null {
     if (!stmt.step()) {
       return null;
     }
-    return mapRow(stmt.getAsObject() as unknown as SkillRow);
+    return mapRow(readSkillRow(stmt.getAsObject()));
   } finally {
     stmt.free();
   }
@@ -43,7 +50,7 @@ export function getAllSkills(): readonly SkillData[] {
   try {
     const results: SkillData[] = [];
     while (stmt.step()) {
-      results.push(mapRow(stmt.getAsObject() as unknown as SkillRow));
+      results.push(mapRow(readSkillRow(stmt.getAsObject())));
     }
     return results;
   } finally {

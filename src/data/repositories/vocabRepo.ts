@@ -1,4 +1,5 @@
 import { getDatabase } from '../database';
+import { readSqlRow, type SqlRowFromSchema } from './sqlRow';
 
 export interface VocabCard {
   readonly id: string;
@@ -13,17 +14,23 @@ export interface VocabCard {
   readonly createdAt: string;
 }
 
-interface VocabRow {
-  readonly id: string;
-  readonly vocabulary_id: string;
-  readonly ease_factor: number;
-  readonly interval: number;
-  readonly repetitions: number;
-  readonly next_review_date: string;
-  readonly last_review_date: string | null;
-  readonly is_leech: number;
-  readonly leech_count: number;
-  readonly created_at: string;
+const vocabRowSchema = {
+  id: 'string',
+  vocabulary_id: 'string',
+  ease_factor: 'number',
+  interval: 'number',
+  repetitions: 'number',
+  next_review_date: 'string',
+  last_review_date: 'nullable-string',
+  is_leech: 'number',
+  leech_count: 'number',
+  created_at: 'string',
+} as const;
+
+type VocabRow = SqlRowFromSchema<typeof vocabRowSchema>;
+
+function readVocabRow(source: Record<string, unknown>): VocabRow {
+  return readSqlRow(source, vocabRowSchema, 'user_vocabulary');
 }
 
 function mapRow(row: VocabRow): VocabCard {
@@ -49,7 +56,7 @@ export function getCard(vocabularyId: string): VocabCard | null {
     if (!stmt.step()) {
       return null;
     }
-    return mapRow(stmt.getAsObject() as unknown as VocabRow);
+    return mapRow(readVocabRow(stmt.getAsObject()));
   } finally {
     stmt.free();
   }
@@ -91,7 +98,7 @@ export function getDueCards(today: string): readonly VocabCard[] {
     stmt.bind([today]);
     const results: VocabCard[] = [];
     while (stmt.step()) {
-      results.push(mapRow(stmt.getAsObject() as unknown as VocabRow));
+      results.push(mapRow(readVocabRow(stmt.getAsObject())));
     }
     return results;
   } finally {
@@ -105,7 +112,7 @@ export function getLeechCards(): readonly VocabCard[] {
   try {
     const results: VocabCard[] = [];
     while (stmt.step()) {
-      results.push(mapRow(stmt.getAsObject() as unknown as VocabRow));
+      results.push(mapRow(readVocabRow(stmt.getAsObject())));
     }
     return results;
   } finally {

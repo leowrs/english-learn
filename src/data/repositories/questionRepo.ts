@@ -1,4 +1,5 @@
 import { getDatabase } from '../database';
+import { readSqlRow, type SqlRowFromSchema } from './sqlRow';
 
 export interface QuestionRecord {
   readonly id: number;
@@ -10,14 +11,25 @@ export interface QuestionRecord {
   readonly answeredAt: string;
 }
 
-interface QuestionRow {
-  readonly id: number;
-  readonly question_id: string;
-  readonly question_type: string;
-  readonly answer: string;
-  readonly is_correct: number;
-  readonly time_spent_ms: number;
-  readonly answered_at: string;
+const questionRowSchema = {
+  id: 'number',
+  question_id: 'string',
+  question_type: 'string',
+  answer: 'string',
+  is_correct: 'number',
+  time_spent_ms: 'number',
+  answered_at: 'string',
+} as const;
+
+const accuracyRowSchema = {
+  total: 'number',
+  correct: 'nullable-number',
+} as const;
+
+type QuestionRow = SqlRowFromSchema<typeof questionRowSchema>;
+
+function readQuestionRow(source: Record<string, unknown>): QuestionRow {
+  return readSqlRow(source, questionRowSchema, 'question_history');
 }
 
 function mapRow(row: QuestionRow): QuestionRecord {
@@ -58,7 +70,7 @@ export function getHistory(questionId: string): readonly QuestionRecord[] {
     stmt.bind([questionId]);
     const results: QuestionRecord[] = [];
     while (stmt.step()) {
-      results.push(mapRow(stmt.getAsObject() as unknown as QuestionRow));
+      results.push(mapRow(readQuestionRow(stmt.getAsObject())));
     }
     return results;
   } finally {
@@ -75,7 +87,7 @@ export function getRecentHistory(limit: number): readonly QuestionRecord[] {
     stmt.bind([limit]);
     const results: QuestionRecord[] = [];
     while (stmt.step()) {
-      results.push(mapRow(stmt.getAsObject() as unknown as QuestionRow));
+      results.push(mapRow(readQuestionRow(stmt.getAsObject())));
     }
     return results;
   } finally {
@@ -98,10 +110,7 @@ export function getAccuracyByType(
     if (!stmt.step()) {
       return { total: 0, correct: 0, accuracy: 0 };
     }
-    const row = stmt.getAsObject() as unknown as {
-      readonly total: number;
-      readonly correct: number | null;
-    };
+    const row = readSqlRow(stmt.getAsObject(), accuracyRowSchema, 'question_history accuracy');
     const total = row.total;
     const correct = row.correct ?? 0;
     return {

@@ -1,4 +1,5 @@
 import { getDatabase } from '../database';
+import { readSqlRow, type SqlRowFromSchema } from './sqlRow';
 
 export interface DailyProgress {
   readonly id: number;
@@ -12,16 +13,22 @@ export interface DailyProgress {
   readonly questsCompleted: number;
 }
 
-interface ProgressRow {
-  readonly id: number;
-  readonly date: string;
-  readonly words_reviewed: number;
-  readonly words_correct: number;
-  readonly questions_answered: number;
-  readonly questions_correct: number;
-  readonly xp_earned: number;
-  readonly time_spent_minutes: number;
-  readonly quests_completed: number;
+const progressRowSchema = {
+  id: 'number',
+  date: 'string',
+  words_reviewed: 'number',
+  words_correct: 'number',
+  questions_answered: 'number',
+  questions_correct: 'number',
+  xp_earned: 'number',
+  time_spent_minutes: 'number',
+  quests_completed: 'number',
+} as const;
+
+type ProgressRow = SqlRowFromSchema<typeof progressRowSchema>;
+
+function readProgressRow(source: Record<string, unknown>): ProgressRow {
+  return readSqlRow(source, progressRowSchema, 'daily_progress');
 }
 
 function mapRow(row: ProgressRow): DailyProgress {
@@ -46,7 +53,7 @@ export function getTodayProgress(today: string): DailyProgress | null {
     if (!stmt.step()) {
       return null;
     }
-    return mapRow(stmt.getAsObject() as unknown as ProgressRow);
+    return mapRow(readProgressRow(stmt.getAsObject()));
   } finally {
     stmt.free();
   }
@@ -131,7 +138,7 @@ export function getProgressRange(
     stmt.bind([startDate, endDate]);
     const results: DailyProgress[] = [];
     while (stmt.step()) {
-      results.push(mapRow(stmt.getAsObject() as unknown as ProgressRow));
+      results.push(mapRow(readProgressRow(stmt.getAsObject())));
     }
     return results;
   } finally {

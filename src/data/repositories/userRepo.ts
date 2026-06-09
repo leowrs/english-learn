@@ -1,4 +1,5 @@
 import { getDatabase } from '../database';
+import { readSqlRow, type SqlRowFromSchema } from './sqlRow';
 
 export interface UserData {
   readonly id: string;
@@ -11,15 +12,21 @@ export interface UserData {
   readonly createdAt: string;
 }
 
-interface UserRow {
-  readonly id: string;
-  readonly name: string;
-  readonly level: number;
-  readonly xp: number;
-  readonly total_xp: number;
-  readonly streak_days: number;
-  readonly last_login_date: string | null;
-  readonly created_at: string;
+const userRowSchema = {
+  id: 'string',
+  name: 'string',
+  level: 'number',
+  xp: 'number',
+  total_xp: 'number',
+  streak_days: 'number',
+  last_login_date: 'nullable-string',
+  created_at: 'string',
+} as const;
+
+type UserRow = SqlRowFromSchema<typeof userRowSchema>;
+
+function readUserRow(source: Record<string, unknown>): UserRow {
+  return readSqlRow(source, userRowSchema, 'users');
 }
 
 function mapRow(row: UserRow): UserData {
@@ -43,7 +50,7 @@ export function getUser(id: string = 'default_user'): UserData | null {
     if (!stmt.step()) {
       return null;
     }
-    return mapRow(stmt.getAsObject() as unknown as UserRow);
+    return mapRow(readUserRow(stmt.getAsObject()));
   } finally {
     stmt.free();
   }
