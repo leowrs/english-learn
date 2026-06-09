@@ -277,6 +277,24 @@ describe('filterByDifficulty', () => {
     expect(filtered.map((item) => item.id)).toEqual(['near-low', 'near-high']);
   });
 
+  it('normalizes malformed recommendation bounds before filtering', () => {
+    const rec = {
+      min: Number.NaN,
+      max: Number.POSITIVE_INFINITY,
+      target: Number.NEGATIVE_INFINITY,
+    };
+    const filtered = filterByDifficulty(items, rec);
+
+    expect(filtered.map((item) => item.id)).toEqual(['b', 'c', 'd']);
+  });
+
+  it('normalizes inverted recommendation bounds before filtering', () => {
+    const rec = { min: 5, max: 2, target: 3 };
+    const filtered = filterByDifficulty(items, rec);
+
+    expect(filtered.map((item) => item.id)).toEqual(['b', 'c', 'd']);
+  });
+
   it('returns original items if fewer than 3 in pool', () => {
     const fewItems = [{ id: 'a', difficulty: 1 }];
     const rec = { min: 3, max: 5, target: 4 };

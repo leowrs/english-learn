@@ -57,6 +57,40 @@ function normalizeHistoryWindow(window: number): number {
   return Number.isFinite(window) && window > 0 ? Math.floor(window) : HISTORY_WINDOW;
 }
 
+function normalizeRecommendation(
+  recommendation: DifficultyRecommendation,
+): DifficultyRecommendation {
+  const target = normalizeDifficulty(recommendation.target);
+  const shouldRebuildRange =
+    !Number.isFinite(recommendation.min)
+    || !Number.isFinite(recommendation.max);
+
+  if (shouldRebuildRange) {
+    return {
+      min: Math.max(MIN_DIFFICULTY, Math.floor(target - RANGE_SPREAD)),
+      max: Math.min(MAX_DIFFICULTY, Math.ceil(target + RANGE_SPREAD)),
+      target,
+    };
+  }
+
+  const rawMin = normalizeDifficulty(recommendation.min);
+  const rawMax = normalizeDifficulty(recommendation.max);
+
+  if (rawMin > rawMax) {
+    return {
+      min: Math.max(MIN_DIFFICULTY, Math.floor(target - RANGE_SPREAD)),
+      max: Math.min(MAX_DIFFICULTY, Math.ceil(target + RANGE_SPREAD)),
+      target,
+    };
+  }
+
+  return {
+    min: rawMin,
+    max: rawMax,
+    target,
+  };
+}
+
 function closestItemsByDifficulty<T extends { readonly difficulty: number }>(
   items: readonly T[],
   target: number,
@@ -164,14 +198,17 @@ export function filterByDifficulty<T extends { readonly difficulty: number }>(
   items: readonly T[],
   recommendation: DifficultyRecommendation,
 ): readonly T[] {
+  const normalizedRecommendation = normalizeRecommendation(recommendation);
   const validItems = items.filter((item) => isValidDifficulty(item.difficulty));
   const filtered = validItems.filter(
-    (item) => item.difficulty >= recommendation.min && item.difficulty <= recommendation.max,
+    (item) =>
+      item.difficulty >= normalizedRecommendation.min
+      && item.difficulty <= normalizedRecommendation.max,
   );
 
   // If too few items match, expand range incrementally
   if (filtered.length < 3) {
-    return closestItemsByDifficulty(validItems, recommendation.target);
+    return closestItemsByDifficulty(validItems, normalizedRecommendation.target);
   }
 
   return filtered;
