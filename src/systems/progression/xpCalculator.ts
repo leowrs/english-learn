@@ -59,6 +59,10 @@ export function calculateXpForQuestCompletion(
   return questXpReward;
 }
 
+function normalizeTotalXp(totalXp: number): number {
+  return Number.isFinite(totalXp) && totalXp > 0 ? totalXp : 0;
+}
+
 /**
  * Calculate player level from total accumulated XP.
  *
@@ -71,13 +75,14 @@ export function calculateXpForQuestCompletion(
  * Solve (n-1)*n/2 * 500 <= totalXp for the largest n.
  */
 export function calculateLevelFromTotalXp(totalXp: number): number {
-  if (totalXp < 0) {
+  const normalizedTotalXp = normalizeTotalXp(totalXp);
+  if (normalizedTotalXp === 0) {
     return 1;
   }
   // (n-1)*n*250 <= totalXp  =>  n^2 - n - totalXp/250 <= 0
   // n <= (1 + sqrt(1 + 4*totalXp/250)) / 2
   const level = Math.floor(
-    (1 + Math.sqrt(1 + (4 * totalXp) / 250)) / 2,
+    (1 + Math.sqrt(1 + (4 * normalizedTotalXp) / 250)) / 2,
   );
   return Math.max(1, level);
 }
@@ -101,9 +106,10 @@ export function getXpProgressInLevel(totalXp: number): {
   readonly neededForNext: number;
   readonly percentage: number;
 } {
-  const level = calculateLevelFromTotalXp(totalXp);
+  const normalizedTotalXp = normalizeTotalXp(totalXp);
+  const level = calculateLevelFromTotalXp(normalizedTotalXp);
   const levelStart = ((level - 1) * level * 500) / 2;
-  const currentLevelXp = totalXp - levelStart;
+  const currentLevelXp = normalizedTotalXp - levelStart;
   const neededForNext = 500 * level;
   const percentage =
     neededForNext > 0 ? (currentLevelXp / neededForNext) * 100 : 0;

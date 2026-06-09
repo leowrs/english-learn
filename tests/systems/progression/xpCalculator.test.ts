@@ -130,6 +130,12 @@ describe('xpCalculator', () => {
       expect(calculateLevelFromTotalXp(-100)).toBe(1);
     });
 
+    it('returns level 1 for non-finite XP', () => {
+      expect(calculateLevelFromTotalXp(Number.NaN)).toBe(1);
+      expect(calculateLevelFromTotalXp(Number.POSITIVE_INFINITY)).toBe(1);
+      expect(calculateLevelFromTotalXp(Number.NEGATIVE_INFINITY)).toBe(1);
+    });
+
     it('handles very large XP values', () => {
       // Level 10 starts at (9*10/2)*500 = 22500
       expect(calculateLevelFromTotalXp(22500)).toBe(10);
@@ -186,6 +192,22 @@ describe('xpCalculator', () => {
       expect(result.currentLevelXp).toBe(499);
       expect(result.neededForNext).toBe(500);
       expect(result.percentage).toBeCloseTo(99.8, 1);
+    });
+
+    it('clamps negative total XP to zero progress', () => {
+      const result = getXpProgressInLevel(-100);
+      expect(result.currentLevelXp).toBe(0);
+      expect(result.neededForNext).toBe(500);
+      expect(result.percentage).toBe(0);
+    });
+
+    it('clamps non-finite total XP to zero progress', () => {
+      for (const totalXp of [Number.NaN, Number.POSITIVE_INFINITY, Number.NEGATIVE_INFINITY]) {
+        const result = getXpProgressInLevel(totalXp);
+        expect(result.currentLevelXp).toBe(0);
+        expect(result.neededForNext).toBe(500);
+        expect(result.percentage).toBe(0);
+      }
     });
   });
 });
