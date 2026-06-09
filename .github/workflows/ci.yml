@@ -21,8 +21,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Audit dependencies
+        run: npm run audit
+
       - name: Type check
         run: npm run typecheck
+
+      - name: Type check tests and config
+        run: npm run typecheck:tests && npm run typecheck:config
 
       - name: Run tests
         run: npm test
@@ -31,7 +37,7 @@ jobs:
         run: npm run validate
 
       - name: Install Playwright Chromium
-        run: npx playwright install --with-deps chromium
+        run: npm exec -- playwright install --with-deps chromium
 
       - name: Run E2E tests
         run: npm run e2e
