@@ -52,6 +52,30 @@ describe('calculateAccuracy', () => {
     // Window of 2 = last 2 records, both correct
     expect(calculateAccuracy(records, 2)).toBe(1);
   });
+
+  it('normalizes malformed window sizes before calculating accuracy', () => {
+    const records = [
+      makeRecord(false, 3),
+      makeRecord(true, 3),
+      makeRecord(true, 3),
+    ];
+
+    expect(calculateAccuracy(records, 0)).toBe(2 / 3);
+    expect(calculateAccuracy(records, -2)).toBe(2 / 3);
+    expect(calculateAccuracy(records, Number.NaN)).toBe(2 / 3);
+    expect(calculateAccuracy(records, Number.POSITIVE_INFINITY)).toBe(2 / 3);
+  });
+
+  it('floors fractional window sizes before calculating accuracy', () => {
+    const records = [
+      makeRecord(false, 3),
+      makeRecord(false, 3),
+      makeRecord(true, 3),
+      makeRecord(true, 3),
+    ];
+
+    expect(calculateAccuracy(records, 2.8)).toBe(1);
+  });
 });
 
 describe('calculateWeightedAccuracy', () => {
@@ -76,6 +100,32 @@ describe('calculateWeightedAccuracy', () => {
     expect(calculateWeightedAccuracy(recentCorrect)).toBeGreaterThan(
       calculateWeightedAccuracy(recentIncorrect)
     );
+  });
+
+  it('normalizes malformed window sizes before calculating weighted accuracy', () => {
+    const records = [
+      makeRecord(false, 3),
+      makeRecord(true, 3),
+      makeRecord(true, 3),
+    ];
+
+    expect(Number.isFinite(calculateWeightedAccuracy(records, 0))).toBe(true);
+    expect(calculateWeightedAccuracy(records, -2)).toBe(calculateWeightedAccuracy(records));
+    expect(calculateWeightedAccuracy(records, Number.NaN)).toBe(calculateWeightedAccuracy(records));
+    expect(calculateWeightedAccuracy(records, Number.POSITIVE_INFINITY)).toBe(
+      calculateWeightedAccuracy(records),
+    );
+  });
+
+  it('floors fractional window sizes before calculating weighted accuracy', () => {
+    const records = [
+      makeRecord(false, 3),
+      makeRecord(false, 3),
+      makeRecord(true, 3),
+      makeRecord(true, 3),
+    ];
+
+    expect(calculateWeightedAccuracy(records, 2.8)).toBe(1);
   });
 });
 

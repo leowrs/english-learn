@@ -53,6 +53,10 @@ function isValidDifficulty(difficulty: number): boolean {
   );
 }
 
+function normalizeHistoryWindow(window: number): number {
+  return Number.isFinite(window) && window > 0 ? Math.floor(window) : HISTORY_WINDOW;
+}
+
 function closestItemsByDifficulty<T extends { readonly difficulty: number }>(
   items: readonly T[],
   target: number,
@@ -77,7 +81,7 @@ export function calculateAccuracy(
 ): number {
   if (records.length === 0) return 0;
 
-  const recent = records.slice(-window);
+  const recent = records.slice(-normalizeHistoryWindow(window));
   const correct = recent.filter((r) => r.isCorrect).length;
   return correct / recent.length;
 }
@@ -92,7 +96,7 @@ export function calculateWeightedAccuracy(
 ): number {
   if (records.length === 0) return 0;
 
-  const recent = records.slice(-window);
+  const recent = records.slice(-normalizeHistoryWindow(window));
   const decay = 0.9;
   let weightedCorrect = 0;
   let totalWeight = 0;
