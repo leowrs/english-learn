@@ -77,6 +77,58 @@ describe('checkStreak', () => {
       streakBroken: false,
     });
   });
+
+  it('should normalize ISO datetimes before checking streak dates', () => {
+    expect(checkStreak('2026-04-13T23:59:59Z', '2026-04-14T08:30:00Z')).toEqual({
+      streakDays: 1,
+      isNewDay: true,
+      streakBroken: false,
+    });
+    expect(checkStreak('2026-04-14T00:00:00Z', '2026-04-14T23:59:59Z')).toEqual({
+      streakDays: 0,
+      isNewDay: false,
+      streakBroken: false,
+    });
+  });
+
+  it('should reject malformed today values without granting a new day', () => {
+    expect(checkStreak('2026-04-13', 'not-a-date')).toEqual({
+      streakDays: 0,
+      isNewDay: false,
+      streakBroken: false,
+    });
+    expect(checkStreak('2026-04-13', '2026-02-30')).toEqual({
+      streakDays: 0,
+      isNewDay: false,
+      streakBroken: false,
+    });
+  });
+
+  it('should reject malformed ISO datetime suffixes without granting a new day', () => {
+    expect(checkStreak('2026-04-13', '2026-04-14Tnot-a-time')).toEqual({
+      streakDays: 0,
+      isNewDay: false,
+      streakBroken: false,
+    });
+    expect(checkStreak('2026-04-13Tnot-a-time', '2026-04-14')).toEqual({
+      streakDays: 1,
+      isNewDay: true,
+      streakBroken: false,
+    });
+  });
+
+  it('should treat malformed previous check-ins as no previous valid check-in', () => {
+    expect(checkStreak('2026-02-30', '2026-03-01')).toEqual({
+      streakDays: 1,
+      isNewDay: true,
+      streakBroken: false,
+    });
+    expect(checkStreak('2026-03-01-not-iso', '2026-03-02')).toEqual({
+      streakDays: 1,
+      isNewDay: true,
+      streakBroken: false,
+    });
+  });
 });
 
 describe('getStreakMilestone', () => {

@@ -11,11 +11,31 @@ function parseDate(dateStr: string | null): Date | null {
   if (dateStr === null) {
     return null;
   }
-  const d = new Date(dateStr + 'T00:00:00Z');
-  if (isNaN(d.getTime())) {
+
+  const match = /^(\d{4})-(\d{2})-(\d{2})(T.+)?$/.exec(dateStr);
+  if (!match) {
     return null;
   }
-  return d;
+
+  const [, yearText, monthText, dayText, timeText] = match;
+  const source = timeText ? dateStr : `${yearText}-${monthText}-${dayText}T00:00:00Z`;
+  const parsedDate = new Date(source);
+  if (Number.isNaN(parsedDate.getTime())) {
+    return null;
+  }
+
+  const year = Number(yearText);
+  const month = Number(monthText);
+  const day = Number(dayText);
+  if (
+    parsedDate.getUTCFullYear() !== year
+    || parsedDate.getUTCMonth() + 1 !== month
+    || parsedDate.getUTCDate() !== day
+  ) {
+    return null;
+  }
+
+  return new Date(`${yearText}-${monthText}-${dayText}T00:00:00Z`);
 }
 
 /**
