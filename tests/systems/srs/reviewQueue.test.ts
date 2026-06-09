@@ -56,6 +56,32 @@ describe('getDueCards', () => {
   it('returns empty for empty input', () => {
     expect(getDueCards([], '2024-06-01')).toEqual([]);
   });
+
+  it('normalizes persisted review datetimes before checking due cards', () => {
+    const cardsWithTimes: SrsCard[] = [
+      makeCard({ vocabularyId: 'morning', nextReviewDate: '2024-06-01T08:30:00Z' }),
+      makeCard({ vocabularyId: 'late', nextReviewDate: '2024-06-01T23:59:59Z' }),
+      makeCard({ vocabularyId: 'tomorrow', nextReviewDate: '2024-06-02T00:00:00Z' }),
+    ];
+
+    const due = getDueCards(cardsWithTimes, '2024-06-01');
+
+    expect(due.map((card) => card.vocabularyId)).toEqual(['morning', 'late']);
+  });
+
+  it('ignores cards with malformed persisted review dates', () => {
+    const cardsWithMalformedDates: SrsCard[] = [
+      makeCard({ vocabularyId: 'blank', nextReviewDate: '' }),
+      makeCard({ vocabularyId: 'nonsense', nextReviewDate: 'not-a-date' }),
+      makeCard({ vocabularyId: 'impossible-day', nextReviewDate: '2024-02-30' }),
+      makeCard({ vocabularyId: 'bad-suffix', nextReviewDate: '2024-06-01-not-iso' }),
+      makeCard({ vocabularyId: 'due', nextReviewDate: '2024-06-01' }),
+    ];
+
+    const due = getDueCards(cardsWithMalformedDates, '2024-06-01');
+
+    expect(due.map((card) => card.vocabularyId)).toEqual(['due']);
+  });
 });
 
 // ---------------------------------------------------------------------------

@@ -4,6 +4,29 @@
 
 import type { SrsCard } from '../../types/srs';
 
+function normalizeIsoDate(value: string): string | null {
+  const match = /^(\d{4})-(\d{2})-(\d{2})(?:$|T)/.exec(value);
+  if (!match) return null;
+
+  const [, yearText, monthText, dayText] = match;
+  const date = `${yearText}-${monthText}-${dayText}`;
+  const parsed = new Date(`${date}T00:00:00Z`);
+  if (Number.isNaN(parsed.getTime())) return null;
+
+  const year = Number(yearText);
+  const month = Number(monthText);
+  const day = Number(dayText);
+  if (
+    parsed.getUTCFullYear() !== year
+    || parsed.getUTCMonth() + 1 !== month
+    || parsed.getUTCDate() !== day
+  ) {
+    return null;
+  }
+
+  return date;
+}
+
 /**
  * Return cards that are due for review on or before `today`.
  *
@@ -11,7 +34,15 @@ import type { SrsCard } from '../../types/srs';
  * @param today  ISO date string (YYYY-MM-DD).
  */
 export function getDueCards(cards: readonly SrsCard[], today: string): SrsCard[] {
-  return cards.filter((c) => c.nextReviewDate <= today);
+  const normalizedToday = normalizeIsoDate(today);
+  if (normalizedToday === null) {
+    return [];
+  }
+
+  return cards.filter((card) => {
+    const nextReviewDate = normalizeIsoDate(card.nextReviewDate);
+    return nextReviewDate !== null && nextReviewDate <= normalizedToday;
+  });
 }
 
 /**
