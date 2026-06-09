@@ -1,14 +1,17 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isCliEntrypoint } from './cli-entrypoint.mjs';
+
+export { isCliEntrypoint } from './cli-entrypoint.mjs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const repoRoot = path.resolve(__dirname, '..');
 const assetsDir = path.join(repoRoot, 'assets');
-const iconPath = path.join(assetsDir, 'icon.ico');
+const defaultIconPath = path.join(assetsDir, 'icon.ico');
 
-function createPixelBuffer(size) {
+export function createPixelBuffer(size) {
   const pixels = Buffer.alloc(size * size * 4, 0);
   const center = (size - 1) / 2;
   const outerRadius = size * 0.47;
@@ -92,7 +95,7 @@ function createPixelBuffer(size) {
   return pixels;
 }
 
-function createIcoBuffer(size) {
+export function createIcoBuffer(size) {
   const pixelData = createPixelBuffer(size);
   const andMaskRowSize = Math.ceil(size / 32) * 4;
   const andMaskSize = andMaskRowSize * size;
@@ -135,8 +138,22 @@ function createIcoBuffer(size) {
     pixelData.copy(file, targetStart, sourceStart, sourceStart + rowSize);
   }
 
-  mkdirSync(assetsDir, { recursive: true });
   return file;
 }
 
-writeFileSync(iconPath, createIcoBuffer(256));
+export function writeIcon(iconPath, options = {}) {
+  const size = options.size ?? 256;
+  mkdirSync(path.dirname(iconPath), { recursive: true });
+  writeFileSync(iconPath, createIcoBuffer(size));
+}
+
+export function runIconGeneration(options = {}) {
+  const iconPath = options.iconPath ?? defaultIconPath;
+  writeIcon(iconPath, { size: options.size });
+  const log = options.log ?? console.log;
+  log(`Generated icon: ${iconPath}`);
+}
+
+if (isCliEntrypoint(import.meta.url, process.argv[1])) {
+  runIconGeneration();
+}
