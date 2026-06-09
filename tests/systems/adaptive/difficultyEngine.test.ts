@@ -347,4 +347,22 @@ describe('calculateTagAccuracy', () => {
     expect(result[0]!.tag).toBe('hard');
     expect(result[1]!.tag).toBe('easy');
   });
+
+  it('trims tags, ignores blanks, and counts duplicate tags once per record', () => {
+    const records: PerformanceRecord[] = [
+      makeRecord(true, 3, [' grammar ', 'grammar', '', '   ']),
+      makeRecord(false, 3, ['grammar']),
+    ];
+
+    const result = calculateTagAccuracy(records);
+
+    expect(result).toEqual([
+      {
+        tag: 'grammar',
+        total: 2,
+        correct: 1,
+        accuracy: 0.5,
+      },
+    ]);
+  });
 });

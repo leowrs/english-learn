@@ -105,6 +105,18 @@ function closestItemsByDifficulty<T extends { readonly difficulty: number }>(
     .map((entry) => entry.item);
 }
 
+function normalizeRecordTags(tags: readonly string[] | undefined): readonly string[] {
+  if (!tags) return [];
+
+  return Array.from(
+    new Set(
+      tags
+        .map((tag) => tag.trim())
+        .filter((tag) => tag.length > 0),
+    ),
+  );
+}
+
 /**
  * Calculate the accuracy rate from recent performance records.
  * Only considers the most recent `window` records.
@@ -224,8 +236,7 @@ export function calculateTagAccuracy(
   const tagMap = new Map<string, { total: number; correct: number }>();
 
   for (const record of records) {
-    if (!record.tags) continue;
-    for (const tag of record.tags) {
+    for (const tag of normalizeRecordTags(record.tags)) {
       const existing = tagMap.get(tag) ?? { total: 0, correct: 0 };
       tagMap.set(tag, {
         total: existing.total + 1,
