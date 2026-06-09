@@ -199,6 +199,27 @@ describe('getTotalXpReward', () => {
   it('should return 0 for empty array', () => {
     expect(getTotalXpReward([])).toBe(0);
   });
+
+  it('should ignore malformed completed quest XP rewards', () => {
+    const quests = [
+      makeQuest({ completed: true, xpReward: 25 }),
+      makeQuest({ completed: true, xpReward: Number.NaN }),
+      makeQuest({ completed: true, xpReward: Number.POSITIVE_INFINITY }),
+      makeQuest({ completed: true, xpReward: Number.NEGATIVE_INFINITY }),
+      makeQuest({ completed: true, xpReward: -10 }),
+    ];
+
+    expect(getTotalXpReward(quests)).toBe(25);
+  });
+
+  it('should floor fractional completed quest XP rewards', () => {
+    const quests = [
+      makeQuest({ completed: true, xpReward: 10.9 }),
+      makeQuest({ completed: true, xpReward: 5.2 }),
+    ];
+
+    expect(getTotalXpReward(quests)).toBe(15);
+  });
 });
 
 describe('getQuestByType', () => {

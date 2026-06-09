@@ -66,7 +66,7 @@ export function getAllCompleted(quests: readonly DailyQuest[]): boolean {
 export function getTotalXpReward(quests: readonly DailyQuest[]): number {
   return quests
     .filter((q) => q.completed)
-    .reduce((sum, q) => sum + q.xpReward, 0);
+    .reduce((sum, q) => sum + normalizeNonNegativeInteger(q.xpReward), 0);
 }
 
 /**
