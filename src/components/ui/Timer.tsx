@@ -22,6 +22,10 @@ export function Timer({
   onTimeUpRef.current = onTimeUp;
 
   useEffect(() => {
+    setSeconds(mode === 'countdown' ? initialSeconds : 0);
+  }, [mode, initialSeconds]);
+
+  useEffect(() => {
     if (!running) return;
 
     const interval = setInterval(() => {
@@ -40,7 +44,7 @@ export function Timer({
     }, 1000);
 
     return () => clearInterval(interval);
-  }, [running, mode]);
+  }, [running, mode, initialSeconds]);
 
   const minutes = Math.floor(seconds / 60);
   const secs = seconds % 60;
@@ -67,6 +71,10 @@ export function useTimer(mode: 'countup' | 'countdown' = 'countup', initialSecon
   const [isRunning, setIsRunning] = useState(false);
 
   useEffect(() => {
+    setSeconds(mode === 'countdown' ? initialSeconds : 0);
+  }, [mode, initialSeconds]);
+
+  useEffect(() => {
     if (!isRunning) return;
     const interval = setInterval(() => {
       setSeconds((prev) => {
@@ -81,7 +89,7 @@ export function useTimer(mode: 'countup' | 'countdown' = 'countup', initialSecon
       });
     }, 1000);
     return () => clearInterval(interval);
-  }, [isRunning, mode]);
+  }, [isRunning, mode, initialSeconds]);
 
   const start = useCallback(() => setIsRunning(true), []);
   const stop = useCallback(() => setIsRunning(false), []);
