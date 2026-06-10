@@ -17,6 +17,7 @@ const {
   mockSeedNewCards,
   mockUseVocabulary,
   playerStore,
+  questStore,
   settingsStore,
   seededCard,
   seededVocab,
@@ -41,7 +42,7 @@ const {
       collocations: [],
       difficulty: 1,
       tags: ['basic'],
-      source: 'test',
+      source: 'manual',
       chapterIds: [],
     },
     {
@@ -55,7 +56,7 @@ const {
       collocations: [],
       difficulty: 2,
       tags: ['basic'],
-      source: 'test',
+      source: 'manual',
       chapterIds: [],
     },
   ];
@@ -84,6 +85,7 @@ const {
     mockSeedNewCards: vi.fn(),
     mockUseVocabulary: vi.fn(),
     playerStore: createPlayerStore(),
+    questStore: { progressQuestByType: vi.fn() },
     settingsStore: { dailyNewWordLimit: 2 },
     seededCard,
     seededVocab,
@@ -145,6 +147,10 @@ vi.mock('../../src/stores/settingsStore', () => ({
   useSettingsStore: (selector?: (state: typeof settingsStore) => unknown) => (selector ? selector(settingsStore) : settingsStore),
 }));
 
+vi.mock('../../src/stores/questStore', () => ({
+  useQuestStore: (selector?: (state: typeof questStore) => unknown) => (selector ? selector(questStore) : questStore),
+}));
+
 function makeCard(id: string, word: string, definitionZh: string, overrides: Partial<SrsCard> = {}): SrsCard {
   return {
     id,
@@ -185,6 +191,8 @@ function resetStores() {
   playerStore.addXp.mockClear();
   playerStore.addSkillXp.mockClear();
   playerStore.recordLearning.mockClear();
+  questStore.progressQuestByType.mockReset();
+  questStore.progressQuestByType.mockReturnValue(0);
 
   settingsStore.dailyNewWordLimit = 2;
 
@@ -326,6 +334,7 @@ describe('ReviewScreen', () => {
   });
 
   it('records a correct review, updates card scheduling, and feeds review history', () => {
+    questStore.progressQuestByType.mockReturnValueOnce(15);
     const card = makeCard('card-1', 'alpha', '首字母');
     const store = useSrsStore.getState();
     store.setCards([card]);
@@ -336,6 +345,7 @@ describe('ReviewScreen', () => {
 
     const updatedCard = useSrsStore.getState().cards[0]!;
     expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.CORRECT);
+    expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.QUEST_REWARD);
     expect(mockCalculateSm2).toHaveBeenCalledWith({ easeFactor: 2.5, interval: 0, repetitions: 0 }, 3, '2026-04-18');
     expect(updatedCard).toMatchObject({
       easeFactor: 2.6,
@@ -351,7 +361,9 @@ describe('ReviewScreen', () => {
       correctRate: 1,
     });
     expect(playerStore.addXp).toHaveBeenCalledWith(10);
+    expect(playerStore.addXp).toHaveBeenCalledWith(15);
     expect(playerStore.addSkillXp).toHaveBeenCalledWith('lexicon', 5);
+    expect(questStore.progressQuestByType).toHaveBeenCalledWith('review', 1);
     expect(playerStore.recordLearning).toHaveBeenCalledWith({
       date: '2026-04-18',
       type: 'review',

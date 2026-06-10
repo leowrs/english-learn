@@ -125,6 +125,39 @@ describe('ListeningQuiz', () => {
     );
   });
 
+  it('pads short distractor lists to keep four answer choices', async () => {
+    const autoplay = createDeferred();
+    mockSpeak.mockReturnValueOnce(autoplay.promise);
+    const shortQuestion: ListeningQuestion = {
+      ...question,
+      distractors: ['我很开心。'],
+    };
+
+    render(<ListeningQuiz question={shortQuestion} onComplete={() => {}} />);
+
+    await act(async () => {
+      autoplay.resolve();
+    });
+
+    const answerButtons = screen.getAllByRole('button', { name: /^[A-D]/i });
+
+    expect(answerButtons).toHaveLength(4);
+    expect(screen.getByRole('button', { name: /^A我饿了。$/i })).toBeInTheDocument();
+  });
+
+  it('shuffles answer choices only once when a question mounts', async () => {
+    const autoplay = createDeferred();
+    mockSpeak.mockReturnValueOnce(autoplay.promise);
+
+    render(<ListeningQuiz question={question} onComplete={() => {}} />);
+
+    await act(async () => {
+      autoplay.resolve();
+    });
+
+    expect(mockShuffle).toHaveBeenCalledTimes(1);
+  });
+
   it('supports keyboard replay, number selection, and completion', async () => {
     const autoplay = createDeferred();
     const replay = createDeferred();

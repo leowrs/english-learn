@@ -2,9 +2,10 @@ import type { PropsWithChildren } from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { render, screen } from '@testing-library/react';
 import { App } from '../src/App';
+import type { DailyQuest } from '../src/types/game';
 
 const questStore = vi.hoisted(() => ({
-  dailyQuests: [],
+  dailyQuests: [] as DailyQuest[],
   setQuests: vi.fn(),
   streakDays: 0,
   todayCheckedIn: true,
@@ -31,8 +32,8 @@ const playerStore = vi.hoisted(() => ({
 const storyStore = vi.hoisted(() => ({
   currentChapterId: '',
   isDialogueActive: false,
-  completedChapters: [],
-  saveSlots: [],
+  completedChapters: [] as string[],
+  saveSlots: [] as unknown[],
   loadSaveSlot: vi.fn(),
   deleteSaveSlot: vi.fn(),
 }));
@@ -61,6 +62,21 @@ const contentHooks = vi.hoisted(() => ({
   useWritingPrompts: vi.fn(),
   useListeningQuestions: vi.fn(),
 }));
+
+const audioHooks = vi.hoisted(() => {
+  const hooks = {
+    playBgm: vi.fn(),
+    stopBgm: vi.fn(),
+    playSfx: vi.fn(),
+    useAudio: vi.fn(),
+  };
+  hooks.useAudio.mockReturnValue({
+    playBgm: hooks.playBgm,
+    stopBgm: hooks.stopBgm,
+    playSfx: hooks.playSfx,
+  });
+  return hooks;
+});
 
 vi.mock('framer-motion', () => ({
   motion: {
@@ -121,7 +137,7 @@ vi.mock('../src/screens/StatsScreen', () => ({
 }));
 
 vi.mock('../src/hooks/useAudio', () => ({
-  useAudio: vi.fn(),
+  useAudio: audioHooks.useAudio,
 }));
 
 vi.mock('../src/stores/questStore', () => ({

@@ -7,6 +7,7 @@ import { ErrorBoundary } from './components/common/ErrorBoundary';
 import type { VocabQuizQuestion } from './components/mini-games/vocabulary/VocabularyQuiz';
 import type { ChapterData, Character } from './types/story';
 import { shuffle } from './utils/shuffle';
+import { findFourItemIndex, toFourItems } from './utils/optionTuple';
 import { useQuestStore } from './stores/questStore';
 import { usePlayerStore } from './stores/playerStore';
 import { useStoryStore } from './stores/storyStore';
@@ -14,6 +15,7 @@ import { useSrsStore } from './stores/srsStore';
 import { useSettingsStore } from './stores/settingsStore';
 import { generateDailyQuests } from './systems/quest/dailyQuestGen';
 import { checkStreak } from './systems/quest/streakManager';
+import { BGM_KEYS, type BgmKey } from './systems/audio/audioKeys';
 import {
   useStoryContent,
   useGrammarQuestions,
@@ -84,6 +86,28 @@ const STORY_TEXT_SPEED_MS: Record<SupportedTextSpeed, number> = {
   instant: 1,
 };
 
+function resolveBgmForScreen(currentScreen: Screen, settingsReturnScreen: Screen): BgmKey {
+  if (currentScreen === 'settings') {
+    return settingsReturnScreen === 'story' || settingsReturnScreen === 'chapter-replay'
+      ? BGM_KEYS.STORY
+      : BGM_KEYS.MAIN_MENU;
+  }
+
+  if (currentScreen === 'story' || currentScreen === 'chapter-replay') {
+    return BGM_KEYS.STORY;
+  }
+
+  if (currentScreen === 'challenge') {
+    return BGM_KEYS.CHALLENGE;
+  }
+
+  if (currentScreen === 'review' || currentScreen === 'writing') {
+    return BGM_KEYS.REVIEW;
+  }
+
+  return BGM_KEYS.MAIN_MENU;
+}
+
 export function App() {
   const [currentScreen, setCurrentScreen] = useState<Screen>('main-menu');
   const [challengeMode, setChallengeMode] = useState<ChallengeMode>(null);
@@ -110,7 +134,7 @@ export function App() {
   const isPackagedDesktop = isPackagedDesktopApp();
 
   // Initialize audio system
-  useAudio();
+  const { playBgm: playScreenBgm } = useAudio();
 
   // Load content
   const storyContent = useStoryContent();
@@ -252,6 +276,13 @@ export function App() {
     }
   }, [learningHistory, streakDays, completedChapters, skills, unlockedIds, unlockAchievement, addXp]);
 
+  useEffect(() => {
+    if (packagedContentFailure) return;
+    if (isLoading && currentScreen === 'main-menu') return;
+
+    playScreenBgm(resolveBgmForScreen(currentScreen, settingsReturnScreen));
+  }, [currentScreen, isLoading, packagedContentFailure, playScreenBgm, settingsReturnScreen]);
+
   const goBack = useCallback(() => {
     setCurrentScreen('main-menu');
     setChallengeMode(null);
@@ -380,14 +411,20 @@ export function App() {
       const correctIndex = 0;
       // Shuffle options and track correct index
       const indexed = options.map((opt, i) => ({ opt, isCorrect: i === correctIndex }));
-      const shuffledOptions = shuffle(indexed);
-      const newCorrectIndex = shuffledOptions.findIndex((o) => o.isCorrect);
-      const finalOptions = shuffledOptions.map((o) => o.opt);
+      const finalShuffledOptions = toFourItems(
+        shuffle(indexed),
+        { opt: entry.definitionZh, isCorrect: false },
+      );
       return {
         id: entry.id,
         prompt: entry.word,
-        options: finalOptions as unknown as readonly [string, string, string, string],
-        correctIndex: newCorrectIndex as 0 | 1 | 2 | 3,
+        options: [
+          finalShuffledOptions[0].opt,
+          finalShuffledOptions[1].opt,
+          finalShuffledOptions[2].opt,
+          finalShuffledOptions[3].opt,
+        ],
+        correctIndex: findFourItemIndex(finalShuffledOptions, (option) => option.isCorrect),
         difficulty: entry.difficulty,
         mode: 'word-to-def' as const,
       };

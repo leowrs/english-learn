@@ -11,9 +11,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { FlashCard } from '../components/common/FlashCard';
 import { ProgressBar } from '../components/ui/ProgressBar';
 import { useSrsStore } from '../stores/srsStore';
-import { usePlayerStore } from '../stores/playerStore';
 import { useSettingsStore } from '../stores/settingsStore';
-import { useQuestStore } from '../stores/questStore';
 import { calculateSm2 } from '../systems/srs/sm2';
 import { seedNewCards } from '../systems/srs/cardSeeder';
 import { playSfx } from '../systems/audio/audioManager';
@@ -21,6 +19,7 @@ import { SFX_KEYS } from '../systems/audio/audioKeys';
 import { useVocabulary } from '../hooks/useContent';
 import type { ReviewGrade } from '../types/srs';
 import { getDueCards, sortReviewQueue } from '../systems/srs/reviewQueue';
+import { useLearningProgressRecorder } from '../hooks/useLearningProgressRecorder';
 
 interface SessionSummary {
   readonly totalCards: number;
@@ -74,10 +73,7 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
     startReview,
   } = useSrsStore();
 
-  const addXp = usePlayerStore((s) => s.addXp);
-  const addSkillXp = usePlayerStore((s) => s.addSkillXp);
-  const recordLearning = usePlayerStore((s) => s.recordLearning);
-  const progressQuestByType = useQuestStore((s) => s.progressQuestByType);
+  const learningProgress = useLearningProgressRecorder();
   const dailyNewWordLimit = useSettingsStore((s) => s.dailyNewWordLimit);
   const vocabContent = useVocabulary();
 
@@ -176,26 +172,15 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
         responseTimeMs,
       });
 
-      // Award XP for correct responses
       const xp = gradeToXp(reviewGrade);
-      if (xp > 0) {
-        addXp(xp);
-        addSkillXp('lexicon', Math.ceil(xp / 2));
-      }
-
-      recordLearning({
+      learningProgress.recordLearningProgress({
         date: today,
         type: 'review',
-        correct: reviewGrade >= 3,
-        tags: [],
+        isCorrect: reviewGrade >= 3,
         difficulty: 1,
         score: xp,
+        recordPerformance: false,
       });
-
-      const questReward = progressQuestByType('review', 1);
-      if (questReward > 0) {
-        addXp(questReward);
-      }
 
       // Advance to next card or finish
       if (currentIndex + 1 < activeCards.length) {
@@ -212,10 +197,7 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
       today,
       updateCard,
       recordResult,
-      addXp,
-      addSkillXp,
-      recordLearning,
-      progressQuestByType,
+      learningProgress,
       currentIndex,
       activeCards.length,
       advanceCard,

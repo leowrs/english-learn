@@ -167,6 +167,7 @@ export function VocabularyQuiz({ question, onComplete }: VocabularyQuizProps) {
           return (
             <motion.button
               key={i}
+              data-testid="quiz-option"
               className="flex items-center gap-3 px-4 py-3 rounded-lg text-left cursor-pointer"
               style={{
                 backgroundColor: bgColor,
@@ -234,6 +235,7 @@ export function VocabularyQuiz({ question, onComplete }: VocabularyQuizProps) {
       {/* Continue button */}
       {result && (
         <motion.button
+          data-testid="quiz-continue"
           className="px-6 py-3 rounded-lg font-semibold cursor-pointer"
           style={{
             backgroundColor: 'var(--color-academy-primary)',

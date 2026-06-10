@@ -3,12 +3,20 @@
  */
 
 import type { PropsWithChildren } from 'react';
-import { describe, expect, it, vi } from 'vitest';
+import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
-import { ChallengeScreen } from '../../src/screens/ChallengeScreen';
+import { ChallengeScreen, type ChallengeScreenProps } from '../../src/screens/ChallengeScreen';
 import type { GrammarQuestion } from '../../src/data/schemas/grammarSchema';
+import type { ReadingPassage, ReadingQuestion } from '../../src/data/schemas/readingSchema';
+import { SFX_KEYS } from '../../src/systems/audio/audioKeys';
 
 const useChallengeFlowMock = vi.hoisted(() => vi.fn());
+const mockPlaySfx = vi.hoisted(() => vi.fn());
+const mockRecordPerformance = vi.hoisted(() => vi.fn());
+const mockRecordLearning = vi.hoisted(() => vi.fn());
+const mockAddXp = vi.hoisted(() => vi.fn());
+const mockAddSkillXp = vi.hoisted(() => vi.fn());
+const mockProgressQuestByType = vi.hoisted(() => vi.fn());
 
 vi.mock('framer-motion', () => ({
   motion: {
@@ -25,6 +33,27 @@ vi.mock('framer-motion', () => ({
 
 vi.mock('../../src/hooks/useChallengeFlow', () => ({
   useChallengeFlow: useChallengeFlowMock,
+}));
+
+vi.mock('../../src/systems/audio/audioManager', () => ({
+  playSfx: mockPlaySfx,
+}));
+
+vi.mock('../../src/stores/playerStore', () => ({
+  usePlayerStore: (selector: (s: Record<string, unknown>) => unknown) =>
+    selector({
+      recordPerformance: mockRecordPerformance,
+      recordLearning: mockRecordLearning,
+      addXp: mockAddXp,
+      addSkillXp: mockAddSkillXp,
+    }),
+}));
+
+vi.mock('../../src/stores/questStore', () => ({
+  useQuestStore: (selector: (s: Record<string, unknown>) => unknown) =>
+    selector({
+      progressQuestByType: mockProgressQuestByType,
+    }),
 }));
 
 vi.mock('../../src/components/challenge/ProgressHeader', () => ({
@@ -45,7 +74,11 @@ vi.mock('../../src/components/mini-games/grammar/GrammarQuiz', () => ({
 }));
 
 vi.mock('../../src/components/mini-games/reading/ReadingChallenge', () => ({
-  ReadingChallenge: () => <div>reading-challenge</div>,
+  ReadingChallenge: ({ onComplete }: { readonly onComplete: (results: readonly { readonly isCorrect: boolean; readonly score: number; readonly maxScore: number }[]) => void }) => (
+    <button onClick={() => onComplete([{ isCorrect: true, score: 10, maxScore: 10 }])}>
+      complete-reading
+    </button>
+  ),
 }));
 
 vi.mock('../../src/components/mini-games/vocabulary/VocabularyQuiz', () => ({
@@ -74,7 +107,33 @@ const grammarQuestion: GrammarQuestion = {
   tags: ['tense'],
 };
 
+const readingPassage: ReadingPassage = {
+  id: 'passage-1',
+  title: 'A Day at the Academy',
+  content: 'A diligent student entered the academy library before dawn. '.repeat(4),
+  difficulty: 3,
+  genre: 'narrative',
+  wordCount: 44,
+  source: 'manual',
+};
+
+const readingQuestion: ReadingQuestion = {
+  id: 'reading-1',
+  passageId: 'passage-1',
+  stem: 'What does the student do before dawn?',
+  options: ['Enters the library', 'Leaves the city', 'Closes the gate', 'Writes a letter'],
+  correctIndex: 0,
+  explanationEn: 'The passage says the student entered the academy library before dawn.',
+  explanationZh: '文章说学生在黎明前进入学院图书馆。',
+  questionType: 'detail',
+};
+
 describe('ChallengeScreen', () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+    mockProgressQuestByType.mockReturnValue(0);
+  });
+
   it('shows a visible back button during an active challenge session', () => {
     useChallengeFlowMock.mockReturnValue({
       currentIndex: 0,
@@ -86,17 +145,49 @@ describe('ChallengeScreen', () => {
     });
 
     const onBack = vi.fn();
-    const props = {
+    const props: ChallengeScreenProps = {
       type: 'grammar' as const,
       questions: [grammarQuestion],
       onContinue: vi.fn(),
       onBack,
-    } as unknown as Parameters<typeof ChallengeScreen>[0];
+    };
 
     render(<ChallengeScreen {...props} />);
 
     fireEvent.click(screen.getByRole('button', { name: 'Back to Menu' }));
 
     expect(onBack).toHaveBeenCalledTimes(1);
+  });
+
+  it('plays quest reward feedback after completing a reading challenge', () => {
+    mockProgressQuestByType.mockReturnValueOnce(25);
+
+    render(
+      <ChallengeScreen
+        type="reading"
+        passage={readingPassage}
+        readingQuestions={[readingQuestion]}
+        onContinue={vi.fn()}
+        onBack={vi.fn()}
+      />,
+    );
+
+    fireEvent.click(screen.getByRole('button', { name: 'complete-reading' }));
+
+    expect(mockRecordPerformance).toHaveBeenCalledWith(expect.objectContaining({
+      isCorrect: true,
+      difficulty: 3,
+    }));
+    expect(mockRecordLearning).toHaveBeenCalledWith(expect.objectContaining({
+      type: 'reading',
+      correct: true,
+      score: 10,
+    }));
+    expect(mockAddXp).toHaveBeenCalledWith(10);
+    expect(mockAddSkillXp).toHaveBeenCalledWith('reading', 5);
+    expect(mockProgressQuestByType).toHaveBeenCalledWith('reading', 1);
+    expect(mockAddXp).toHaveBeenCalledWith(25);
+    expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.QUEST_REWARD);
+    expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.CHALLENGE_COMPLETE);
   });
 });

@@ -204,6 +204,7 @@ export function GrammarQuiz({ question, onComplete }: GrammarQuizProps) {
           return (
             <motion.button
               key={index}
+              data-testid="quiz-option"
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.25, delay: index * 0.06 }}
@@ -304,6 +305,7 @@ export function GrammarQuiz({ question, onComplete }: GrammarQuizProps) {
 
             {/* Continue button */}
             <motion.button
+              data-testid="quiz-continue"
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
               className="self-end px-6 py-2 rounded-lg font-semibold text-sm cursor-pointer"

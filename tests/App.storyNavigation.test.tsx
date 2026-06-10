@@ -3,6 +3,18 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { App } from '../src/App';
 
+interface MockStorySaveSlot {
+  id: string;
+  chapterId: string;
+  chapterTitle: string;
+  currentNodeId: string;
+  previewText: string;
+  chapterNumber: number;
+  savedAt: string;
+  visitedNodes: readonly string[];
+  choicesMade: Readonly<Record<string, number>>;
+}
+
 const questStore = vi.hoisted(() => ({
   dailyQuests: [],
   setQuests: vi.fn(),
@@ -31,21 +43,11 @@ const playerStore = vi.hoisted(() => ({
 const storyStore = vi.hoisted(() => ({
   currentChapterId: '',
   currentNodeId: '',
-  visitedNodes: [],
+  visitedNodes: [] as string[],
   choicesMade: {},
   isDialogueActive: false,
-  completedChapters: [],
-  saveSlots: [] as {
-    id: string;
-    chapterId: string;
-    chapterTitle: string;
-    currentNodeId: string;
-    previewText: string;
-    chapterNumber: number;
-    savedAt: string;
-    visitedNodes: readonly string[];
-    choicesMade: Readonly<Record<string, number>>;
-  }[],
+  completedChapters: [] as string[],
+  saveSlots: [] as MockStorySaveSlot[],
   loadSaveSlot: vi.fn(),
   deleteSaveSlot: vi.fn(),
 }));
@@ -74,6 +76,21 @@ const contentHooks = vi.hoisted(() => ({
   useWritingPrompts: vi.fn(),
   useListeningQuestions: vi.fn(),
 }));
+
+const audioHooks = vi.hoisted(() => {
+  const hooks = {
+    playBgm: vi.fn(),
+    stopBgm: vi.fn(),
+    playSfx: vi.fn(),
+    useAudio: vi.fn(),
+  };
+  hooks.useAudio.mockReturnValue({
+    playBgm: hooks.playBgm,
+    stopBgm: hooks.stopBgm,
+    playSfx: hooks.playSfx,
+  });
+  return hooks;
+});
 
 vi.mock('framer-motion', () => ({
   motion: {
@@ -189,7 +206,7 @@ vi.mock('../src/screens/StatsScreen', () => ({
 }));
 
 vi.mock('../src/hooks/useAudio', () => ({
-  useAudio: vi.fn(),
+  useAudio: audioHooks.useAudio,
 }));
 
 vi.mock('../src/stores/questStore', () => ({
@@ -229,6 +246,16 @@ function buildContentState<T>(data: readonly T[]) {
 
 describe('App story navigation', () => {
   beforeEach(() => {
+    audioHooks.playBgm.mockClear();
+    audioHooks.stopBgm.mockClear();
+    audioHooks.playSfx.mockClear();
+    audioHooks.useAudio.mockClear();
+    audioHooks.useAudio.mockReturnValue({
+      playBgm: audioHooks.playBgm,
+      stopBgm: audioHooks.stopBgm,
+      playSfx: audioHooks.playSfx,
+    });
+
     storyStore.currentChapterId = '';
     storyStore.currentNodeId = '';
     storyStore.visitedNodes = [];
@@ -282,6 +309,23 @@ describe('App story navigation', () => {
 
     fireEvent.click(screen.getByRole('button', { name: 'settings-back' }));
     expect(await screen.findByText('story-screen')).toBeInTheDocument();
+  });
+
+  it('requests the matching background music as the active screen changes', async () => {
+    render(<App />);
+
+    expect(audioHooks.playBgm).toHaveBeenLastCalledWith('bgm-main-menu');
+
+    fireEvent.click(screen.getByRole('button', { name: 'open-chapters' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'start-chapter' }));
+
+    expect(await screen.findByText('story-screen')).toBeInTheDocument();
+    expect(audioHooks.playBgm).toHaveBeenLastCalledWith('bgm-story');
+
+    fireEvent.click(screen.getByRole('button', { name: 'story-save-exit' }));
+
+    expect(await screen.findByText('main-menu-screen')).toBeInTheDocument();
+    expect(audioHooks.playBgm).toHaveBeenLastCalledWith('bgm-main-menu');
   });
 
   it('offers a continue-story entry when active story progress exists', async () => {

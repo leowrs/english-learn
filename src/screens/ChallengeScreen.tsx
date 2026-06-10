@@ -19,9 +19,7 @@ import { ChallengeSummary } from '../components/challenge/ChallengeSummary';
 import { useChallengeFlow } from '../hooks/useChallengeFlow';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
-import { usePlayerStore } from '../stores/playerStore';
-import { useQuestStore } from '../stores/questStore';
-import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
+import { useLearningProgressRecorder } from '../hooks/useLearningProgressRecorder';
 import type { GrammarQuestion } from '../data/schemas/grammarSchema';
 import type { ReadingPassage, ReadingQuestion } from '../data/schemas/readingSchema';
 import type { ClozeQuestion } from '../data/schemas/clozeSchema';
@@ -183,11 +181,7 @@ function ReadingChallengeView({
   readonly onBack: () => void;
   readonly onContinue: () => void;
 }) {
-  const recordPerformance = usePlayerStore((s) => s.recordPerformance);
-  const recordLearning = usePlayerStore((s) => s.recordLearning);
-  const addXp = usePlayerStore((s) => s.addXp);
-  const addSkillXp = usePlayerStore((s) => s.addSkillXp);
-  const progressQuestByType = useQuestStore((s) => s.progressQuestByType);
+  const learningProgress = useLearningProgressRecorder();
   const [readingRecords, setReadingRecords] = useState<readonly { readonly questionIndex: number; readonly isCorrect: boolean; readonly score: number; readonly maxScore: number }[]>([]);
   const [readingSession, setReadingSession] = useState<ReadingSessionResult | null>(null);
   const [phase, setPhase] = useState<'playing' | 'summary'>('playing');
@@ -204,33 +198,18 @@ function ReadingChallengeView({
       }));
       setReadingRecords(records);
 
-      const today = new Date().toISOString().split('T')[0]!;
       for (const r of results) {
-        const perfRecord: PerformanceRecord = {
-          isCorrect: r.isCorrect,
-          difficulty: 3,
-          timestamp: Date.now(),
-        };
-        recordPerformance(perfRecord);
-        recordLearning({
-          date: today,
+        learningProgress.recordLearningProgress({
           type: 'reading',
-          correct: r.isCorrect,
-          tags: [],
-          difficulty: 3,
+          isCorrect: r.isCorrect,
           score: r.score,
+          difficulty: 3,
+          awardRewards: false,
         });
       }
 
       const totalScore = results.reduce((sum, result) => sum + result.score, 0);
-      if (totalScore > 0) {
-        addXp(totalScore);
-        addSkillXp('reading', Math.max(1, Math.ceil(totalScore / 2)));
-      }
-      const questReward = progressQuestByType('reading', 1);
-      if (questReward > 0) {
-        addXp(questReward);
-      }
+      learningProgress.awardLearningRewards({ type: 'reading', score: totalScore });
 
       const sessionResults = results.map((r, i) => ({
         isCorrect: r.isCorrect,
@@ -241,7 +220,7 @@ function ReadingChallengeView({
       playSfx(SFX_KEYS.CHALLENGE_COMPLETE);
       setPhase('summary');
     },
-    [readingQuestions, recordPerformance, recordLearning, addXp, addSkillXp, progressQuestByType],
+    [readingQuestions, learningProgress],
   );
 
   if (phase === 'summary') {

@@ -3,7 +3,6 @@ import { readFileSync } from 'fs';
 import { resolve } from 'path';
 
 const vocabDir = resolve(__dirname, '../../content/vocabulary');
-const batch40Path = resolve(vocabDir, 'tem4-core-batch40.json');
 
 interface VocabularyEntry {
   readonly id: string;

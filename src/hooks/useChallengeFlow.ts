@@ -8,10 +8,7 @@
 import { useState, useCallback, useRef } from 'react';
 import { playSfx } from '../systems/audio/audioManager';
 import { SFX_KEYS } from '../systems/audio/audioKeys';
-import { usePlayerStore, type LearningHistoryEntry } from '../stores/playerStore';
-import { useQuestStore } from '../stores/questStore';
-import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
-import type { DailyQuest, SkillDimension } from '../types/game';
+import { useLearningProgressRecorder } from './useLearningProgressRecorder';
 
 export interface QuestionRecord {
   readonly questionIndex: number;
@@ -30,24 +27,6 @@ export interface AnswerInput {
 }
 
 export type ChallengeType = 'grammar' | 'vocabulary' | 'cloze' | 'listening' | 'reading' | 'review' | 'writing';
-
-const CHALLENGE_SKILL_MAP: Partial<Record<ChallengeType, SkillDimension>> = {
-  grammar: 'grammar',
-  vocabulary: 'lexicon',
-  cloze: 'grammar',
-  listening: 'hearing',
-  reading: 'reading',
-  review: 'lexicon',
-  writing: 'expression',
-};
-
-const CHALLENGE_QUEST_MAP: Partial<Record<ChallengeType, DailyQuest['type']>> = {
-  grammar: 'grammar',
-  vocabulary: 'vocabulary',
-  cloze: 'grammar',
-  reading: 'reading',
-  review: 'review',
-};
 
 interface SessionScorer<TSession> {
   (results: readonly { readonly isCorrect: boolean; readonly difficulty: number }[]): TSession;
@@ -74,11 +53,7 @@ export function useChallengeFlow<TSession>(
   const [totalTimeMs, setTotalTimeMs] = useState(0);
   const sessionStartRef = useRef(Date.now());
 
-  const recordPerformance = usePlayerStore((s) => s.recordPerformance);
-  const recordLearning = usePlayerStore((s) => s.recordLearning);
-  const addXp = usePlayerStore((s) => s.addXp);
-  const addSkillXp = usePlayerStore((s) => s.addSkillXp);
-  const progressQuestByType = useQuestStore((s) => s.progressQuestByType);
+  const learningProgress = useLearningProgressRecorder();
 
   const handleAnswer = useCallback(
     (input: AnswerInput) => {
@@ -93,42 +68,13 @@ export function useChallengeFlow<TSession>(
       const updatedRecords = [...records, record];
       setRecords(updatedRecords);
 
-      // Record for adaptive difficulty
-      const perfRecord: PerformanceRecord = {
-        isCorrect: input.isCorrect,
-        difficulty: input.difficulty,
-        timestamp: Date.now(),
-        tags: input.tags ? [...input.tags] : [],
-      };
-      recordPerformance(perfRecord);
-
-      // Record for learning history
-      const today = new Date().toISOString().split('T')[0]!;
-      const learningEntry: LearningHistoryEntry = {
-        date: today,
+      learningProgress.recordLearningProgress({
         type: challengeType,
-        correct: input.isCorrect,
-        tags: input.tags ? [...input.tags] : [],
-        difficulty: input.difficulty,
+        isCorrect: input.isCorrect,
         score: input.score,
-      };
-      recordLearning(learningEntry);
-
-      if (input.score > 0) {
-        const skillDimension = CHALLENGE_SKILL_MAP[challengeType];
-        addXp(input.score);
-        if (skillDimension) {
-          addSkillXp(skillDimension, Math.max(1, Math.ceil(input.score / 2)));
-        }
-      }
-
-      const questType = CHALLENGE_QUEST_MAP[challengeType];
-      if (questType) {
-        const questReward = progressQuestByType(questType, 1);
-        if (questReward > 0) {
-          addXp(questReward);
-        }
-      }
+        difficulty: input.difficulty,
+        tags: input.tags,
+      });
 
       // Audio feedback
       playSfx(input.isCorrect ? SFX_KEYS.CORRECT : SFX_KEYS.INCORRECT);
@@ -153,11 +99,7 @@ export function useChallengeFlow<TSession>(
       totalQuestions,
       challengeType,
       sessionScorer,
-      recordPerformance,
-      recordLearning,
-      addXp,
-      addSkillXp,
-      progressQuestByType,
+      learningProgress,
     ],
   );
 

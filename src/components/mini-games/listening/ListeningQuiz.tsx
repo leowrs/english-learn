@@ -4,7 +4,7 @@
  * Player must identify the correct translation after hearing the sentence.
  */
 
-import { useState, useRef, useCallback, useEffect } from 'react';
+import { useState, useRef, useCallback, useEffect, useMemo } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { speak, isSupported } from '../../../systems/audio/speechService';
 import {
@@ -13,6 +13,7 @@ import {
 } from '../../../systems/scoring/listeningScorer';
 import type { ListeningQuestion } from '../../../data/schemas/listeningSchema';
 import { shuffle } from '../../../utils/shuffle';
+import { findFourItemIndex, toFourItems, type FourItems } from '../../../utils/optionTuple';
 
 export interface ListeningQuizProps {
   readonly question: ListeningQuestion;
@@ -22,20 +23,20 @@ export interface ListeningQuizProps {
 function shuffleOptions(
   correctTranslation: string,
   distractors: readonly string[],
-): readonly { readonly text: string; readonly isCorrect: boolean }[] {
+): FourItems<{ readonly text: string; readonly isCorrect: boolean }> {
   const options = [
     { text: correctTranslation, isCorrect: true },
     ...distractors.map((d) => ({ text: d, isCorrect: false })),
   ];
-  return shuffle(options);
+  return toFourItems(
+    shuffle(options),
+    { text: correctTranslation, isCorrect: false },
+  );
 }
 
 const OPTION_LABELS = ['A', 'B', 'C', 'D'] as const;
 
 export function ListeningQuiz({ question, onComplete }: ListeningQuizProps) {
-  const [options, setOptions] = useState<
-    readonly { readonly text: string; readonly isCorrect: boolean }[]
-  >([]);
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
   const [result, setResult] = useState<ListeningAnswerResult | null>(null);
   const [replaysUsed, setReplaysUsed] = useState(0);
@@ -43,6 +44,10 @@ export function ListeningQuiz({ question, onComplete }: ListeningQuizProps) {
 
   const correctIndexRef = useRef(0);
   const questionSignature = `${question.id}:${question.sentence}:${question.translation}:${question.distractors.join('|')}`;
+  const options: FourItems<{ readonly text: string; readonly isCorrect: boolean }> = useMemo(
+    () => shuffleOptions(question.translation, question.distractors),
+    [questionSignature],
+  );
 
   // Reset and shuffle when question changes
   useEffect(() => {
@@ -50,10 +55,7 @@ export function ListeningQuiz({ question, onComplete }: ListeningQuizProps) {
     setResult(null);
     setReplaysUsed(0);
     setIsPlaying(false);
-
-    const shuffled = shuffleOptions(question.translation, question.distractors);
-    setOptions(shuffled);
-    correctIndexRef.current = shuffled.findIndex((o) => o.isCorrect);
+    correctIndexRef.current = findFourItemIndex(options, (option) => option.isCorrect);
 
     // Auto-play on new question
     if (isSupported()) {
@@ -62,7 +64,7 @@ export function ListeningQuiz({ question, onComplete }: ListeningQuizProps) {
         .then(() => setIsPlaying(false))
         .catch(() => setIsPlaying(false));
     }
-  }, [questionSignature, question.sentence, question.translation, question.distractors]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [questionSignature, question.sentence, options]);
 
   const handleReplay = useCallback(() => {
     if (isPlaying || result !== null) return;
@@ -176,6 +178,7 @@ export function ListeningQuiz({ question, onComplete }: ListeningQuizProps) {
         {options.map((option, index) => (
           <motion.button
             key={`${question.id}-${index}`}
+            data-testid="quiz-option"
             onClick={() => handleSelect(index)}
             disabled={result !== null}
             className={`
@@ -221,6 +224,7 @@ export function ListeningQuiz({ question, onComplete }: ListeningQuizProps) {
               </div>
             )}
             <button
+              data-testid="quiz-continue"
               onClick={handleContinue}
               className="mt-2 px-6 py-2 rounded-lg bg-amber-800/50 text-amber-200 hover:bg-amber-700/50 transition-colors"
             >

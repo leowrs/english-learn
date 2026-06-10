@@ -5,6 +5,8 @@
 import { useState, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { speak, isSupported } from '../../systems/audio/speechService';
+import { playSfx } from '../../systems/audio/audioManager';
+import { SFX_KEYS } from '../../systems/audio/audioKeys';
 
 export interface FlashCardProps {
   readonly front: string;
@@ -27,8 +29,11 @@ export function FlashCard({
   const [isSpeaking, setIsSpeaking] = useState(false);
 
   const flip = useCallback(() => {
+    if (!isFlipped) {
+      playSfx(SFX_KEYS.CARD_REVEAL);
+    }
     setIsFlipped(true);
-  }, []);
+  }, [isFlipped]);
 
   const handleSpeak = useCallback((e: React.MouseEvent) => {
     e.stopPropagation();

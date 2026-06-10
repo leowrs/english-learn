@@ -12,6 +12,7 @@ import {
   type ClozeAnswerResult,
 } from '../../../systems/scoring/clozeScorer';
 import type { ClozeQuestion } from '../../../data/schemas/clozeSchema';
+import { findFourOptionIndex, shuffleFourOptions, toFourOptions } from '../../../utils/optionTuple';
 
 export interface ClozeQuizProps {
   readonly question: ClozeQuestion;
@@ -32,16 +33,11 @@ function buildOptions(
   answer: string,
   distractors: readonly string[],
 ): { options: readonly [string, string, string, string]; correctIndex: 0 | 1 | 2 | 3 } {
-  const all = [answer, ...distractors];
-  const shuffled = [...all];
-  for (let i = shuffled.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [shuffled[i], shuffled[j]] = [shuffled[j]!, shuffled[i]!];
-  }
-  const correctIndex = shuffled.indexOf(answer) as 0 | 1 | 2 | 3;
+  const options = toFourOptions([answer, ...distractors], answer);
+  const shuffled = shuffleFourOptions(options);
   return {
-    options: shuffled as unknown as readonly [string, string, string, string],
-    correctIndex,
+    options: shuffled,
+    correctIndex: findFourOptionIndex(shuffled, (option) => option === answer),
   };
 }
 
@@ -79,10 +75,7 @@ export function ClozeQuiz({ question, onComplete }: ClozeQuizProps) {
 
   // Build shuffled options for each blank
   const allShuffledData = useMemo<readonly BlankShuffledData[]>(() => {
-    return question.blanks.map((blank) => {
-      if (!blank) return { options: ['', '', '', ''] as unknown as readonly [string, string, string, string], correctIndex: 0 as 0 | 1 | 2 | 3 };
-      return buildOptions(blank.answer, blank.distractors);
-    });
+    return question.blanks.map((blank) => buildOptions(blank.answer, blank.distractors));
   }, [question.blanks]);
 
   const [currentBlankIndex, setCurrentBlankIndex] = useState(0);
@@ -286,6 +279,7 @@ export function ClozeQuiz({ question, onComplete }: ClozeQuizProps) {
           return (
             <motion.button
               key={i}
+              data-testid="quiz-option"
               className="flex items-center gap-3 px-4 py-3 rounded-lg text-left cursor-pointer"
               style={{
                 backgroundColor: bgColor,
@@ -362,6 +356,7 @@ export function ClozeQuiz({ question, onComplete }: ClozeQuizProps) {
       {/* Continue */}
       {finalResult && (
         <motion.button
+          data-testid="quiz-continue"
           className="px-6 py-3 rounded-lg font-semibold cursor-pointer"
           style={{
             backgroundColor: 'var(--color-academy-primary)',

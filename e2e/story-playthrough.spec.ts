@@ -1,10 +1,10 @@
 import { test, expect } from '@playwright/test';
+import { expectMainMenu, gotoMainMenu } from './helpers/mainMenu';
+import { advanceDialogue, dialogueText, enterFirstStoryChapter, expectStoryReady } from './helpers/story';
 
 test.describe('Story Playthrough', () => {
   test.beforeEach(async ({ page }) => {
-    await page.goto('/');
-    // Wait for main menu to appear
-    await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 10_000 });
+    await gotoMainMenu(page);
   });
 
   test('can navigate from main menu to chapter select', async ({ page }) => {
@@ -15,44 +15,27 @@ test.describe('Story Playthrough', () => {
   });
 
   test('can enter a story chapter and see dialogue', async ({ page }) => {
-    await page.getByText('Story Chapters').click();
-    await page.getByTestId('chapter-card').first().click();
+    await enterFirstStoryChapter(page);
 
-    await expect(page.getByTestId('dialogue-box')).toBeVisible({ timeout: 5_000 });
     await expect(page.getByTestId('dialogue-box')).toContainText(/The iron gates of the Academy|You stand before the grand gates/i);
-    await expect(page.getByTestId('story-load-error')).toHaveCount(0);
-    await expect(page.getByText('Loading chapter...')).toHaveCount(0);
   });
 
   test('can advance dialogue with Space key', async ({ page }) => {
-    await page.getByText('Story Chapters').click();
-    await page.getByTestId('chapter-card').first().click();
-    await page.waitForTimeout(1_000);
+    await enterFirstStoryChapter(page);
 
-    // Get initial text content
-    const textBefore = await page.locator('body').textContent();
+    const textBefore = await dialogueText(page).textContent();
 
-    // Press Space to advance
-    await page.keyboard.press('Space');
-    await page.waitForTimeout(500);
+    await advanceDialogue(page);
 
-    // Text should have changed (dialogue advanced)
-    const textAfter = await page.locator('body').textContent();
-    // At minimum, pressing Space should not crash the page
-    await expect(page.locator('body')).toBeVisible();
-    // The text may or may not change depending on typewriter state
-    expect(textAfter).toBeDefined();
+    await expect(dialogueText(page)).not.toContainText(textBefore ?? '');
   });
 
   test('can select a choice when presented', async ({ page }) => {
-    await page.getByText('Story Chapters').click();
-    await page.getByTestId('chapter-card').first().click();
-    await page.waitForTimeout(1_000);
+    await enterFirstStoryChapter(page);
     const choicePanel = page.getByTestId('choice-panel');
     const firstChoice = page.getByTestId('choice-option').first();
     let selectedChoice = false;
 
-    // Advance dialogue until we see choices (press Space multiple times)
     for (let i = 0; i < 20; i++) {
       if (await choicePanel.isVisible()) {
         await expect(firstChoice).toBeVisible();
@@ -60,8 +43,7 @@ test.describe('Story Playthrough', () => {
         selectedChoice = true;
         break;
       }
-      await page.keyboard.press('Space');
-      await page.waitForTimeout(300);
+      await advanceDialogue(page);
     }
 
     expect(selectedChoice).toBe(true);
@@ -69,15 +51,11 @@ test.describe('Story Playthrough', () => {
   });
 
   test('can return to menu with Escape', async ({ page }) => {
-    await page.getByText('Story Chapters').click();
-    await page.getByTestId('chapter-card').first().click();
-    await page.waitForTimeout(1_000);
+    await enterFirstStoryChapter(page);
 
-    // Press Escape to return
     await page.keyboard.press('Escape');
 
-    // Should be back at main menu
-    await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 5_000 });
+    await expectMainMenu(page);
   });
 
   test('can open settings from story mode and return to the same story', async ({ page }) => {
@@ -94,7 +72,7 @@ test.describe('Story Playthrough', () => {
     await expect(page.getByRole('heading', { name: 'Settings' })).toBeVisible({ timeout: 5_000 });
 
     await page.getByRole('button', { name: /Back to Menu/i }).click();
-    await expect(dialogueBox).toBeVisible({ timeout: 5_000 });
+    await expectStoryReady(page);
     await dialogueBox.click();
     await expect(dialogueText).toContainText(storyText ?? '');
   });
@@ -117,7 +95,7 @@ test.describe('Story Playthrough', () => {
     expect(resumedText).not.toBe(initialText);
 
     await page.getByRole('button', { name: 'Save & Exit' }).click();
-    await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 5_000 });
+    await expectMainMenu(page);
 
     await page.getByText('Story Chapters').click();
     await page.getByRole('button', { name: 'Continue Story' }).click();
@@ -145,7 +123,7 @@ test.describe('Story Playthrough', () => {
     await page.getByRole('button', { name: 'Save Slot' }).click();
     await page.getByRole('button', { name: /Save to Slot 1/i }).click();
     await page.getByRole('button', { name: 'Save & Exit' }).click();
-    await expect(page.getByText("The Word Keeper's Chronicle")).toBeVisible({ timeout: 5_000 });
+    await expectMainMenu(page);
 
     await page.getByText('Story Chapters').click();
     await page.getByRole('button', { name: /Load Slot 1/i }).click();

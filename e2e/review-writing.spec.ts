@@ -1,11 +1,5 @@
-import { expect, test, type Page } from '@playwright/test';
-
-async function goToMainMenu(page: Page) {
-  await page.goto('/');
-  await expect(
-    page.getByRole('heading', { name: /The Word Keeper's Chronicle/i }),
-  ).toBeVisible({ timeout: 10_000 });
-}
+import { expect, test } from '@playwright/test';
+import { expectMainMenu, gotoMainMenu } from './helpers/mainMenu';
 
 test.describe('Review and Writing', () => {
   test('shows review empty state and returns to the menu with Escape', async ({ page }) => {
@@ -17,7 +11,7 @@ test.describe('Review and Writing', () => {
       });
     });
 
-    await goToMainMenu(page);
+    await gotoMainMenu(page);
     await page.getByRole('button', { name: /Morning Meditation/i }).click();
 
     await expect(page.getByRole('heading', { name: /Morning Meditation/i })).toBeVisible();
@@ -25,11 +19,11 @@ test.describe('Review and Writing', () => {
     await expect(page.getByRole('button', { name: /Back to Menu/i })).toBeVisible();
 
     await page.keyboard.press('Escape');
-    await expect(page.getByRole('heading', { name: /The Word Keeper's Chronicle/i })).toBeVisible();
+    await expectMainMenu(page);
   });
 
   test('updates the Morning Meditation due count immediately after a review answer', async ({ page }) => {
-    await goToMainMenu(page);
+    await gotoMainMenu(page);
     await expect(page.getByText('All caught up!')).toBeVisible();
 
     await page.getByRole('button', { name: /Morning Meditation/i }).click();
@@ -39,12 +33,12 @@ test.describe('Review and Writing', () => {
     await page.getByRole('button', { name: /Good/i }).click();
 
     await page.keyboard.press('Escape');
-    await expect(page.getByRole('heading', { name: /The Word Keeper's Chronicle/i })).toBeVisible();
+    await expectMainMenu(page);
     await expect(page.getByText('19 cards due')).toBeVisible();
   });
 
   test('loads a writing prompt, submits with Ctrl+Enter, and returns with Escape', async ({ page }) => {
-    await goToMainMenu(page);
+    await gotoMainMenu(page);
     await page.getByRole('button', { name: /Writing Workshop/i }).click();
 
     await expect(page.getByText(/Writing Workshop/i)).toBeVisible();
@@ -59,6 +53,6 @@ test.describe('Review and Writing', () => {
     await expect(page.getByText(/Reference Answer:/i)).toBeVisible();
 
     await page.keyboard.press('Escape');
-    await expect(page.getByRole('heading', { name: /The Word Keeper's Chronicle/i })).toBeVisible();
+    await expectMainMenu(page);
   });
 });

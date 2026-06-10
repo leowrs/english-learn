@@ -120,9 +120,9 @@ describe('usePlayerStore', () => {
     const state = usePlayerStore.getState();
     expect(state.recentPerformance).toHaveLength(100);
     expect(state.recentPerformance[0]?.timestamp).toBe(5);
-    expect(state.recentPerformance.at(-1)?.timestamp).toBe(104);
+    expect(state.recentPerformance[state.recentPerformance.length - 1]?.timestamp).toBe(104);
     expect(state.learningHistory).toHaveLength(500);
     expect(state.learningHistory[0]?.score).toBe(5);
-    expect(state.learningHistory.at(-1)?.score).toBe(504);
+    expect(state.learningHistory[state.learningHistory.length - 1]?.score).toBe(504);
   });
 });

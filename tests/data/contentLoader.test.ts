@@ -190,7 +190,8 @@ describe('loadVocabulary', () => {
   });
 
   it('rejects entry with wrong type for difficulty', () => {
-    const entry = { ...validVocabularyEntry(), difficulty: 'hard' as unknown as number };
+    const entry = JSON.parse(JSON.stringify(validVocabularyEntry())) as Record<string, unknown>;
+    entry.difficulty = 'hard';
     const { items, errors } = loadVocabulary(JSON.stringify([entry]));
     expect(items).toHaveLength(0);
     expect(errors).toHaveLength(1);

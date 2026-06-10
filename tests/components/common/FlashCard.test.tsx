@@ -6,8 +6,10 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import type { PropsWithChildren } from 'react';
 import { FlashCard } from '../../../src/components/common/FlashCard';
+import { SFX_KEYS } from '../../../src/systems/audio/audioKeys';
 
-const { mockSpeak, mockIsSupported } = vi.hoisted(() => ({
+const { mockPlaySfx, mockSpeak, mockIsSupported } = vi.hoisted(() => ({
+  mockPlaySfx: vi.fn(),
   mockSpeak: vi.fn(),
   mockIsSupported: vi.fn(),
 }));
@@ -28,6 +30,10 @@ vi.mock('framer-motion', () => ({
 vi.mock('../../../src/systems/audio/speechService', () => ({
   speak: mockSpeak,
   isSupported: mockIsSupported,
+}));
+
+vi.mock('../../../src/systems/audio/audioManager', () => ({
+  playSfx: mockPlaySfx,
 }));
 
 describe('FlashCard', () => {
@@ -56,6 +62,7 @@ describe('FlashCard', () => {
 
     fireEvent.click(screen.getByRole('button', { name: /important/i }));
 
+    expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.CARD_REVEAL);
     expect(screen.getByText('/ɪmˈpɔːrtənt/')).toBeInTheDocument();
     expect(screen.getByText('重要的')).toBeInTheDocument();
     expect(screen.getByText('adj.')).toBeInTheDocument();

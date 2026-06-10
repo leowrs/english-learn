@@ -13,8 +13,7 @@ import {
   type WritingAnswerResult,
 } from '../systems/scoring/writingScorer';
 import type { WritingPrompt } from '../data/schemas/writingSchema';
-import { usePlayerStore, type LearningHistoryEntry } from '../stores/playerStore';
-import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
+import { useLearningProgressRecorder } from '../hooks/useLearningProgressRecorder';
 
 export interface WritingScreenProps {
   readonly prompts: readonly WritingPrompt[];
@@ -27,10 +26,7 @@ export function WritingScreen({ prompts, onBack }: WritingScreenProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [results, setResults] = useState<readonly WritingAnswerResult[]>([]);
   const [phase, setPhase] = useState<Phase>('playing');
-  const addXp = usePlayerStore((s) => s.addXp);
-  const addSkillXp = usePlayerStore((s) => s.addSkillXp);
-  const recordPerformance = usePlayerStore((s) => s.recordPerformance);
-  const recordLearning = usePlayerStore((s) => s.recordLearning);
+  const learningProgress = useLearningProgressRecorder({ enableQuestProgress: false });
 
   // Escape key to go back
   useEffect(() => {
@@ -54,29 +50,13 @@ export function WritingScreen({ prompts, onBack }: WritingScreenProps) {
       setResults(updatedResults);
 
       const isCorrect = result.score > 0;
-      const performanceRecord: PerformanceRecord = {
-        isCorrect,
-        difficulty: currentPrompt.difficulty,
-        timestamp: Date.now(),
-        tags: [...currentPrompt.tags],
-      };
-      recordPerformance(performanceRecord);
-
-      const today = new Date().toISOString().split('T')[0]!;
-      const learningEntry: LearningHistoryEntry = {
-        date: today,
+      learningProgress.recordLearningProgress({
         type: 'writing',
-        correct: isCorrect,
-        tags: [...currentPrompt.tags],
-        difficulty: currentPrompt.difficulty,
+        isCorrect,
         score: result.score,
-      };
-      recordLearning(learningEntry);
-
-      if (result.score > 0) {
-        addXp(result.score);
-        addSkillXp('expression', Math.max(1, Math.ceil(result.score / 2)));
-      }
+        difficulty: currentPrompt.difficulty,
+        tags: currentPrompt.tags,
+      });
 
       if (result.score > 0) {
         playSfx(SFX_KEYS.CORRECT);
@@ -91,7 +71,7 @@ export function WritingScreen({ prompts, onBack }: WritingScreenProps) {
         setCurrentIndex((prev) => prev + 1);
       }
     },
-    [addSkillXp, addXp, currentIndex, prompts, recordLearning, recordPerformance, results],
+    [currentIndex, learningProgress, prompts, results],
   );
 
   const session = useMemo(

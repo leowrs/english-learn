@@ -26,6 +26,7 @@ import { useGrammarQuestions, useVocabulary, useClozeQuestions, useListeningQues
 import { GrammarQuiz } from '../components/mini-games/grammar/GrammarQuiz';
 import { VocabularyQuiz, type VocabQuizQuestion } from '../components/mini-games/vocabulary/VocabularyQuiz';
 import { shuffle } from '../utils/shuffle';
+import { findFourItemIndex, toFourItems } from '../utils/optionTuple';
 import { ClozeQuiz } from '../components/mini-games/cloze/ClozeQuiz';
 import { ListeningQuiz } from '../components/mini-games/listening/ListeningQuiz';
 import { ReadingChallenge } from '../components/mini-games/reading/ReadingChallenge';
@@ -35,9 +36,9 @@ import type { ClozeAnswerResult } from '../systems/scoring/clozeScorer';
 import type { ListeningAnswerResult } from '../systems/scoring/listeningScorer';
 import type { ReadingAnswerResult } from '../systems/scoring/readingScorer';
 import type { ChapterData, Character, StoryState } from '../types/story';
-import type { SkillDimension, SkillProfile } from '../types/game';
-import { usePlayerStore, type LearningHistoryEntry } from '../stores/playerStore';
-import type { PerformanceRecord } from '../systems/adaptive/difficultyEngine';
+import type { SkillProfile } from '../types/game';
+import { usePlayerStore } from '../stores/playerStore';
+import { useLearningProgressRecorder } from '../hooks/useLearningProgressRecorder';
 
 export interface StoryScreenProps {
   readonly chapter: ChapterData;
@@ -112,21 +113,6 @@ function resolveBackground(
   return background;
 }
 
-const STORY_CHALLENGE_SKILL_MAP: Record<'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening', SkillDimension> = {
-  grammar: 'grammar',
-  reading: 'reading',
-  vocabulary: 'lexicon',
-  cloze: 'grammar',
-  listening: 'hearing',
-};
-
-const STORY_CHALLENGE_QUEST_MAP: Partial<Record<'grammar' | 'reading' | 'vocabulary' | 'cloze' | 'listening', 'grammar' | 'reading' | 'vocabulary'>> = {
-  grammar: 'grammar',
-  reading: 'reading',
-  vocabulary: 'vocabulary',
-  cloze: 'grammar',
-};
-
 export function StoryScreen({
   chapter,
   characters,
@@ -140,9 +126,7 @@ export function StoryScreen({
   const storyStore = useStoryStore();
   const challengeSession = useChallengeSession();
   const addXp = usePlayerStore((s) => s.addXp);
-  const addSkillXp = usePlayerStore((s) => s.addSkillXp);
-  const recordPerformance = usePlayerStore((s) => s.recordPerformance);
-  const recordLearning = usePlayerStore((s) => s.recordLearning);
+  const learningProgress = useLearningProgressRecorder();
   const captureVocabulary = useSrsStore((s) => s.captureVocabulary);
   const progressQuestByType = useQuestStore((s) => s.progressQuestByType);
   const grammarContent = useGrammarQuestions();
@@ -248,38 +232,14 @@ export function StoryScreen({
     readonly difficulty: number;
     readonly tags?: readonly string[];
   }) => {
-    const performanceRecord: PerformanceRecord = {
-      isCorrect,
-      difficulty,
-      timestamp: Date.now(),
-      tags: [...tags],
-    };
-    recordPerformance(performanceRecord);
-
-    const today = new Date().toISOString().split('T')[0]!;
-    const learningEntry: LearningHistoryEntry = {
-      date: today,
+    learningProgress.recordLearningProgress({
       type,
-      correct: isCorrect,
-      tags: [...tags],
-      difficulty,
+      isCorrect,
       score,
-    };
-    recordLearning(learningEntry);
-
-    if (score > 0) {
-      addXp(score);
-      addSkillXp(STORY_CHALLENGE_SKILL_MAP[type], Math.max(1, Math.ceil(score / 2)));
-    }
-
-    const questType = STORY_CHALLENGE_QUEST_MAP[type];
-    if (questType) {
-      const questReward = progressQuestByType(questType, 1);
-      if (questReward > 0) {
-        addXp(questReward);
-      }
-    }
-  }, [addSkillXp, addXp, recordLearning, recordPerformance, progressQuestByType]);
+      difficulty,
+      tags,
+    });
+  }, [learningProgress]);
 
   // Update background when node changes
   useEffect(() => {
@@ -354,6 +314,7 @@ export function StoryScreen({
       const questReward = progressQuestByType('story', 1);
       if (questReward > 0) {
         addXp(questReward);
+        playSfx(SFX_KEYS.QUEST_REWARD);
       }
       return;
     }
@@ -436,13 +397,20 @@ export function StoryScreen({
       const shuffledOthers = shuffle(others).slice(0, 3);
       const options = [entry.definitionZh, ...shuffledOthers.map((o) => o.definitionZh)];
       const indexed = options.map((opt, i) => ({ opt, isCorrect: i === 0 }));
-      const shuffledOptions = shuffle(indexed);
-      const finalOptions = shuffledOptions.map((o) => o.opt);
+      const shuffledOptions = toFourItems(
+        shuffle(indexed),
+        { opt: entry.definitionZh, isCorrect: false },
+      );
       return {
         id: entry.id,
         prompt: entry.word,
-        options: finalOptions as unknown as readonly [string, string, string, string],
-        correctIndex: shuffledOptions.findIndex((o) => o.isCorrect) as 0 | 1 | 2 | 3,
+        options: [
+          shuffledOptions[0].opt,
+          shuffledOptions[1].opt,
+          shuffledOptions[2].opt,
+          shuffledOptions[3].opt,
+        ],
+        correctIndex: findFourItemIndex(shuffledOptions, (option) => option.isCorrect),
         difficulty: entry.difficulty,
         mode: 'word-to-def' as const,
       };
@@ -571,6 +539,7 @@ export function StoryScreen({
       chapterTitle: chapter.title,
       previewText: currentNode?.text ?? '',
     });
+    playSfx(SFX_KEYS.SAVE_SLOT);
     setIsSavePanelOpen(false);
   }, [chapter.number, chapter.title, currentNode?.text, currentResult, storyStore]);
 

@@ -5,10 +5,13 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderHook, act } from '@testing-library/react';
 import { useChallengeFlow } from '../../src/hooks/useChallengeFlow';
+import { SFX_KEYS } from '../../src/systems/audio/audioKeys';
 
 // Mock audio manager
+const mockPlaySfx = vi.hoisted(() => vi.fn());
+
 vi.mock('../../src/systems/audio/audioManager', () => ({
-  playSfx: vi.fn(),
+  playSfx: mockPlaySfx,
 }));
 
 // Mock playerStore
@@ -178,6 +181,7 @@ describe('useChallengeFlow', () => {
     expect(mockAddSkillXp).toHaveBeenCalledWith('grammar', 5);
     expect(mockProgressQuestByType).toHaveBeenCalledWith('grammar', 1);
     expect(mockAddXp).toHaveBeenCalledWith(35);
+    expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.QUEST_REWARD);
   });
 
   it('computes totalTimeMs on completion', () => {

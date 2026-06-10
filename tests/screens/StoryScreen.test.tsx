@@ -10,6 +10,7 @@ import type { ChapterData, Character } from '../../src/types/story';
 import type { SkillProfile } from '../../src/types/game';
 import type { GrammarQuestion } from '../../src/data/schemas/grammarSchema';
 import type { VocabularyEntry } from '../../src/types/content';
+import { SFX_KEYS } from '../../src/systems/audio/audioKeys';
 
 type MockChallengeSessionState =
   | { readonly phase: 'idle' }
@@ -30,9 +31,15 @@ const playerStore = vi.hoisted(() => ({
   recordLearning: vi.fn(),
 }));
 
+const questStore = vi.hoisted(() => ({
+  progressQuestByType: vi.fn(),
+}));
+
 const srsStore = vi.hoisted(() => ({
   captureVocabulary: vi.fn(),
 }));
+
+const mockPlaySfx = vi.hoisted(() => vi.fn());
 
 const grammarContentState = vi.hoisted(() => ({
   data: [] as readonly GrammarQuestion[],
@@ -160,7 +167,7 @@ vi.mock('../../src/hooks/useContent', () => ({
 }));
 
 vi.mock('../../src/systems/audio/audioManager', () => ({
-  playSfx: vi.fn(),
+  playSfx: mockPlaySfx,
 }));
 
 vi.mock('../../src/stores/playerStore', () => ({
@@ -169,6 +176,10 @@ vi.mock('../../src/stores/playerStore', () => ({
 
 vi.mock('../../src/stores/srsStore', () => ({
   useSrsStore: (selector?: (state: typeof srsStore) => unknown) => (selector ? selector(srsStore) : srsStore),
+}));
+
+vi.mock('../../src/stores/questStore', () => ({
+  useQuestStore: (selector?: (state: typeof questStore) => unknown) => (selector ? selector(questStore) : questStore),
 }));
 
 const skills: SkillProfile = {
@@ -396,6 +407,8 @@ describe('StoryScreen', () => {
       challengeSession.session = { phase: 'idle' };
     });
     vocabularyContentState.data = [];
+    questStore.progressQuestByType.mockReset();
+    questStore.progressQuestByType.mockReturnValue(0);
     grammarContentState.data = [
       {
         id: 'grammar-1',
@@ -554,6 +567,8 @@ describe('StoryScreen', () => {
   });
 
   it('records inline grammar challenge progress and rewards when completed', () => {
+    questStore.progressQuestByType.mockReturnValueOnce(20);
+
     render(
       <StoryScreen
         chapter={grammarChallengeChapter}
@@ -580,7 +595,10 @@ describe('StoryScreen', () => {
       tags: ['syntax'],
     }));
     expect(playerStore.addXp).toHaveBeenCalledWith(12);
+    expect(playerStore.addXp).toHaveBeenCalledWith(20);
     expect(playerStore.addSkillXp).toHaveBeenCalledWith('grammar', 6);
+    expect(questStore.progressQuestByType).toHaveBeenCalledWith('grammar', 1);
+    expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.QUEST_REWARD);
   });
 
   it('captures vocabulary challenge words into the SRS queue when story challenge starts', () => {
@@ -680,6 +698,7 @@ describe('StoryScreen', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Save Slot' }));
     fireEvent.click(screen.getByRole('button', { name: /Save to Slot 1/i }));
 
+    expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.SAVE_SLOT);
     expect(useStoryStore.getState().saveSlots).toEqual([
       expect.objectContaining({
         id: 'slot-1',
