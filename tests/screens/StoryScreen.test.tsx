@@ -580,7 +580,9 @@ describe('StoryScreen', () => {
     );
 
     fireEvent.click(screen.getByRole('button', { name: 'advance-dialogue' }));
-    fireEvent.click(screen.getByRole('button', { name: 'answer-grammar' }));
+    const answerButton = screen.getByRole('button', { name: 'answer-grammar' });
+    fireEvent.click(answerButton);
+    fireEvent.click(answerButton);
 
     expect(playerStore.recordPerformance).toHaveBeenCalledWith(expect.objectContaining({
       isCorrect: true,
@@ -598,6 +600,7 @@ describe('StoryScreen', () => {
     expect(playerStore.addXp).toHaveBeenCalledWith(20);
     expect(playerStore.addSkillXp).toHaveBeenCalledWith('grammar', 6);
     expect(questStore.progressQuestByType).toHaveBeenCalledWith('grammar', 1);
+    expect(playerStore.recordLearning).toHaveBeenCalledTimes(1);
     expect(mockPlaySfx).toHaveBeenCalledWith(SFX_KEYS.QUEST_REWARD);
   });
 
@@ -743,6 +746,9 @@ describe('StoryScreen', () => {
         label: 'Completion Chapter',
       },
     );
+
+    fireEvent.keyDown(window, { key: 'Escape' });
+    expect(useStoryStore.getState().isDialogueActive).toBe(false);
 
     fireEvent.click(screen.getByRole('button', { name: 'Return to Menu' }));
 

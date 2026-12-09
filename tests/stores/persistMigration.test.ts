@@ -220,6 +220,22 @@ describe('persisted store migrations', () => {
     expect(persisted.version).toBe(2);
   });
 
+  it('hydrates a real story store from its last valid backup after corruption', async () => {
+    useStoryStore.getState().startChapter('chapter-01', 'start');
+    useStoryStore.getState().advanceToNode('middle');
+    localStorage.setItem('wkc-story-store', '{corrupted primary');
+
+    await rehydrate(useStoryStore);
+
+    expect(useStoryStore.getState()).toMatchObject({
+      currentChapterId: 'chapter-01',
+      currentNodeId: 'start',
+      visitedNodes: ['start'],
+      isDialogueActive: true,
+    });
+    expect(() => JSON.parse(localStorage.getItem('wkc-story-store') ?? '')).not.toThrow();
+  });
+
   it('migrates settings to valid in-range values', async () => {
     writeLegacyStorageValue('wkc-settings-store', {
       musicVolume: 1.5,

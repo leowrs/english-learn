@@ -16,6 +16,7 @@ export interface AchievementDef {
 export interface AchievementCheckStats {
   readonly totalAnswered: number;
   readonly totalCorrect: number;
+  readonly maxCorrectStreak: number;
   readonly streakDays: number;
   readonly completedChapters: readonly string[];
   readonly skillLevels: Readonly<Record<string, number>>;
@@ -197,6 +198,6 @@ export const ACHIEVEMENTS: readonly AchievementDef[] = [
     description: 'Achieve 100% accuracy in at least 10 consecutive answers',
     category: 'mastery',
     xpReward: 120,
-    condition: (s) => s.totalCorrect >= 10 && s.totalAnswered >= 10 && s.totalCorrect === s.totalAnswered,
+    condition: (s) => s.maxCorrectStreak >= 10,
   },
 ];

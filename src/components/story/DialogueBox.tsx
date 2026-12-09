@@ -3,6 +3,7 @@
  * Shows character name, typewriter text effect, and click-to-advance.
  */
 
+import { useCallback, useEffect } from 'react';
 import { useTypewriter } from '../../hooks/useTypewriter';
 
 export interface DialogueBoxProps {
@@ -28,13 +29,33 @@ export function DialogueBox({
     onComplete: onTextComplete,
   });
 
-  const handleClick = () => {
+  const handleClick = useCallback(() => {
     if (!isComplete) {
       skip();
     } else {
       onAdvance();
     }
-  };
+  }, [isComplete, onAdvance, skip]);
+
+  useEffect(() => {
+    const handleGlobalKeyDown = (event: KeyboardEvent) => {
+      if (event.repeat || (event.key !== 'Enter' && event.key !== ' ')) {
+        return;
+      }
+      if (
+        event.target instanceof HTMLElement
+        && event.target.closest('button, input, textarea, select, a')
+      ) {
+        return;
+      }
+
+      event.preventDefault();
+      handleClick();
+    };
+
+    window.addEventListener('keydown', handleGlobalKeyDown);
+    return () => window.removeEventListener('keydown', handleGlobalKeyDown);
+  }, [handleClick]);
 
   return (
     <div
@@ -44,7 +65,9 @@ export function DialogueBox({
       role="button"
       tabIndex={0}
       onKeyDown={(e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
+        if (!e.repeat && (e.key === 'Enter' || e.key === ' ')) {
+          e.preventDefault();
+          e.stopPropagation();
           handleClick();
         }
       }}

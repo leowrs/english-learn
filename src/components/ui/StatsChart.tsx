@@ -4,6 +4,7 @@
  */
 
 import { useMemo } from 'react';
+import { getLocalDateKey } from '../../utils/localDate';
 
 /* ---------- Bar Chart ---------- */
 
@@ -134,6 +135,8 @@ interface ActivityCalendarProps {
   /** Map of date string (YYYY-MM-DD) to activity count. */
   readonly activityMap: ReadonlyMap<string, number>;
   readonly weeks?: number;
+  /** Changes when the local calendar day rolls over, forcing a fresh range. */
+  readonly todayKey?: string;
 }
 
 const CELL_SIZE = 12;
@@ -156,7 +159,7 @@ function getHeatColor(count: number, maxCount: number): string {
   return HEAT_COLORS[1];
 }
 
-export function ActivityCalendar({ activityMap, weeks = 12 }: ActivityCalendarProps) {
+export function ActivityCalendar({ activityMap, weeks = 12, todayKey }: ActivityCalendarProps) {
   const calendarData = useMemo(() => {
     const today = new Date();
     const totalDays = weeks * 7;
@@ -174,7 +177,7 @@ export function ActivityCalendar({ activityMap, weeks = 12 }: ActivityCalendarPr
     let col = 0;
 
     while (currentDate <= today) {
-      const dateStr = currentDate.toISOString().split('T')[0]!;
+      const dateStr = getLocalDateKey(currentDate);
       const row = currentDate.getDay();
       days.push({
         date: dateStr,
@@ -189,7 +192,7 @@ export function ActivityCalendar({ activityMap, weeks = 12 }: ActivityCalendarPr
     }
 
     return { days, maxCount, totalCols: col + 1 };
-  }, [activityMap, weeks]);
+  }, [activityMap, todayKey, weeks]);
 
   const svgWidth = calendarData.totalCols * (CELL_SIZE + CELL_GAP) + CELL_GAP;
   const svgHeight = 7 * (CELL_SIZE + CELL_GAP) + CELL_GAP;

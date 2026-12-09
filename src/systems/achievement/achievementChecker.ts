@@ -33,6 +33,18 @@ function normalizeCompletedChapters(completedChapters: readonly string[]): reado
   ));
 }
 
+function calculateMaxCorrectStreak(history: readonly { readonly correct: boolean }[]): number {
+  let currentStreak = 0;
+  let maxStreak = 0;
+
+  for (const entry of history) {
+    currentStreak = entry.correct ? currentStreak + 1 : 0;
+    maxStreak = Math.max(maxStreak, currentStreak);
+  }
+
+  return maxStreak;
+}
+
 /**
  * Check which new achievements have been unlocked.
  * Returns only newly unlocked achievements (not previously in unlockedIds).
@@ -65,6 +77,7 @@ export function buildAchievementStats(params: {
   return {
     totalAnswered: learningHistory.length,
     totalCorrect: learningHistory.filter((e) => e.correct).length,
+    maxCorrectStreak: calculateMaxCorrectStreak(learningHistory),
     streakDays: normalizeNonNegativeInteger(streakDays),
     completedChapters: normalizeCompletedChapters(completedChapters),
     skillLevels: normalizeSkillLevels(skillLevels),

@@ -14,6 +14,7 @@ function makeStats(overrides: Partial<AchievementCheckStats> = {}): AchievementC
   return {
     totalAnswered: 0,
     totalCorrect: 0,
+    maxCorrectStreak: 0,
     streakDays: 0,
     completedChapters: [],
     skillLevels: { hearing: 1, reading: 1, grammar: 1, lexicon: 1, expression: 1, synthesis: 1 },
@@ -173,6 +174,20 @@ describe('buildAchievementStats', () => {
     const unlocked = checkNewAchievements(stats, []);
     expect(unlocked.find((achievement) => achievement.id === 'chapter-1-complete')).toBeDefined();
     expect(unlocked.find((achievement) => achievement.id === 'chapter-2-complete')).toBeDefined();
+  });
+
+  it('unlocks a perfect round after ten consecutive correct answers following a mistake', () => {
+    const stats = buildAchievementStats({
+      learningHistory: [
+        { type: 'grammar', correct: false },
+        ...Array.from({ length: 10 }, () => ({ type: 'grammar', correct: true })),
+      ],
+      streakDays: 0,
+      completedChapters: [],
+      skillLevels: {},
+    });
+
+    expect(checkNewAchievements(stats, []).some((achievement) => achievement.id === 'perfect-accuracy')).toBe(true);
   });
 });
 

@@ -374,6 +374,36 @@ describe('ReviewScreen', () => {
     });
   });
 
+  it('marks a repeatedly failed card as a leech', () => {
+    const card = { ...makeCard('card-1', 'alpha', '首字母'), leechCount: 4 };
+    const store = useSrsStore.getState();
+    store.setCards([card]);
+    store.startReview([card]);
+
+    render(<ReviewScreen onBack={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: 'Again' }));
+
+    expect(useSrsStore.getState().cards[0]).toMatchObject({
+      leechCount: 5,
+      isLeech: true,
+    });
+  });
+
+  it('ignores repeated ratings emitted for the same active card', () => {
+    const card = makeCard('card-1', 'alpha', '首字母');
+    const store = useSrsStore.getState();
+    store.setCards([card]);
+    store.startReview([card]);
+
+    render(<ReviewScreen onBack={vi.fn()} />);
+    const goodButton = screen.getByRole('button', { name: 'Good' });
+    fireEvent.click(goodButton);
+    fireEvent.click(goodButton);
+
+    expect(useSrsStore.getState().sessionResults).toHaveLength(1);
+    expect(playerStore.recordLearning).toHaveBeenCalledTimes(1);
+  });
+
   it('renders a visible back button during an active review session', () => {
     const onBack = vi.fn();
     const card = makeCard('card-1', 'alpha', '首字母');

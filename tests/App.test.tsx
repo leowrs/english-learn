@@ -27,6 +27,7 @@ const playerStore = vi.hoisted(() => ({
   recentPerformance: [],
   learningHistory: [],
   addXp: vi.fn(),
+  updateStreak: vi.fn(),
 }));
 
 const storyStore = vi.hoisted(() => ({
@@ -40,6 +41,7 @@ const storyStore = vi.hoisted(() => ({
 
 const srsStore = vi.hoisted(() => ({
   stats: { dueToday: 0 },
+  refreshStats: vi.fn(),
 }));
 
 const settingsStore = vi.hoisted(() => ({
@@ -217,7 +219,7 @@ describe('App daily quest initialization', () => {
   beforeEach(() => {
     delete window.electronAPI;
     vi.useFakeTimers();
-    vi.setSystemTime(new Date('2026-04-25T04:00:00.000Z'));
+    vi.setSystemTime(new Date(2026, 3, 25, 0, 30, 0));
     questStore.dailyQuests = [
       {
         id: 'quest-story-2026-04-24',
@@ -261,5 +263,17 @@ describe('App daily quest initialization', () => {
         }),
       ]),
     );
+  });
+
+  it('checks in again when a persisted checked-in flag belongs to yesterday', () => {
+    questStore.todayCheckedIn = true;
+    questStore.lastCheckInDate = '2026-04-24';
+    questStore.streakDays = 4;
+
+    render(<App />);
+
+    expect(questStore.checkIn).toHaveBeenCalledWith('2026-04-25');
+    expect(questStore.setStreak).toHaveBeenCalledWith(5);
+    expect(playerStore.updateStreak).toHaveBeenCalledWith(5);
   });
 });

@@ -142,4 +142,18 @@ describe('FlashCard', () => {
 
     expect(onRate).toHaveBeenCalledWith(3);
   });
+
+  it('ignores repeated rating clicks for the same card', () => {
+    const onRate = vi.fn();
+
+    render(<FlashCard front="important" back="重要的" onRate={onRate} />);
+
+    fireEvent.click(screen.getByRole('button', { name: /important/i }));
+    const goodButton = screen.getByRole('button', { name: 'Good' });
+    fireEvent.click(goodButton);
+    fireEvent.click(goodButton);
+
+    expect(onRate).toHaveBeenCalledTimes(1);
+    expect(goodButton).toBeDisabled();
+  });
 });

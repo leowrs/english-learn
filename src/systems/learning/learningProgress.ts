@@ -1,5 +1,6 @@
 import type { PerformanceRecord } from '../adaptive/difficultyEngine';
 import type { DailyQuest, SkillDimension } from '../../types/game';
+import { getLocalDateKey } from '../../utils/localDate';
 
 export type LearningEventType =
   | 'grammar'
@@ -78,10 +79,6 @@ const LEARNING_QUEST_MAP: Readonly<Partial<Record<LearningEventType, DailyQuest[
   review: 'review',
 };
 
-function getTodayIsoDate(): string {
-  return new Date().toISOString().split('T')[0]!;
-}
-
 function calculateSkillXp(score: number): number {
   return Math.max(1, Math.ceil(score / 2));
 }
@@ -141,7 +138,7 @@ export function recordLearningProgress(
   }
 
   const learningEntry: LearningProgressEntry = {
-    date: input.date ?? getTodayIsoDate(),
+    date: input.date ?? getLocalDateKey(),
     type: input.type,
     correct: input.isCorrect,
     tags: [...tags],

@@ -4,14 +4,11 @@
  */
 
 import type { SrsCard, SrsCardSourceContext, SrsSeedEntry } from '../../types/srs';
+import { getLocalDateKey } from '../../utils/localDate';
 
 interface CreateSrsCardOptions {
   readonly today?: string;
   readonly sourceContext?: SrsCardSourceContext;
-}
-
-function getToday(): string {
-  return new Date().toISOString().split('T')[0]!;
 }
 
 function normalizeDifficultyForSort(difficulty: number): number {
@@ -63,7 +60,7 @@ export function seedNewCards(
   existingIds: ReadonlySet<string>,
   limit: number,
 ): readonly SrsCard[] {
-  const today = getToday();
+  const today = getLocalDateKey();
 
   const newEntries = vocabulary.filter((v) => !existingIds.has(v.id));
 
@@ -85,7 +82,7 @@ export function createSrsCardsFromVocabulary(
   existingVocabularyIds: ReadonlySet<string>,
   options: CreateSrsCardOptions = {},
 ): readonly SrsCard[] {
-  const today = options.today ?? getToday();
+  const today = options.today ?? getLocalDateKey();
   const seen = new Set<string>();
   const cards: SrsCard[] = [];
 

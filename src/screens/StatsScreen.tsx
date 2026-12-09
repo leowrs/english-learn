@@ -7,6 +7,8 @@ import { useMemo, useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { usePlayerStore, type LearningHistoryEntry } from '../stores/playerStore';
 import { BarChart, AccuracyBar, ActivityCalendar } from '../components/ui/StatsChart';
+import { getLocalDateKey } from '../utils/localDate';
+import { useCurrentLocalDateKey } from '../hooks/useCurrentLocalDateKey';
 
 export interface StatsScreenProps {
   readonly onBack?: () => void;
@@ -41,20 +43,16 @@ const TYPE_LABELS: Record<ChallengeType, string> = {
   listening: 'Listening',
 };
 
-function getToday(): string {
-  return new Date().toISOString().split('T')[0]!;
-}
-
 function getWeekStart(): string {
   const d = new Date();
   d.setDate(d.getDate() - d.getDay());
-  return d.toISOString().split('T')[0]!;
+  return getLocalDateKey(d);
 }
 
 export function StatsScreen({ onBack }: StatsScreenProps) {
   const learningHistory = usePlayerStore((s) => s.learningHistory);
 
-  const today = getToday();
+  const today = useCurrentLocalDateKey();
   const weekStart = getWeekStart();
 
   // Escape key to go back
@@ -134,13 +132,13 @@ export function StatsScreen({ onBack }: StatsScreenProps) {
     for (let i = 6; i >= 0; i--) {
       const d = new Date();
       d.setDate(d.getDate() - i);
-      const dateStr = d.toISOString().split('T')[0]!;
+      const dateStr = getLocalDateKey(d);
       const dayLabel = d.toLocaleDateString('en', { weekday: 'short' });
       const count = learningHistory.filter((e) => e.date === dateStr).length;
       days.push({ label: dayLabel, value: count });
     }
     return days;
-  }, [learningHistory]);
+  }, [learningHistory, today]);
 
   // Activity map for calendar heatmap
   const activityMap = useMemo(() => {
@@ -337,7 +335,7 @@ export function StatsScreen({ onBack }: StatsScreenProps) {
           >
             Activity Calendar
           </h2>
-          <ActivityCalendar activityMap={activityMap} weeks={12} />
+          <ActivityCalendar activityMap={activityMap} weeks={12} todayKey={today} />
         </motion.section>
 
         {/* Empty state */}

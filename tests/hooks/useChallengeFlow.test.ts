@@ -160,6 +160,29 @@ describe('useChallengeFlow', () => {
     );
   });
 
+  it('settles each question only once when the submit action repeats', () => {
+    const { result } = renderHook(() =>
+      useChallengeFlow(3, 'grammar', mockSessionScorer),
+    );
+    const answer = {
+      isCorrect: true,
+      score: 20,
+      maxScore: 24,
+      difficulty: 2,
+      tags: ['verb'],
+    } as const;
+
+    act(() => {
+      result.current.handleAnswer(answer);
+      result.current.handleAnswer(answer);
+    });
+
+    expect(result.current.currentIndex).toBe(1);
+    expect(result.current.records).toHaveLength(1);
+    expect(mockRecordLearning).toHaveBeenCalledTimes(1);
+    expect(mockAddXp).toHaveBeenCalledTimes(1);
+  });
+
   it('awards challenge XP, skill XP, and daily quest rewards for mapped challenge types', () => {
     mockProgressQuestByType.mockReturnValueOnce(35);
 

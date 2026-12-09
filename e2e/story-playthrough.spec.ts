@@ -96,6 +96,8 @@ test.describe('Story Playthrough', () => {
 
     await page.getByRole('button', { name: 'Save & Exit' }).click();
     await expectMainMenu(page);
+    await page.reload();
+    await expectMainMenu(page);
 
     await page.getByText('Story Chapters').click();
     await page.getByRole('button', { name: 'Continue Story' }).click();
@@ -123,6 +125,8 @@ test.describe('Story Playthrough', () => {
     await page.getByRole('button', { name: 'Save Slot' }).click();
     await page.getByRole('button', { name: /Save to Slot 1/i }).click();
     await page.getByRole('button', { name: 'Save & Exit' }).click();
+    await expectMainMenu(page);
+    await page.reload();
     await expectMainMenu(page);
 
     await page.getByText('Story Chapters').click();

@@ -52,11 +52,17 @@ export function useChallengeFlow<TSession>(
   const [phase, setPhase] = useState<'playing' | 'summary'>('playing');
   const [totalTimeMs, setTotalTimeMs] = useState(0);
   const sessionStartRef = useRef(Date.now());
+  const settledQuestionIndexRef = useRef<number | null>(null);
 
   const learningProgress = useLearningProgressRecorder();
 
   const handleAnswer = useCallback(
     (input: AnswerInput) => {
+      if (settledQuestionIndexRef.current === currentIndex) {
+        return;
+      }
+      settledQuestionIndexRef.current = currentIndex;
+
       const record: QuestionRecord = {
         questionIndex: currentIndex,
         isCorrect: input.isCorrect,

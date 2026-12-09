@@ -6,7 +6,7 @@
  * Auto-seeds cards from vocabulary if queue is empty.
  */
 
-import { useState, useCallback, useMemo, useEffect } from 'react';
+import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FlashCard } from '../components/common/FlashCard';
 import { ProgressBar } from '../components/ui/ProgressBar';
@@ -20,6 +20,8 @@ import { useVocabulary } from '../hooks/useContent';
 import type { ReviewGrade } from '../types/srs';
 import { getDueCards, sortReviewQueue } from '../systems/srs/reviewQueue';
 import { useLearningProgressRecorder } from '../hooks/useLearningProgressRecorder';
+import { updateLeechStatus } from '../systems/srs/leechDetector';
+import { useCurrentLocalDateKey } from '../hooks/useCurrentLocalDateKey';
 
 interface SessionSummary {
   readonly totalCards: number;
@@ -79,6 +81,7 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
 
   const [cardStartTime, setCardStartTime] = useState(() => Date.now());
   const [showSummary, setShowSummary] = useState(false);
+  const settledCardIdRef = useRef<string | null>(null);
 
   // Escape key to go back
   useEffect(() => {
@@ -91,7 +94,7 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [onBack]);
 
-  const today = useMemo(() => new Date().toISOString().split('T')[0]!, []);
+  const today = useCurrentLocalDateKey();
 
   const dueCards = useMemo(
     () => sortReviewQueue(getDueCards(cards, today)),
@@ -136,7 +139,8 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
 
   const handleRate = useCallback(
     (grade: number) => {
-      if (!currentCard) return;
+      if (!currentCard || settledCardIdRef.current === currentCard.id) return;
+      settledCardIdRef.current = currentCard.id;
 
       const responseTimeMs = Date.now() - cardStartTime;
       const reviewGrade = grade as ReviewGrade;
@@ -154,6 +158,7 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
         reviewGrade,
         today,
       );
+      const leechStatus = updateLeechStatus(currentCard, reviewGrade);
 
       updateCard(currentCard.id, {
         easeFactor: sm2Result.easeFactor,
@@ -162,6 +167,7 @@ export function ReviewScreen({ onBack, onStartChallenge }: ReviewScreenProps) {
         nextReviewDate: sm2Result.nextReviewDate,
         lastReviewDate: today,
         lastGrade: reviewGrade,
+        ...leechStatus,
       });
 
       // Record result in store

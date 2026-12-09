@@ -10,6 +10,7 @@ import type {
 } from '../types/srs';
 import { getDueCards } from '../systems/srs/reviewQueue';
 import { createSrsCardsFromVocabulary } from '../systems/srs/cardSeeder';
+import { getLocalDateKey } from '../utils/localDate';
 import {
   asBoolean,
   asNonNegativeInteger,
@@ -74,10 +75,6 @@ const DEFAULT_STATS: SrsStats = {
   correctRate: 0,
 };
 const SRS_STORE_VERSION = 1;
-
-function getToday(): string {
-  return new Date().toISOString().split('T')[0]!;
-}
 
 function deriveStats(cards: readonly SrsCard[], today: string): SrsStats {
   const reviewedTodayCards = cards.filter((card) => card.lastReviewDate === today);
@@ -219,7 +216,7 @@ export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
       recordResult: (result) =>
         set((state) => ({
           sessionResults: [...state.sessionResults, result],
-          stats: deriveStats(state.cards, getToday()),
+          stats: deriveStats(state.cards, getLocalDateKey()),
         })),
 
       advanceCard: () =>
@@ -232,17 +229,17 @@ export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
           activeCardIds: [],
           currentIndex: 0,
           isReviewActive: false,
-          stats: deriveStats(state.cards, getToday()),
+          stats: deriveStats(state.cards, getLocalDateKey()),
         })),
 
-      refreshStats: (today = getToday()) =>
+      refreshStats: (today = getLocalDateKey()) =>
         set((state) => ({
           stats: deriveStats(state.cards, today),
         })),
 
-      getDueCards: (today = getToday()) => getDueCards(get().cards, today),
+      getDueCards: (today = getLocalDateKey()) => getDueCards(get().cards, today),
 
-      setCards: (cards, today = getToday()) =>
+      setCards: (cards, today = getLocalDateKey()) =>
         set(() => {
           const nextCards = dedupeCards(cards);
           return {
@@ -251,7 +248,7 @@ export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
           };
         }),
 
-      addCards: (cards, today = getToday()) =>
+      addCards: (cards, today = getLocalDateKey()) =>
         set((state) => {
           const existingIds = new Set(state.cards.map((card) => card.id));
           const newCards = cards.filter((card) => !existingIds.has(card.id));
@@ -263,7 +260,7 @@ export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
           };
         }),
 
-      captureVocabulary: (entries, sourceContext, today = getToday()) =>
+      captureVocabulary: (entries, sourceContext, today = getLocalDateKey()) =>
         set((state) => {
           const existingVocabularyIds = new Set(state.cards.map((card) => card.vocabularyId));
           const newCards = createSrsCardsFromVocabulary(entries, existingVocabularyIds, {
@@ -278,7 +275,7 @@ export const useSrsStore = create<SrsStoreState & SrsStoreActions>()(
           };
         }),
 
-      updateCard: (cardId, updates, today = getToday()) =>
+      updateCard: (cardId, updates, today = getLocalDateKey()) =>
         set((state) => {
           const nextCards = state.cards.map((card) =>
             card.id === cardId ? { ...card, ...updates } : card,

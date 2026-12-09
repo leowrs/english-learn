@@ -18,7 +18,14 @@ export async function enterFirstStoryChapter(page: Page): Promise<void> {
 
 export async function advanceDialogue(page: Page): Promise<void> {
   const text = dialogueText(page);
-  const beforeText = (await text.textContent()) ?? '';
+  const continuePrompt = page.getByText('Click to continue...');
+
+  if (!(await continuePrompt.isVisible())) {
+    await page.keyboard.press('Space');
+    await expect(continuePrompt).toBeVisible();
+  }
+
+  const completedText = (await text.textContent()) ?? '';
 
   await page.keyboard.press('Space');
   await expect.poll(async () => {
@@ -27,6 +34,6 @@ export async function advanceDialogue(page: Page): Promise<void> {
     }
 
     const currentText = (await text.textContent().catch(() => '')) ?? '';
-    return currentText !== beforeText ? 'dialogue-advanced' : 'waiting';
+    return currentText !== completedText ? 'dialogue-advanced' : 'waiting';
   }).not.toBe('waiting');
 }

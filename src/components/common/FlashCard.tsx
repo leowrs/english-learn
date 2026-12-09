@@ -2,7 +2,7 @@
  * FlashCard — flip-to-reveal card for SRS vocabulary review.
  */
 
-import { useState, useCallback } from 'react';
+import { useState, useCallback, useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import { speak, isSupported } from '../../systems/audio/speechService';
 import { playSfx } from '../../systems/audio/audioManager';
@@ -27,6 +27,14 @@ export function FlashCard({
 }: FlashCardProps) {
   const [isFlipped, setIsFlipped] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
+  const [isRated, setIsRated] = useState(false);
+  const hasRatedRef = useRef(false);
+
+  useEffect(() => {
+    hasRatedRef.current = false;
+    setIsRated(false);
+    setIsFlipped(false);
+  }, [front]);
 
   const flip = useCallback(() => {
     if (!isFlipped) {
@@ -43,6 +51,16 @@ export function FlashCard({
       .then(() => setIsSpeaking(false))
       .catch(() => setIsSpeaking(false));
   }, [front, isSpeaking]);
+
+  const handleRate = useCallback((grade: number) => {
+    if (hasRatedRef.current) {
+      return;
+    }
+
+    hasRatedRef.current = true;
+    setIsRated(true);
+    onRate(grade);
+  }, [onRate]);
 
   const ratingButtons = [
     { grade: 0, label: 'Again', color: '#e74c3c' },
@@ -140,12 +158,13 @@ export function FlashCard({
           {ratingButtons.map(({ grade, label, color }) => (
             <button
               key={grade}
-              className="px-4 py-2 rounded-lg font-medium cursor-pointer transition-transform hover:scale-105"
+              className="px-4 py-2 rounded-lg font-medium cursor-pointer transition-transform hover:scale-105 disabled:cursor-not-allowed disabled:opacity-60"
               style={{
                 backgroundColor: color,
                 color: '#ffffff',
               }}
-              onClick={() => onRate(grade)}
+              disabled={isRated}
+              onClick={() => handleRate(grade)}
             >
               {label}
             </button>

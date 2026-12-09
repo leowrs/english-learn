@@ -1,5 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
 import { createSrsCardsFromVocabulary, seedNewCards } from '../../../src/systems/srs/cardSeeder';
+import { getLocalDateKey } from '../../../src/utils/localDate';
 
 const MOCK_VOCAB = [
   {
@@ -154,7 +155,7 @@ describe('cardSeeder', () => {
     });
 
     it('sets nextReviewDate to today', () => {
-      const today = new Date().toISOString().split('T')[0]!;
+      const today = getLocalDateKey();
       const cards = seedNewCards(MOCK_VOCAB, emptyIds, 3);
 
       expect(cards.every((c) => c.nextReviewDate === today)).toBe(true);

@@ -2,6 +2,7 @@ import type { PropsWithChildren } from 'react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { App } from '../src/App';
+import type { PerformanceRecord } from '../src/systems/adaptive/difficultyEngine';
 
 interface MockStorySaveSlot {
   id: string;
@@ -35,9 +36,10 @@ const playerStore = vi.hoisted(() => ({
     expression: { level: 1, xp: 0, maxXp: 100 },
     synthesis: { level: 1, xp: 0, maxXp: 100 },
   },
-  recentPerformance: [],
+  recentPerformance: [] as PerformanceRecord[],
   learningHistory: [],
   addXp: vi.fn(),
+  updateStreak: vi.fn(),
 }));
 
 const storyStore = vi.hoisted(() => ({
@@ -54,6 +56,7 @@ const storyStore = vi.hoisted(() => ({
 
 const srsStore = vi.hoisted(() => ({
   stats: { dueToday: 0 },
+  refreshStats: vi.fn(),
 }));
 
 const settingsStore = vi.hoisted(() => ({
@@ -92,6 +95,8 @@ const audioHooks = vi.hoisted(() => {
   return hooks;
 });
 
+const shuffleMock = vi.hoisted(() => vi.fn(<T,>(items: readonly T[]) => [...items]));
+
 vi.mock('framer-motion', () => ({
   motion: {
     div: ({ children, ...props }: PropsWithChildren<Record<string, unknown>>) => {
@@ -115,6 +120,7 @@ vi.mock('../src/screens/MainMenuScreen', () => ({
     <div>
       <div>main-menu-screen</div>
       <button onClick={() => onNavigate('chapter-select')}>open-chapters</button>
+      <button onClick={() => onNavigate('challenge')}>open-challenges</button>
       <button onClick={() => onNavigate('settings')}>open-settings</button>
     </div>
   ),
@@ -190,11 +196,17 @@ vi.mock('../src/screens/ProfileScreen', () => ({
 }));
 
 vi.mock('../src/screens/ChallengeScreen', () => ({
-  ChallengeScreen: () => <div>challenge-screen</div>,
+  ChallengeScreen: ({ questions }: { readonly questions?: readonly { readonly id: string }[] }) => (
+    <div data-testid="challenge-question-ids">
+      {questions?.map((question) => question.id).join(',') ?? 'challenge-screen'}
+    </div>
+  ),
 }));
 
 vi.mock('../src/screens/ChallengeSelectScreen', () => ({
-  ChallengeSelectScreen: () => <div>challenge-select-screen</div>,
+  ChallengeSelectScreen: ({ onSelectGrammar }: { readonly onSelectGrammar: () => void }) => (
+    <button onClick={onSelectGrammar}>start-grammar</button>
+  ),
 }));
 
 vi.mock('../src/screens/WritingScreen', () => ({
@@ -235,6 +247,10 @@ vi.mock('../src/stores/achievementStore', () => ({
 
 vi.mock('../src/hooks/useContent', () => contentHooks);
 
+vi.mock('../src/utils/shuffle', () => ({
+  shuffle: shuffleMock,
+}));
+
 function buildContentState<T>(data: readonly T[]) {
   return {
     data,
@@ -246,6 +262,8 @@ function buildContentState<T>(data: readonly T[]) {
 
 describe('App story navigation', () => {
   beforeEach(() => {
+    shuffleMock.mockReset();
+    shuffleMock.mockImplementation(<T,>(items: readonly T[]) => [...items]);
     audioHooks.playBgm.mockClear();
     audioHooks.stopBgm.mockClear();
     audioHooks.playSfx.mockClear();
@@ -263,6 +281,7 @@ describe('App story navigation', () => {
     storyStore.isDialogueActive = false;
     storyStore.completedChapters = [];
     storyStore.saveSlots = [];
+    playerStore.recentPerformance = [];
     storyStore.loadSaveSlot.mockReset();
     storyStore.deleteSaveSlot.mockReset();
 
@@ -366,5 +385,34 @@ describe('App story navigation', () => {
 
     expect(storyStore.loadSaveSlot).toHaveBeenCalledWith('slot-1');
     expect(await screen.findByText('story-screen')).toBeInTheDocument();
+  });
+
+  it('keeps the selected challenge questions stable while performance updates', async () => {
+    let shuffleCall = 0;
+    shuffleMock.mockImplementation(<T,>(items: readonly T[]) => {
+      shuffleCall += 1;
+      return shuffleCall % 2 === 0 ? [...items].reverse() : [...items];
+    });
+    contentHooks.useGrammarQuestions.mockReturnValue(buildContentState([
+      { id: 'grammar-1', difficulty: 1, tags: [] },
+      { id: 'grammar-2', difficulty: 2, tags: [] },
+      { id: 'grammar-3', difficulty: 3, tags: [] },
+      { id: 'grammar-4', difficulty: 4, tags: [] },
+    ]));
+
+    const { rerender } = render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: 'open-challenges' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'start-grammar' }));
+    const initialQuestionIds = (await screen.findByTestId('challenge-question-ids')).textContent;
+
+    playerStore.recentPerformance = [{
+      isCorrect: true,
+      difficulty: 2,
+      timestamp: Date.now(),
+      tags: [],
+    }];
+    rerender(<App />);
+
+    expect(await screen.findByTestId('challenge-question-ids')).toHaveTextContent(initialQuestionIds ?? '');
   });
 });

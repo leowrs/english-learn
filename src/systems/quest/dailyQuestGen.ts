@@ -1,4 +1,5 @@
 import type { DailyQuest } from '../../types/game';
+import { getLocalDateKey } from '../../utils/localDate';
 
 /**
  * Simple seeded pseudo-random number generator (mulberry32).
@@ -117,7 +118,7 @@ export function generateDailyQuests(
   playerLevel: number,
   seed?: string,
 ): readonly DailyQuest[] {
-  const effectiveSeed = seed ?? new Date().toISOString().slice(0, 10);
+  const effectiveSeed = seed ?? getLocalDateKey();
   const normalizedPlayerLevel = normalizePlayerLevel(playerLevel);
   const rng = createRng(effectiveSeed);
 

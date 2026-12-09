@@ -33,6 +33,7 @@ import { AchievementToast } from './components/ui/AchievementToast';
 import { useAchievementStore } from './stores/achievementStore';
 import { checkNewAchievements, buildAchievementStats } from './systems/achievement/achievementChecker';
 import { isPackagedDesktopApp } from './utils/runtime';
+import { useCurrentLocalDateKey } from './hooks/useCurrentLocalDateKey';
 
 const StoryScreen = lazy(async () => {
   const module = await import('./screens/StoryScreen');
@@ -111,10 +112,11 @@ function resolveBgmForScreen(currentScreen: Screen, settingsReturnScreen: Screen
 export function App() {
   const [currentScreen, setCurrentScreen] = useState<Screen>('main-menu');
   const [challengeMode, setChallengeMode] = useState<ChallengeMode>(null);
+  const [challengeSessionId, setChallengeSessionId] = useState(0);
   const [selectedChapter, setSelectedChapter] = useState<ChapterData | null>(null);
   const [settingsReturnScreen, setSettingsReturnScreen] = useState<Screen>('main-menu');
 
-  const { dailyQuests, setQuests, streakDays, todayCheckedIn, lastCheckInDate, checkIn, setStreak } = useQuestStore();
+  const { dailyQuests, setQuests, streakDays, lastCheckInDate, checkIn, setStreak } = useQuestStore();
   const playerLevel = usePlayerStore((s) => s.profile.level);
   const skills = usePlayerStore((s) => s.skills);
   const completedChapters = useStoryStore((s) => s.completedChapters);
@@ -124,14 +126,18 @@ export function App() {
   const loadSaveSlot = useStoryStore((s) => s.loadSaveSlot);
   const deleteSaveSlot = useStoryStore((s) => s.deleteSaveSlot);
   const dueToday = useSrsStore((s) => s.stats.dueToday);
+  const refreshSrsStats = useSrsStore((s) => s.refreshStats);
   const recentPerformance = usePlayerStore((s) => s.recentPerformance);
+  const [challengePerformanceSnapshot, setChallengePerformanceSnapshot] = useState(recentPerformance);
   const learningHistory = usePlayerStore((s) => s.learningHistory);
   const unlockAchievement = useAchievementStore((s) => s.unlockAchievement);
   const unlockedIds = useAchievementStore((s) => s.unlockedIds);
   const addXp = usePlayerStore((s) => s.addXp);
+  const updatePlayerStreak = usePlayerStore((s) => s.updateStreak);
   const textSpeed = useSettingsStore((s) => s.textSpeed);
   const autoPlayDialogue = useSettingsStore((s) => s.autoPlayDialogue);
   const isPackagedDesktop = isPackagedDesktopApp();
+  const today = useCurrentLocalDateKey();
 
   // Initialize audio system
   const { playBgm: playScreenBgm } = useAudio();
@@ -229,7 +235,6 @@ export function App() {
 
   // Initialize daily quests on first render
   useEffect(() => {
-    const today = new Date().toISOString().split('T')[0]!;
     const hasTodayQuests = dailyQuests.length > 0
       && dailyQuests.every((quest) => quest.id.endsWith(today));
 
@@ -237,19 +242,25 @@ export function App() {
       const quests = generateDailyQuests(playerLevel, today);
       setQuests(quests);
     }
-  }, [dailyQuests, playerLevel, setQuests]);
+  }, [dailyQuests, playerLevel, setQuests, today]);
 
   // Auto check-in on load
   useEffect(() => {
-    if (!todayCheckedIn) {
-      const today = new Date().toISOString().split('T')[0]!;
-      const result = checkStreak(lastCheckInDate, today);
-      if (result.isNewDay) {
-        checkIn(today);
-        setStreak(result.streakBroken ? 1 : streakDays + 1);
-      }
+    const result = checkStreak(lastCheckInDate, today);
+    if (result.isNewDay) {
+      const nextStreak = result.streakBroken ? 1 : streakDays + 1;
+      checkIn(today);
+      setStreak(nextStreak);
+      updatePlayerStreak(nextStreak);
+      return;
     }
-  }, [todayCheckedIn, lastCheckInDate, checkIn, setStreak, streakDays]);
+
+    updatePlayerStreak(streakDays);
+  }, [lastCheckInDate, checkIn, setStreak, streakDays, today, updatePlayerStreak]);
+
+  useEffect(() => {
+    refreshSrsStats(today);
+  }, [refreshSrsStats, today]);
 
   // Check achievements when learning history changes
   useEffect(() => {
@@ -308,9 +319,11 @@ export function App() {
   }, [settingsReturnScreen]);
 
   const openChallenge = useCallback((mode: ChallengeMode) => {
+    setChallengePerformanceSnapshot([...recentPerformance]);
+    setChallengeSessionId((sessionId) => sessionId + 1);
     setChallengeMode(mode);
     setCurrentScreen('challenge');
-  }, []);
+  }, [recentPerformance]);
 
   const openChallengeMenu = useCallback(() => {
     setChallengeMode(null);
@@ -380,7 +393,7 @@ export function App() {
     if (passagesContent.data.length === 0) return null;
     const idx = Math.floor(Math.random() * passagesContent.data.length);
     return passagesContent.data[idx]!;
-  }, [passagesContent.data]);
+  }, [passagesContent.data, challengeSessionId]);
 
   const readingQuestionsForPassage = useMemo(() => {
     if (!readingPassageForChallenge) return [];
@@ -390,17 +403,17 @@ export function App() {
   // Pick random grammar questions for a session (adaptive difficulty)
   const grammarQuestionsForSession = useMemo(() => {
     if (grammarContent.data.length === 0) return [];
-    const recommendation = recommendDifficulty(recentPerformance);
+    const recommendation = recommendDifficulty(challengePerformanceSnapshot);
     const filtered = filterByDifficulty(grammarContent.data, recommendation);
     const pool = filtered.length > 0 ? filtered : grammarContent.data;
     const shuffled = shuffle(pool);
     return shuffled.slice(0, 10);
-  }, [grammarContent.data, recentPerformance]);
+  }, [grammarContent.data, challengePerformanceSnapshot, challengeSessionId]);
 
   // Build vocab quiz questions from vocabulary entries (adaptive difficulty)
   const vocabQuestionsForSession = useMemo((): readonly VocabQuizQuestion[] => {
     if (vocabularyContent.data.length < 4) return [];
-    const recommendation = recommendDifficulty(recentPerformance);
+    const recommendation = recommendDifficulty(challengePerformanceSnapshot);
     const filtered = filterByDifficulty(vocabularyContent.data, recommendation);
     const pool = filtered.length >= 4 ? filtered : vocabularyContent.data;
     const entries = shuffle(pool).slice(0, 10);
@@ -429,34 +442,34 @@ export function App() {
         mode: 'word-to-def' as const,
       };
     });
-  }, [vocabularyContent.data, recentPerformance]);
+  }, [vocabularyContent.data, challengePerformanceSnapshot, challengeSessionId]);
 
   // Pick random cloze questions for a session (adaptive difficulty)
   const clozeQuestionsForSession = useMemo(() => {
     if (clozeContent.data.length === 0) return [];
-    const recommendation = recommendDifficulty(recentPerformance);
+    const recommendation = recommendDifficulty(challengePerformanceSnapshot);
     const filtered = filterByDifficulty(clozeContent.data, recommendation);
     const pool = filtered.length > 0 ? filtered : clozeContent.data;
     const shuffled = shuffle(pool);
     return shuffled.slice(0, 10);
-  }, [clozeContent.data, recentPerformance]);
+  }, [clozeContent.data, challengePerformanceSnapshot, challengeSessionId]);
 
   // Pick writing prompts for a session
   const writingPromptsForSession = useMemo(() => {
     if (writingContent.data.length === 0) return [];
     const shuffled = shuffle(writingContent.data);
     return shuffled.slice(0, 5);
-  }, [writingContent.data]);
+  }, [writingContent.data, challengeSessionId]);
 
   // Pick listening questions for a session (adaptive difficulty)
   const listeningQuestionsForSession = useMemo(() => {
     if (listeningContent.data.length === 0) return [];
-    const recommendation = recommendDifficulty(recentPerformance);
+    const recommendation = recommendDifficulty(challengePerformanceSnapshot);
     const filtered = filterByDifficulty(listeningContent.data, recommendation);
     const pool = filtered.length > 0 ? filtered : listeningContent.data;
     const shuffled = shuffle(pool);
     return shuffled.slice(0, 10);
-  }, [listeningContent.data, recentPerformance]);
+  }, [listeningContent.data, challengePerformanceSnapshot, challengeSessionId]);
 
   if (isLoading && currentScreen === 'main-menu') {
     return <LoadingScreen message="Preparing the Academy..." />;

@@ -160,6 +160,7 @@ export function StoryScreen({
   const [isSavePanelOpen, setIsSavePanelOpen] = useState(false);
   const prevNodeIdRef = useRef<string | undefined>(undefined);
   const initializedStoryRef = useRef<string>('');
+  const settledChallengeStepRef = useRef<string | null>(null);
   const [isDialogueTextComplete, setIsDialogueTextComplete] = useState(false);
 
   const characterMap = useMemo(() => {
@@ -323,6 +324,7 @@ export function StoryScreen({
       const { type, challengeId } = currentNode.triggerChallenge;
       playSfx(SFX_KEYS.CHALLENGE_START);
       challengeSession.startChallenge(type, challengeId ?? '');
+      settledChallengeStepRef.current = null;
       if (type === 'vocabulary' && challengeVocabEntries.length > 0) {
         captureVocabulary(challengeVocabEntries, {
           type: 'story',
@@ -450,6 +452,12 @@ export function StoryScreen({
   const [challengeCorrect, setChallengeCorrect] = useState(0);
 
   const handleChallengeAnswer = useCallback((result: GrammarAnswerResult | VocabAnswerResult | ClozeAnswerResult | ListeningAnswerResult) => {
+    const settlementKey = `${challengeSession.session.challengeType ?? ''}:${challengeSession.session.challengeId ?? ''}:${challengeQuestionIndex}`;
+    if (settledChallengeStepRef.current === settlementKey) {
+      return;
+    }
+    settledChallengeStepRef.current = settlementKey;
+
     const currentChallengeQuestion = currentChallengeType === 'vocabulary'
       ? challengeVocabQuestions[challengeQuestionIndex]
       : currentChallengeType === 'cloze'
@@ -489,6 +497,7 @@ export function StoryScreen({
   }, [challengeCorrect, challengeQuestionIndex, challengeQuestions, challengeQuestions.length, challengeVocabQuestions, challengeVocabQuestions.length, challengeClozeQuestions, challengeClozeQuestions.length, challengeListeningQuestions, challengeListeningQuestions.length, currentChallengeType, challengeSession, recordChallengeProgress]);
 
   const handleDismissChallenge = useCallback(() => {
+    settledChallengeStepRef.current = null;
     challengeSession.dismissChallenge();
     setChallengeQuestionIndex(0);
     setChallengeCorrect(0);
@@ -504,6 +513,12 @@ export function StoryScreen({
 
   // Reading challenge completes all at once with an array of results
   const handleReadingComplete = useCallback((results: readonly ReadingAnswerResult[]) => {
+    const settlementKey = `${challengeSession.session.challengeType ?? 'reading'}:${challengeSession.session.challengeId ?? ''}:complete`;
+    if (settledChallengeStepRef.current === settlementKey) {
+      return;
+    }
+    settledChallengeStepRef.current = settlementKey;
+
     const correct = results.filter((r) => r.isCorrect).length;
     const total = results.length;
     results.forEach((result, index) => {
@@ -522,12 +537,12 @@ export function StoryScreen({
   }, [challengeReadingData.passage?.difficulty, challengeReadingData.questions, challengeSession, recordChallengeProgress]);
 
   const handleSaveAndExit = useCallback(() => {
-    if (currentResult) {
+    if (currentResult && phase !== 'ended') {
       storyStore.syncProgress(currentResult.state);
     }
     setIsSavePanelOpen(false);
     onBack();
-  }, [currentResult, onBack, storyStore]);
+  }, [currentResult, onBack, phase, storyStore]);
 
   const handleSaveToSlot = useCallback((slotId: string) => {
     if (currentResult) {
@@ -543,7 +558,7 @@ export function StoryScreen({
     setIsSavePanelOpen(false);
   }, [chapter.number, chapter.title, currentNode?.text, currentResult, storyStore]);
 
-  // Keyboard navigation: Space/Enter to advance dialogue, Escape to go back
+  // Escape exits story mode; dialogue keyboard input is owned by DialogueBox.
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       // Don't handle Escape during challenge — let the challenge UI handle it
@@ -552,14 +567,10 @@ export function StoryScreen({
         handleSaveAndExit();
         return;
       }
-      if (phase === 'dialogue' && (e.key === ' ' || e.key === 'Enter')) {
-        e.preventDefault();
-        handleAdvance();
-      }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [phase, handleAdvance, handleSaveAndExit]);
+  }, [phase, handleSaveAndExit]);
 
   const handleRestartChapter = useCallback(() => {
     storyStore.resetChapter();
@@ -791,7 +802,7 @@ export function StoryScreen({
       )}
 
       {phase === 'challenge' && (
-        <div className="absolute inset-0 z-40 flex flex-col bg-black/80">
+        <div className="absolute inset-0 z-60 flex flex-col bg-black/80">
           {challengeSession.session.phase === 'active' && (() => {
             const challengeType = currentChallengeType;
 
